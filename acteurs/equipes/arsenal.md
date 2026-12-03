@@ -1,0 +1,19 @@
+# Arsenal — Équipe
+
+- **Contexte actuel** : Premier League (`2026/2027`, entraîneur `Mikel Arteta` en `4-2-3-1`) *(mis à jour le `2026-12-02`)*
+
+## Traits durables observés
+- **Dépendance axiale critique au couple de sentinelles `Martín Zubimendi` – `Declan Rice` (`Ligne 6` / `Cause n°4`)** : à l'Emirates Stadium, l'absence d'un seul des deux récupérateurs reste absorbable, mais leur **forfait simultané** ouvre l'axe central aux passes verticales et aux contres rapides dès l'entame de chaque mi-temps.
+- **Force de réaction territoriale et danger sur corners lorsqu'elle est menée chez elle (`Ligne 7` + `Piste 19` profil `2`)** : poussée immédiate après la pause avec multiplication des corners et efficacité aérienne des défenseurs (`Jurriën Timber`, `Gabriel`).
+
+## Tendances temporaires (à re-vérifier avant chaque match)
+- **Invincibilité à domicile mais déchet de finition sans `Bukayo Saka` (`fin novembre 2026`)** : après `5` victoires en `5` réceptions (`10 : 2`), Arsenal concède `2 - 2` contre Manchester City en manquant `4` grosses occasions sur `6` (dont un poteau de `Viktor Gyökeres`), avec `William Saliba` encore ménagé sur le banc.
+
+## Journal des matchs marquants
+- **`29/11/2026` — Arsenal `2 - 2` Manchester City (`1 - 1` MT)** : Privé à `H-1` de **`Declan Rice` en plus de `Zubimendi` et `Saka`** (et avec `Saliba` `90'` sur le banc), Arsenal laisse `Haaland` mettre fin à `4` premières mi-temps muettes de City (`34e`) et encaisse un contre dès la `48e`, mais domine le match (`6` grosses occasions à `1`, `1,92` contre `1,10` attendu, `5` corners à `1` en `2e` MT) et arrache le `2 - 2` sur corner par `Timber` (`83e`).
+
+
+## Mise à jour pré-match `2026-12-02` (déplacement à Brentford, `13e` j. Premier League)
+- **Alerte d'équilibre `Piste 22` autour de `Declan Rice` et `Ben White` (`12` journées)** : Arsenal affiche **`2,55` points pris par match** avec `Declan Rice` contre **`1,00` point** sans lui, et **`3,00` points par match** (`0,70` encaissé/m) lors des `7` titularisations de `Ben White` contre `1,60` point sans lui.
+- **Forme passagère du gardien (`Ligne 5`)** : `David Raya` affiche `+0,79` but évité sur la saison (`9,9 %` de centres captés), mais reste sur deux rencontres négatives (`-0,71` à Newcastle, `-0,75` contre Manchester City) en l'absence du double pivot `Zubimendi – Rice`.
+- **`02/12/2026` — Brentford `1 - 1` Arsenal (`0 - 1` MT)** : avec `William Saliba` et `Ben White` titulaires mais **`Declan Rice` laissé sur le banc** (cumulé à `Zubimendi` absent), Arsenal crée `3,16` buts attendus mais concède l'égalisation en `2e` MT (`Dango Ouattara`) devant un `David Raya` encore négatif (`-0,63` but évité).

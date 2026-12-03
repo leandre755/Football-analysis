@@ -1,0 +1,631 @@
+{
+  "hybrid_v1_2": {
+    "match_id": "6106310",
+    "label": "U2",
+    "mode": "prospective_unplayed",
+    "kickoff_utc": "2026-11-25T20:00:00.000Z",
+    "frozen_at_utc": "2026-11-25T19:51:19Z",
+    "competition_name": "Champions League",
+    "is_neutral_venue": false,
+    "inter_league_ratio_r": 0.949,
+    "lambda_home_0": 1.034,
+    "lambda_away_0": 2.5632,
+    "lambda_home_1": 1.0767,
+    "lambda_away_1": 1.9955,
+    "home_power": {
+      "alpha_season": 1.2949,
+      "beta_season": 1.4097,
+      "alpha_base": 1.2434,
+      "beta_base": 1.2827,
+      "alpha_1": 1.3009,
+      "beta_1": 1.2827,
+      "sigma_1": 0.14,
+      "roster_audit": {
+        "xi_season_ids": [
+          815912,
+          1252070,
+          1044470,
+          1186553,
+          500520,
+          1428153,
+          148830,
+          815465,
+          1079539,
+          1426809,
+          1397857
+        ],
+        "xi_season_names": [
+          "Berke Özer",
+          "Nathan Ngoy",
+          "Hákon Arnar Haraldsson",
+          "Alexsandro",
+          "Nabil Bentaleb",
+          "Ngal Ayel Mukau",
+          "Benjamin André",
+          "Romain Perraud",
+          "Dilane Bakwa",
+          "Ethan Mbappé",
+          "Tiago Santos"
+        ],
+        "xi_recent_ids": [
+          815912,
+          1252070,
+          1044470,
+          148830,
+          1428153,
+          1186553,
+          500520,
+          1426809,
+          815465,
+          1684579,
+          1070617
+        ],
+        "transition": "A->B_leger",
+        "regime": 1,
+        "non_neutral_absences": 3,
+        "cb_absences": 0,
+        "missing_xg_xa_share": 0.1362,
+        "changes_vs_season": [
+          {
+            "out_player_id": 815465,
+            "out_player_name": "Romain Perraud",
+            "out_season_minutes": 960,
+            "in_player_id": 1793784,
+            "in_player_name": "Maxima Goffi",
+            "in_season_minutes": 460,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 1079539,
+            "out_player_name": "Dilane Bakwa",
+            "out_season_minutes": 711,
+            "in_player_id": 942393,
+            "in_player_name": "Ayase Ueda",
+            "in_season_minutes": 427,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": 0.0463,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 1397857,
+            "out_player_name": "Tiago Santos",
+            "out_season_minutes": 562,
+            "in_player_id": 622137,
+            "in_player_name": "Calvin Verdonk",
+            "in_season_minutes": 398,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          }
+        ],
+        "returning_starters_count": 0,
+        "rotated_past_match_ids": [
+          "5802958"
+        ],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": [
+        "VORP remplaçant [NULL] (+0.06 sigma)"
+      ]
+    },
+    "away_power": {
+      "alpha_season": 3.1045,
+      "beta_season": 0.9981,
+      "alpha_base": 3.1326,
+      "beta_base": 1.0886,
+      "alpha_1": 2.4077,
+      "beta_1": 1.0886,
+      "sigma_1": 0.2,
+      "roster_audit": {
+        "xi_season_ids": [
+          27299,
+          658554,
+          194165,
+          1029063,
+          460632,
+          526827,
+          1473580,
+          469700,
+          950824,
+          751202,
+          1395447
+        ],
+        "xi_season_names": [
+          "Manuel Neuer",
+          "Dayot Upamecano",
+          "Harry Kane",
+          "Michael Olise",
+          "Joshua Kimmich",
+          "Konrad Laimer",
+          "Aleksandar Pavlović",
+          "Jonathan Tah",
+          "Josip Stanišić",
+          "Alphonso Davies",
+          "Nathaniel Brown"
+        ],
+        "xi_recent_ids": [
+          1285872,
+          658554,
+          1395447,
+          1029063,
+          526827,
+          460632,
+          194165,
+          1473580,
+          950824,
+          1737700,
+          469700
+        ],
+        "transition": "A->B_lourd_rupture",
+        "regime": 2,
+        "non_neutral_absences": 4,
+        "cb_absences": 1,
+        "missing_xg_xa_share": 0.365,
+        "changes_vs_season": [
+          {
+            "out_player_id": 27299,
+            "out_player_name": "Manuel Neuer",
+            "out_season_minutes": 674,
+            "in_player_id": 1285872,
+            "in_player_name": "Jonas Urbig",
+            "in_season_minutes": 586,
+            "classification": "CO_TITULAIRE_NEUTRE",
+            "vorp_alpha_delta": 0.0,
+            "vorp_beta_delta": 0.0,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 194165,
+            "out_player_name": "Harry Kane",
+            "out_season_minutes": 1095,
+            "in_player_id": 1737700,
+            "in_player_name": "Lennart Karl",
+            "in_season_minutes": 556,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 1029063,
+            "out_player_name": "Michael Olise",
+            "out_season_minutes": 1045,
+            "in_player_id": 1286183,
+            "in_player_name": "Tom Bischof",
+            "in_season_minutes": 611,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": -0.1099,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 469700,
+            "out_player_name": "Jonathan Tah",
+            "out_season_minutes": 816,
+            "in_player_id": 828159,
+            "in_player_name": "Kim Min-Jae",
+            "in_season_minutes": 552,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 751202,
+            "out_player_name": "Alphonso Davies",
+            "out_season_minutes": 781,
+            "in_player_id": 851626,
+            "in_player_name": "Hiroki Ito",
+            "in_season_minutes": 25,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          }
+        ],
+        "returning_starters_count": 0,
+        "rotated_past_match_ids": [
+          "5881208",
+          "5881200",
+          "5881189"
+        ],
+        "notes": []
+      },
+      "causal_adjustments": [
+        {
+          "player_id": 194165,
+          "player_name": "Harry Kane",
+          "role": "primary_finisher",
+          "severity": "moderate",
+          "target_side": "alpha",
+          "alpha_delta": -0.09,
+          "beta_delta": 0.0,
+          "epistemic_tag": "[PROUVÉ]",
+          "factual_evidence": "Harry Kane (ATT, 1095 min, npxG=8.14, xA=3.73, 0.976/90) remplacé par Lennart Karl (MID, 556 min, 0.568/90, VORP=None).",
+          "causal_mechanism": "Perte du principal finisseur axial remplacé hors poste par un milieu moins décisif devant le but, laissant 0 ATT naturel aligné."
+        },
+        {
+          "player_id": 1029063,
+          "player_name": "Michael Olise",
+          "role": "primary_creator",
+          "severity": "moderate",
+          "target_side": "alpha",
+          "alpha_delta": -0.09,
+          "beta_delta": 0.0,
+          "epistemic_tag": "[PROUVÉ]",
+          "factual_evidence": "Michael Olise (MID, 1045 min, npxG=5.61, xA=6.42, 1.036/90) remplacé par Tom Bischof (MID, 611 min, 0.311/90, VORP=-0.1099).",
+          "causal_mechanism": "Chute nette de production offensive du principal créateur du milieu remplacé par une rotation moins créative."
+        }
+      ],
+      "degraded_alerts": []
+    },
+    "distribution": {
+      "p_home": 0.225675,
+      "p_draw": 0.214943,
+      "p_away": 0.559382,
+      "dominant_outcome": "2",
+      "predicted_score_coherent": "0-1",
+      "top3_raw_scores": [
+        [
+          "0-1",
+          0.0976
+        ],
+        [
+          "1-1",
+          0.0913
+        ],
+        [
+          "0-2",
+          0.0835
+        ]
+      ],
+      "ht_ft_predicted": "2/2",
+      "top3_ht_ft": [
+        [
+          "2/2",
+          0.3642
+        ],
+        [
+          "N/2",
+          0.1673
+        ],
+        [
+          "N/N",
+          0.1347
+        ]
+      ],
+      "ht_ft_column_error": 2.220446049250313e-15,
+      "confidence_10": 4.44
+    },
+    "causal_mode": "hybrid_v1_2"
+  },
+  "quantitative_only": {
+    "match_id": "6106310",
+    "label": "U2",
+    "mode": "prospective_unplayed",
+    "kickoff_utc": "2026-11-25T20:00:00.000Z",
+    "frozen_at_utc": "2026-11-25T19:51:19Z",
+    "competition_name": "Champions League",
+    "is_neutral_venue": false,
+    "inter_league_ratio_r": 0.949,
+    "lambda_home_0": 1.034,
+    "lambda_away_0": 2.5632,
+    "lambda_home_1": 1.0767,
+    "lambda_away_1": 2.2936,
+    "home_power": {
+      "alpha_season": 1.2949,
+      "beta_season": 1.4097,
+      "alpha_base": 1.2434,
+      "beta_base": 1.2827,
+      "alpha_1": 1.3009,
+      "beta_1": 1.2827,
+      "sigma_1": 0.14,
+      "roster_audit": {
+        "xi_season_ids": [
+          815912,
+          1252070,
+          1044470,
+          1186553,
+          500520,
+          1428153,
+          148830,
+          815465,
+          1079539,
+          1426809,
+          1397857
+        ],
+        "xi_season_names": [
+          "Berke Özer",
+          "Nathan Ngoy",
+          "Hákon Arnar Haraldsson",
+          "Alexsandro",
+          "Nabil Bentaleb",
+          "Ngal Ayel Mukau",
+          "Benjamin André",
+          "Romain Perraud",
+          "Dilane Bakwa",
+          "Ethan Mbappé",
+          "Tiago Santos"
+        ],
+        "xi_recent_ids": [
+          815912,
+          1252070,
+          1044470,
+          148830,
+          1428153,
+          1186553,
+          500520,
+          1426809,
+          815465,
+          1684579,
+          1070617
+        ],
+        "transition": "A->B_leger",
+        "regime": 1,
+        "non_neutral_absences": 3,
+        "cb_absences": 0,
+        "missing_xg_xa_share": 0.1362,
+        "changes_vs_season": [
+          {
+            "out_player_id": 815465,
+            "out_player_name": "Romain Perraud",
+            "out_season_minutes": 960,
+            "in_player_id": 1793784,
+            "in_player_name": "Maxima Goffi",
+            "in_season_minutes": 460,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 1079539,
+            "out_player_name": "Dilane Bakwa",
+            "out_season_minutes": 711,
+            "in_player_id": 942393,
+            "in_player_name": "Ayase Ueda",
+            "in_season_minutes": 427,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": 0.0463,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 1397857,
+            "out_player_name": "Tiago Santos",
+            "out_season_minutes": 562,
+            "in_player_id": 622137,
+            "in_player_name": "Calvin Verdonk",
+            "in_season_minutes": 398,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          }
+        ],
+        "returning_starters_count": 0,
+        "rotated_past_match_ids": [
+          "5802958"
+        ],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": [
+        "VORP remplaçant [NULL] (+0.06 sigma)"
+      ]
+    },
+    "away_power": {
+      "alpha_season": 3.1045,
+      "beta_season": 0.9981,
+      "alpha_base": 3.1326,
+      "beta_base": 1.0886,
+      "alpha_1": 2.7883,
+      "beta_1": 1.0886,
+      "sigma_1": 0.2,
+      "roster_audit": {
+        "xi_season_ids": [
+          27299,
+          658554,
+          194165,
+          1029063,
+          460632,
+          526827,
+          1473580,
+          469700,
+          950824,
+          751202,
+          1395447
+        ],
+        "xi_season_names": [
+          "Manuel Neuer",
+          "Dayot Upamecano",
+          "Harry Kane",
+          "Michael Olise",
+          "Joshua Kimmich",
+          "Konrad Laimer",
+          "Aleksandar Pavlović",
+          "Jonathan Tah",
+          "Josip Stanišić",
+          "Alphonso Davies",
+          "Nathaniel Brown"
+        ],
+        "xi_recent_ids": [
+          1285872,
+          658554,
+          1395447,
+          1029063,
+          526827,
+          460632,
+          194165,
+          1473580,
+          950824,
+          1737700,
+          469700
+        ],
+        "transition": "A->B_lourd_rupture",
+        "regime": 2,
+        "non_neutral_absences": 4,
+        "cb_absences": 1,
+        "missing_xg_xa_share": 0.365,
+        "changes_vs_season": [
+          {
+            "out_player_id": 27299,
+            "out_player_name": "Manuel Neuer",
+            "out_season_minutes": 674,
+            "in_player_id": 1285872,
+            "in_player_name": "Jonas Urbig",
+            "in_season_minutes": 586,
+            "classification": "CO_TITULAIRE_NEUTRE",
+            "vorp_alpha_delta": 0.0,
+            "vorp_beta_delta": 0.0,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 194165,
+            "out_player_name": "Harry Kane",
+            "out_season_minutes": 1095,
+            "in_player_id": 1737700,
+            "in_player_name": "Lennart Karl",
+            "in_season_minutes": 556,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 1029063,
+            "out_player_name": "Michael Olise",
+            "out_season_minutes": 1045,
+            "in_player_id": 1286183,
+            "in_player_name": "Tom Bischof",
+            "in_season_minutes": 611,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": -0.1099,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 469700,
+            "out_player_name": "Jonathan Tah",
+            "out_season_minutes": 816,
+            "in_player_id": 828159,
+            "in_player_name": "Kim Min-Jae",
+            "in_season_minutes": 552,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 751202,
+            "out_player_name": "Alphonso Davies",
+            "out_season_minutes": 781,
+            "in_player_id": 851626,
+            "in_player_name": "Hiroki Ito",
+            "in_season_minutes": 25,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          }
+        ],
+        "returning_starters_count": 0,
+        "rotated_past_match_ids": [
+          "5881208",
+          "5881200",
+          "5881189"
+        ],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": []
+    },
+    "distribution": {
+      "p_home": 0.195647,
+      "p_draw": 0.193399,
+      "p_away": 0.610953,
+      "dominant_outcome": "2",
+      "predicted_score_coherent": "0-1",
+      "top3_raw_scores": [
+        [
+          "0-1",
+          0.0873
+        ],
+        [
+          "0-2",
+          0.0824
+        ],
+        [
+          "1-1",
+          0.0817
+        ]
+      ],
+      "ht_ft_predicted": "2/2",
+      "top3_ht_ft": [
+        [
+          "2/2",
+          0.4108
+        ],
+        [
+          "N/2",
+          0.1696
+        ],
+        [
+          "N/N",
+          0.1172
+        ]
+      ],
+      "ht_ft_column_error": 1.1102230246251565e-15,
+      "confidence_10": 4.66
+    },
+    "causal_mode": "quantitative_only"
+  },
+  "naive_baseline": {
+    "lambda_home": 1.0864,
+    "lambda_away": 1.1852,
+    "distribution": {
+      "p_home": 0.332813,
+      "p_draw": 0.285346,
+      "p_away": 0.381841,
+      "dominant_outcome": "2",
+      "predicted_score_coherent": "0-1",
+      "top3_raw_scores": [
+        [
+          "1-1",
+          0.1328
+        ],
+        [
+          "0-1",
+          0.1222
+        ],
+        [
+          "1-0",
+          0.1121
+        ]
+      ],
+      "ht_ft_predicted": "2/2",
+      "top3_ht_ft": [
+        [
+          "2/2",
+          0.217
+        ],
+        [
+          "N/N",
+          0.1888
+        ],
+        [
+          "1/1",
+          0.1858
+        ]
+      ],
+      "ht_ft_column_error": 1.8318679906315083e-15,
+      "confidence_10": 5.53
+    }
+  }
+}

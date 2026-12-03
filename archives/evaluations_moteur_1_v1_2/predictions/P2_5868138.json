@@ -1,0 +1,607 @@
+{
+  "hybrid_v1_2": {
+    "match_id": "5868138",
+    "label": "P2",
+    "mode": "retrospective_played",
+    "kickoff_utc": "2026-11-21T15:15:00.000Z",
+    "frozen_at_utc": "2026-11-25T19:51:23Z",
+    "competition_name": "LaLiga",
+    "is_neutral_venue": false,
+    "inter_league_ratio_r": 1.0,
+    "lambda_home_0": 1.6437,
+    "lambda_away_0": 0.934,
+    "lambda_home_1": 1.668,
+    "lambda_away_1": 0.977,
+    "home_power": {
+      "alpha_season": 1.4442,
+      "beta_season": 1.3553,
+      "alpha_base": 1.4044,
+      "beta_base": 1.4026,
+      "alpha_1": 1.3718,
+      "beta_1": 1.4026,
+      "sigma_1": 0.14,
+      "roster_audit": {
+        "xi_season_ids": [
+          602845,
+          184521,
+          872396,
+          571615,
+          980422,
+          474658,
+          970578,
+          927646,
+          797901,
+          715069,
+          939427
+        ],
+        "xi_season_names": [
+          "Emil Audero",
+          "Florian Lejeune",
+          "Pathé Ciss",
+          "Unai López",
+          "Sergio Camello",
+          "Álvaro García",
+          "Andrei Rațiu",
+          "Adrià Pedrosa",
+          "Jorge de Frutos",
+          "Pedro Díaz",
+          "Mujaid Sadick"
+        ],
+        "xi_recent_ids": [
+          602845,
+          184521,
+          939427,
+          571615,
+          927646,
+          797901,
+          872396,
+          980422,
+          474658,
+          715069,
+          970578
+        ],
+        "transition": "A->B_leger",
+        "regime": 1,
+        "non_neutral_absences": 3,
+        "cb_absences": 0,
+        "missing_xg_xa_share": 0.3174,
+        "changes_vs_season": [
+          {
+            "out_player_id": 474658,
+            "out_player_name": "Álvaro García",
+            "out_season_minutes": 745,
+            "in_player_id": 939061,
+            "in_player_name": "Giorgi Tsitaishvili",
+            "in_season_minutes": 406,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": -0.0191,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 927646,
+            "out_player_name": "Adrià Pedrosa",
+            "out_season_minutes": 688,
+            "in_player_id": 915264,
+            "in_player_name": "Randy Nteka",
+            "in_season_minutes": 163,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 715069,
+            "out_player_name": "Pedro Díaz",
+            "out_season_minutes": 593,
+            "in_player_id": 638010,
+            "in_player_name": "Isi Palazón",
+            "in_season_minutes": 210,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": -0.0041,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          }
+        ],
+        "returning_starters_count": 0,
+        "rotated_past_match_ids": [],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": [
+        "VORP remplaçant [NULL] (+0.06 sigma)"
+      ]
+    },
+    "away_power": {
+      "alpha_season": 0.9045,
+      "beta_season": 1.2784,
+      "alpha_base": 0.8661,
+      "beta_base": 1.3173,
+      "alpha_1": 0.9113,
+      "beta_1": 1.37,
+      "sigma_1": 0.2,
+      "roster_audit": {
+        "xi_season_ids": [
+          254241,
+          673689,
+          1284429,
+          704151,
+          391058,
+          586768,
+          673356,
+          1311985,
+          800615,
+          969711,
+          929838
+        ],
+        "xi_season_names": [
+          "Stole Dimitrievski",
+          "Pepelu",
+          "Javier Guerra",
+          "Arnaut Danjuma",
+          "José Gayà",
+          "Guido Rodríguez",
+          "Pablo Maffeo",
+          "César Tárrega",
+          "Filip Ugrinic",
+          "Justin De Haas",
+          "Hugo Duro"
+        ],
+        "xi_recent_ids": [
+          254241,
+          673689,
+          391058,
+          586768,
+          1284429,
+          704151,
+          673356,
+          1311985,
+          969711,
+          638070,
+          784246
+        ],
+        "transition": "A->B_lourd_rupture",
+        "regime": 2,
+        "non_neutral_absences": 5,
+        "cb_absences": 1,
+        "missing_xg_xa_share": 0.339,
+        "changes_vs_season": [
+          {
+            "out_player_id": 704151,
+            "out_player_name": "Arnaut Danjuma",
+            "out_season_minutes": 929,
+            "in_player_id": 590494,
+            "in_player_name": "Umar Sadiq",
+            "in_season_minutes": 246,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": 0.0377,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 391058,
+            "out_player_name": "José Gayà",
+            "out_season_minutes": 794,
+            "in_player_id": 1194892,
+            "in_player_name": "Arnau Martínez",
+            "in_season_minutes": 383,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 800615,
+            "out_player_name": "Filip Ugrinic",
+            "out_season_minutes": 623,
+            "in_player_id": 638070,
+            "in_player_name": "Luis Rioja",
+            "in_season_minutes": 365,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": 0.0146,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 969711,
+            "out_player_name": "Justin De Haas",
+            "out_season_minutes": 503,
+            "in_player_id": 784246,
+            "in_player_name": "Dani Raba",
+            "in_season_minutes": 188,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 929838,
+            "out_player_name": "Hugo Duro",
+            "out_season_minutes": 415,
+            "in_player_id": 896402,
+            "in_player_name": "José Copete",
+            "in_season_minutes": 0,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          }
+        ],
+        "returning_starters_count": 0,
+        "rotated_past_match_ids": [],
+        "notes": []
+      },
+      "causal_adjustments": [
+        {
+          "player_id": 969711,
+          "player_name": "Justin De Haas",
+          "role": "aerial_anchor",
+          "severity": "minor",
+          "target_side": "beta",
+          "alpha_delta": 0.0,
+          "beta_delta": 0.04,
+          "epistemic_tag": "[PROUVÉ]",
+          "factual_evidence": "Justin De Haas (DEF, 503 min, npxG=0.02, xA=0.05, 0.013/90) remplacé par Dani Raba (MID, 188 min, 0.282/90, VORP=None).",
+          "causal_mechanism": "Sortie d un défenseur central titulaire remplacé hors poste par un milieu à faible temps de jeu, avec maintien de 3 centraux."
+        }
+      ],
+      "degraded_alerts": []
+    },
+    "distribution": {
+      "p_home": 0.524556,
+      "p_draw": 0.240742,
+      "p_away": 0.234701,
+      "dominant_outcome": "1",
+      "predicted_score_coherent": "1-0",
+      "top3_raw_scores": [
+        [
+          "1-0",
+          0.1237
+        ],
+        [
+          "1-1",
+          0.1011
+        ],
+        [
+          "2-0",
+          0.0954
+        ]
+      ],
+      "ht_ft_predicted": "1/1",
+      "top3_ht_ft": [
+        [
+          "1/1",
+          0.3274
+        ],
+        [
+          "N/1",
+          0.1739
+        ],
+        [
+          "N/N",
+          0.1603
+        ]
+      ],
+      "ht_ft_column_error": 1.5543122344752192e-15,
+      "confidence_10": 4.32
+    },
+    "causal_mode": "hybrid_v1_2"
+  },
+  "quantitative_only": {
+    "match_id": "5868138",
+    "label": "P2",
+    "mode": "retrospective_played",
+    "kickoff_utc": "2026-11-21T15:15:00.000Z",
+    "frozen_at_utc": "2026-11-25T19:51:23Z",
+    "competition_name": "LaLiga",
+    "is_neutral_venue": false,
+    "inter_league_ratio_r": 1.0,
+    "lambda_home_0": 1.6437,
+    "lambda_away_0": 0.934,
+    "lambda_home_1": 1.6081,
+    "lambda_away_1": 0.977,
+    "home_power": {
+      "alpha_season": 1.4442,
+      "beta_season": 1.3553,
+      "alpha_base": 1.4044,
+      "beta_base": 1.4026,
+      "alpha_1": 1.3718,
+      "beta_1": 1.4026,
+      "sigma_1": 0.14,
+      "roster_audit": {
+        "xi_season_ids": [
+          602845,
+          184521,
+          872396,
+          571615,
+          980422,
+          474658,
+          970578,
+          927646,
+          797901,
+          715069,
+          939427
+        ],
+        "xi_season_names": [
+          "Emil Audero",
+          "Florian Lejeune",
+          "Pathé Ciss",
+          "Unai López",
+          "Sergio Camello",
+          "Álvaro García",
+          "Andrei Rațiu",
+          "Adrià Pedrosa",
+          "Jorge de Frutos",
+          "Pedro Díaz",
+          "Mujaid Sadick"
+        ],
+        "xi_recent_ids": [
+          602845,
+          184521,
+          939427,
+          571615,
+          927646,
+          797901,
+          872396,
+          980422,
+          474658,
+          715069,
+          970578
+        ],
+        "transition": "A->B_leger",
+        "regime": 1,
+        "non_neutral_absences": 3,
+        "cb_absences": 0,
+        "missing_xg_xa_share": 0.3174,
+        "changes_vs_season": [
+          {
+            "out_player_id": 474658,
+            "out_player_name": "Álvaro García",
+            "out_season_minutes": 745,
+            "in_player_id": 939061,
+            "in_player_name": "Giorgi Tsitaishvili",
+            "in_season_minutes": 406,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": -0.0191,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 927646,
+            "out_player_name": "Adrià Pedrosa",
+            "out_season_minutes": 688,
+            "in_player_id": 915264,
+            "in_player_name": "Randy Nteka",
+            "in_season_minutes": 163,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 715069,
+            "out_player_name": "Pedro Díaz",
+            "out_season_minutes": 593,
+            "in_player_id": 638010,
+            "in_player_name": "Isi Palazón",
+            "in_season_minutes": 210,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": -0.0041,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          }
+        ],
+        "returning_starters_count": 0,
+        "rotated_past_match_ids": [],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": [
+        "VORP remplaçant [NULL] (+0.06 sigma)"
+      ]
+    },
+    "away_power": {
+      "alpha_season": 0.9045,
+      "beta_season": 1.2784,
+      "alpha_base": 0.8661,
+      "beta_base": 1.3173,
+      "alpha_1": 0.9113,
+      "beta_1": 1.3173,
+      "sigma_1": 0.2,
+      "roster_audit": {
+        "xi_season_ids": [
+          254241,
+          673689,
+          1284429,
+          704151,
+          391058,
+          586768,
+          673356,
+          1311985,
+          800615,
+          969711,
+          929838
+        ],
+        "xi_season_names": [
+          "Stole Dimitrievski",
+          "Pepelu",
+          "Javier Guerra",
+          "Arnaut Danjuma",
+          "José Gayà",
+          "Guido Rodríguez",
+          "Pablo Maffeo",
+          "César Tárrega",
+          "Filip Ugrinic",
+          "Justin De Haas",
+          "Hugo Duro"
+        ],
+        "xi_recent_ids": [
+          254241,
+          673689,
+          391058,
+          586768,
+          1284429,
+          704151,
+          673356,
+          1311985,
+          969711,
+          638070,
+          784246
+        ],
+        "transition": "A->B_lourd_rupture",
+        "regime": 2,
+        "non_neutral_absences": 5,
+        "cb_absences": 1,
+        "missing_xg_xa_share": 0.339,
+        "changes_vs_season": [
+          {
+            "out_player_id": 704151,
+            "out_player_name": "Arnaut Danjuma",
+            "out_season_minutes": 929,
+            "in_player_id": 590494,
+            "in_player_name": "Umar Sadiq",
+            "in_season_minutes": 246,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": 0.0377,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 391058,
+            "out_player_name": "José Gayà",
+            "out_season_minutes": 794,
+            "in_player_id": 1194892,
+            "in_player_name": "Arnau Martínez",
+            "in_season_minutes": 383,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 800615,
+            "out_player_name": "Filip Ugrinic",
+            "out_season_minutes": 623,
+            "in_player_id": 638070,
+            "in_player_name": "Luis Rioja",
+            "in_season_minutes": 365,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": 0.0146,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 969711,
+            "out_player_name": "Justin De Haas",
+            "out_season_minutes": 503,
+            "in_player_id": 784246,
+            "in_player_name": "Dani Raba",
+            "in_season_minutes": 188,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 929838,
+            "out_player_name": "Hugo Duro",
+            "out_season_minutes": 415,
+            "in_player_id": 896402,
+            "in_player_name": "José Copete",
+            "in_season_minutes": 0,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          }
+        ],
+        "returning_starters_count": 0,
+        "rotated_past_match_ids": [],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": []
+    },
+    "distribution": {
+      "p_home": 0.511256,
+      "p_draw": 0.2464,
+      "p_away": 0.242343,
+      "dominant_outcome": "1",
+      "predicted_score_coherent": "1-0",
+      "top3_raw_scores": [
+        [
+          "1-0",
+          0.1261
+        ],
+        [
+          "1-1",
+          0.1031
+        ],
+        [
+          "0-0",
+          0.0961
+        ]
+      ],
+      "ht_ft_predicted": "1/1",
+      "top3_ht_ft": [
+        [
+          "1/1",
+          0.3165
+        ],
+        [
+          "N/1",
+          0.1723
+        ],
+        [
+          "N/N",
+          0.1656
+        ]
+      ],
+      "ht_ft_column_error": 1.7486012637846216e-15,
+      "confidence_10": 4.28
+    },
+    "causal_mode": "quantitative_only"
+  },
+  "naive_baseline": {
+    "lambda_home": 1.5844,
+    "lambda_away": 0.7778,
+    "distribution": {
+      "p_home": 0.565627,
+      "p_draw": 0.251384,
+      "p_away": 0.182989,
+      "dominant_outcome": "1",
+      "predicted_score_coherent": "1-0",
+      "top3_raw_scores": [
+        [
+          "1-0",
+          0.1493
+        ],
+        [
+          "2-0",
+          0.1183
+        ],
+        [
+          "1-1",
+          0.1161
+        ]
+      ],
+      "ht_ft_predicted": "1/1",
+      "top3_ht_ft": [
+        [
+          "1/1",
+          0.3444
+        ],
+        [
+          "N/1",
+          0.1982
+        ],
+        [
+          "N/N",
+          0.1683
+        ]
+      ],
+      "ht_ft_column_error": 1.7763568394002505e-15,
+      "confidence_10": 5.99
+    }
+  }
+}

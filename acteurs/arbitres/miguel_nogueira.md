@@ -1,0 +1,13 @@
+# Miguel Nogueira — Arbitre
+
+- **Contexte actuel** : Liga Portugal POR *(mis à jour le `2026-11-30`)*
+
+## Traits durables observés
+- **Arbitrage qui laisse jouer mais sanctionne dans la surface** : `4,77` cartons jaunes par match (sous la norme portugaise `4,96`) et `25,85` fautes sifflées (sous `27,52`) sur `35` matchs suivis, mais **`15` penaltys accordés (`0,43` par match)** — exposition réelle aux fautes commises dans la surface.
+- **Discipline tendue sur les latéraux** : profil à haut taux de penaltys malgré une carte jaune peu chargée.
+
+## Tendances temporaires (à re-vérifier avant chaque match)
+- Désigné pour `Benfica – Famalicão` (`30/11/2026`) : la Benfica a déjà obtenu `3` penaltys cette saison et Famalicão arrive après `24` jours sans match (jambes froides en début de duel dans la surface).
+
+## Journal des matchs marquants
+- **`30/11/2026` — Benfica – Famalicão** : profil retenu pour son exposition aux fautes en surface sous pression lisboète.

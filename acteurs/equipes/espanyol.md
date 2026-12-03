@@ -1,0 +1,14 @@
+# RCD Espanyol — Équipe
+
+- **Contexte actuel** : LaLiga (`Eder Sarabia`, `5-3-2`, `3e` match le `30/11/2026` après `Manolo González`) *(mis à jour le `2026-11-30`)*
+
+## Traits durables observés
+- **Bloc compact qui provoque très peu de corners** : seulement `2,7` corners par réception (`3,0` par match au total).
+
+## Tendances temporaires (à re-vérifier avant chaque match)
+- **Série de `5` premières mi-temps à `0 - 0` et `3` cages inviolées sur `4` matchs** en octobre–novembre `2026` (`3 : 3` sur les `5` dernières journées, seulement `2` grosses occasions créées) — dont `0` but encaissé sur les `2` premiers matchs d'`Eder Sarabia` avant son `3e` match du `30/11/2026`.
+- **`3` indisponibles confirmés à `H-1` (`30/11/2026`)** : `Urko González`, `Clemens Riedel` (`7` titularisations) et `Álex Calatrava` (`7` titularisations).
+
+## Journal des matchs marquants
+- **`20/11/2026` — Athletic Club `0 - 1` Espanyol (`0 - 0` MT)** : verrouille la pause, tient face à `9` corners adverses grâce à `Ángel Fortuño` (`9,1`, `6` arrêts) et l'emporte en `2e` période.
+- **`07/11/2026` — Espanyol `0 - 0` Deportivo La Coruña (`0 - 0` MT)** : `0` grosse occasion créée contre `2`.

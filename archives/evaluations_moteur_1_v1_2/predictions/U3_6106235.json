@@ -1,0 +1,549 @@
+{
+  "hybrid_v1_2": {
+    "match_id": "6106235",
+    "label": "U3",
+    "mode": "prospective_unplayed",
+    "kickoff_utc": "2026-11-25T20:00:00.000Z",
+    "frozen_at_utc": "2026-11-25T19:51:19Z",
+    "competition_name": "Champions League",
+    "is_neutral_venue": false,
+    "inter_league_ratio_r": 0.9394,
+    "lambda_home_0": 2.5815,
+    "lambda_away_0": 1.8936,
+    "lambda_home_1": 2.5422,
+    "lambda_away_1": 1.5624,
+    "home_power": {
+      "alpha_season": 2.0992,
+      "beta_season": 1.1842,
+      "alpha_base": 2.0636,
+      "beta_base": 1.2007,
+      "alpha_1": 2.0308,
+      "beta_1": 1.2007,
+      "sigma_1": 0.14,
+      "roster_audit": {
+        "xi_season_ids": [
+          800880,
+          1061249,
+          1137670,
+          770881,
+          605654,
+          1367615,
+          881771,
+          1305618,
+          1342757,
+          1339208,
+          504606
+        ],
+        "xi_season_names": [
+          "Matvey Safonov",
+          "Vítinha",
+          "Willian Pacho",
+          "Achraf Hakimi",
+          "Fabián Ruiz",
+          "Warren Zaïre-Emery",
+          "Ferrán Torres",
+          "Maghnes Akliouche",
+          "João Neves",
+          "Désiré Doué",
+          "Lucas Hernández"
+        ],
+        "xi_recent_ids": [
+          800880,
+          1140003,
+          1367615,
+          504606,
+          881771,
+          1305618,
+          770881,
+          605654,
+          1574189,
+          1339208,
+          1342757
+        ],
+        "transition": "A->B_leger",
+        "regime": 1,
+        "non_neutral_absences": 2,
+        "cb_absences": 1,
+        "missing_xg_xa_share": 0.1128,
+        "changes_vs_season": [
+          {
+            "out_player_id": 1367615,
+            "out_player_name": "Warren Zaïre-Emery",
+            "out_season_minutes": 934,
+            "in_player_id": 1140003,
+            "in_player_name": "Ilya Zabarnyi",
+            "in_season_minutes": 751,
+            "classification": "CO_TITULAIRE_NEUTRE",
+            "vorp_alpha_delta": 0.0,
+            "vorp_beta_delta": 0.0,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 1339208,
+            "out_player_name": "Désiré Doué",
+            "out_season_minutes": 788,
+            "in_player_id": 1574189,
+            "in_player_name": "Senny Mayulu",
+            "in_season_minutes": 378,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": -0.0159,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 504606,
+            "out_player_name": "Lucas Hernández",
+            "out_season_minutes": 780,
+            "in_player_id": 1158945,
+            "in_player_name": "Nuno Mendes",
+            "in_season_minutes": 429,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          }
+        ],
+        "returning_starters_count": 2,
+        "rotated_past_match_ids": [
+          "5802973",
+          "5802962"
+        ],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": [
+        "VORP remplaçant [NULL] (+0.06 sigma)"
+      ]
+    },
+    "away_power": {
+      "alpha_season": 2.3051,
+      "beta_season": 1.4255,
+      "alpha_base": 2.2541,
+      "beta_base": 1.6537,
+      "alpha_1": 1.8356,
+      "beta_1": 1.6537,
+      "sigma_1": 0.08,
+      "roster_audit": {
+        "xi_season_ids": [
+          768474,
+          671203,
+          1320176,
+          1280082,
+          660301,
+          299799,
+          588687,
+          787242,
+          726345,
+          198559,
+          1451196
+        ],
+        "xi_season_names": [
+          "Mile Svilar",
+          "Mario Hermoso",
+          "Wesley",
+          "Matías Soulé",
+          "Donyell Malen",
+          "Bryan Cristante",
+          "Gianluca Mancini",
+          "Evan N'Dicka",
+          "Nahuel Molina",
+          "Marten de Roon",
+          "Niccolò Pisilli"
+        ],
+        "xi_recent_ids": [
+          553849,
+          299799,
+          787242,
+          1280082,
+          660301,
+          726345,
+          1320176,
+          671203,
+          588687,
+          198559,
+          1525065
+        ],
+        "transition": "A->B_leger",
+        "regime": 1,
+        "non_neutral_absences": 1,
+        "cb_absences": 0,
+        "missing_xg_xa_share": 0.2376,
+        "changes_vs_season": [
+          {
+            "out_player_id": 660301,
+            "out_player_name": "Donyell Malen",
+            "out_season_minutes": 1056,
+            "in_player_id": 1282008,
+            "in_player_name": "Santiago Castro",
+            "in_season_minutes": 370,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": -0.0733,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 299799,
+            "out_player_name": "Bryan Cristante",
+            "out_season_minutes": 1054,
+            "in_player_id": 1016132,
+            "in_player_name": "Manu Koné",
+            "in_season_minutes": 637,
+            "classification": "CO_TITULAIRE_NEUTRE",
+            "vorp_alpha_delta": 0.0,
+            "vorp_beta_delta": 0.0,
+            "vorp_tag": "[PROUVÉ]"
+          }
+        ],
+        "returning_starters_count": 2,
+        "rotated_past_match_ids": [
+          "5749758",
+          "5749740",
+          "5749721"
+        ],
+        "notes": []
+      },
+      "causal_adjustments": [
+        {
+          "player_id": 660301,
+          "player_name": "Donyell Malen",
+          "role": "primary_finisher",
+          "severity": "structural",
+          "target_side": "alpha",
+          "alpha_delta": -0.16,
+          "beta_delta": 0.0,
+          "epistemic_tag": "[PROUVÉ]",
+          "factual_evidence": "Donyell Malen (ATT, 1056 min, npxG=13.07, xA=1.06, 1.204/90) remplacé par Santiago Castro (ATT, 370 min, 0.533/90, VORP=-0.0733).",
+          "causal_mechanism": "Absence de l unique attaquant titulaire du XI-Type remplacé par une doublure deux fois moins productive par 90 min."
+        }
+      ],
+      "degraded_alerts": []
+    },
+    "distribution": {
+      "p_home": 0.567732,
+      "p_draw": 0.180152,
+      "p_away": 0.252116,
+      "dominant_outcome": "1",
+      "predicted_score_coherent": "2-1",
+      "top3_raw_scores": [
+        [
+          "2-1",
+          0.0725
+        ],
+        [
+          "1-1",
+          0.0679
+        ],
+        [
+          "3-1",
+          0.058
+        ]
+      ],
+      "ht_ft_predicted": "1/1",
+      "top3_ht_ft": [
+        [
+          "1/1",
+          0.3806
+        ],
+        [
+          "2/2",
+          0.1488
+        ],
+        [
+          "N/1",
+          0.1478
+        ]
+      ],
+      "ht_ft_column_error": 3.1086244689504383e-15,
+      "confidence_10": 4.92
+    },
+    "causal_mode": "hybrid_v1_2"
+  },
+  "quantitative_only": {
+    "match_id": "6106235",
+    "label": "U3",
+    "mode": "prospective_unplayed",
+    "kickoff_utc": "2026-11-25T20:00:00.000Z",
+    "frozen_at_utc": "2026-11-25T19:51:19Z",
+    "competition_name": "Champions League",
+    "is_neutral_venue": false,
+    "inter_league_ratio_r": 0.9394,
+    "lambda_home_0": 2.5815,
+    "lambda_away_0": 1.8936,
+    "lambda_home_1": 2.5422,
+    "lambda_away_1": 1.7629,
+    "home_power": {
+      "alpha_season": 2.0992,
+      "beta_season": 1.1842,
+      "alpha_base": 2.0636,
+      "beta_base": 1.2007,
+      "alpha_1": 2.0308,
+      "beta_1": 1.2007,
+      "sigma_1": 0.14,
+      "roster_audit": {
+        "xi_season_ids": [
+          800880,
+          1061249,
+          1137670,
+          770881,
+          605654,
+          1367615,
+          881771,
+          1305618,
+          1342757,
+          1339208,
+          504606
+        ],
+        "xi_season_names": [
+          "Matvey Safonov",
+          "Vítinha",
+          "Willian Pacho",
+          "Achraf Hakimi",
+          "Fabián Ruiz",
+          "Warren Zaïre-Emery",
+          "Ferrán Torres",
+          "Maghnes Akliouche",
+          "João Neves",
+          "Désiré Doué",
+          "Lucas Hernández"
+        ],
+        "xi_recent_ids": [
+          800880,
+          1140003,
+          1367615,
+          504606,
+          881771,
+          1305618,
+          770881,
+          605654,
+          1574189,
+          1339208,
+          1342757
+        ],
+        "transition": "A->B_leger",
+        "regime": 1,
+        "non_neutral_absences": 2,
+        "cb_absences": 1,
+        "missing_xg_xa_share": 0.1128,
+        "changes_vs_season": [
+          {
+            "out_player_id": 1367615,
+            "out_player_name": "Warren Zaïre-Emery",
+            "out_season_minutes": 934,
+            "in_player_id": 1140003,
+            "in_player_name": "Ilya Zabarnyi",
+            "in_season_minutes": 751,
+            "classification": "CO_TITULAIRE_NEUTRE",
+            "vorp_alpha_delta": 0.0,
+            "vorp_beta_delta": 0.0,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 1339208,
+            "out_player_name": "Désiré Doué",
+            "out_season_minutes": 788,
+            "in_player_id": 1574189,
+            "in_player_name": "Senny Mayulu",
+            "in_season_minutes": 378,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": -0.0159,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 504606,
+            "out_player_name": "Lucas Hernández",
+            "out_season_minutes": 780,
+            "in_player_id": 1158945,
+            "in_player_name": "Nuno Mendes",
+            "in_season_minutes": 429,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          }
+        ],
+        "returning_starters_count": 2,
+        "rotated_past_match_ids": [
+          "5802973",
+          "5802962"
+        ],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": [
+        "VORP remplaçant [NULL] (+0.06 sigma)"
+      ]
+    },
+    "away_power": {
+      "alpha_season": 2.3051,
+      "beta_season": 1.4255,
+      "alpha_base": 2.2541,
+      "beta_base": 1.6537,
+      "alpha_1": 2.0889,
+      "beta_1": 1.6537,
+      "sigma_1": 0.08,
+      "roster_audit": {
+        "xi_season_ids": [
+          768474,
+          671203,
+          1320176,
+          1280082,
+          660301,
+          299799,
+          588687,
+          787242,
+          726345,
+          198559,
+          1451196
+        ],
+        "xi_season_names": [
+          "Mile Svilar",
+          "Mario Hermoso",
+          "Wesley",
+          "Matías Soulé",
+          "Donyell Malen",
+          "Bryan Cristante",
+          "Gianluca Mancini",
+          "Evan N'Dicka",
+          "Nahuel Molina",
+          "Marten de Roon",
+          "Niccolò Pisilli"
+        ],
+        "xi_recent_ids": [
+          553849,
+          299799,
+          787242,
+          1280082,
+          660301,
+          726345,
+          1320176,
+          671203,
+          588687,
+          198559,
+          1525065
+        ],
+        "transition": "A->B_leger",
+        "regime": 1,
+        "non_neutral_absences": 1,
+        "cb_absences": 0,
+        "missing_xg_xa_share": 0.2376,
+        "changes_vs_season": [
+          {
+            "out_player_id": 660301,
+            "out_player_name": "Donyell Malen",
+            "out_season_minutes": 1056,
+            "in_player_id": 1282008,
+            "in_player_name": "Santiago Castro",
+            "in_season_minutes": 370,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": -0.0733,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 299799,
+            "out_player_name": "Bryan Cristante",
+            "out_season_minutes": 1054,
+            "in_player_id": 1016132,
+            "in_player_name": "Manu Koné",
+            "in_season_minutes": 637,
+            "classification": "CO_TITULAIRE_NEUTRE",
+            "vorp_alpha_delta": 0.0,
+            "vorp_beta_delta": 0.0,
+            "vorp_tag": "[PROUVÉ]"
+          }
+        ],
+        "returning_starters_count": 2,
+        "rotated_past_match_ids": [
+          "5749758",
+          "5749740",
+          "5749721"
+        ],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": []
+    },
+    "distribution": {
+      "p_home": 0.532296,
+      "p_draw": 0.179591,
+      "p_away": 0.288113,
+      "dominant_outcome": "1",
+      "predicted_score_coherent": "2-1",
+      "top3_raw_scores": [
+        [
+          "2-1",
+          0.0676
+        ],
+        [
+          "1-1",
+          0.0633
+        ],
+        [
+          "2-2",
+          0.0564
+        ]
+      ],
+      "ht_ft_predicted": "1/1",
+      "top3_ht_ft": [
+        [
+          "1/1",
+          0.3541
+        ],
+        [
+          "2/2",
+          0.1737
+        ],
+        [
+          "N/1",
+          0.1379
+        ]
+      ],
+      "ht_ft_column_error": 1.1102230246251565e-15,
+      "confidence_10": 4.82
+    },
+    "causal_mode": "quantitative_only"
+  },
+  "naive_baseline": {
+    "lambda_home": 3.0782,
+    "lambda_away": 2.037,
+    "distribution": {
+      "p_home": 0.591546,
+      "p_draw": 0.16476,
+      "p_away": 0.243694,
+      "dominant_outcome": "1",
+      "predicted_score_coherent": "3-2",
+      "top3_raw_scores": [
+        [
+          "3-2",
+          0.0606
+        ],
+        [
+          "3-1",
+          0.0595
+        ],
+        [
+          "2-2",
+          0.059
+        ]
+      ],
+      "ht_ft_predicted": "1/1",
+      "top3_ht_ft": [
+        [
+          "1/1",
+          0.3958
+        ],
+        [
+          "2/2",
+          0.1446
+        ],
+        [
+          "N/1",
+          0.1416
+        ]
+      ],
+      "ht_ft_column_error": 1.2212453270876722e-15,
+      "confidence_10": 6.1
+    }
+  }
+}

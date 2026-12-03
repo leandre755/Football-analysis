@@ -1,0 +1,3853 @@
+{
+  "schema_version": "prematch_v3.1",
+  "match_num": "09",
+  "match_id": "5795534",
+  "competition": {
+    "name": "Premier League",
+    "fotmob_league_id": 47,
+    "round": "12"
+  },
+  "timing_and_cutoff": {
+    "kickoff_utc": "2026-11-29T14:05:00Z",
+    "collection_utc": "2026-11-29T09:43:38Z",
+    "strict_pre_kickoff_ok": true,
+    "fotmob_started": false,
+    "fotmob_finished": false,
+    "fotmob_cancelled": false,
+    "lineup_status": "pre_h1"
+  },
+  "eligibility": {
+    "min_total_matches": 6,
+    "min_venue_matches": 3,
+    "home_total_in_comp": 11,
+    "home_at_home_in_comp": 5,
+    "away_total_in_comp": 11,
+    "away_at_away_in_comp": 5,
+    "eligible": true,
+    "exclusion_reason": null
+  },
+  "double_blind_audit": {
+    "odds_present": false,
+    "sanitizer_version": "fail_closed_multilingual_v3",
+    "post_audit_passed": true,
+    "rejected_press_items_count": 19
+  },
+  "stadium_and_weather": {
+    "stadium_name": "Stadium of Light",
+    "city": "Sunderland",
+    "country": "England",
+    "lat": 54.914421504,
+    "lon": -1.388177276,
+    "altitude_m": 47.0,
+    "capacity": 49000,
+    "surface": "grass",
+    "retractable_roof": null,
+    "away_travel": {
+      "air_km": 378.4,
+      "road_km": 445.2,
+      "road_hours": 5.15,
+      "source": "club-env/OSRM"
+    },
+    "kickoff_weather_utc": {
+      "target_hour_utc": "2026-11-29T14:00:00Z",
+      "interpolation_note": "Kickoff at :05 UTC — bounding hours 14:00Z and 15:00Z provided",
+      "hour_before": {
+        "time_utc": "2026-11-29T14:00Z",
+        "temperature_c": 7.9,
+        "apparent_temperature_c": 3.9,
+        "precipitation_mmh": 0.0,
+        "wind_speed_kmh": 19.1,
+        "wind_gusts_kmh": 38.2,
+        "humidity_pct": 82
+      },
+      "hour_after": {
+        "time_utc": "2026-11-29T15:00Z",
+        "temperature_c": 7.7,
+        "apparent_temperature_c": 5.2,
+        "precipitation_mmh": 0.0,
+        "wind_speed_kmh": 9.4,
+        "wind_gusts_kmh": 19.4,
+        "humidity_pct": 85
+      },
+      "status": "OK",
+      "source": "Open-Meteo forecast timezone=UTC"
+    }
+  },
+  "referee": {
+    "name": "Peter Bankes",
+    "fotmob_id": 1001079673,
+    "country_code": "ENG",
+    "league_name": "Premier League",
+    "matches": 46,
+    "yellow_cards_per_match": 4.13,
+    "league_avg_yellow_cards": 3.87,
+    "yellow_cards_total": 190,
+    "red_cards_direct": 4,
+    "red_cards_second_yellow": 5,
+    "red_cards_total": 9,
+    "penalties_total": 12,
+    "penalties_per_match": 0.26,
+    "fouls_per_match": 22.2,
+    "league_avg_fouls": 21.98,
+    "existing_acteurs_file": null
+  },
+  "home": {
+    "team_id": 8472,
+    "name": "Sunderland",
+    "canonical_press_name": "Sunderland",
+    "coach": {
+      "current_name": "Régis Le Bris",
+      "matches_in_comp": 11,
+      "record_in_comp": "2W-3D-6L",
+      "piste_7_new_coach_active": false,
+      "coach_history": [
+        {
+          "season": "2026/2027",
+          "coach_name": "Régis Le Bris",
+          "league": "Premier League",
+          "wins": 2,
+          "draws": 3,
+          "losses": 6,
+          "points_per_game": 0.82,
+          "win_pct": 0.18
+        },
+        {
+          "season": "2025/2026",
+          "coach_name": "Régis Le Bris",
+          "league": "Premier League",
+          "wins": 14,
+          "draws": 12,
+          "losses": 12,
+          "points_per_game": 1.42,
+          "win_pct": 0.37
+        },
+        {
+          "season": "2024/2025",
+          "coach_name": "Régis Le Bris",
+          "league": "Championship",
+          "wins": 21,
+          "draws": 13,
+          "losses": 12,
+          "points_per_game": 1.65,
+          "win_pct": 0.46
+        },
+        {
+          "season": "2023/2024",
+          "coach_name": "Mike Dodds",
+          "league": "Championship",
+          "wins": 4,
+          "draws": 3,
+          "losses": 9,
+          "points_per_game": 0.94,
+          "win_pct": 0.25
+        },
+        {
+          "season": "2023/2024",
+          "coach_name": "Michael Beale",
+          "league": "Championship",
+          "wins": 4,
+          "draws": 2,
+          "losses": 5,
+          "points_per_game": 1.27,
+          "win_pct": 0.36
+        }
+      ]
+    },
+    "rest_and_fatigue_piste_5": {
+      "hours_since_last_match_all_comps": 66.1,
+      "last_match_all_comps": {
+        "match_id": "6112332",
+        "competition": "Europa League",
+        "utc_time": "2026-11-26T20:00:00Z",
+        "is_home": true,
+        "opponent": "Jagiellonia Białystok",
+        "score": "1 - 1"
+      },
+      "under_96h": true,
+      "recent_14d_matches_count": 2,
+      "line_by_line_minutes_last_midweek": {
+        "applicable": true,
+        "defense_midfield_starters_mins": [
+          {
+            "player_id": 1125720,
+            "name": "Robin Roefs",
+            "line": "gk",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 1067763,
+            "name": "Trai Hume",
+            "line": "def",
+            "minutes_played": 45
+          },
+          {
+            "player_id": 754126,
+            "name": "Kevin Danso",
+            "line": "def",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 751998,
+            "name": "Omar Alderete",
+            "line": "def",
+            "minutes_played": 39
+          },
+          {
+            "player_id": 600524,
+            "name": "Reinildo",
+            "line": "def",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 1327319,
+            "name": "Chris Rigg",
+            "line": "mid",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 1359649,
+            "name": "Noah Sadiki",
+            "line": "mid",
+            "minutes_played": 45
+          }
+        ],
+        "attack_starters_mins": [
+          {
+            "player_id": 1287010,
+            "name": "Nilson Angulo",
+            "line": "att",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 1049999,
+            "name": "Enzo Le Fée",
+            "line": "att",
+            "minutes_played": 65
+          },
+          {
+            "player_id": 1364069,
+            "name": "Malick Fofana",
+            "line": "att",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 1421003,
+            "name": "Timur Tuterov",
+            "line": "att",
+            "minutes_played": 77
+          }
+        ]
+      }
+    },
+    "season_splits": {
+      "home": {
+        "n": 5,
+        "wdl": "2 - 1 - 2",
+        "win_pct": "40 %",
+        "points_total": 7,
+        "points_per_match": 1.4,
+        "goals": "2 : 4",
+        "avg_gf": 0.4,
+        "avg_ga": 0.8,
+        "btts": "0 %",
+        "cs": "60 %",
+        "fts": "60 %",
+        "h1_goals": "1 : 0",
+        "h1_gf_avg": 0.2,
+        "h1_ga_avg": 0.0,
+        "h1_any": "20 %",
+        "h1_sc_conc": "20 % / 0 %",
+        "h2_goals": "1 : 4",
+        "h2_gf_avg": 0.2,
+        "h2_ga_avg": 0.8,
+        "h2_any": "60 %",
+        "h2_sc_conc": "20 % / 40 %",
+        "gf_dist": {
+          "0": "60 %",
+          "1": "40 %",
+          "2": "0 %",
+          "3": "0 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "60 %",
+          "1": "0 %",
+          "2": "40 %",
+          "3+": "0 %"
+        },
+        "corners_avg_for_against": [
+          4.0,
+          3.6
+        ],
+        "big_chances_avg_for_against": [
+          2.6,
+          2.6
+        ],
+        "yellows_avg": 2.0,
+        "reds_total": 1,
+        "fouls_avg": 12.6
+      },
+      "away": {
+        "n": 6,
+        "wdl": "0 - 2 - 4",
+        "win_pct": "0 %",
+        "points_total": 2,
+        "points_per_match": 0.33,
+        "goals": "6 : 13",
+        "avg_gf": 1.0,
+        "avg_ga": 2.17,
+        "btts": "67 %",
+        "cs": "17 %",
+        "fts": "33 %",
+        "h1_goals": "3 : 7",
+        "h1_gf_avg": 0.5,
+        "h1_ga_avg": 1.17,
+        "h1_any": "67 %",
+        "h1_sc_conc": "33 % / 67 %",
+        "h2_goals": "3 : 6",
+        "h2_gf_avg": 0.5,
+        "h2_ga_avg": 1.0,
+        "h2_any": "83 %",
+        "h2_sc_conc": "50 % / 83 %",
+        "gf_dist": {
+          "0": "33 %",
+          "1": "50 %",
+          "2": "0 %",
+          "3": "17 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "17 %",
+          "1": "17 %",
+          "2": "33 %",
+          "3+": "33 %"
+        },
+        "corners_avg_for_against": [
+          3.67,
+          4.83
+        ],
+        "big_chances_avg_for_against": [
+          2.33,
+          2.67
+        ],
+        "yellows_avg": 1.67,
+        "reds_total": 2,
+        "fouls_avg": 12.17
+      },
+      "total": {
+        "n": 11,
+        "wdl": "2 - 3 - 6",
+        "win_pct": "18 %",
+        "points_total": 9,
+        "points_per_match": 0.82,
+        "goals": "8 : 17",
+        "avg_gf": 0.73,
+        "avg_ga": 1.55,
+        "btts": "36 %",
+        "cs": "36 %",
+        "fts": "45 %",
+        "h1_goals": "4 : 7",
+        "h1_gf_avg": 0.36,
+        "h1_ga_avg": 0.64,
+        "h1_any": "45 %",
+        "h1_sc_conc": "27 % / 36 %",
+        "h2_goals": "4 : 10",
+        "h2_gf_avg": 0.36,
+        "h2_ga_avg": 0.91,
+        "h2_any": "73 %",
+        "h2_sc_conc": "36 % / 64 %",
+        "gf_dist": {
+          "0": "45 %",
+          "1": "45 %",
+          "2": "0 %",
+          "3": "9 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "36 %",
+          "1": "9 %",
+          "2": "36 %",
+          "3+": "18 %"
+        },
+        "corners_avg_for_against": [
+          3.82,
+          4.27
+        ],
+        "big_chances_avg_for_against": [
+          2.45,
+          2.64
+        ],
+        "yellows_avg": 1.82,
+        "reds_total": 3,
+        "fouls_avg": 12.36
+      }
+    },
+    "causal_facts_auto": [],
+    "venue_halftime_scores_history": [
+      {
+        "match_id": "5795433",
+        "utc_time": "2026-08-30T13:00:00.000Z",
+        "opponent": "Fulham",
+        "ht_score": "0 - 0",
+        "ft_score": "1 - 0"
+      },
+      {
+        "match_id": "5795453",
+        "utc_time": "2026-09-12T19:00:00.000Z",
+        "opponent": "Arsenal",
+        "ht_score": "0 - 0",
+        "ft_score": "0 - 2"
+      },
+      {
+        "match_id": "5795474",
+        "utc_time": "2026-10-10T14:00:00.000Z",
+        "opponent": "Brighton & Hove Albion",
+        "ht_score": "0 - 0",
+        "ft_score": "0 - 2"
+      },
+      {
+        "match_id": "5795494",
+        "utc_time": "2026-10-25T16:30:00.000Z",
+        "opponent": "Leeds United",
+        "ht_score": "0 - 0",
+        "ft_score": "0 - 0"
+      },
+      {
+        "match_id": "5795514",
+        "utc_time": "2026-11-08T14:00:00.000Z",
+        "opponent": "Chelsea",
+        "ht_score": "1 - 0",
+        "ft_score": "1 - 0"
+      }
+    ],
+    "last_5_league_matches": [
+      {
+        "tag": "M-1",
+        "match_id": "5795516",
+        "utc_time": "2026-11-21T15:00:00.000Z",
+        "is_home": false,
+        "opponent": "Aston Villa",
+        "ht_score": "0 - 0",
+        "ft_score": "0 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 0.25,
+        "xg_against": 1.03,
+        "xgot_for": 0.28,
+        "xgot_against": 0.39,
+        "big_chances_for": 0,
+        "big_chances_against": 1,
+        "shots_total_for_against": [
+          7,
+          19
+        ],
+        "shots_on_target_for_against": [
+          1,
+          7
+        ],
+        "shots_blocked_for_against": [
+          4,
+          2
+        ],
+        "corners_for_against": [
+          2,
+          7
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Robin Roefs",
+          "saves": 8,
+          "goals_prevented": 0.39
+        },
+        "minute_events_summary": [],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-2",
+        "match_id": "5795514",
+        "utc_time": "2026-11-08T14:00:00.000Z",
+        "is_home": true,
+        "opponent": "Chelsea",
+        "ht_score": "1 - 0",
+        "ft_score": "1 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-3-2-1",
+        "xg_for": 2.38,
+        "xg_against": 0.66,
+        "xgot_for": 1.22,
+        "xgot_against": 0.24,
+        "big_chances_for": 4,
+        "big_chances_against": 1,
+        "shots_total_for_against": [
+          9,
+          10
+        ],
+        "shots_on_target_for_against": [
+          2,
+          4
+        ],
+        "shots_blocked_for_against": [
+          1,
+          1
+        ],
+        "corners_for_against": [
+          2,
+          2
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          1,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Robin Roefs",
+          "saves": 4,
+          "goals_prevented": 0.24
+        },
+        "minute_events_summary": [
+          "36' But Équipe: Enzo Le Fée (Pen.)"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-3",
+        "match_id": "5795499",
+        "utc_time": "2026-10-31T15:00:00.000Z",
+        "is_home": false,
+        "opponent": "Coventry City",
+        "ht_score": "0 - 2",
+        "ft_score": "1 - 3",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 1.82,
+        "xg_against": 0.69,
+        "xgot_for": 0.88,
+        "xgot_against": 1.43,
+        "big_chances_for": 1,
+        "big_chances_against": 1,
+        "shots_total_for_against": [
+          17,
+          12
+        ],
+        "shots_on_target_for_against": [
+          2,
+          4
+        ],
+        "shots_blocked_for_against": [
+          8,
+          4
+        ],
+        "corners_for_against": [
+          4,
+          4
+        ],
+        "red_cards_for_against": [
+          1,
+          0
+        ],
+        "penalties_for_against": [
+          1,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Robin Roefs",
+          "saves": 1,
+          "goals_prevented": -1.57
+        },
+        "minute_events_summary": [
+          "17' But Adv.: Tatsuhiro Sakamoto",
+          "37' But Adv.: Taiwo Awoniyi",
+          "52' But Adv.: Jack Rudoni",
+          "67' But Équipe: Enzo Le Fée (Pen.)",
+          "90 + 9' Rouge Équipe: Omar Alderete"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-4",
+        "match_id": "5795494",
+        "utc_time": "2026-10-25T16:30:00.000Z",
+        "is_home": true,
+        "opponent": "Leeds United",
+        "ht_score": "0 - 0",
+        "ft_score": "0 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "3-4-2-1",
+        "xg_for": 0.83,
+        "xg_against": 0.76,
+        "xgot_for": 0.85,
+        "xgot_against": 0.84,
+        "big_chances_for": 1,
+        "big_chances_against": 2,
+        "shots_total_for_against": [
+          15,
+          11
+        ],
+        "shots_on_target_for_against": [
+          4,
+          4
+        ],
+        "shots_blocked_for_against": [
+          7,
+          3
+        ],
+        "corners_for_against": [
+          4,
+          5
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Robin Roefs",
+          "saves": 3,
+          "goals_prevented": 0.84
+        },
+        "minute_events_summary": [],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-5",
+        "match_id": "5795475",
+        "utc_time": "2026-10-18T13:00:00.000Z",
+        "is_home": false,
+        "opponent": "AFC Bournemouth",
+        "ht_score": "0 - 1",
+        "ft_score": "0 - 2",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 0.07,
+        "xg_against": 4.23,
+        "xgot_for": 0.0,
+        "xgot_against": 2.89,
+        "big_chances_for": 0,
+        "big_chances_against": 6,
+        "shots_total_for_against": [
+          3,
+          29
+        ],
+        "shots_on_target_for_against": [
+          0,
+          6
+        ],
+        "shots_blocked_for_against": [
+          0,
+          8
+        ],
+        "corners_for_against": [
+          3,
+          5
+        ],
+        "red_cards_for_against": [
+          1,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Robin Roefs",
+          "saves": 4,
+          "goals_prevented": 0.89
+        },
+        "minute_events_summary": [
+          "6' But Adv.: Marcus Tavernier",
+          "17' Rouge Équipe: Kevin Danso",
+          "48' But Adv.: Evanilson"
+        ],
+        "suspect_flag": true
+      }
+    ],
+    "pressure_summary_last_5_6": {
+      "matches_analyzed": 6,
+      "matches": [
+        {
+          "match_id": "5795474",
+          "venue": "Dom.",
+          "opponent": "Brighton & Hove Albion",
+          "score": "0 - 2",
+          "h1_team_vs_opp": [
+            30.4,
+            20.9
+          ],
+          "h2_team_vs_opp": [
+            46.4,
+            22.0
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 18.8,
+              "opp_pressure": 34.8,
+              "intensity": 41.9
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 33.7,
+              "opp_pressure": 15.6,
+              "intensity": 39.7
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 38.7,
+              "opp_pressure": 12.4,
+              "intensity": 42.0
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 10.0,
+              "opp_pressure": 37.0,
+              "intensity": 39.6
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 64.9,
+              "opp_pressure": 12.0,
+              "intensity": 63.2
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 64.2,
+              "opp_pressure": 16.9,
+              "intensity": 62.7
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": 57
+          }
+        },
+        {
+          "match_id": "5795475",
+          "venue": "Ext.",
+          "opponent": "AFC Bournemouth",
+          "score": "0 - 2",
+          "h1_team_vs_opp": [
+            10.7,
+            48.2
+          ],
+          "h2_team_vs_opp": [
+            10.5,
+            67.7
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 14.7,
+              "opp_pressure": 37.0,
+              "intensity": 43.8
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 17.4,
+              "opp_pressure": 30.4,
+              "intensity": 39.0
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 0.0,
+              "opp_pressure": 77.4,
+              "intensity": 71.8
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 2.5,
+              "opp_pressure": 81.2,
+              "intensity": 75.5
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 7.2,
+              "opp_pressure": 72.9,
+              "intensity": 68.9
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 21.9,
+              "opp_pressure": 49.1,
+              "intensity": 59.0
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": 17
+          }
+        },
+        {
+          "match_id": "5795494",
+          "venue": "Dom.",
+          "opponent": "Leeds United",
+          "score": "0 - 0",
+          "h1_team_vs_opp": [
+            28.4,
+            19.4
+          ],
+          "h2_team_vs_opp": [
+            38.2,
+            27.1
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 30.0,
+              "opp_pressure": 28.4,
+              "intensity": 43.7
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 24.5,
+              "opp_pressure": 18.2,
+              "intensity": 34.3
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 30.6,
+              "opp_pressure": 11.4,
+              "intensity": 35.1
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 17.2,
+              "opp_pressure": 40.6,
+              "intensity": 43.0
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 60.6,
+              "opp_pressure": 13.8,
+              "intensity": 58.4
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 36.7,
+              "opp_pressure": 27.0,
+              "intensity": 51.5
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795499",
+          "venue": "Ext.",
+          "opponent": "Coventry City",
+          "score": "1 - 3",
+          "h1_team_vs_opp": [
+            33.0,
+            34.0
+          ],
+          "h2_team_vs_opp": [
+            47.1,
+            23.4
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 13.6,
+              "opp_pressure": 35.3,
+              "intensity": 37.4
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 57.2,
+              "opp_pressure": 21.8,
+              "intensity": 60.6
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 28.3,
+              "opp_pressure": 44.9,
+              "intensity": 54.4
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 43.4,
+              "opp_pressure": 26.1,
+              "intensity": 53.5
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 49.2,
+              "opp_pressure": 11.3,
+              "intensity": 48.6
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 48.6,
+              "opp_pressure": 32.9,
+              "intensity": 58.2
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": 90
+          }
+        },
+        {
+          "match_id": "5795514",
+          "venue": "Dom.",
+          "opponent": "Chelsea",
+          "score": "1 - 0",
+          "h1_team_vs_opp": [
+            25.9,
+            23.8
+          ],
+          "h2_team_vs_opp": [
+            12.1,
+            46.4
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 23.8,
+              "opp_pressure": 9.9,
+              "intensity": 26.8
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 28.6,
+              "opp_pressure": 35.4,
+              "intensity": 50.8
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 25.2,
+              "opp_pressure": 26.1,
+              "intensity": 42.0
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 6.6,
+              "opp_pressure": 22.2,
+              "intensity": 24.8
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 0.7,
+              "opp_pressure": 57.1,
+              "intensity": 51.2
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 29.1,
+              "opp_pressure": 59.9,
+              "intensity": 67.5
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795516",
+          "venue": "Ext.",
+          "opponent": "Aston Villa",
+          "score": "0 - 0",
+          "h1_team_vs_opp": [
+            11.8,
+            49.0
+          ],
+          "h2_team_vs_opp": [
+            19.3,
+            51.4
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 4.6,
+              "opp_pressure": 49.6,
+              "intensity": 47.1
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 17.7,
+              "opp_pressure": 39.6,
+              "intensity": 46.3
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 13.0,
+              "opp_pressure": 57.7,
+              "intensity": 56.5
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 5.5,
+              "opp_pressure": 39.2,
+              "intensity": 37.6
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 24.3,
+              "opp_pressure": 50.3,
+              "intensity": 57.0
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 28.2,
+              "opp_pressure": 64.8,
+              "intensity": 70.4
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        }
+      ],
+      "piste_19_post_score_behavior": {
+        "after_conceding_first": [
+          "vs Brighton & Hove Albion (0-2, 1er but encaissé 53')",
+          "vs AFC Bournemouth (0-2, 1er but encaissé 6')",
+          "vs Coventry City (1-3, 1er but encaissé 17')"
+        ],
+        "when_leading_by_2_plus": [
+          "Aucune avance de +2 buts sur la fenêtre"
+        ]
+      }
+    },
+    "game_phase_breakdown_season": {
+      "matches_with_shotmap": 11,
+      "attack": {
+        "open_play_and_fastbreak": {
+          "goals": 3,
+          "shots": 75,
+          "xg": 8.17,
+          "xgot": 4.48,
+          "goal_share_pct": 37.5
+        },
+        "set_pieces": {
+          "goals": 2,
+          "shots": 50,
+          "xg": 4.56,
+          "xgot": 3.1,
+          "goal_share_pct": 25.0
+        },
+        "penalties": {
+          "goals": 3,
+          "shots": 4,
+          "xg": 3.15,
+          "xgot": 3.2,
+          "goal_share_pct": 37.5
+        },
+        "own_goals": {
+          "goals": 0,
+          "goal_share_pct": 0.0
+        }
+      },
+      "defense": {
+        "open_play_and_fastbreak": {
+          "goals": 13,
+          "shots": 105,
+          "xg": 13.16,
+          "xgot": 11.33,
+          "goal_share_pct": 76.5
+        },
+        "set_pieces": {
+          "goals": 3,
+          "shots": 48,
+          "xg": 3.5,
+          "xgot": 1.9,
+          "goal_share_pct": 17.6
+        },
+        "penalties": {
+          "goals": 1,
+          "shots": 1,
+          "xg": 0.79,
+          "xgot": 0.79,
+          "goal_share_pct": 5.9
+        },
+        "own_goals": {
+          "goals": 0,
+          "goal_share_pct": 0.0
+        }
+      },
+      "unknown_situations": [],
+      "goals_accounting_check": {
+        "gf_records": 8,
+        "gf_shotmap": 8,
+        "ga_records": 17,
+        "ga_shotmap": 17,
+        "exact_match": true
+      }
+    },
+    "piste_21b_shooting_form": {
+      "window": "last_5_league",
+      "per_match": [
+        {
+          "tag": "M-1",
+          "match_id": "5795516",
+          "opponent": "Aston Villa",
+          "shots": 7,
+          "on_target": 5,
+          "xg_pre_shot": 0.25,
+          "xgot_post_shot": 0.28,
+          "goals": 0,
+          "shot_quality_delta": 0.03,
+          "conversion_delta": -0.28
+        },
+        {
+          "tag": "M-2",
+          "match_id": "5795514",
+          "opponent": "Chelsea",
+          "shots": 9,
+          "on_target": 3,
+          "xg_pre_shot": 2.38,
+          "xgot_post_shot": 1.22,
+          "goals": 1,
+          "shot_quality_delta": -1.16,
+          "conversion_delta": -0.22
+        },
+        {
+          "tag": "M-3",
+          "match_id": "5795499",
+          "opponent": "Coventry City",
+          "shots": 17,
+          "on_target": 10,
+          "xg_pre_shot": 1.82,
+          "xgot_post_shot": 0.88,
+          "goals": 1,
+          "shot_quality_delta": -0.94,
+          "conversion_delta": 0.12
+        },
+        {
+          "tag": "M-4",
+          "match_id": "5795494",
+          "opponent": "Leeds United",
+          "shots": 15,
+          "on_target": 11,
+          "xg_pre_shot": 0.83,
+          "xgot_post_shot": 0.85,
+          "goals": 0,
+          "shot_quality_delta": 0.02,
+          "conversion_delta": -0.85
+        },
+        {
+          "tag": "M-5",
+          "match_id": "5795475",
+          "opponent": "AFC Bournemouth",
+          "shots": 3,
+          "on_target": 0,
+          "xg_pre_shot": 0.07,
+          "xgot_post_shot": 0.0,
+          "goals": 0,
+          "shot_quality_delta": -0.07,
+          "conversion_delta": 0.0
+        }
+      ],
+      "aggregate": {
+        "shots": 51,
+        "on_target": 29,
+        "xg_pre_shot": 5.36,
+        "xgot_post_shot": 3.24,
+        "goals": 2,
+        "shot_quality_delta": -2.12,
+        "conversion_delta": -1.24
+      },
+      "top_clinical_shooters": [
+        {
+          "player_id": 1049999,
+          "name": "Enzo Le Fée",
+          "shots": 8,
+          "on_target": 6,
+          "xg": 1.83,
+          "xgot": 1.89,
+          "goals": 2,
+          "delta_xgot_minus_xg": 0.06,
+          "delta_goals_minus_xg": 0.17
+        },
+        {
+          "player_id": 1287010,
+          "name": "Nilson Angulo",
+          "shots": 4,
+          "on_target": 4,
+          "xg": 0.18,
+          "xgot": 0.43,
+          "goals": 0,
+          "delta_xgot_minus_xg": 0.25,
+          "delta_goals_minus_xg": -0.18
+        }
+      ],
+      "top_wasteful_shooters": [
+        {
+          "player_id": 940446,
+          "name": "Brian Brobbey",
+          "shots": 6,
+          "on_target": 2,
+          "xg": 1.27,
+          "xgot": 0.42,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.85,
+          "delta_goals_minus_xg": -1.27
+        },
+        {
+          "player_id": 887703,
+          "name": "Wilson Isidor",
+          "shots": 4,
+          "on_target": 2,
+          "xg": 0.6,
+          "xgot": 0.46,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.15,
+          "delta_goals_minus_xg": -0.6
+        },
+        {
+          "player_id": 1067763,
+          "name": "Trai Hume",
+          "shots": 5,
+          "on_target": 2,
+          "xg": 0.44,
+          "xgot": 0.0,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.44,
+          "delta_goals_minus_xg": -0.44
+        }
+      ]
+    },
+    "tactical_and_1v1_duels_last_3": {
+      "formation_frequent": "4-2-3-1",
+      "key_attackers_creators": [
+        {
+          "player_id": 1049999,
+          "name": "Enzo Le Fée",
+          "position": "mid",
+          "mins": 268,
+          "chances_created": 2,
+          "xa": 0.17,
+          "successful_dribbles": 5,
+          "was_fouled": 6,
+          "dispossessed": 1,
+          "dribbled_past": 3,
+          "ground_duels_won": 18,
+          "fouls_committed": 1,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1359649,
+          "name": "Noah Sadiki",
+          "position": "mid",
+          "mins": 255,
+          "chances_created": 1,
+          "xa": 0.13,
+          "successful_dribbles": 2,
+          "was_fouled": 4,
+          "dispossessed": 2,
+          "dribbled_past": 0,
+          "ground_duels_won": 8,
+          "fouls_committed": 4,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1811265,
+          "name": "Jules Ahoka",
+          "position": "mid",
+          "mins": 176,
+          "chances_created": 0,
+          "xa": 0.03,
+          "successful_dribbles": 2,
+          "was_fouled": 4,
+          "dispossessed": 0,
+          "dribbled_past": 0,
+          "ground_duels_won": 10,
+          "fouls_committed": 3,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 940446,
+          "name": "Brian Brobbey",
+          "position": "att",
+          "mins": 157,
+          "chances_created": 1,
+          "xa": 0.0,
+          "successful_dribbles": 2,
+          "was_fouled": 3,
+          "dispossessed": 5,
+          "dribbled_past": 0,
+          "ground_duels_won": 5,
+          "fouls_committed": 4,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 887703,
+          "name": "Wilson Isidor",
+          "position": "att",
+          "mins": 133,
+          "chances_created": 2,
+          "xa": 0.04,
+          "successful_dribbles": 1,
+          "was_fouled": 3,
+          "dispossessed": 0,
+          "dribbled_past": 0,
+          "ground_duels_won": 5,
+          "fouls_committed": 7,
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      ],
+      "key_defenders_pivots": [
+        {
+          "player_id": 1067763,
+          "name": "Trai Hume",
+          "position": "def",
+          "mins": 255,
+          "chances_created": 1,
+          "xa": 0.01,
+          "successful_dribbles": 0,
+          "was_fouled": 3,
+          "dispossessed": 0,
+          "dribbled_past": 1,
+          "ground_duels_won": 12,
+          "fouls_committed": 10,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1049999,
+          "name": "Enzo Le Fée",
+          "position": "mid",
+          "mins": 268,
+          "chances_created": 2,
+          "xa": 0.17,
+          "successful_dribbles": 5,
+          "was_fouled": 6,
+          "dispossessed": 1,
+          "dribbled_past": 3,
+          "ground_duels_won": 18,
+          "fouls_committed": 1,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 600524,
+          "name": "Reinildo",
+          "position": "def",
+          "mins": 270,
+          "chances_created": 1,
+          "xa": 0.04,
+          "successful_dribbles": 1,
+          "was_fouled": 2,
+          "dispossessed": 0,
+          "dribbled_past": 2,
+          "ground_duels_won": 9,
+          "fouls_committed": 2,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1811265,
+          "name": "Jules Ahoka",
+          "position": "mid",
+          "mins": 176,
+          "chances_created": 0,
+          "xa": 0.03,
+          "successful_dribbles": 2,
+          "was_fouled": 4,
+          "dispossessed": 0,
+          "dribbled_past": 0,
+          "ground_duels_won": 10,
+          "fouls_committed": 3,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1359649,
+          "name": "Noah Sadiki",
+          "position": "mid",
+          "mins": 255,
+          "chances_created": 1,
+          "xa": 0.13,
+          "successful_dribbles": 2,
+          "was_fouled": 4,
+          "dispossessed": 2,
+          "dribbled_past": 0,
+          "ground_duels_won": 8,
+          "fouls_committed": 4,
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      ],
+      "crosses_and_wing_share": {
+        "avg_crosses_per_match": 12.0,
+        "cross_accuracy_pct": 22.2
+      }
+    },
+    "defensive_anchors_season_audit": {
+      "total_league_matches": 11,
+      "anchors": [
+        {
+          "player_id": 1125720,
+          "name": "Robin Roefs",
+          "role": "GK",
+          "starts_in_comp": 11,
+          "mins_in_comp": 990,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1049999,
+          "name": "Enzo Le Fée",
+          "role": "MID",
+          "starts_in_comp": 11,
+          "mins_in_comp": 957,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1359649,
+          "name": "Noah Sadiki",
+          "role": "MID",
+          "starts_in_comp": 11,
+          "mins_in_comp": 937,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 600524,
+          "name": "Reinildo",
+          "role": "DEF",
+          "starts_in_comp": 10,
+          "mins_in_comp": 883,
+          "starts_share_pct": 90.9,
+          "available_today": true
+        },
+        {
+          "player_id": 207236,
+          "name": "Granit Xhaka",
+          "role": "MID",
+          "starts_in_comp": 10,
+          "mins_in_comp": 814,
+          "starts_share_pct": 90.9,
+          "available_today": false
+        },
+        {
+          "player_id": 602304,
+          "name": "Nordi Mukiele",
+          "role": "DEF",
+          "starts_in_comp": 9,
+          "mins_in_comp": 772,
+          "starts_share_pct": 81.8,
+          "available_today": true
+        },
+        {
+          "player_id": 1067763,
+          "name": "Trai Hume",
+          "role": "DEF",
+          "starts_in_comp": 8,
+          "mins_in_comp": 695,
+          "starts_share_pct": 72.7,
+          "available_today": true
+        },
+        {
+          "player_id": 277771,
+          "name": "Thomas Meunier",
+          "role": "DEF",
+          "starts_in_comp": 8,
+          "mins_in_comp": 613,
+          "starts_share_pct": 72.7,
+          "available_today": true
+        },
+        {
+          "player_id": 974268,
+          "name": "Daniel Ballard",
+          "role": "DEF",
+          "starts_in_comp": 5,
+          "mins_in_comp": 450,
+          "starts_share_pct": 45.5,
+          "available_today": false
+        },
+        {
+          "player_id": 480253,
+          "name": "Luke O'Nien",
+          "role": "DEF",
+          "starts_in_comp": 5,
+          "mins_in_comp": 427,
+          "starts_share_pct": 45.5,
+          "available_today": true
+        }
+      ]
+    },
+    "squad_and_availability": {
+      "top_season_producers": [
+        {
+          "player_id": 1049999,
+          "name": "Enzo Le Fée",
+          "role": "mid",
+          "goals": 3,
+          "assists": 1,
+          "rating": 7.27,
+          "starts": 11,
+          "mins": 957,
+          "available_today": true
+        },
+        {
+          "player_id": 940446,
+          "name": "Brian Brobbey",
+          "role": "att",
+          "goals": 3,
+          "assists": 0,
+          "rating": 6.82,
+          "starts": 8,
+          "mins": 623,
+          "available_today": false
+        },
+        {
+          "player_id": 1287010,
+          "name": "Nilson Angulo",
+          "role": "att",
+          "goals": 1,
+          "assists": 1,
+          "rating": 6.7,
+          "starts": 8,
+          "mins": 542,
+          "available_today": true
+        },
+        {
+          "player_id": 277771,
+          "name": "Thomas Meunier",
+          "role": "def",
+          "goals": 0,
+          "assists": 1,
+          "rating": 6.77,
+          "starts": 8,
+          "mins": 628,
+          "available_today": true
+        },
+        {
+          "player_id": 1125720,
+          "name": "Robin Roefs",
+          "role": "gk",
+          "goals": 0,
+          "assists": 0,
+          "rating": 6.61,
+          "starts": 11,
+          "mins": 990,
+          "available_today": true
+        },
+        {
+          "player_id": 1359649,
+          "name": "Noah Sadiki",
+          "role": "mid",
+          "goals": 0,
+          "assists": 0,
+          "rating": 6.79,
+          "starts": 11,
+          "mins": 937,
+          "available_today": true
+        },
+        {
+          "player_id": 600524,
+          "name": "Reinildo",
+          "role": "def",
+          "goals": 0,
+          "assists": 0,
+          "rating": 6.89,
+          "starts": 10,
+          "mins": 883,
+          "available_today": true
+        },
+        {
+          "player_id": 207236,
+          "name": "Granit Xhaka",
+          "role": "mid",
+          "goals": 0,
+          "assists": 0,
+          "rating": 7.28,
+          "starts": 10,
+          "mins": 814,
+          "available_today": false
+        }
+      ],
+      "unavailable_fotmob": [
+        {
+          "player_id": 974268,
+          "name": "Daniel Ballard",
+          "type": "injury",
+          "expected_return": "Mid December 2026",
+          "season_rating": 6.76,
+          "starts_in_comp": 5
+        },
+        {
+          "player_id": 207236,
+          "name": "Granit Xhaka",
+          "type": "injury",
+          "expected_return": "Late November 2026",
+          "season_rating": 7.27,
+          "starts_in_comp": 10
+        },
+        {
+          "player_id": 1285866,
+          "name": "Habib Diarra",
+          "type": "injury",
+          "expected_return": "Early December 2026",
+          "season_rating": 6.2,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 940446,
+          "name": "Brian Brobbey",
+          "type": "injury",
+          "expected_return": "Late November 2026",
+          "season_rating": 6.82,
+          "starts_in_comp": 8
+        },
+        {
+          "player_id": 1123947,
+          "name": "Romaine Mundle",
+          "type": "injury",
+          "expected_return": "Early January 2027",
+          "season_rating": null,
+          "starts_in_comp": 0
+        }
+      ],
+      "predicted_or_official_lineup": {
+        "lineup_type": "predicted",
+        "formation": "4-2-3-1",
+        "starters": [
+          {
+            "player_id": 1125720,
+            "name": "Robin Roefs",
+            "position_id": 11,
+            "shirt_number": "22"
+          },
+          {
+            "player_id": 277771,
+            "name": "Thomas Meunier",
+            "position_id": 32,
+            "shirt_number": "12"
+          },
+          {
+            "player_id": 602304,
+            "name": "Nordi Mukiele",
+            "position_id": 34,
+            "shirt_number": "20"
+          },
+          {
+            "player_id": 480253,
+            "name": "Luke O'Nien",
+            "position_id": 36,
+            "shirt_number": "13"
+          },
+          {
+            "player_id": 600524,
+            "name": "Reinildo",
+            "position_id": 38,
+            "shirt_number": "17"
+          },
+          {
+            "player_id": 1811265,
+            "name": "Jules Ahoka",
+            "position_id": 64,
+            "shirt_number": "29"
+          },
+          {
+            "player_id": 1359649,
+            "name": "Noah Sadiki",
+            "position_id": 66,
+            "shirt_number": "27"
+          },
+          {
+            "player_id": 1067763,
+            "name": "Trai Hume",
+            "position_id": 83,
+            "shirt_number": "32"
+          },
+          {
+            "player_id": 1049999,
+            "name": "Enzo Le Fée",
+            "position_id": 85,
+            "shirt_number": "28"
+          },
+          {
+            "player_id": 1368654,
+            "name": "Chemsdine Talbi",
+            "position_id": 87,
+            "shirt_number": "7"
+          },
+          {
+            "player_id": 887703,
+            "name": "Wilson Isidor",
+            "position_id": 115,
+            "shirt_number": "18"
+          }
+        ],
+        "bench": []
+      },
+      "piste_20_workload_flags": [
+        {
+          "player_id": 480253,
+          "name": "Luke O'Nien",
+          "last_3_league_mins": 270,
+          "season_mins": 458
+        },
+        {
+          "player_id": 600524,
+          "name": "Reinildo",
+          "last_3_league_mins": 270,
+          "season_mins": 883
+        },
+        {
+          "player_id": 1049999,
+          "name": "Enzo Le Fée",
+          "last_3_league_mins": 268,
+          "season_mins": 957
+        },
+        {
+          "player_id": 1125720,
+          "name": "Robin Roefs",
+          "last_3_league_mins": 270,
+          "season_mins": 990
+        }
+      ],
+      "piste_21a_disciplinary_risks": [
+        {
+          "player_id": 1067763,
+          "name": "Trai Hume",
+          "last_3_fouls": 10,
+          "last_3_yellows": 1,
+          "last_3_dribbled_past": 1,
+          "referee_yellows_per_match": 4.13
+        },
+        {
+          "player_id": 1359649,
+          "name": "Noah Sadiki",
+          "last_3_fouls": 4,
+          "last_3_yellows": 0,
+          "last_3_dribbled_past": 0,
+          "referee_yellows_per_match": 4.13
+        }
+      ]
+    },
+    "local_press": {
+      "status": "OK",
+      "city": "Sunderland",
+      "articles": [
+        {
+          "media_source": "Football Insider",
+          "published_at_raw": "Sat, 28 Nov 2026 07:50:00 GMT",
+          "published_at_utc": "2026-11-28T07:50:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Three Sunderland dilemmas Regis Le Bris must resolve vs Tottenham include academy star",
+          "summary": "Regis Le Bris will be under pressure to pick up all three points when Sunderland host Tottenham on 29 November. The Black Cats have been struggling to find resu ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 547,
+          "text": "Correspondent AUTHORITY Sports journalist with experience at GamingINTEL and GRV Media; University of Wolverhampton graduate. FOCUS Data content, opinion, and general news coverage across the Breaking Media network. THE INSIGHT Scott utilises a network of club and industry contacts to deliver verified, broad-spectrum reporting. He provides the data and opinion foundations behind the headlines to ensure fans get the full story as it happens.\nRegis Le Bris will be under pressure to pick up all three points when Sunderland host Tottenham on 29 November.\nThe Black Cats have been struggling to find results in the Premier League, and have ultimately left themselves in the relegation zone.\nSunderland's opposition have won four of their last five matches, making this a tough test for the northerners.\nGetting his starting XI correct will be incredibly important for the 50-year-old and whether or not the chance of three points will be there.\nThe Sunderland boss will need to make some difficult selection decisions, particularly if he is to get the better of a Tottenham side arriving in strong form.\nWith three decisions that could hand his side all the advantage ahead of this weekend.\nBrian Brobbey 's injury is still set to keep him out of action for Sunderland until after this weekend.\nIt leaves Le Bris with fewer options to choose from to lead the Sunderland frontline.\nWilson Isidor had been the man selected to start the last Premier League fixture, but the Haitian international struggled to make any impact with just one blocked shot against Aston Villa .\nTimur Tutierov , though, has been Le Bris' go-to man in other competitions away from the Premier League.\nThe Ukrainian has scored three goals in seven games, but has only made two appearances in the Premier League.\nWith the Black Cats the lowest scorers in the English top flight, the Frenchman needs to begin to trust Tuterov, who is clearly able to find the back of the net.\nA feat he managed midweek against Jagiellonia despite just having 12 touches.\nLe Bris is without another crucial player due to injury, and that is Granit Xhaka .\nIn his absence, Jules Ahoka has been impressive for Sunderland, but was cast aside midweek with Noah Sadiki and Chris Rigg forming a double pivot.\nAhoka, however, did play the second half, and his quality was clear to see after he came on.\nDefensively, he won seven out of 10 ground duels, while also winning 100 per cent of his three attempted aerial duels.\nA midfield duo of Sadiki and Ahoka should be the way for Le Bris to go against Spurs.\nSunderland's wide players have been the most rotated positions this season, and there has been a lack of consistency.\nOnly Nilson Angulo has been in most of Le Bris' starting lineups, with eight starts over the 11 games so far.\nMalick Fofana, Chemsdine Talbi and even Trai Hume have all been sporadic appearance makers out wide.\nBut ahead of facing Tottenham, a duo of Angulo and Fofana could be the right blend of pace and technical ability needed to beat a side that will look to control the game.\nThat could be particularly important if Spurs commit bodies forward, as Sunderland will need an outlet capable of turning defensive situations into counter-attacking opportunities.",
+          "url": "https://www.footballinsider247.com/sunderland/three-sunderland-dilemmas-regis-le-bris-must-resolve-vs-tottenham-include-academy-star",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Sports Mole",
+          "published_at_raw": "Sat, 28 Nov 2026 06:05:00 GMT",
+          "published_at_utc": "2026-11-28T06:05:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Team News: Sunderland vs. Tottenham Hotspur injury, suspension list, predicted XIs",
+          "summary": "Sports Mole rounds up all of the latest injury and suspension news ahead of Sunday’s Premier League match between Sunderland and Tottenham Hotspur.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 169,
+          "text": "By Seye Omidiora | 28 Nov 2026 14:05 , Last updated: 28 Nov 2026 14:05\nSunderland will look to build on their recent defensive resilience when they welcome Tottenham Hotspur to Wearside this weekend, having kept three clean sheets in their last four matches under Regis Le Bris.\nMeanwhile, 10th-placed Spurs arrive buoyed by four victories in their last five outings and could climb into the Europa League spots if results elsewhere go Roberto De Zerbi's way.\nHere, Sports Mole rounds up all of the latest team news for both clubs.\nOut : Kevin Danso (ineligible), Romaine Mundle (knee), Daniel Ballard (thigh), Habib Diarra (thigh), Granit Xhaka (calf), Brian Brobbey (thigh)\nDoubtful : Dayann Methalie (illness), Omar Alderete (knock)\nSports Mole's predicted XI : Roefs; Meunier, O'Nien, Mukiele, Reinildo; Sadiki, Ahoka; Hume, Le Fee, Talbi; Isidor\nOut : Xavi Simons (knee), Wilson Odobert (knee), Mathys Tel (Achilles), Mykhaylo Mudryk (ankle), Savio (thigh)\nSports Mole's predicted XI : Kinsky; Porro, Van Hecke, Senesi, Udogie; Tonali, Fernandes; Kudus, Maddison, Williams-Barnett; Solanke",
+          "url": "https://www.sportsmole.co.uk/football/sunderland/injury-news/team-news/sunderland-vs-tottenham-injury-suspension-list-predicted-xis_609987.html",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "GOAL",
+          "published_at_raw": "Sat, 28 Nov 2026 06:05:00 GMT",
+          "published_at_utc": "2026-11-28T06:05:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Watch Sunderland vs Tottenham Hotspur live today: Who is broadcasting the match on TV and via live stream?",
+          "summary": "Find out where to watch Sunderland vs Tottenham Hotspur in the Premier League at the Stadium of Light, plus kick-off time, team news, form guide and head-to-head record.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 354,
+          "text": "An all-you-need-to-know guide on how to watch Sunderland vs Tottenham Hotspur in live Premier League action today.\nWant to access your usual streaming service with greater security, or from a different part of the world where you may run into geo-restrictions? This is where a Virtual Private Network (VPN) comes in handy.\nStream live football in buffer-free HD from anywhere in the world.\nSales tax applied at checkout where applicable. Any discounts reflect a reduction based on the current monthly service price for the selected tier.\n✅ Exclusive home for Saturday 12:30pm kick-offs\n✅ Completely free on UK terrestrial television\n✅ All ten final-day matches broadcast simultaneously\nSunderland host Tottenham Hotspur at the Stadium of Light on Sunday in a Premier League fixture between a side fighting at the bottom of the table and one trying to climb away from mid-table.\nRegis Le Bris's team come into the weekend off a 1-1 Europa League draw with Jagiellonia Bialystok on Thursday. Timur Tuterov gave the Black Cats the lead in the 47th minute, but Jozwiak equalised five minutes later.\nThe result followed a goalless Premier League draw with Aston Villa and a 1-0 win over Chelsea. Sunderland sit 18th in the league and will want to turn home draws into victories.\nTottenham arrive in better shape after a 2-0 win over Ipswich Town last weekend. Teenager Luca Williams-Barnett scored in his first Premier League start and set up Dominic Solanke's second, earning praise from Roberto De Zerbi.\nSpurs sit 10th, but their squad has been thinned by injuries. Savio, who returned from a muscle problem against Ipswich, is again on the injury list, and De Zerbi called the setback the worst thing about the win.\nSunderland also won this fixture in April, 1-0 at home, so Spurs will not be short of reminders about what they face on Wearside.\nHere is everything you need to know about the broadcast details, kick-off time, team news and recent form before the game.\nOfficial broadcast information for Sunderland vs Tottenham Hotspur is not currently available. TV channel and live stream details will be added once they are confirmed.",
+          "url": "https://www.goal.com/en-gb/news/live-stream-online-tv-where-to-watch-sunderland-v-tottenham-hotspur/blt7e8c3cbfa3466163",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "BBC",
+          "published_at_raw": "Sat, 28 Nov 2026 05:04:00 GMT",
+          "published_at_utc": "2026-11-28T05:04:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Sunderland v Tottenham: Key stats and talking points",
+          "summary": "In-form Tottenham travel to face a struggling Sunderland on Sunday, with roles almost reversed from this fixture last season. Two of the bottom three Premier League sides elected to change their ...",
+          "quotes": "« said the 50-year-old. »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 589,
+          "text": "In-form Tottenham travel to face a struggling Sunderland on Sunday, with roles almost reversed from this fixture last season.\nTwo of the bottom three Premier League sides elected to change their manager during the previous international break. But Sunderland decided to stick and not twist.\nRegis le Bris remains the Black Cats boss for now and his players appear to be fighting for it to stay that way. The lowest scorers in the division have registered back-to-back Premier League clean sheets for the first time since December and taken five points from their past four league games. Compare that to four from their opening seven fixtures and they are slowly heading in the right direction.\nSunderland are on a three-game unbeaten run but their 1-1 draw with Polish side Jagiellonia Bialystok on Thursday keeps the pressure firmly on Le Bris.\nIn the aftermath, the head coach bemoaned individual mistakes for his side's stuttering start to the season. \"The data is clear,\" said the 50-year-old. \"We are making [too] many unforced errors this season that are leading to goals.\"\nHe isn't wrong. No Premier League side has produced more errors leading to goals than Sunderland's eight this season, and in Europe's top five leagues only Italian strugglers Sassuolo have made more.\nSunderland must correct those mistakes if they are to improve their points tally in the coming weeks as Tottenham's visit is followed by Liverpool at Anfield and then bitter rivals Newcastle at home.\nThe Black Cats will also be without captain Granit Xhaka and key striker Brian Brobbey. Perversely, they have only lost one of nine games when neither have started (W5, D3), although only two of those have come in the Premier League – a 1-0 win at Leeds last season and last weekend's draw at Aston Villa .\nRoberto de Zerbi returns to the scene of his first match as Tottenham head coach with his side in a much better position than the one he inherited seven and an half months ago.\nSpurs were desperately seeking to avoid relegation when the Italian arrived and his first task was to arrest a 13-game winless streak in the league (D5, L8) – the club's worst run for 91 years.\nThe Lilywhites lost a tempestuous match 1-0 at the Stadium of Light to extend that streak to 14 matches, but they narrowly survived the drop on the final day.\nBut since that debut defeat in April, only six Premier League teams have accrued more points than Spurs (26). De Zerbi's new-look side arrive having won four of their past five Premier League matches (L1) and one youngster in particular stole the show during last weekend's 2-0 triumph over Ipswich .\nLuca Williams-Barnett marked his first Premier League start with a goal and an assist and, at age 18 years and 51 days, he became the second-youngest player to achieve that feat in the competition's history.\nDe Zerbi has made 34 changes to his starting XI this season – the most in the division – but Williams-Barnett should have done enough to retain his place.\nIf the teenager were to begin the match and find the net again this Sunday then he would become the youngest Premier League player to score on their first two starts, breaking a 30-year-old record set by former Sheffield Wednesday player Ritchie Humphreys.\nHumphreys was 18 years and 264 days old when scored for the second game in succession against Leeds at Elland Road in August 1996 – Williams-Barnett is more than 200 days his junior.",
+          "url": "https://www.bbc.com/sport/football/articles/cmvg23zzlynpo",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "The Guardian",
+          "published_at_raw": "Fri, 27 Nov 2026 14:32:00 GMT",
+          "published_at_utc": "2026-11-27T14:32:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "‘My Tottenham was born’: De Zerbi harks back to opening defeat for Sunderland return",
+          "summary": "The Italian intends to draw on last season’s trauma at the Stadium of Light to inspire his Spurs team this weekend ...",
+          "quotes": "« I am thinking of showing this video from the end of the game to the players tomorrow evening, » | « Too many people sad, many of them suffering too much, maybe too many people who didn’t believe enough in themselves, not enough smiles, » | « Now we have a good atmosphere, but we can’t forget. And we can’t be too happy with results because tomorrow you can lose again and become sad again. » | « For the future I think we don’t need [signings] in too many positions, » | « I think we need to finish the squad in maybe three, four positions. »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 418,
+          "text": "Spurs head coach intends to draw on last season’s trauma\nItalian praises club after Williams-Barnett signs contract\nTottenham’s trip to Sunderland takes Roberto De Zerbi back to the start. The Italian’s first game as the club’s manager came at the Stadium of Light in April and relegation was on the cards when his new side slipped to a 1-0 defeat .\nThe result left Spurs in the bottom three, two points below West Ham, and De Zerbi has not forgotten the reaction in the dressing room after the final whistle. Survival was secured on the final day of last season but he is taking nothing for granted after a promising run of form.\nDe Zerbi, whose side are six points off the top four after four wins in their last five games, remembers the mood seven months ago and plans to motivate his players before Sunday’s return to Sunderland by showing them footage of their devastation after their previous trip to the Stadium of Light.\n“I am thinking of showing this video from the end of the game to the players tomorrow evening,” the manager said. “I want to start my meeting by speaking about that emotion on that day because I don’t want us to forget this moment. It is the key for my Tottenham. Maybe in the future with another coach this will change but my Tottenham was born that day.\n“That day it was tough to accept the defeat, tough to accept the behaviour after the defeat but it was the crucial day. I have a great memory of the behaviour, even though we lost the game, because I understood better what we needed at the time. We didn’t need football. We didn’t need so many principles on the pitch. We needed completely different things.”\nDe Zerbi saw emotional baggage after the Sunderland game. “Too many people sad, many of them suffering too much, maybe too many people who didn’t believe enough in themselves, not enough smiles,” he said. “Now we have a good atmosphere, but we can’t forget. And we can’t be too happy with results because tomorrow you can lose again and become sad again.”\nDe Zerbi, who praised the club for persuading the 18-year-old winger Luca Williams-Barnett to sign a new contract, feels a good transfer window has put Spurs in a stronger position. “For the future I think we don’t need [signings] in too many positions,” he said. “I think we need to finish the squad in maybe three, four positions.”",
+          "url": "https://www.theguardian.com/football/2026/nov/27/roberto-de-zerbi-tottenham-sunderland",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Hotspur HQ",
+          "published_at_raw": "Fri, 27 Nov 2026 14:30:00 GMT",
+          "published_at_utc": "2026-11-27T14:30:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Tottenham now have even more reason to believe in beating Sunderland",
+          "summary": "There's a prevailing belief that despite behing 18th in the Premier League, Sunderland are a tougher opponent than they seem on paper. And since Tottenham Hotsp ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 414,
+          "text": "There's a prevailing belief that despite behing 18th in the Premier League, Sunderland are a tougher opponent than they seem on paper. And since Tottenham Hotspur were upset 1-0 at Elland Road by Leeds United a couple of weeks ago, they will not take anyone for granted, least of all a team currently playing in European football after a surprise 2025/26 season in their return to the English top flight.\nBut there are two things to point out about that. Firstly, Leeds are really, really good and in European contention this season themselves, blowing out Chelsea just this past weekend. Secondly and maybe most pertinently to Spurs, Sunderland just looked horrendous with a 1-1 draw to lowly Jagiellona, arguably the worst team in the entire 2026/27 Europa League season.\nSunderland were beyond horrendous. They looked like they did not even belong in European competition, and without Granit Xhaka and Brian Brobbey - their best midfielder (player?) and best forward - the Black Cats are going to be in for a world of hurt against the Lilywhites if they play as badly against Spurs as they did against Jagiellona. In all honesty, the point for Sunderland was generous, and they did not at all dominate the game like they should.\nSpurs are on the rise and Sunderland are on the fall this season, and watching the Black Cats struggle as badly as they did at mid week - and now they will be even less fresh - Roberto De Zerbi has to feel even more confident in this game as a must win for Spurs.\nThat blip against Leeds aside, Tottenham Hotspur have won four of their last five games, bouncing back in a big way against another breezy opponent this past Premier League weekend with a 2-0 win over Ipswich Town, fueled by new breakout star Luca Williams-Barnett on the left wing.\nSavio is injured again, but Sandro Tonali is going to be back from illness, and Tottenham are revving up in all the right ways. Destiny Udogie and Pedro Porro, most importantly, are back in the saddle for consecutive games after their injury issues, and we all know how important these star fullbacks are to Spurs both offensively and defensively.\nSunderland are a team Tottenham need to beat, and after watching them play against Jagiellona, there has to be even more confidence in a W this weekend for a Spurs side on the cusp of getting back in to European places again themselves.",
+          "url": "https://hotspurhq.com/tottenham-now-have-even-more-reason-to-believe-in-beating-sunderland-01m8dj3w3gsj",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Sunderland Echo",
+          "published_at_raw": "Fri, 27 Nov 2026 06:09:00 GMT",
+          "published_at_utc": "2026-11-27T06:09:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Régis Le Bris issues Sunderland team news update for Spurs clash as virus hits squad",
+          "summary": "Dayann Methalie was absent because of the illness as the Black Cats were held to a 1-1 draw with Jagiellonia Białystok in the Europa League on Thursday night, while Omar Alderete was substituted late ...",
+          "quotes": "« He's been assessed this morning and he's fine, but at the minute we have a few players on the edge with viruses, » | « It's different for everyone, some can play and the others will struggle. At the minute we have a few players like that. I hope they will be fine for this weekend. » | « Romaine and Ballard are running on the pitch now, which is good, »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 413,
+          "text": "Sunderland are assessing a handful of players in their squad ahead of Spurs' visit to the Stadium of Light on Sunday due to a virus in the group.\nDayann Methalie was absent because of the illness as the Black Cats were held to a 1-1 draw with Jagiellonia Białystok in the Europa League on Thursday night, while Omar Alderete was substituted late in the first half because he was experiencing dizziness.\nDid you know with a Digital Subscription to Sunderland Echo, you can get unlimited access to the website including our premium content, as well as benefiting from fewer ads, loyalty rewards and much more.\nNeither have been ruled out of Sunday's game at this stage, with Régis Le Bris hinting that there are others who have been impacted. The Sunderland head coach is hopeful it will not lead to any absentees on Sunday but the group will continue to be assessed.\n\"He's been assessed this morning and he's fine, but at the minute we have a few players on the edge with viruses,\" Le Bris said.\n\"It's different for everyone, some can play and the others will struggle. At the minute we have a few players like that. I hope they will be fine for this weekend.\"\nSunderland will again be without their five injury absentees for the game, while Kevin Danso is also ineligible to face his parent club. Le Bris said those on the sidelines were continuing to make progress but none will be back in action in time for Sunday. Dan Ballard and Romaine Mundle are expected to be back in action later in December but are doing some individual running.\n\"Romaine and Ballard are running on the pitch now, which is good,\" Le Bris said.\n\"We won't rush the process for them. With Brian and Granit, they want to play as soon as possible. Now it's a question of managing the situation well.\n“Like yesterday evening, if we rush maybe we'll win one or two games earlier but if we can't play the rest of the season [with them], then we'll have this discussion together moving forward.\"\nThe Echo's Europa League coverage is sponsored by Mobility Care Solutions - your Award winning Mobility provider in Sunderland and the surrounding areas (Healthcare Matters Mobility Company of the Year 2026).\nFor mobility scooters, living aids & vehicle adaptations, Mobility Care Solutions are here to provide a helping hand to make daily living that little bit easier. Visit our showroom today.",
+          "url": "https://www.sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-spurs-premier-league-9378723",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        }
+      ]
+    }
+  },
+  "away": {
+    "team_id": 8586,
+    "name": "Tottenham Hotspur",
+    "canonical_press_name": "Tottenham Hotspur",
+    "coach": {
+      "current_name": "Roberto De Zerbi",
+      "matches_in_comp": 11,
+      "record_in_comp": "4W-3D-4L",
+      "piste_7_new_coach_active": false,
+      "coach_history": [
+        {
+          "season": "2026/2027",
+          "coach_name": "Roberto De Zerbi",
+          "league": "Premier League",
+          "wins": 4,
+          "draws": 3,
+          "losses": 4,
+          "points_per_game": 1.36,
+          "win_pct": 0.36
+        },
+        {
+          "season": "2025/2026",
+          "coach_name": "Roberto De Zerbi",
+          "league": "Premier League",
+          "wins": 3,
+          "draws": 2,
+          "losses": 2,
+          "points_per_game": 1.57,
+          "win_pct": 0.43
+        },
+        {
+          "season": "2025/2026",
+          "coach_name": "Igor Tudor",
+          "league": "Premier League",
+          "wins": 0,
+          "draws": 1,
+          "losses": 4,
+          "points_per_game": 0.2,
+          "win_pct": 0
+        },
+        {
+          "season": "2025/2026",
+          "coach_name": "Thomas Frank",
+          "league": "Premier League",
+          "wins": 7,
+          "draws": 8,
+          "losses": 11,
+          "points_per_game": 1.12,
+          "win_pct": 0.27
+        },
+        {
+          "season": "2024/2025",
+          "coach_name": "Ange Postecoglou",
+          "league": "Premier League",
+          "wins": 11,
+          "draws": 5,
+          "losses": 22,
+          "points_per_game": 1,
+          "win_pct": 0.29
+        }
+      ]
+    },
+    "rest_and_fatigue_piste_5": {
+      "hours_since_last_match_all_comps": 191.1,
+      "last_match_all_comps": {
+        "match_id": "5795524",
+        "competition": "Premier League",
+        "utc_time": "2026-11-21T15:00:00Z",
+        "is_home": true,
+        "opponent": "Ipswich",
+        "score": "2 - 0"
+      },
+      "under_96h": false,
+      "recent_14d_matches_count": 1,
+      "line_by_line_minutes_last_midweek": {
+        "applicable": false,
+        "defense_midfield_starters_mins": [],
+        "attack_starters_mins": []
+      }
+    },
+    "season_splits": {
+      "home": {
+        "n": 6,
+        "wdl": "3 - 1 - 2",
+        "win_pct": "50 %",
+        "points_total": 10,
+        "points_per_match": 1.67,
+        "goals": "9 : 6",
+        "avg_gf": 1.5,
+        "avg_ga": 1.0,
+        "btts": "33 %",
+        "cs": "50 %",
+        "fts": "33 %",
+        "h1_goals": "3 : 1",
+        "h1_gf_avg": 0.5,
+        "h1_ga_avg": 0.17,
+        "h1_any": "67 %",
+        "h1_sc_conc": "50 % / 17 %",
+        "h2_goals": "6 : 5",
+        "h2_gf_avg": 1.0,
+        "h2_ga_avg": 0.83,
+        "h2_any": "83 %",
+        "h2_sc_conc": "67 % / 50 %",
+        "gf_dist": {
+          "0": "33 %",
+          "1": "0 %",
+          "2": "50 %",
+          "3": "17 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "50 %",
+          "1": "17 %",
+          "2": "17 %",
+          "3+": "17 %"
+        },
+        "corners_avg_for_against": [
+          9.33,
+          4.0
+        ],
+        "big_chances_avg_for_against": [
+          2.67,
+          1.0
+        ],
+        "yellows_avg": 1.33,
+        "reds_total": 0,
+        "fouls_avg": 13.0
+      },
+      "away": {
+        "n": 5,
+        "wdl": "1 - 2 - 2",
+        "win_pct": "20 %",
+        "points_total": 5,
+        "points_per_match": 1.0,
+        "goals": "3 : 5",
+        "avg_gf": 0.6,
+        "avg_ga": 1.0,
+        "btts": "20 %",
+        "cs": "40 %",
+        "fts": "60 %",
+        "h1_goals": "0 : 2",
+        "h1_gf_avg": 0.0,
+        "h1_ga_avg": 0.4,
+        "h1_any": "20 %",
+        "h1_sc_conc": "0 % / 20 %",
+        "h2_goals": "3 : 3",
+        "h2_gf_avg": 0.6,
+        "h2_ga_avg": 0.6,
+        "h2_any": "80 %",
+        "h2_sc_conc": "40 % / 60 %",
+        "gf_dist": {
+          "0": "60 %",
+          "1": "20 %",
+          "2": "20 %",
+          "3": "0 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "40 %",
+          "1": "40 %",
+          "2": "0 %",
+          "3+": "20 %"
+        },
+        "corners_avg_for_against": [
+          5.4,
+          4.6
+        ],
+        "big_chances_avg_for_against": [
+          2.0,
+          2.4
+        ],
+        "yellows_avg": 2.4,
+        "reds_total": 1,
+        "fouls_avg": 14.8
+      },
+      "total": {
+        "n": 11,
+        "wdl": "4 - 3 - 4",
+        "win_pct": "36 %",
+        "points_total": 15,
+        "points_per_match": 1.36,
+        "goals": "12 : 11",
+        "avg_gf": 1.09,
+        "avg_ga": 1.0,
+        "btts": "27 %",
+        "cs": "45 %",
+        "fts": "45 %",
+        "h1_goals": "3 : 3",
+        "h1_gf_avg": 0.27,
+        "h1_ga_avg": 0.27,
+        "h1_any": "45 %",
+        "h1_sc_conc": "27 % / 18 %",
+        "h2_goals": "9 : 8",
+        "h2_gf_avg": 0.82,
+        "h2_ga_avg": 0.73,
+        "h2_any": "82 %",
+        "h2_sc_conc": "55 % / 55 %",
+        "gf_dist": {
+          "0": "45 %",
+          "1": "9 %",
+          "2": "36 %",
+          "3": "9 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "45 %",
+          "1": "27 %",
+          "2": "9 %",
+          "3+": "18 %"
+        },
+        "corners_avg_for_against": [
+          7.55,
+          4.27
+        ],
+        "big_chances_avg_for_against": [
+          2.36,
+          1.64
+        ],
+        "yellows_avg": 1.82,
+        "reds_total": 1,
+        "fouls_avg": 13.82
+      }
+    },
+    "causal_facts_auto": [
+      {
+        "team": "Tottenham Hotspur",
+        "num": "7.5",
+        "fact": "corners obtenus/m sur 6 matchs (4.0 concédés/m)",
+        "why": "Pourquoi : attaque par les ailes ou bloc bas subissant des centres (Piste 15)."
+      },
+      {
+        "team": "Tottenham Hotspur",
+        "num": "2.5",
+        "fact": "cartons jaunes/m sur 6 matchs (1 rouge(s), 14.3 fautes/m)",
+        "why": "Pourquoi : duels en retard ; à croiser avec l'arbitre désigné (Piste 8)."
+      }
+    ],
+    "venue_halftime_scores_history": [
+      {
+        "match_id": "5795368",
+        "utc_time": "2026-08-22T16:30:00.000Z",
+        "opponent": "Brentford",
+        "ht_score": "0 - 2",
+        "ft_score": "0 - 3"
+      },
+      {
+        "match_id": "5795444",
+        "utc_time": "2026-09-05T14:00:00.000Z",
+        "opponent": "Nottingham Forest",
+        "ht_score": "0 - 0",
+        "ft_score": "0 - 0"
+      },
+      {
+        "match_id": "5795473",
+        "utc_time": "2026-10-10T16:30:00.000Z",
+        "opponent": "Manchester United",
+        "ht_score": "0 - 0",
+        "ft_score": "1 - 1"
+      },
+      {
+        "match_id": "5795487",
+        "utc_time": "2026-10-24T16:30:00.000Z",
+        "opponent": "Chelsea",
+        "ht_score": "0 - 0",
+        "ft_score": "2 - 0"
+      },
+      {
+        "match_id": "5795511",
+        "utc_time": "2026-11-07T12:30:00.000Z",
+        "opponent": "Leeds United",
+        "ht_score": "0 - 0",
+        "ft_score": "0 - 1"
+      }
+    ],
+    "last_5_league_matches": [
+      {
+        "tag": "M-1",
+        "match_id": "5795524",
+        "utc_time": "2026-11-21T15:00:00.000Z",
+        "is_home": true,
+        "opponent": "Ipswich Town",
+        "ht_score": "1 - 0",
+        "ft_score": "2 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 2.65,
+        "xg_against": 0.47,
+        "xgot_for": 3.93,
+        "xgot_against": 0.63,
+        "big_chances_for": 3,
+        "big_chances_against": 0,
+        "shots_total_for_against": [
+          17,
+          11
+        ],
+        "shots_on_target_for_against": [
+          8,
+          3
+        ],
+        "shots_blocked_for_against": [
+          3,
+          8
+        ],
+        "corners_for_against": [
+          8,
+          6
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Antonín Kinský",
+          "saves": 3,
+          "goals_prevented": 0.63
+        },
+        "minute_events_summary": [
+          "15' But Équipe: Lucá Williams-Barnett",
+          "51' But Équipe: Dominic Solanke"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-2",
+        "match_id": "5795511",
+        "utc_time": "2026-11-07T12:30:00.000Z",
+        "is_home": false,
+        "opponent": "Leeds United",
+        "ht_score": "0 - 0",
+        "ft_score": "0 - 1",
+        "formation_team": "4-3-3",
+        "formation_opp": "3-4-2-1",
+        "xg_for": 0.72,
+        "xg_against": 1.96,
+        "xgot_for": 1.42,
+        "xgot_against": 1.21,
+        "big_chances_for": 1,
+        "big_chances_against": 4,
+        "shots_total_for_against": [
+          7,
+          16
+        ],
+        "shots_on_target_for_against": [
+          4,
+          4
+        ],
+        "shots_blocked_for_against": [
+          0,
+          4
+        ],
+        "corners_for_against": [
+          4,
+          6
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Antonín Kinský",
+          "saves": 2,
+          "goals_prevented": 0.21
+        },
+        "minute_events_summary": [
+          "79' But Adv.: Noah Okafor"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-3",
+        "match_id": "5795504",
+        "utc_time": "2026-10-31T17:30:00.000Z",
+        "is_home": true,
+        "opponent": "Crystal Palace",
+        "ht_score": "1 - 0",
+        "ft_score": "2 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "3-4-2-1",
+        "xg_for": 3.47,
+        "xg_against": 0.14,
+        "xgot_for": 3.11,
+        "xgot_against": 0.08,
+        "big_chances_for": 6,
+        "big_chances_against": 0,
+        "shots_total_for_against": [
+          34,
+          2
+        ],
+        "shots_on_target_for_against": [
+          9,
+          1
+        ],
+        "shots_blocked_for_against": [
+          13,
+          1
+        ],
+        "corners_for_against": [
+          19,
+          0
+        ],
+        "red_cards_for_against": [
+          0,
+          1
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Antonín Kinský",
+          "saves": 1,
+          "goals_prevented": 0.08
+        },
+        "minute_events_summary": [
+          "13' Rouge Adv.: Jean-Philippe Mateta",
+          "25' But Équipe: Archie Gray",
+          "73' But Équipe: Jan Paul van Hecke"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-4",
+        "match_id": "5795487",
+        "utc_time": "2026-10-24T16:30:00.000Z",
+        "is_home": false,
+        "opponent": "Chelsea",
+        "ht_score": "0 - 0",
+        "ft_score": "2 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "3-4-2-1",
+        "xg_for": 0.74,
+        "xg_against": 0.47,
+        "xgot_for": 1.12,
+        "xgot_against": 0.35,
+        "big_chances_for": 1,
+        "big_chances_against": 0,
+        "shots_total_for_against": [
+          15,
+          7
+        ],
+        "shots_on_target_for_against": [
+          4,
+          4
+        ],
+        "shots_blocked_for_against": [
+          7,
+          2
+        ],
+        "corners_for_against": [
+          6,
+          4
+        ],
+        "red_cards_for_against": [
+          0,
+          1
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Antonín Kinský",
+          "saves": 4,
+          "goals_prevented": 0.35
+        },
+        "minute_events_summary": [
+          "77' But Équipe: Mike Penders (CSC)",
+          "80' Rouge Adv.: Cole Palmer",
+          "87' But Équipe: Mathys Tel"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-5",
+        "match_id": "5795484",
+        "utc_time": "2026-10-19T19:00:00.000Z",
+        "is_home": true,
+        "opponent": "Coventry City",
+        "ht_score": "1 - 0",
+        "ft_score": "3 - 1",
+        "formation_team": "4-1-2-3",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 0.86,
+        "xg_against": 0.77,
+        "xgot_for": 1.32,
+        "xgot_against": 0.19,
+        "big_chances_for": 0,
+        "big_chances_against": 1,
+        "shots_total_for_against": [
+          16,
+          12
+        ],
+        "shots_on_target_for_against": [
+          5,
+          1
+        ],
+        "shots_blocked_for_against": [
+          4,
+          4
+        ],
+        "corners_for_against": [
+          4,
+          4
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Antonín Kinský",
+          "saves": 0,
+          "goals_prevented": -0.81
+        },
+        "minute_events_summary": [
+          "14' But Équipe: James Maddison",
+          "49' But Adv.: Jack Rudoni",
+          "58' But Équipe: Omar Marmoush",
+          "90 + 6' But Équipe: Ben Davies"
+        ],
+        "suspect_flag": true
+      }
+    ],
+    "pressure_summary_last_5_6": {
+      "matches_analyzed": 6,
+      "matches": [
+        {
+          "match_id": "5795473",
+          "venue": "Ext.",
+          "opponent": "Manchester United",
+          "score": "1 - 1",
+          "h1_team_vs_opp": [
+            40.3,
+            13.3
+          ],
+          "h2_team_vs_opp": [
+            22.7,
+            48.9
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 41.8,
+              "opp_pressure": 0.6,
+              "intensity": 36.6
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 50.2,
+              "opp_pressure": 2.9,
+              "intensity": 46.8
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 28.9,
+              "opp_pressure": 36.4,
+              "intensity": 48.1
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 41.0,
+              "opp_pressure": 45.7,
+              "intensity": 61.8
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 24.1,
+              "opp_pressure": 52.2,
+              "intensity": 60.0
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 3.0,
+              "opp_pressure": 48.8,
+              "intensity": 44.2
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": 78
+          }
+        },
+        {
+          "match_id": "5795484",
+          "venue": "Dom.",
+          "opponent": "Coventry City",
+          "score": "3 - 1",
+          "h1_team_vs_opp": [
+            37.2,
+            19.5
+          ],
+          "h2_team_vs_opp": [
+            40.2,
+            27.1
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 35.9,
+              "opp_pressure": 36.4,
+              "intensity": 53.9
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 37.2,
+              "opp_pressure": 10.6,
+              "intensity": 41.0
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 38.4,
+              "opp_pressure": 11.6,
+              "intensity": 41.3
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 57.4,
+              "opp_pressure": 15.4,
+              "intensity": 59.1
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 34.7,
+              "opp_pressure": 40.7,
+              "intensity": 63.5
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 28.4,
+              "opp_pressure": 25.1,
+              "intensity": 41.8
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795487",
+          "venue": "Ext.",
+          "opponent": "Chelsea",
+          "score": "2 - 0",
+          "h1_team_vs_opp": [
+            37.8,
+            15.5
+          ],
+          "h2_team_vs_opp": [
+            40.1,
+            21.1
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 23.1,
+              "opp_pressure": 9.8,
+              "intensity": 26.5
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 38.8,
+              "opp_pressure": 9.1,
+              "intensity": 40.6
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 51.5,
+              "opp_pressure": 27.6,
+              "intensity": 60.2
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 31.1,
+              "opp_pressure": 13.4,
+              "intensity": 37.3
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 33.4,
+              "opp_pressure": 23.9,
+              "intensity": 44.3
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 56.0,
+              "opp_pressure": 26.0,
+              "intensity": 66.0
+            }
+          ],
+          "red_cards": {
+            "home_min": 80,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795504",
+          "venue": "Dom.",
+          "opponent": "Crystal Palace",
+          "score": "2 - 0",
+          "h1_team_vs_opp": [
+            63.8,
+            3.7
+          ],
+          "h2_team_vs_opp": [
+            86.2,
+            3.6
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 31.2,
+              "opp_pressure": 9.5,
+              "intensity": 32.5
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 82.4,
+              "opp_pressure": 0.0,
+              "intensity": 76.6
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 77.9,
+              "opp_pressure": 1.7,
+              "intensity": 72.0
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 94.8,
+              "opp_pressure": 0.0,
+              "intensity": 91.4
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 79.9,
+              "opp_pressure": 10.8,
+              "intensity": 79.0
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 83.8,
+              "opp_pressure": 0.0,
+              "intensity": 78.1
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": 13
+          }
+        },
+        {
+          "match_id": "5795511",
+          "venue": "Ext.",
+          "opponent": "Leeds United",
+          "score": "0 - 1",
+          "h1_team_vs_opp": [
+            26.5,
+            20.0
+          ],
+          "h2_team_vs_opp": [
+            13.8,
+            51.9
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 2.8,
+              "opp_pressure": 34.0,
+              "intensity": 31.5
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 51.8,
+              "opp_pressure": 1.8,
+              "intensity": 46.5
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 24.9,
+              "opp_pressure": 24.3,
+              "intensity": 42.0
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 8.3,
+              "opp_pressure": 53.8,
+              "intensity": 52.6
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 11.5,
+              "opp_pressure": 63.0,
+              "intensity": 62.3
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 21.6,
+              "opp_pressure": 38.9,
+              "intensity": 51.4
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795524",
+          "venue": "Dom.",
+          "opponent": "Ipswich Town",
+          "score": "2 - 0",
+          "h1_team_vs_opp": [
+            45.5,
+            17.7
+          ],
+          "h2_team_vs_opp": [
+            37.4,
+            28.9
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 52.9,
+              "opp_pressure": 18.6,
+              "intensity": 59.3
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 58.2,
+              "opp_pressure": 0.6,
+              "intensity": 52.5
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 25.4,
+              "opp_pressure": 34.1,
+              "intensity": 46.6
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 58.6,
+              "opp_pressure": 23.2,
+              "intensity": 64.8
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 45.0,
+              "opp_pressure": 27.8,
+              "intensity": 56.3
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 8.5,
+              "opp_pressure": 35.8,
+              "intensity": 36.2
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        }
+      ],
+      "piste_19_post_score_behavior": {
+        "after_conceding_first": [
+          "vs Manchester United (1-1, 1er but encaissé 73')",
+          "vs Leeds United (0-1, 1er but encaissé 79')"
+        ],
+        "when_leading_by_2_plus": [
+          "vs Coventry City (menant +2 à la 90', final 3-1)",
+          "vs Chelsea (menant +2 à la 87', final 2-0)",
+          "vs Crystal Palace (menant +2 à la 73', final 2-0)",
+          "vs Ipswich Town (menant +2 à la 51', final 2-0)"
+        ]
+      }
+    },
+    "game_phase_breakdown_season": {
+      "matches_with_shotmap": 11,
+      "attack": {
+        "open_play_and_fastbreak": {
+          "goals": 8,
+          "shots": 115,
+          "xg": 10.65,
+          "xgot": 12.18,
+          "goal_share_pct": 66.7
+        },
+        "set_pieces": {
+          "goals": 3,
+          "shots": 57,
+          "xg": 4.51,
+          "xgot": 4.18,
+          "goal_share_pct": 25.0
+        },
+        "penalties": {
+          "goals": 0,
+          "shots": 0,
+          "xg": 0.0,
+          "xgot": 0.0,
+          "goal_share_pct": 0.0
+        },
+        "own_goals": {
+          "goals": 1,
+          "goal_share_pct": 8.3
+        }
+      },
+      "defense": {
+        "open_play_and_fastbreak": {
+          "goals": 9,
+          "shots": 94,
+          "xg": 8.35,
+          "xgot": 7.86,
+          "goal_share_pct": 81.8
+        },
+        "set_pieces": {
+          "goals": 2,
+          "shots": 41,
+          "xg": 3.42,
+          "xgot": 1.87,
+          "goal_share_pct": 18.2
+        },
+        "penalties": {
+          "goals": 0,
+          "shots": 1,
+          "xg": 0.79,
+          "xgot": 0.0,
+          "goal_share_pct": 0.0
+        },
+        "own_goals": {
+          "goals": 0,
+          "goal_share_pct": 0.0
+        }
+      },
+      "unknown_situations": [],
+      "goals_accounting_check": {
+        "gf_records": 12,
+        "gf_shotmap": 12,
+        "ga_records": 11,
+        "ga_shotmap": 11,
+        "exact_match": true
+      }
+    },
+    "piste_21b_shooting_form": {
+      "window": "last_5_league",
+      "per_match": [
+        {
+          "tag": "M-1",
+          "match_id": "5795524",
+          "opponent": "Ipswich Town",
+          "shots": 17,
+          "on_target": 11,
+          "xg_pre_shot": 2.65,
+          "xgot_post_shot": 3.93,
+          "goals": 2,
+          "shot_quality_delta": 1.27,
+          "conversion_delta": -1.93
+        },
+        {
+          "tag": "M-2",
+          "match_id": "5795511",
+          "opponent": "Leeds United",
+          "shots": 7,
+          "on_target": 4,
+          "xg_pre_shot": 0.72,
+          "xgot_post_shot": 1.42,
+          "goals": 0,
+          "shot_quality_delta": 0.7,
+          "conversion_delta": -1.42
+        },
+        {
+          "tag": "M-3",
+          "match_id": "5795504",
+          "opponent": "Crystal Palace",
+          "shots": 34,
+          "on_target": 22,
+          "xg_pre_shot": 3.54,
+          "xgot_post_shot": 3.11,
+          "goals": 2,
+          "shot_quality_delta": -0.43,
+          "conversion_delta": -1.11
+        },
+        {
+          "tag": "M-4",
+          "match_id": "5795487",
+          "opponent": "Chelsea",
+          "shots": 15,
+          "on_target": 11,
+          "xg_pre_shot": 0.74,
+          "xgot_post_shot": 1.12,
+          "goals": 1,
+          "shot_quality_delta": 0.38,
+          "conversion_delta": -0.12
+        },
+        {
+          "tag": "M-5",
+          "match_id": "5795484",
+          "opponent": "Coventry City",
+          "shots": 16,
+          "on_target": 9,
+          "xg_pre_shot": 0.86,
+          "xgot_post_shot": 1.32,
+          "goals": 3,
+          "shot_quality_delta": 0.46,
+          "conversion_delta": 1.68
+        }
+      ],
+      "aggregate": {
+        "shots": 89,
+        "on_target": 57,
+        "xg_pre_shot": 8.52,
+        "xgot_post_shot": 10.9,
+        "goals": 8,
+        "shot_quality_delta": 2.38,
+        "conversion_delta": -2.9
+      },
+      "top_clinical_shooters": [
+        {
+          "player_id": 276121,
+          "name": "Ben Davies",
+          "shots": 1,
+          "on_target": 1,
+          "xg": 0.04,
+          "xgot": 0.36,
+          "goals": 1,
+          "delta_xgot_minus_xg": 0.32,
+          "delta_goals_minus_xg": 0.96
+        },
+        {
+          "player_id": 1323305,
+          "name": "Archie Gray",
+          "shots": 3,
+          "on_target": 2,
+          "xg": 0.29,
+          "xgot": 0.21,
+          "goals": 1,
+          "delta_xgot_minus_xg": -0.08,
+          "delta_goals_minus_xg": 0.71
+        },
+        {
+          "player_id": 493165,
+          "name": "James Maddison",
+          "shots": 6,
+          "on_target": 5,
+          "xg": 0.37,
+          "xgot": 1.24,
+          "goals": 1,
+          "delta_xgot_minus_xg": 0.87,
+          "delta_goals_minus_xg": 0.63
+        }
+      ],
+      "top_wasteful_shooters": [
+        {
+          "player_id": 591734,
+          "name": "Dominic Solanke",
+          "shots": 12,
+          "on_target": 9,
+          "xg": 2.0,
+          "xgot": 1.25,
+          "goals": 1,
+          "delta_xgot_minus_xg": -0.75,
+          "delta_goals_minus_xg": -1.0
+        },
+        {
+          "player_id": 891743,
+          "name": "Mohammed Kudus",
+          "shots": 10,
+          "on_target": 2,
+          "xg": 0.96,
+          "xgot": 0.08,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.88,
+          "delta_goals_minus_xg": -0.96
+        },
+        {
+          "player_id": 966027,
+          "name": "Conor Gallagher",
+          "shots": 6,
+          "on_target": 5,
+          "xg": 0.58,
+          "xgot": 0.92,
+          "goals": 0,
+          "delta_xgot_minus_xg": 0.34,
+          "delta_goals_minus_xg": -0.58
+        }
+      ]
+    },
+    "tactical_and_1v1_duels_last_3": {
+      "formation_frequent": "4-2-3-1",
+      "key_attackers_creators": [
+        {
+          "player_id": 891743,
+          "name": "Mohammed Kudus",
+          "position": "att",
+          "mins": 263,
+          "chances_created": 6,
+          "xa": 0.59,
+          "successful_dribbles": 11,
+          "was_fouled": 5,
+          "dispossessed": 15,
+          "dribbled_past": 2,
+          "ground_duels_won": 20,
+          "fouls_committed": 4,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1288111,
+          "name": "Mathys Tel",
+          "position": "att",
+          "mins": 131,
+          "chances_created": 5,
+          "xa": 0.22,
+          "successful_dribbles": 6,
+          "was_fouled": 3,
+          "dispossessed": 6,
+          "dribbled_past": 1,
+          "ground_duels_won": 10,
+          "fouls_committed": 4,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 839204,
+          "name": "Omar Marmoush",
+          "position": "att",
+          "mins": 168,
+          "chances_created": 3,
+          "xa": 0.15,
+          "successful_dribbles": 3,
+          "was_fouled": 5,
+          "dispossessed": 7,
+          "dribbled_past": 0,
+          "ground_duels_won": 9,
+          "fouls_committed": 4,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1356312,
+          "name": "Mateus Fernandes",
+          "position": "mid",
+          "mins": 245,
+          "chances_created": 5,
+          "xa": 0.55,
+          "successful_dribbles": 0,
+          "was_fouled": 2,
+          "dispossessed": 4,
+          "dribbled_past": 2,
+          "ground_duels_won": 14,
+          "fouls_committed": 5,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 591734,
+          "name": "Dominic Solanke",
+          "position": "att",
+          "mins": 177,
+          "chances_created": 3,
+          "xa": 0.05,
+          "successful_dribbles": 1,
+          "was_fouled": 3,
+          "dispossessed": 5,
+          "dribbled_past": 0,
+          "ground_duels_won": 5,
+          "fouls_committed": 2,
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      ],
+      "key_defenders_pivots": [
+        {
+          "player_id": 1356312,
+          "name": "Mateus Fernandes",
+          "position": "mid",
+          "mins": 245,
+          "chances_created": 5,
+          "xa": 0.55,
+          "successful_dribbles": 0,
+          "was_fouled": 2,
+          "dispossessed": 4,
+          "dribbled_past": 2,
+          "ground_duels_won": 14,
+          "fouls_committed": 5,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 941573,
+          "name": "Pedro Porro",
+          "position": "def",
+          "mins": 200,
+          "chances_created": 4,
+          "xa": 0.43,
+          "successful_dribbles": 0,
+          "was_fouled": 4,
+          "dispossessed": 1,
+          "dribbled_past": 2,
+          "ground_duels_won": 8,
+          "fouls_committed": 4,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 966027,
+          "name": "Conor Gallagher",
+          "position": "mid",
+          "mins": 139,
+          "chances_created": 0,
+          "xa": 0.06,
+          "successful_dribbles": 0,
+          "was_fouled": 1,
+          "dispossessed": 3,
+          "dribbled_past": 2,
+          "ground_duels_won": 7,
+          "fouls_committed": 3,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 867414,
+          "name": "Sandro Tonali",
+          "position": "mid",
+          "mins": 180,
+          "chances_created": 0,
+          "xa": 0.13,
+          "successful_dribbles": 0,
+          "was_fouled": 0,
+          "dispossessed": 3,
+          "dribbled_past": 2,
+          "ground_duels_won": 4,
+          "fouls_committed": 3,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 785411,
+          "name": "Marcos Senesi",
+          "position": "def",
+          "mins": 90,
+          "chances_created": 1,
+          "xa": 0.05,
+          "successful_dribbles": 0,
+          "was_fouled": 2,
+          "dispossessed": 0,
+          "dribbled_past": 1,
+          "ground_duels_won": 4,
+          "fouls_committed": 2,
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      ],
+      "crosses_and_wing_share": {
+        "avg_crosses_per_match": 27.0,
+        "cross_accuracy_pct": 27.2
+      }
+    },
+    "defensive_anchors_season_audit": {
+      "total_league_matches": 11,
+      "anchors": [
+        {
+          "player_id": 1341475,
+          "name": "Antonín Kinský",
+          "role": "GK",
+          "starts_in_comp": 11,
+          "mins_in_comp": 990,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 974618,
+          "name": "Jan Paul van Hecke",
+          "role": "DEF",
+          "starts_in_comp": 11,
+          "mins_in_comp": 990,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 867414,
+          "name": "Sandro Tonali",
+          "role": "MID",
+          "starts_in_comp": 10,
+          "mins_in_comp": 879,
+          "starts_share_pct": 90.9,
+          "available_today": true
+        },
+        {
+          "player_id": 1097466,
+          "name": "Micky van de Ven",
+          "role": "DEF",
+          "starts_in_comp": 8,
+          "mins_in_comp": 720,
+          "starts_share_pct": 72.7,
+          "available_today": true
+        },
+        {
+          "player_id": 1323305,
+          "name": "Archie Gray",
+          "role": "MID",
+          "starts_in_comp": 8,
+          "mins_in_comp": 644,
+          "starts_share_pct": 72.7,
+          "available_today": true
+        },
+        {
+          "player_id": 357880,
+          "name": "Andrew Robertson",
+          "role": "DEF",
+          "starts_in_comp": 8,
+          "mins_in_comp": 639,
+          "starts_share_pct": 72.7,
+          "available_today": true
+        },
+        {
+          "player_id": 1356312,
+          "name": "Mateus Fernandes",
+          "role": "MID",
+          "starts_in_comp": 7,
+          "mins_in_comp": 533,
+          "starts_share_pct": 63.6,
+          "available_today": true
+        },
+        {
+          "player_id": 941573,
+          "name": "Pedro Porro",
+          "role": "DEF",
+          "starts_in_comp": 5,
+          "mins_in_comp": 354,
+          "starts_share_pct": 45.5,
+          "available_today": true
+        },
+        {
+          "player_id": 1386775,
+          "name": "Lucas Bergvall",
+          "role": "MID",
+          "starts_in_comp": 2,
+          "mins_in_comp": 111,
+          "starts_share_pct": 18.2,
+          "available_today": false
+        },
+        {
+          "player_id": 683402,
+          "name": "Tosin Adarabioyo",
+          "role": "DEF",
+          "starts_in_comp": 1,
+          "mins_in_comp": 71,
+          "starts_share_pct": 9.1,
+          "available_today": false
+        }
+      ]
+    },
+    "squad_and_availability": {
+      "top_season_producers": [
+        {
+          "player_id": 891743,
+          "name": "Mohammed Kudus",
+          "role": "att",
+          "goals": 0,
+          "assists": 3,
+          "rating": 7.25,
+          "starts": 6,
+          "mins": 628,
+          "available_today": true
+        },
+        {
+          "player_id": 591734,
+          "name": "Dominic Solanke",
+          "role": "att",
+          "goals": 2,
+          "assists": 1,
+          "rating": 6.75,
+          "starts": 6,
+          "mins": 554,
+          "available_today": true
+        },
+        {
+          "player_id": 974618,
+          "name": "Jan Paul van Hecke",
+          "role": "def",
+          "goals": 2,
+          "assists": 0,
+          "rating": 7.56,
+          "starts": 11,
+          "mins": 990,
+          "available_today": true
+        },
+        {
+          "player_id": 357880,
+          "name": "Andrew Robertson",
+          "role": "def",
+          "goals": 0,
+          "assists": 2,
+          "rating": 6.92,
+          "starts": 8,
+          "mins": 679,
+          "available_today": true
+        },
+        {
+          "player_id": 867414,
+          "name": "Sandro Tonali",
+          "role": "mid",
+          "goals": 0,
+          "assists": 1,
+          "rating": 7.12,
+          "starts": 10,
+          "mins": 879,
+          "available_today": true
+        },
+        {
+          "player_id": 1323305,
+          "name": "Archie Gray",
+          "role": "mid",
+          "goals": 1,
+          "assists": 0,
+          "rating": 7.08,
+          "starts": 8,
+          "mins": 716,
+          "available_today": true
+        },
+        {
+          "player_id": 839204,
+          "name": "Omar Marmoush",
+          "role": "att",
+          "goals": 1,
+          "assists": 0,
+          "rating": 6.66,
+          "starts": 8,
+          "mins": 685,
+          "available_today": true
+        },
+        {
+          "player_id": 1288111,
+          "name": "Mathys Tel",
+          "role": "att",
+          "goals": 1,
+          "assists": 0,
+          "rating": 6.76,
+          "starts": 6,
+          "mins": 482,
+          "available_today": false
+        }
+      ],
+      "unavailable_fotmob": [
+        {
+          "player_id": 1386775,
+          "name": "Lucas Bergvall",
+          "type": "injury",
+          "expected_return": "Doubtful",
+          "season_rating": 6.27,
+          "starts_in_comp": 2
+        },
+        {
+          "player_id": 683402,
+          "name": "Tosin Adarabioyo",
+          "type": "injury",
+          "expected_return": "Doubtful",
+          "season_rating": 7.32,
+          "starts_in_comp": 1
+        },
+        {
+          "player_id": 1173787,
+          "name": "Xavi Simons",
+          "type": "injury",
+          "expected_return": "Mid January 2027",
+          "season_rating": null,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 1288111,
+          "name": "Mathys Tel",
+          "type": "injury",
+          "expected_return": "Mid December 2026",
+          "season_rating": 6.76,
+          "starts_in_comp": 6
+        },
+        {
+          "player_id": 976506,
+          "name": "Mykhaylo Mudryk",
+          "type": "injury",
+          "expected_return": "Early December 2026",
+          "season_rating": 6.01,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 1174337,
+          "name": "Sávio",
+          "type": "injury",
+          "expected_return": "Late January 2027",
+          "season_rating": 6.95,
+          "starts_in_comp": 4
+        },
+        {
+          "player_id": 1341387,
+          "name": "Wilson Odobert",
+          "type": "injury",
+          "expected_return": "Mid January 2027",
+          "season_rating": null,
+          "starts_in_comp": 0
+        }
+      ],
+      "predicted_or_official_lineup": {
+        "lineup_type": "predicted",
+        "formation": "4-2-3-1",
+        "starters": [
+          {
+            "player_id": 1341475,
+            "name": "Antonín Kinský",
+            "position_id": 11,
+            "shirt_number": "31"
+          },
+          {
+            "player_id": 941573,
+            "name": "Pedro Porro",
+            "position_id": 32,
+            "shirt_number": "23"
+          },
+          {
+            "player_id": 974618,
+            "name": "Jan Paul van Hecke",
+            "position_id": 34,
+            "shirt_number": "6"
+          },
+          {
+            "player_id": 1097466,
+            "name": "Micky van de Ven",
+            "position_id": 36,
+            "shirt_number": "37"
+          },
+          {
+            "player_id": 1052898,
+            "name": "Destiny Udogie",
+            "position_id": 38,
+            "shirt_number": "13"
+          },
+          {
+            "player_id": 966027,
+            "name": "Conor Gallagher",
+            "position_id": 64,
+            "shirt_number": "8"
+          },
+          {
+            "player_id": 1356312,
+            "name": "Mateus Fernandes",
+            "position_id": 66,
+            "shirt_number": "18"
+          },
+          {
+            "player_id": 891743,
+            "name": "Mohammed Kudus",
+            "position_id": 83,
+            "shirt_number": "20"
+          },
+          {
+            "player_id": 493165,
+            "name": "James Maddison",
+            "position_id": 85,
+            "shirt_number": "10"
+          },
+          {
+            "player_id": 1636112,
+            "name": "Lucá Williams-Barnett",
+            "position_id": 87,
+            "shirt_number": "68"
+          },
+          {
+            "player_id": 591734,
+            "name": "Dominic Solanke",
+            "position_id": 115,
+            "shirt_number": "19"
+          }
+        ],
+        "bench": []
+      },
+      "piste_20_workload_flags": [
+        {
+          "player_id": 891743,
+          "name": "Mohammed Kudus",
+          "last_3_league_mins": 263,
+          "season_mins": 628
+        },
+        {
+          "player_id": 974618,
+          "name": "Jan Paul van Hecke",
+          "last_3_league_mins": 270,
+          "season_mins": 990
+        },
+        {
+          "player_id": 1341475,
+          "name": "Antonín Kinský",
+          "last_3_league_mins": 270,
+          "season_mins": 990
+        }
+      ],
+      "piste_21a_disciplinary_risks": [
+        {
+          "player_id": 1356312,
+          "name": "Mateus Fernandes",
+          "last_3_fouls": 5,
+          "last_3_yellows": 1,
+          "last_3_dribbled_past": 2,
+          "referee_yellows_per_match": 4.13
+        },
+        {
+          "player_id": 941573,
+          "name": "Pedro Porro",
+          "last_3_fouls": 4,
+          "last_3_yellows": 1,
+          "last_3_dribbled_past": 2,
+          "referee_yellows_per_match": 4.13
+        }
+      ]
+    },
+    "local_press": {
+      "status": "OK",
+      "city": "London",
+      "articles": [
+        {
+          "media_source": "GOAL",
+          "published_at_raw": "Sat, 28 Nov 2026 11:59:00 GMT",
+          "published_at_utc": "2026-11-28T11:59:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Sunderland vs Tottenham Hotspur Premier League game preview: Team news and injury latest",
+          "summary": "Where to watch Sunderland vs Tottenham in the Premier League. Find the TV channel, kick-off time details, team news, form and head-to-head record.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 532,
+          "text": "Everything you need to know about Premier League match between Sunderland and Tottenham Hotspur, including probable starting XIs and the latest injury news.\nSunderland have six players on the injury list: Romaine Mundle, Daniel Ballard, Habib Diarra, Juan Riquelme Angulo, Granit Xhaka and Brian Brobbey. No suspensions are listed. The projected XI is Robin Roefs, Nordi Mukiele, Reinildo, Luke O'Nien, Thomas Meunier, Chemsdine Talbi, Enzo Le Fee, Jules Ahoka, Noah Sadiki, Trai Hume and Wilson Isidor.\nTottenham are without Xavi Simons, Wilson Odobert, Mathys Tel, Mykhaylo Mudryk, Tosin Adarabioyo and Savio, and no suspensions are listed. The projected XI is Antonin Kinsky, Pedro Porro, Marcos Senesi, Jan Paul van Hecke, Destiny Udogie, Conor Gallagher, James Maddison, Luca Williams-Barnett, Mohammed Kudus, Mateus Fernandes and Dominic Solanke. Team news will be updated closer to kick-off.\nSunderland host Tottenham Hotspur at the Stadium of Light on Sunday in a Premier League fixture that pits a side near the bottom of the table against one in the top half.\nRegis Le Bris's team have little time to recover. They drew 1-1 with Jagiellonia Bialystok in the Europa League on Thursday night, with Timur Tuterov's goal early in the second half cancelled out within minutes.\nLe Bris was blunt afterwards. He pointed to a pattern of unforced errors leading to goals this season, and he wants a sharper defensive display against Spurs.\nTottenham arrive in better shape after a 2-0 home win over Ipswich Town. Teenager Luca Williams-Barnett scored and set up Dominic Solanke in that game, and Roberto De Zerbi has since praised his composure.\nThere was bad news for Spurs, though. Savio limped off with a hamstring problem in the same match, and De Zerbi said he was very angry about a recurring injury.\nThe visitors have a busy week ahead, with Fulham at home on December 3 and the North London derby against Arsenal on December 6. Sunderland will want to make the most of home advantage first.\nHere is how to watch the game, along with form and head-to-head details.\nSunderland have won one, drawn two and lost two of their last five games across all competitions. Their latest result was a 1-1 Europa League draw with Jagiellonia Bialystok, preceded by a 0-0 Premier League draw with Aston Villa. A 1-0 win over Chelsea came before defeats to Dinamo Zagreb (0-2) and Coventry City (3-1). They have scored three goals and conceded six in that run, with one clean sheet against Villa and one against Chelsea.\nTottenham have won four and lost one of their last five. They beat Ipswich Town 2-0 most recently, after a 1-0 defeat at Leeds United. Wins over Crystal Palace (2-0), Chelsea (2-0 away) and Coventry City (3-1) complete the run. Spurs have scored nine and conceded two, keeping three clean sheets.\nSunderland won the most recent meeting 1-0 at home in the Premier League on April 12, 2026. Across the last five listed matches, Tottenham have won two, Sunderland one, and two have been drawn, including a 1-1 draw on January 4, 2026. Tottenham have scored six goals in those games and Sunderland three.\nIn the Premier League table, Sunderland sit 18th and Tottenham Hotspur are 10th.",
+          "url": "https://www.goal.com/en-gb/news/sunderland-v-tottenham-hotspur-preview-team-news-injury-latest/bltfdbfe68fb8738929",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Sports Mole",
+          "published_at_raw": "Sat, 28 Nov 2026 06:05:00 GMT",
+          "published_at_utc": "2026-11-28T06:05:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Team News: Sunderland vs. Tottenham Hotspur injury, suspension list, predicted XIs",
+          "summary": "Sports Mole rounds up all of the latest injury and suspension news ahead of Sunday’s Premier League match between Sunderland and Tottenham Hotspur.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 169,
+          "text": "By Seye Omidiora | 28 Nov 2026 14:05 , Last updated: 28 Nov 2026 14:05\nSunderland will look to build on their recent defensive resilience when they welcome Tottenham Hotspur to Wearside this weekend, having kept three clean sheets in their last four matches under Regis Le Bris.\nMeanwhile, 10th-placed Spurs arrive buoyed by four victories in their last five outings and could climb into the Europa League spots if results elsewhere go Roberto De Zerbi's way.\nHere, Sports Mole rounds up all of the latest team news for both clubs.\nOut : Kevin Danso (ineligible), Romaine Mundle (knee), Daniel Ballard (thigh), Habib Diarra (thigh), Granit Xhaka (calf), Brian Brobbey (thigh)\nDoubtful : Dayann Methalie (illness), Omar Alderete (knock)\nSports Mole's predicted XI : Roefs; Meunier, O'Nien, Mukiele, Reinildo; Sadiki, Ahoka; Hume, Le Fee, Talbi; Isidor\nOut : Xavi Simons (knee), Wilson Odobert (knee), Mathys Tel (Achilles), Mykhaylo Mudryk (ankle), Savio (thigh)\nSports Mole's predicted XI : Kinsky; Porro, Van Hecke, Senesi, Udogie; Tonali, Fernandes; Kudus, Maddison, Williams-Barnett; Solanke",
+          "url": "https://www.sportsmole.co.uk/football/sunderland/injury-news/team-news/sunderland-vs-tottenham-injury-suspension-list-predicted-xis_609987.html",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "TEAMtalk",
+          "published_at_raw": "Sat, 28 Nov 2026 05:35:00 GMT",
+          "published_at_utc": "2026-11-28T05:35:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Tottenham summer signing wants to return to former club ‘right now’ – ‘My heart…’",
+          "summary": "A Tottenham star has revealed in his \"heart\" he'd return to his former club \"right now\" if he was able, just months after heading to north London.",
+          "quotes": "« So, there is somewhat of a difference in mindsets compared to England. “I’ve never experienced that kind of pressure, I think it also has a bit to do with the football culture, but obviously, if it were up to my heart, I’d go back to Sporting right now. »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 584,
+          "text": "Tottenham summer signing Mateus Fernandes has desires to return to a former club\nA Tottenham star has revealed in his “heart” he’d return to his former club “right now” if he was able, just months after heading to north London.\nSpurs’ summer signings have added to the squad well. Midfielders Mateus Fernandes and Sandro Tonali – who cost a combined £175million – are both within the five best-rated players at the club this season.\nFernandes’ average FotMob match rating is a 7.05, and he’s towards the top in some important statistics.\nIn the Premier League for Tottenham , the Portuguese covers the most distance per 90 minutes (11.9km) and is second for both chances created (12) and big chances created (3).\nAcross competitions, he has three assists to his name.\nFernandes was a star at West Ham, and though the £85million fee seemed a large one in the summer, he’s taking it in his stride and has been wildly impressive.\nEnglish football seems to be a good fit for the midfielder, who impressed both with the Hammers and former side Southampton.\nIn his native Portugal, he wasn’t quite so impressive, coming through the academy at Sporting CP but managing only 10 senior games for the club, before moving to England after a single season on loan with GD Estoril.\nREAD MORE : De Zerbi reacts as Tottenham suffer devastating injury; updates on FIVE stars ahead of Sunderland clash\nBut Fernandes has dropped a bomb in a recent interview, suggesting if he had the choice, he’d be back at Sporting immediately.\nHe said: “My friends often ask me, ‘Would you ever play for Sporting again?’\n“And I’ve said that, speaking from the heart, I would, but the pressure I felt playing for Sporting at Alvalade, perhaps partly because I didn’t feel as prepared back then, is a level of pressure I have never experienced anywhere else in my life.\n“From a young age we are heavily influenced by culture.\n“In terms of football, it represents something significant in our country; I think I put a lot of pressure on myself because I was playing for Sporting, I knew the people there, and I knew I had friends at the club.\n“So, there is somewhat of a difference in mindsets compared to England.\n“I’ve never experienced that kind of pressure, I think it also has a bit to do with the football culture, but obviously, if it were up to my heart, I’d go back to Sporting right now.”\nIt’s perhaps the last thing Tottenham want to hear from a big-money summer signing who’s impressing in new surroundings.\nWith two regulars unavailable, it leaves a key position up for grabs and that could mean that Spurs supporters FINALLY get to see the new partnership they have been craving\nThe Spurs manager is not happy with two players, as the talkSPORT pundit goes ballistic\nThe Manchester United legend gives his brutal verdict on a midfielder who joined Tottenham in the summer transfer window\nSpurs chalked up their first point of the season at the third attempt after a 0-0 draw at Forest on Saturday, although De Zerbi's starting XI raised a few eyebrows and one star clearly failed to impress the Italian\nA report has revealed which new Spurs signing Liverpool considered before his big-money move, while a striker deal has been brought forward\nA report has revealed how Man Utd scored a stunning own goal in their negotiations to sign Mateus Fernandes, who since joined Tottenham",
+          "url": "https://www.teamtalk.com/tottenham-hotspur/spurs-summer-signing-mateus-fernandes-return-sporting-cp",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Hotspur HQ",
+          "published_at_raw": "Sat, 28 Nov 2026 05:08:00 GMT",
+          "published_at_utc": "2026-11-28T05:08:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Tottenham are already setting themselves up for a disappointing transfer window",
+          "summary": "The last thing Tottenham Hotspur fans want to see this coming January 2027 transfer window is another nondescript market in which no substantial upgrades are ma ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 412,
+          "text": "The last thing Tottenham Hotspur fans want to see this coming January 2027 transfer window is another nondescript market in which no substantial upgrades are made. Last season despite reading the tea leaves that trouble was ahead, Spurs only signed Conor Gallagher and Souza, with the former being the lone senior team player with true experience. Spurs desperately needed attacking reenforcements and actually only got worse with the sale of Brennan Johnson to rivals Crystal Palace and nobody else coming in.\nThe result was Spurs nearly getting relegated, needing Roberto De Zerbi to save them. Now this seaosn, Spurs have everything in place with a great squad, an elite defense, and one of the best midfields in the Premier League after signing Sandro Tonali and Mateus Fernandes for a combined 185 million pounds at the behest of De Zerbi. But they are missing goals, specifically a No. 9 capable of leading a line for a team that wants to get back into the Champions League.\nSpurs, though, may be setting themselves up for a transfer window that does not include the No. 9 they need. Jay Harris of The Athletic writes that while Tottenham Hotspur will be ready if the right opportunity arises, they are currently happy with the squad and thus may be planning a more quiet transfer window than fans expect. Striker and left back are on their radar, but Harris cautions that because there are not many elite options available, Spurs may stand pat instead.\nIt is a refrain we have heard before, and whlie everyone does indeed know that Eli Junior Kroupi is the dream catch and extremely difficult to pry from Bournemouth this winter transfer window, that does not necessarily mean Spurs should not try to sign him to replace Dominic Solanke in the starting 11. And that also does not mean that there are not other upgrades to Solanke either, such as Victor Osimhen or even a loan punt for Thomas Frank's old Brentford star Ivan Toney from his spot in the Saudi Pro League.\nTottenham need a striker. They need one badly. And the right striker could be the difference between Spurs wasting a strong campaign to a bottom half of the table finish again or ending up back in the Champions League with a top five season. Spurs are setting up the narrative of a bad transfer window with no big goal scoring signing, but it really does not have to be that way.",
+          "url": "https://hotspurhq.com/tottenham-are-already-setting-themselves-up-for-a-disappointing-transfer-window-01m8fp65fpam",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "BBC",
+          "published_at_raw": "Sat, 28 Nov 2026 05:04:00 GMT",
+          "published_at_utc": "2026-11-28T05:04:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Sunderland v Tottenham: Key stats and talking points",
+          "summary": "In-form Tottenham travel to face a struggling Sunderland on Sunday, with roles almost reversed from this fixture last season. Two of the bottom three Premier League sides elected to change their ...",
+          "quotes": "« said the 50-year-old. »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 589,
+          "text": "In-form Tottenham travel to face a struggling Sunderland on Sunday, with roles almost reversed from this fixture last season.\nTwo of the bottom three Premier League sides elected to change their manager during the previous international break. But Sunderland decided to stick and not twist.\nRegis le Bris remains the Black Cats boss for now and his players appear to be fighting for it to stay that way. The lowest scorers in the division have registered back-to-back Premier League clean sheets for the first time since December and taken five points from their past four league games. Compare that to four from their opening seven fixtures and they are slowly heading in the right direction.\nSunderland are on a three-game unbeaten run but their 1-1 draw with Polish side Jagiellonia Bialystok on Thursday keeps the pressure firmly on Le Bris.\nIn the aftermath, the head coach bemoaned individual mistakes for his side's stuttering start to the season. \"The data is clear,\" said the 50-year-old. \"We are making [too] many unforced errors this season that are leading to goals.\"\nHe isn't wrong. No Premier League side has produced more errors leading to goals than Sunderland's eight this season, and in Europe's top five leagues only Italian strugglers Sassuolo have made more.\nSunderland must correct those mistakes if they are to improve their points tally in the coming weeks as Tottenham's visit is followed by Liverpool at Anfield and then bitter rivals Newcastle at home.\nThe Black Cats will also be without captain Granit Xhaka and key striker Brian Brobbey. Perversely, they have only lost one of nine games when neither have started (W5, D3), although only two of those have come in the Premier League – a 1-0 win at Leeds last season and last weekend's draw at Aston Villa .\nRoberto de Zerbi returns to the scene of his first match as Tottenham head coach with his side in a much better position than the one he inherited seven and an half months ago.\nSpurs were desperately seeking to avoid relegation when the Italian arrived and his first task was to arrest a 13-game winless streak in the league (D5, L8) – the club's worst run for 91 years.\nThe Lilywhites lost a tempestuous match 1-0 at the Stadium of Light to extend that streak to 14 matches, but they narrowly survived the drop on the final day.\nBut since that debut defeat in April, only six Premier League teams have accrued more points than Spurs (26). De Zerbi's new-look side arrive having won four of their past five Premier League matches (L1) and one youngster in particular stole the show during last weekend's 2-0 triumph over Ipswich .\nLuca Williams-Barnett marked his first Premier League start with a goal and an assist and, at age 18 years and 51 days, he became the second-youngest player to achieve that feat in the competition's history.\nDe Zerbi has made 34 changes to his starting XI this season – the most in the division – but Williams-Barnett should have done enough to retain his place.\nIf the teenager were to begin the match and find the net again this Sunday then he would become the youngest Premier League player to score on their first two starts, breaking a 30-year-old record set by former Sheffield Wednesday player Ritchie Humphreys.\nHumphreys was 18 years and 264 days old when scored for the second game in succession against Leeds at Elland Road in August 1996 – Williams-Barnett is more than 200 days his junior.",
+          "url": "https://www.bbc.com/sport/football/articles/cmvg23zzlynpo",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Hotspur HQ",
+          "published_at_raw": "Fri, 27 Nov 2026 09:12:00 GMT",
+          "published_at_utc": "2026-11-27T09:12:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Tottenham are under more Dejan Kulusevski pressure after brutal injury news",
+          "summary": "Tottenham Hotspur have been trying to ease players along more cautiously this season under Roberto De Zerbi when they are recovering from injury, as a huge issu ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 434,
+          "text": "Tottenham Hotspur have been trying to ease players along more cautiously this season under Roberto De Zerbi when they are recovering from injury, as a huge issue under the previous managers, both Thomas Frank and Ange Postecoglou, was players getting reinjured. So Spurs have been especially cautious with Dejan Kulusevski, who has remained healthy since returning from a devastating knee injury at the end of the 2024/25 season that many assumed was potentially career ending.\nKulusevski is not injured, but right winger Savio is. He came into the past weekend's Premier League return match after the November international break with a multi week injury. And not long after returning off the bench against Ipswich, Savio went down again, hooked off in the 90th minute.\nIt looks like Savio will have to miss even more time than he first did before his return last week. Per The Athletic, via Tottenham Tiers , Savio is expected to miss several more weeks of action. The injury aggravation is reportedly so significant that there is even belief he may not play until 2027, missing the final seven Tottenham Hotspur fixtures of the 2026 calendar year.\nSavio's injury is a tough loss for Tottenham, since he has been their best attacking player this season. But with the rise of Luca Wililams-Barnett against Ipswich Town, that may not be the case anymore, with LWB just as explosive and even more decisive than the Manchester City signing.\nLWB is ambipedal and can play on the right wing with Omar Marmoush (or, later, a healthy Mathys Tel) coming over to the left. But Tottenham are going to have to find a solution on the right wing, because Savio's injury puts even more strain of minutes on Mohammed Kudus. The Ghanaian star already looked totally gassed by the end of the Ipswich Town match, going from effective to flat out terrible in the second half but was never hooked off, in part because a sub had to be burned on Savio coming off again.\nKudus already got injured last season under Thomas Frank because he was completely overloaded. So now, Tottenham are in a tough spot with Dejan Kulusevski. He still does not look ready to start, but he is slowly getting more minutes from club and country. At some point, Spurs are going to have to play him, and now with Savio's injury worse than expected, Kulu is inevatbility going to get his big chance in December with so many fixtures coming up. The question is, is he ready? And nobody knows that until they see it, which is a bit scary.",
+          "url": "https://hotspurhq.com/tottenham-are-under-more-dejan-kulusevski-pressure-after-brutal-injury-news-01m8c9ck2aa6",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "CaughtOffside",
+          "published_at_raw": "Fri, 27 Nov 2026 01:00:00 GMT",
+          "published_at_utc": "2026-11-27T01:00:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Richarlison keen on Everton return as Tottenham prepare to sanction January exit",
+          "summary": "Tottenham Hotspur striker Richarlison is reportedly keen on returning to Everton, with the Brazilian international considering a reunion with his former club ahead of the January transfer window.",
+          "quotes": "« a1f9466e05164783afe033ade995366e »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 353,
+          "text": "Tottenham Hotspur striker Richarlison is reportedly keen on returning to Everton, with the Brazilian international considering a reunion with his former club ahead of the January transfer window.\nThe 29-year-old has endured a frustrating spell in north London and appears increasingly likely to seek a fresh challenge after falling out of favour under manager Roberto De Zerbi.\nAccording to a Sky Sports report , Richarlison would welcome the chance to return to Everton, where he previously established himself as a key attacking player.\nThe Merseyside outfit attempted to bring the forward back during the summer transfer window, but an agreement between the two clubs and the player could not be completed.\nEverton manager David Moyes could now have another chance to strengthen his attacking options with a January deal.\nRicharlison has struggled to establish himself at Tottenham following his £60m move from Goodison Park in 2022. His situation has grown more complicated after the club excluded him from the Premier League squad for the current campaign.\nThe Brazilian has also been training away from the senior setup, making a departure increasingly appealing as he looks to secure regular first-team football.\nWant more CaughtOffside coverage? Add us as a preferred source on Google to your favourites list for news you can trust.\nSpurs are understood to be willing to part ways with the former Everton forward , particularly with his contract approaching its final months.\nHowever, Tottenham would prefer a transfer fee rather than let him leave without compensation.\nEverton could face competition from clubs outside England, with interest emerging from Turkey and Saudi Arabia.\nRicharlison previously scored 53 goals in 152 appearances for the Toffees, showing he can make an impact in the Premier League.\nHis familiarity with Everton and the chance to work under Moyes again could make a return particularly attractive.\nNevertheless, his considerable wages and recent lack of competitive action could complicate negotiations between the two clubs.\nWelcome to our Live Comments section, where new comments will appear automatically\nYour email address will not be published. Required fields are marked *\nComment * document.getElementById(\"comment\").setAttribute( \"id\", \"a1f9466e05164783afe033ade995366e\" );document.getElementById(\"ed52b693a0\").setAttribute( \"id\", \"comment\" );",
+          "url": "https://www.caughtoffside.com/2026/11/27/everton-handed-major-boost-as-53-goal-star-considers-january-move/",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        }
+      ]
+    }
+  },
+  "score_distribution_compass": {
+    "inputs_used": {
+      "home_venue_rates": {
+        "name": "Sunderland",
+        "h1_gf": 0.2,
+        "h1_ga": 0.0,
+        "h2_gf": 0.2,
+        "h2_ga": 0.8,
+        "h1_xg_for": 0.588,
+        "h1_xg_against": 0.452,
+        "h2_xg_for": 0.964,
+        "h2_xg_against": 0.68,
+        "h1_xgot_for": 0.246,
+        "h1_xgot_against": 0.204,
+        "h2_xgot_for": 0.868,
+        "h2_xgot_against": 0.676
+      },
+      "away_venue_rates": {
+        "name": "Tottenham Hotspur",
+        "h1_gf": 0.0,
+        "h1_ga": 0.4,
+        "h2_gf": 0.6,
+        "h2_ga": 0.6,
+        "h1_xg_for": 0.35,
+        "h1_xg_against": 0.522,
+        "h2_xg_for": 0.594,
+        "h2_xg_against": 1.084,
+        "h1_xgot_for": 0.364,
+        "h1_xgot_against": 0.37,
+        "h2_xgot_for": 0.54,
+        "h2_xgot_against": 0.692
+      }
+    },
+    "baseline_neutral": {
+      "home_name": "Sunderland",
+      "away_name": "Tottenham Hotspur",
+      "scenario_label": "Neutre (données pures)",
+      "exp_h1": [
+        0.3,
+        0.02
+      ],
+      "exp_h2": [
+        0.4,
+        0.7
+      ],
+      "exp_ft": [
+        0.7,
+        0.72
+      ],
+      "home_h1_probs": {
+        "0": 0.7456895615063686,
+        "1": 0.21407355832718739,
+        "2": 0.03533750125496631,
+        "3+": 0.004899378911477791
+      },
+      "away_h1_probs": {
+        "0": 0.9802280210263795,
+        "1": 0.01954592265256972,
+        "2": 0.00022410579312517396,
+        "3+": 1.95052792553535e-06
+      },
+      "home_ft_probs": {
+        "0": 0.5056526588978824,
+        "1": 0.3359757668582127,
+        "2": 0.12014371822175125,
+        "3+": 0.038227856022153665
+      },
+      "away_ft_probs": {
+        "0": 0.5037850316863174,
+        "1": 0.32918540301920596,
+        "2": 0.12272665355219521,
+        "3+": 0.044302911742281466
+      },
+      "h1_top_scores": [
+        [
+          "0 - 0",
+          0.7309458031754164
+        ],
+        [
+          "1 - 0",
+          0.2098409004331341
+        ],
+        [
+          "2 - 0",
+          0.03463880892317283
+        ],
+        [
+          "0 - 1",
+          0.014575190492032111
+        ],
+        [
+          "3 - 0",
+          0.004309134124413834
+        ],
+        [
+          "1 - 1",
+          0.0041842652130235775
+        ]
+      ],
+      "ft_top_scores": [
+        [
+          "0 - 0",
+          0.2547402407851403
+        ],
+        [
+          "1 - 0",
+          0.16925956235249945
+        ],
+        [
+          "0 - 1",
+          0.1664534743070325
+        ],
+        [
+          "1 - 1",
+          0.11059831821790751
+        ],
+        [
+          "0 - 2",
+          0.062057058686306746
+        ],
+        [
+          "2 - 0",
+          0.06052660689125695
+        ]
+      ],
+      "h1_1x2": [
+        0.25006978375297717,
+        0.7351379962462894,
+        0.014792220000733353
+      ],
+      "ft_1x2": [
+        0.3061394745547048,
+        0.3811877267249072,
+        0.3126727987203881
+      ],
+      "h1_over_1_5": 0.044638105899417406,
+      "h1_home_2_plus": 0.040236880166444104,
+      "h1_away_2_plus": 0.0002260563210507093,
+      "h1_zero_zero": 0.7309458031754164,
+      "ft_btts": 0.24530255020094055,
+      "ft_over_2_5": 0.17636473875985653,
+      "markdown": "### Boussole de distribution — Sunderland vs Tottenham Hotspur (Neutre (données pures))\n- **1re mi-temps** : attendu `0.30 - 0.02` · `0 - 0` `73 %` · `2+` buts match `4 %` · `Sunderland 2+` `4 %` · `Tottenham Hotspur 2+` `0 %`\n  - Scores MT les plus probables : `0 - 0` (73 %), `1 - 0` (21 %), `2 - 0` (3 %), `0 - 1` (1 %), `3 - 0` (0 %)\n- **Match complet** : attendu `0.70 - 0.72` · Issue (`1 / N / 2`) : `31 %` / `38 %` / `31 %` · Les deux marquent `25 %` · `3+` buts `18 %`\n  - Scores finaux les plus probables : `0 - 0` (25 %), `1 - 0` (17 %), `0 - 1` (17 %), `1 - 1` (11 %), `0 - 2` (6 %)"
+    },
+    "baseline_blended_xg_xgot": {
+      "summary": {
+        "home_name": "Sunderland",
+        "away_name": "Tottenham Hotspur",
+        "scenario_label": "Neutre (données pures)",
+        "exp_h1": [
+          0.38,
+          0.18
+        ],
+        "exp_h2": [
+          0.66,
+          0.66
+        ],
+        "exp_ft": [
+          1.04,
+          0.84
+        ],
+        "home_h1_probs": {
+          "0": 0.6922785122406622,
+          "1": 0.2477020819030622,
+          "2": 0.05096198158570656,
+          "3+": 0.00905742427056909
+        },
+        "away_h1_probs": {
+          "0": 0.8396345710480373,
+          "1": 0.1448513075476057,
+          "2": 0.014368861957929182,
+          "3+": 0.0011452594464278743
+        },
+        "home_ft_probs": {
+          "0": 0.3678736035578387,
+          "1": 0.3535269798233441,
+          "2": 0.18344085344298,
+          "3+": 0.09515856317583715
+        },
+        "away_ft_probs": {
+          "0": 0.4463808896619505,
+          "1": 0.3460780675398962,
+          "2": 0.1473174063913769,
+          "3+": 0.060223636406776415
+        },
+        "h1_top_scores": [
+          [
+            "0 - 0",
+            0.5812609716709618
+          ],
+          [
+            "1 - 0",
+            0.20797923128638343
+          ],
+          [
+            "0 - 1",
+            0.10027744768517106
+          ],
+          [
+            "2 - 0",
+            0.0427894415484727
+          ],
+          [
+            "1 - 1",
+            0.03587997044592268
+          ],
+          [
+            "0 - 2",
+            0.009947254378826662
+          ]
+        ],
+        "ft_top_scores": [
+          [
+            "0 - 0",
+            0.16421174643929573
+          ],
+          [
+            "1 - 0",
+            0.15780768777304677
+          ],
+          [
+            "0 - 1",
+            0.1273129858182347
+          ],
+          [
+            "1 - 1",
+            0.12234793400047879
+          ],
+          [
+            "2 - 0",
+            0.0818844913602249
+          ],
+          [
+            "2 - 1",
+            0.06348485606741583
+          ]
+        ],
+        "h1_1x2": [
+          0.2671988840359993,
+          0.6178817648547427,
+          0.11491935110925806
+        ],
+        "ft_1x2": [
+          0.3939153331351927,
+          0.316942299162803,
+          0.2891423677020042
+        ],
+        "h1_over_1_5": 0.11048234935748374,
+        "h1_home_2_plus": 0.06001940585627565,
+        "h1_away_2_plus": 0.015514121404357057,
+        "h1_zero_zero": 0.5812609716709618,
+        "ft_btts": 0.3499572532195065,
+        "ft_over_2_5": 0.2922409694527287
+      },
+      "markdown": "### Boussole de distribution — Sunderland vs Tottenham Hotspur (Neutre (données pures))\n- **1re mi-temps** : attendu `0.38 - 0.18` · `0 - 0` `58 %` · `2+` buts match `11 %` · `Sunderland 2+` `6 %` · `Tottenham Hotspur 2+` `2 %`\n  - Scores MT les plus probables : `0 - 0` (58 %), `1 - 0` (21 %), `0 - 1` (10 %), `2 - 0` (4 %), `1 - 1` (4 %)\n- **Match complet** : attendu `1.04 - 0.84` · Issue (`1 / N / 2`) : `39 %` / `32 %` / `29 %` · Les deux marquent `35 %` · `3+` buts `29 %`\n  - Scores finaux les plus probables : `0 - 0` (16 %), `1 - 0` (16 %), `0 - 1` (13 %), `1 - 1` (12 %), `2 - 0` (8 %)"
+    }
+  },
+  "visual_artifacts": {
+    "01_faits_et_tendances": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/09_sunderland_vs_tottenham_01_faits_et_tendances.png",
+    "02_stats_domicile": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/09_sunderland_vs_tottenham_02_stats_domicile.png",
+    "03_stats_exterieur": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/09_sunderland_vs_tottenham_03_stats_exterieur.png",
+    "pression_dom": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/09_sunderland_vs_tottenham_pression_dom_8472.png",
+    "pression_ext": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/09_sunderland_vs_tottenham_pression_ext_8586.png"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "details": {
+    "id": 8592,
+    "name": "Marseille",
+    "shortName": "Marseille"
+  },
+  "stats": {
+    "teams": [
+      {
+        "header": "Expected goals",
+        "localizedTitleId": "expected_goals",
+        "participant": {
+          "name": "Marseille",
+          "rank": 3,
+          "value": 18.4,
+          "stat": {
+            "name": "expected_goals",
+            "value": 18.4
+          }
+        },
+        "topThree": [
+          {
+            "name": "Paris Saint-Germain",
+            "rank": 1,
+            "value": 24.1
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "header": "Top scorer",
+        "participant": {
+          "name": "Mason Greenwood",
+          "rank": 1,
+          "value": 9
+        }
+      }
+    ]
+  },
+  "squad": {
+    "squad": [
+      {
+        "title": "coach",
+        "members": [
+          {
+            "id": 24012,
+            "name": "Roberto De Zerbi",
+            "age": 47,
+            "height": 175,
+            "cname": "Italy",
+            "role": {
+              "key": "coach",
+              "fallback": "Coach"
+            }
+          }
+        ]
+      },
+      {
+        "title": "attackers",
+        "members": [
+          {
+            "id": 771122,
+            "name": "Amine Gouiri",
+            "age": 26,
+            "height": 180,
+            "cname": "Algeria",
+            "shirtNumber": 9,
+            "role": {
+              "key": "attacker_long",
+              "fallback": "Attacker"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "fixtures": {
+    "allFixtures": {
+      "fixtures": [
+        {
+          "id": 6001,
+          "notStarted": false,
+          "home": {
+            "name": "Marseille",
+            "score": 2
+          },
+          "away": {
+            "name": "Nice",
+            "score": 1
+          },
+          "tournament": {
+            "name": "Ligue 1"
+          },
+          "status": {
+            "utcTime": "2026-11-20T20:00:00Z",
+            "finished": true
+          }
+        },
+        {
+          "id": 6002,
+          "notStarted": true,
+          "home": {
+            "name": "Marseille",
+            "score": 0
+          },
+          "away": {
+            "name": "RC Lens",
+            "score": 0
+          },
+          "tournament": {
+            "name": "Ligue 1"
+          },
+          "status": {
+            "utcTime": "2026-11-28T20:00:00Z",
+            "finished": false
+          }
+        }
+      ]
+    }
+  },
+  "overview": {
+    "coachHistory": [
+      {
+        "season": "2026/2027",
+        "name": "Roberto De Zerbi",
+        "leagueName": "Ligue 1",
+        "win": 8,
+        "draw": 2,
+        "loss": 2,
+        "pointsPerGame": 2.17,
+        "winPercentage": 0.67
+      }
+    ]
+  }
+}

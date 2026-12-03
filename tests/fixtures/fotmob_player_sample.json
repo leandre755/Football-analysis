@@ -1,0 +1,99 @@
+{
+  "id": 961995,
+  "name": "Bukayo Saka",
+  "primaryTeam": {
+    "teamId": 9825,
+    "teamName": "Arsenal"
+  },
+  "positionDescription": {
+    "primaryPosition": {
+      "label": "Right Winger"
+    }
+  },
+  "birthDate": {
+    "utcTime": "2001-09-05T00:00:00.000Z"
+  },
+  "contractEnd": {
+    "utcTime": "2030-06-30T00:00:00.000Z"
+  },
+  "isCaptain": false,
+  "injuryInformation": {
+    "name": "Muscle injury",
+    "expectedReturn": {
+      "expectedReturnFallback": "Late December 2026"
+    },
+    "lastUpdated": {
+      "utcTime": "2026-10-22T00:00:00.000Z"
+    }
+  },
+  "playerInformation": [
+    {
+      "title": "Height",
+      "value": {
+        "fallback": "178 cm"
+      }
+    }
+  ],
+  "mainLeague": {
+    "stats": [
+      {
+        "title": "Goals",
+        "value": 3
+      },
+      {
+        "title": "Rating",
+        "value": 7.72
+      }
+    ]
+  },
+  "firstSeasonStats": {
+    "statsSection": {
+      "items": [
+        {
+          "title": "Shooting",
+          "items": [
+            {
+              "title": "xG",
+              "statValue": "3.62",
+              "per90": 0.54,
+              "percentileRank": 94.8
+            }
+          ]
+        }
+      ]
+    },
+    "shotmap": [
+      {
+        "isOnTarget": true,
+        "isFromInsideBox": true,
+        "expectedGoals": 0.45,
+        "expectedGoalsOnTarget": 0.6
+      },
+      {
+        "isOnTarget": false,
+        "isFromInsideBox": false,
+        "expectedGoals": 0.05,
+        "expectedGoalsOnTarget": 0.0
+      }
+    ]
+  },
+  "recentMatches": [
+    {
+      "teamName": "Arsenal",
+      "opponentTeamName": "Bayern München",
+      "isHomeTeam": false,
+      "matchDate": {
+        "utcTime": "2026-10-21T19:00:00.000Z"
+      },
+      "leagueName": "Champions League",
+      "homeScore": 2,
+      "awayScore": 2,
+      "minutesPlayed": 10,
+      "goals": 0,
+      "assists": 0,
+      "ratingProps": {
+        "rating": "7.9"
+      }
+    }
+  ]
+}

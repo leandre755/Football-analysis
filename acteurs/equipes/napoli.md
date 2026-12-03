@@ -1,0 +1,12 @@
+# SSC Napoli — Équipe
+
+- **Contexte actuel** : Serie A *(mis à jour le `2026-11-30`)*
+
+## Traits durables observés
+- **Poussée territoriale forte en `2e` mi-temps sur les côtés (`Ligne 7`)** : lorsqu'il est tenu en échec à la pause face à un bloc bas, Naples multiplie les centres et corners après le repos (`10 - 1` aux corners à Sassuolo, dont `7` en `2e` période).
+
+## Tendances temporaires (à re-vérifier avant chaque match)
+- **Dépendance créative à `Kevin De Bruyne` (`Ligne 6`) et panne de finition de `Rasmus Højlund`** : sans `De Bruyne` face à un bloc bas regroupé, la création dans le jeu courant chute (`0,71` attendu à Sassuolo) et expose Naples aux `0 - 0` stériles (`Piste 24`).
+
+## Journal des matchs marquants
+- **`29/11/2026` — Sassuolo `0 - 0` Napoli (`0 - 0` MT)** : verrouillé en `4-3-3` avant la pause (`0` grosse occasion), puis pousse sans marquer en `2e` mi-temps (`16` tirs, `7` corners, `0,71` attendu dans le jeu courant sur `90` minutes) face à `Arijanet Murić` (`9,2`, `8` arrêts) avec `Rasmus Højlund` (`6,0`).

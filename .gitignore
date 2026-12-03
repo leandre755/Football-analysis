@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+outputs/
+.scrapling_cache/
+archives/evaluations_moteur_1_v1_2/_raw_cache/

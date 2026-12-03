@@ -1,0 +1,557 @@
+{
+  "hybrid_v1_2": {
+    "match_id": "5802993",
+    "label": "P5",
+    "mode": "retrospective_played",
+    "kickoff_utc": "2026-11-22T16:15:00.000Z",
+    "frozen_at_utc": "2026-11-25T19:51:26Z",
+    "competition_name": "Ligue 1",
+    "is_neutral_venue": false,
+    "inter_league_ratio_r": 1.0,
+    "lambda_home_0": 1.5345,
+    "lambda_away_0": 1.1198,
+    "lambda_home_1": 1.4703,
+    "lambda_away_1": 1.1644,
+    "home_power": {
+      "alpha_season": 1.0744,
+      "beta_season": 1.0441,
+      "alpha_base": 1.0461,
+      "beta_base": 0.9862,
+      "alpha_1": 0.9989,
+      "beta_1": 1.0256,
+      "sigma_1": 0.14,
+      "roster_audit": {
+        "xi_season_ids": [
+          274787,
+          846392,
+          1640832,
+          1351065,
+          1097446,
+          1399999,
+          699461,
+          1565010,
+          1668294,
+          1180547,
+          1888816
+        ],
+        "xi_season_names": [
+          "Yvon Mvogo",
+          "Montassar Talbi",
+          "Arsène Kouassi",
+          "Nathaniel Adjei",
+          "Noah Cadiou",
+          "Dembo Sylla",
+          "Jean-Victor Makengo",
+          "Arthur Avom",
+          "Gabin Bernardeau",
+          "Souleymane Touré",
+          "Mamadou Koné"
+        ],
+        "xi_recent_ids": [
+          274787,
+          846392,
+          1640832,
+          1351065,
+          1399999,
+          1097446,
+          699461,
+          1180547,
+          1565010,
+          1668294,
+          1282665
+        ],
+        "transition": "A->B_leger",
+        "regime": 1,
+        "non_neutral_absences": 2,
+        "cb_absences": 1,
+        "missing_xg_xa_share": 0.1786,
+        "changes_vs_season": [
+          {
+            "out_player_id": 1180547,
+            "out_player_name": "Souleymane Touré",
+            "out_season_minutes": 429,
+            "in_player_id": 1526621,
+            "in_player_name": "Nosa Edward Obaretin",
+            "in_season_minutes": 36,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 1888816,
+            "out_player_name": "Mamadou Koné",
+            "out_season_minutes": 389,
+            "in_player_id": 841395,
+            "in_player_name": "Aiyegun Tosin",
+            "in_season_minutes": 134,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": -0.0146,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          }
+        ],
+        "returning_starters_count": 0,
+        "rotated_past_match_ids": [],
+        "notes": []
+      },
+      "causal_adjustments": [
+        {
+          "player_id": 1180547,
+          "player_name": "Souleymane Touré",
+          "role": "aerial_anchor",
+          "severity": "minor",
+          "target_side": "beta",
+          "alpha_delta": 0.0,
+          "beta_delta": 0.04,
+          "epistemic_tag": "[PROUVÉ]",
+          "factual_evidence": "Souleymane Touré (DEF, 429 min, npxG=0.47, xA=0.27, 0.155/90) remplacé par Nosa Edward Obaretin (DEF, 36 min, None/90, VORP=None).",
+          "causal_mechanism": "Remplacement d un défenseur central actif sur les 5 derniers matchs par un profil quasi inédit (36 min), limité par 2 autres centraux."
+        },
+        {
+          "player_id": 1888816,
+          "player_name": "Mamadou Koné",
+          "role": "primary_finisher",
+          "severity": "minor",
+          "target_side": "alpha",
+          "alpha_delta": -0.04,
+          "beta_delta": 0.0,
+          "epistemic_tag": "[PROUVÉ]",
+          "factual_evidence": "Mamadou Koné (ATT, 389 min, npxG=2.49, xA=0.2, 0.622/90) remplacé par Aiyegun Tosin (ATT, 134 min, 0.322/90, VORP=-0.0146).",
+          "causal_mechanism": "Perte de l unique attaquant du XI-Type remplacé par une doublure à faible temps de jeu (< 180 min)."
+        }
+      ],
+      "degraded_alerts": [
+        "VORP remplaçant [NULL] (+0.06 sigma)"
+      ]
+    },
+    "away_power": {
+      "alpha_season": 1.6072,
+      "beta_season": 1.8862,
+      "alpha_base": 1.6446,
+      "beta_base": 1.7896,
+      "alpha_1": 1.6513,
+      "beta_1": 1.7896,
+      "sigma_1": 0.14,
+      "roster_audit": {
+        "xi_season_ids": [
+          279714,
+          1186444,
+          562719,
+          770321,
+          1553514,
+          317062,
+          813055,
+          1079554,
+          1581722,
+          1280225,
+          765466
+        ],
+        "xi_season_names": [
+          "Brice Samba",
+          "Charlie Cresswell",
+          "Valentin Rongier",
+          "Mahdi Camara",
+          "Mahamadou Nagida",
+          "Adrien Thomasson",
+          "Mousa Al Tamari",
+          "Anthony Rouault",
+          "Abdelhamid Aït Boudlal",
+          "Estéban Lepaul",
+          "Sebastian Szymański"
+        ],
+        "xi_recent_ids": [
+          279714,
+          1186444,
+          562719,
+          1553514,
+          1079554,
+          770321,
+          924446,
+          813055,
+          1581722,
+          765466,
+          317062
+        ],
+        "transition": "A->B_leger",
+        "regime": 1,
+        "non_neutral_absences": 2,
+        "cb_absences": 0,
+        "missing_xg_xa_share": 0.1822,
+        "changes_vs_season": [
+          {
+            "out_player_id": 317062,
+            "out_player_name": "Adrien Thomasson",
+            "out_season_minutes": 883,
+            "in_player_id": 1692872,
+            "in_player_name": "Gonçalo Oliveira",
+            "in_season_minutes": 172,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 1581722,
+            "out_player_name": "Abdelhamid Aït Boudlal",
+            "out_season_minutes": 730,
+            "in_player_id": 924446,
+            "in_player_name": "Bryan Reynolds",
+            "in_season_minutes": 629,
+            "classification": "CO_TITULAIRE_NEUTRE",
+            "vorp_alpha_delta": 0.0,
+            "vorp_beta_delta": 0.0,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 1280225,
+            "out_player_name": "Estéban Lepaul",
+            "out_season_minutes": 719,
+            "in_player_id": 972120,
+            "in_player_name": "Boulaye Dia",
+            "in_season_minutes": 493,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": 0.0041,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          }
+        ],
+        "returning_starters_count": 0,
+        "rotated_past_match_ids": [
+          "5802988",
+          "5802961"
+        ],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": [
+        "VORP remplaçant [NULL] (+0.06 sigma)"
+      ]
+    },
+    "distribution": {
+      "p_home": 0.438017,
+      "p_draw": 0.252857,
+      "p_away": 0.309125,
+      "dominant_outcome": "1",
+      "predicted_score_coherent": "1-0",
+      "top3_raw_scores": [
+        [
+          "1-1",
+          0.109
+        ],
+        [
+          "1-0",
+          0.1089
+        ],
+        [
+          "0-1",
+          0.0894
+        ]
+      ],
+      "ht_ft_predicted": "1/1",
+      "top3_ht_ft": [
+        [
+          "1/1",
+          0.2645
+        ],
+        [
+          "2/2",
+          0.1776
+        ],
+        [
+          "N/N",
+          0.1645
+        ]
+      ],
+      "ht_ft_column_error": 1.3322676295501878e-15,
+      "confidence_10": 4.31
+    },
+    "causal_mode": "hybrid_v1_2"
+  },
+  "quantitative_only": {
+    "match_id": "5802993",
+    "label": "P5",
+    "mode": "retrospective_played",
+    "kickoff_utc": "2026-11-22T16:15:00.000Z",
+    "frozen_at_utc": "2026-11-25T19:51:26Z",
+    "competition_name": "Ligue 1",
+    "is_neutral_venue": false,
+    "inter_league_ratio_r": 1.0,
+    "lambda_home_0": 1.5345,
+    "lambda_away_0": 1.1198,
+    "lambda_home_1": 1.5137,
+    "lambda_away_1": 1.1239,
+    "home_power": {
+      "alpha_season": 1.0744,
+      "beta_season": 1.0441,
+      "alpha_base": 1.0461,
+      "beta_base": 0.9862,
+      "alpha_1": 1.0308,
+      "beta_1": 0.9862,
+      "sigma_1": 0.14,
+      "roster_audit": {
+        "xi_season_ids": [
+          274787,
+          846392,
+          1640832,
+          1351065,
+          1097446,
+          1399999,
+          699461,
+          1565010,
+          1668294,
+          1180547,
+          1888816
+        ],
+        "xi_season_names": [
+          "Yvon Mvogo",
+          "Montassar Talbi",
+          "Arsène Kouassi",
+          "Nathaniel Adjei",
+          "Noah Cadiou",
+          "Dembo Sylla",
+          "Jean-Victor Makengo",
+          "Arthur Avom",
+          "Gabin Bernardeau",
+          "Souleymane Touré",
+          "Mamadou Koné"
+        ],
+        "xi_recent_ids": [
+          274787,
+          846392,
+          1640832,
+          1351065,
+          1399999,
+          1097446,
+          699461,
+          1180547,
+          1565010,
+          1668294,
+          1282665
+        ],
+        "transition": "A->B_leger",
+        "regime": 1,
+        "non_neutral_absences": 2,
+        "cb_absences": 1,
+        "missing_xg_xa_share": 0.1786,
+        "changes_vs_season": [
+          {
+            "out_player_id": 1180547,
+            "out_player_name": "Souleymane Touré",
+            "out_season_minutes": 429,
+            "in_player_id": 1526621,
+            "in_player_name": "Nosa Edward Obaretin",
+            "in_season_minutes": 36,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 1888816,
+            "out_player_name": "Mamadou Koné",
+            "out_season_minutes": 389,
+            "in_player_id": 841395,
+            "in_player_name": "Aiyegun Tosin",
+            "in_season_minutes": 134,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": -0.0146,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          }
+        ],
+        "returning_starters_count": 0,
+        "rotated_past_match_ids": [],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": [
+        "VORP remplaçant [NULL] (+0.06 sigma)"
+      ]
+    },
+    "away_power": {
+      "alpha_season": 1.6072,
+      "beta_season": 1.8862,
+      "alpha_base": 1.6446,
+      "beta_base": 1.7896,
+      "alpha_1": 1.6513,
+      "beta_1": 1.7896,
+      "sigma_1": 0.14,
+      "roster_audit": {
+        "xi_season_ids": [
+          279714,
+          1186444,
+          562719,
+          770321,
+          1553514,
+          317062,
+          813055,
+          1079554,
+          1581722,
+          1280225,
+          765466
+        ],
+        "xi_season_names": [
+          "Brice Samba",
+          "Charlie Cresswell",
+          "Valentin Rongier",
+          "Mahdi Camara",
+          "Mahamadou Nagida",
+          "Adrien Thomasson",
+          "Mousa Al Tamari",
+          "Anthony Rouault",
+          "Abdelhamid Aït Boudlal",
+          "Estéban Lepaul",
+          "Sebastian Szymański"
+        ],
+        "xi_recent_ids": [
+          279714,
+          1186444,
+          562719,
+          1553514,
+          1079554,
+          770321,
+          924446,
+          813055,
+          1581722,
+          765466,
+          317062
+        ],
+        "transition": "A->B_leger",
+        "regime": 1,
+        "non_neutral_absences": 2,
+        "cb_absences": 0,
+        "missing_xg_xa_share": 0.1822,
+        "changes_vs_season": [
+          {
+            "out_player_id": 317062,
+            "out_player_name": "Adrien Thomasson",
+            "out_season_minutes": 883,
+            "in_player_id": 1692872,
+            "in_player_name": "Gonçalo Oliveira",
+            "in_season_minutes": 172,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 1581722,
+            "out_player_name": "Abdelhamid Aït Boudlal",
+            "out_season_minutes": 730,
+            "in_player_id": 924446,
+            "in_player_name": "Bryan Reynolds",
+            "in_season_minutes": 629,
+            "classification": "CO_TITULAIRE_NEUTRE",
+            "vorp_alpha_delta": 0.0,
+            "vorp_beta_delta": 0.0,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 1280225,
+            "out_player_name": "Estéban Lepaul",
+            "out_season_minutes": 719,
+            "in_player_id": 972120,
+            "in_player_name": "Boulaye Dia",
+            "in_season_minutes": 493,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": 0.0041,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          }
+        ],
+        "returning_starters_count": 0,
+        "rotated_past_match_ids": [
+          "5802988",
+          "5802961"
+        ],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": [
+        "VORP remplaçant [NULL] (+0.06 sigma)"
+      ]
+    },
+    "distribution": {
+      "p_home": 0.45637,
+      "p_draw": 0.251122,
+      "p_away": 0.292508,
+      "dominant_outcome": "1",
+      "predicted_score_coherent": "1-0",
+      "top3_raw_scores": [
+        [
+          "1-0",
+          0.1114
+        ],
+        [
+          "1-1",
+          0.1082
+        ],
+        [
+          "0-0",
+          0.0892
+        ]
+      ],
+      "ht_ft_predicted": "1/1",
+      "top3_ht_ft": [
+        [
+          "1/1",
+          0.2776
+        ],
+        [
+          "2/2",
+          0.1669
+        ],
+        [
+          "N/N",
+          0.1637
+        ]
+      ],
+      "ht_ft_column_error": 1.8318679906315083e-15,
+      "confidence_10": 4.34
+    },
+    "causal_mode": "quantitative_only"
+  },
+  "naive_baseline": {
+    "lambda_home": 1.8107,
+    "lambda_away": 0.963,
+    "distribution": {
+      "p_home": 0.572967,
+      "p_draw": 0.229015,
+      "p_away": 0.198017,
+      "dominant_outcome": "1",
+      "predicted_score_coherent": "1-0",
+      "top3_raw_scores": [
+        [
+          "1-0",
+          0.113
+        ],
+        [
+          "1-1",
+          0.1089
+        ],
+        [
+          "2-0",
+          0.1023
+        ]
+      ],
+      "ht_ft_predicted": "1/1",
+      "top3_ht_ft": [
+        [
+          "1/1",
+          0.357
+        ],
+        [
+          "N/1",
+          0.1871
+        ],
+        [
+          "N/N",
+          0.1388
+        ]
+      ],
+      "ht_ft_column_error": 3.4416913763379853e-15,
+      "confidence_10": 6.0
+    }
+  }
+}

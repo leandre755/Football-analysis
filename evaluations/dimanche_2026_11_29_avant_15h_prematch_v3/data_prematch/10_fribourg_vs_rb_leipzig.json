@@ -1,0 +1,3848 @@
+{
+  "schema_version": "prematch_v3.1",
+  "match_num": "10",
+  "match_id": "5881235",
+  "competition": {
+    "name": "Bundesliga",
+    "fotmob_league_id": 54,
+    "round": "11"
+  },
+  "timing_and_cutoff": {
+    "kickoff_utc": "2026-11-29T14:30:00Z",
+    "collection_utc": "2026-11-29T09:44:01Z",
+    "strict_pre_kickoff_ok": true,
+    "fotmob_started": false,
+    "fotmob_finished": false,
+    "fotmob_cancelled": false,
+    "lineup_status": "pre_h1"
+  },
+  "eligibility": {
+    "min_total_matches": 6,
+    "min_venue_matches": 3,
+    "home_total_in_comp": 10,
+    "home_at_home_in_comp": 5,
+    "away_total_in_comp": 10,
+    "away_at_away_in_comp": 5,
+    "eligible": true,
+    "exclusion_reason": null
+  },
+  "double_blind_audit": {
+    "odds_present": false,
+    "sanitizer_version": "fail_closed_multilingual_v2",
+    "post_audit_passed": true,
+    "rejected_press_items_count": 17
+  },
+  "stadium_and_weather": {
+    "stadium_name": "Europa-Park Stadion",
+    "city": "Freiburg im Breisgau",
+    "country": "Germany",
+    "lat": 48.021617675,
+    "lon": 7.829695355,
+    "altitude_m": 237.0,
+    "capacity": 34700,
+    "surface": "grass",
+    "retractable_roof": null,
+    "away_travel": {
+      "air_km": 492.1,
+      "road_km": 641.4,
+      "road_hours": 6.29,
+      "source": "club-env/OSRM"
+    },
+    "kickoff_weather_utc": {
+      "target_hour_utc": "2026-11-29T14:00:00Z",
+      "interpolation_note": "Kickoff at :30 UTC — bounding hours 14:00Z and 15:00Z provided",
+      "hour_before": {
+        "time_utc": "2026-11-29T14:00Z",
+        "temperature_c": 0.6,
+        "apparent_temperature_c": -2.0,
+        "precipitation_mmh": 0.0,
+        "wind_speed_kmh": 1.1,
+        "wind_gusts_kmh": 3.6,
+        "humidity_pct": 81
+      },
+      "hour_after": {
+        "time_utc": "2026-11-29T15:00Z",
+        "temperature_c": 0.8,
+        "apparent_temperature_c": -1.6,
+        "precipitation_mmh": 0.0,
+        "wind_speed_kmh": 0.8,
+        "wind_gusts_kmh": 3.2,
+        "humidity_pct": 84
+      },
+      "status": "OK",
+      "source": "Open-Meteo forecast timezone=UTC"
+    }
+  },
+  "referee": {
+    "name": "Benjamin Brand",
+    "fotmob_id": 1001073404,
+    "country_code": "GER",
+    "league_name": "Bundesliga",
+    "matches": 29,
+    "yellow_cards_per_match": 3.97,
+    "league_avg_yellow_cards": 3.78,
+    "yellow_cards_total": 115,
+    "red_cards_direct": 1,
+    "red_cards_second_yellow": 1,
+    "red_cards_total": 2,
+    "penalties_total": 7,
+    "penalties_per_match": 0.24,
+    "fouls_per_match": 20.83,
+    "league_avg_fouls": 21.14,
+    "existing_acteurs_file": null
+  },
+  "home": {
+    "team_id": 8358,
+    "name": "Freiburg",
+    "canonical_press_name": "SC Freiburg",
+    "coach": {
+      "current_name": "Julian Schuster",
+      "matches_in_comp": 10,
+      "record_in_comp": "7W-1D-2L",
+      "piste_7_new_coach_active": false,
+      "coach_history": [
+        {
+          "season": "2026/2027",
+          "coach_name": "Julian Schuster",
+          "league": "Bundesliga",
+          "wins": 7,
+          "draws": 1,
+          "losses": 2,
+          "points_per_game": 2.2,
+          "win_pct": 0.7
+        },
+        {
+          "season": "2025/2026",
+          "coach_name": "Julian Schuster",
+          "league": "Bundesliga",
+          "wins": 13,
+          "draws": 8,
+          "losses": 13,
+          "points_per_game": 1.38,
+          "win_pct": 0.38
+        },
+        {
+          "season": "2024/2025",
+          "coach_name": "Julian Schuster",
+          "league": "Bundesliga",
+          "wins": 16,
+          "draws": 7,
+          "losses": 11,
+          "points_per_game": 1.62,
+          "win_pct": 0.47
+        },
+        {
+          "season": "2023/2024",
+          "coach_name": "Christian Streich",
+          "league": "Bundesliga",
+          "wins": 11,
+          "draws": 9,
+          "losses": 14,
+          "points_per_game": 1.24,
+          "win_pct": 0.32
+        },
+        {
+          "season": "2022/2023",
+          "coach_name": "Christian Streich",
+          "league": "Bundesliga",
+          "wins": 17,
+          "draws": 8,
+          "losses": 9,
+          "points_per_game": 1.74,
+          "win_pct": 0.5
+        }
+      ]
+    },
+    "rest_and_fatigue_piste_5": {
+      "hours_since_last_match_all_comps": 66.5,
+      "last_match_all_comps": {
+        "match_id": "6112397",
+        "competition": "Conference League",
+        "utc_time": "2026-11-26T20:00:00Z",
+        "is_home": true,
+        "opponent": "FC Twente",
+        "score": "2 - 1"
+      },
+      "under_96h": true,
+      "recent_14d_matches_count": 2,
+      "line_by_line_minutes_last_midweek": {
+        "applicable": true,
+        "defense_midfield_starters_mins": [
+          {
+            "player_id": 1352996,
+            "name": "Mio Backhaus",
+            "line": "gk",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 307209,
+            "name": "Lukas Kübler",
+            "line": "def",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 303912,
+            "name": "Matthias Ginter",
+            "line": "def",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 1281107,
+            "name": "Max Rosenfelder",
+            "line": "def",
+            "minutes_played": 75
+          },
+          {
+            "player_id": 355358,
+            "name": "Christian Günter",
+            "line": "def",
+            "minutes_played": 67
+          },
+          {
+            "player_id": 602523,
+            "name": "Maximilian Eggestein",
+            "line": "mid",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 1269497,
+            "name": "Yannik Engelhardt",
+            "line": "mid",
+            "minutes_played": 90
+          }
+        ],
+        "attack_starters_mins": [
+          {
+            "player_id": 1526221,
+            "name": "Cyriaque Irié",
+            "line": "att",
+            "minutes_played": 68
+          },
+          {
+            "player_id": 1134467,
+            "name": "Yuito Suzuki",
+            "line": "att",
+            "minutes_played": 68
+          },
+          {
+            "player_id": 400625,
+            "name": "Vincenzo Grifo",
+            "line": "att",
+            "minutes_played": 75
+          },
+          {
+            "player_id": 1210893,
+            "name": "Igor Matanović",
+            "line": "att",
+            "minutes_played": 90
+          }
+        ]
+      }
+    },
+    "season_splits": {
+      "home": {
+        "n": 5,
+        "wdl": "4 - 0 - 1",
+        "win_pct": "80 %",
+        "points_total": 12,
+        "points_per_match": 2.4,
+        "goals": "14 : 5",
+        "avg_gf": 2.8,
+        "avg_ga": 1.0,
+        "btts": "60 %",
+        "cs": "40 %",
+        "fts": "0 %",
+        "h1_goals": "5 : 3",
+        "h1_gf_avg": 1.0,
+        "h1_ga_avg": 0.6,
+        "h1_any": "80 %",
+        "h1_sc_conc": "60 % / 40 %",
+        "h2_goals": "9 : 2",
+        "h2_gf_avg": 1.8,
+        "h2_ga_avg": 0.4,
+        "h2_any": "100 %",
+        "h2_sc_conc": "100 % / 40 %",
+        "gf_dist": {
+          "0": "0 %",
+          "1": "20 %",
+          "2": "40 %",
+          "3": "0 %",
+          "4+": "40 %"
+        },
+        "ga_dist": {
+          "0": "40 %",
+          "1": "40 %",
+          "2": "0 %",
+          "3+": "20 %"
+        },
+        "corners_avg_for_against": [
+          5.8,
+          3.2
+        ],
+        "big_chances_avg_for_against": [
+          3.6,
+          1.8
+        ],
+        "yellows_avg": 1.6,
+        "reds_total": 1,
+        "fouls_avg": 10.0
+      },
+      "away": {
+        "n": 5,
+        "wdl": "3 - 1 - 1",
+        "win_pct": "60 %",
+        "points_total": 10,
+        "points_per_match": 2.0,
+        "goals": "7 : 5",
+        "avg_gf": 1.4,
+        "avg_ga": 1.0,
+        "btts": "60 %",
+        "cs": "40 %",
+        "fts": "0 %",
+        "h1_goals": "3 : 4",
+        "h1_gf_avg": 0.6,
+        "h1_ga_avg": 0.8,
+        "h1_any": "80 %",
+        "h1_sc_conc": "60 % / 60 %",
+        "h2_goals": "4 : 1",
+        "h2_gf_avg": 0.8,
+        "h2_ga_avg": 0.2,
+        "h2_any": "80 %",
+        "h2_sc_conc": "60 % / 20 %",
+        "gf_dist": {
+          "0": "0 %",
+          "1": "60 %",
+          "2": "40 %",
+          "3": "0 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "40 %",
+          "1": "20 %",
+          "2": "40 %",
+          "3+": "0 %"
+        },
+        "corners_avg_for_against": [
+          3.4,
+          3.6
+        ],
+        "big_chances_avg_for_against": [
+          2.4,
+          2.0
+        ],
+        "yellows_avg": 2.4,
+        "reds_total": 0,
+        "fouls_avg": 9.6
+      },
+      "total": {
+        "n": 10,
+        "wdl": "7 - 1 - 2",
+        "win_pct": "70 %",
+        "points_total": 22,
+        "points_per_match": 2.2,
+        "goals": "21 : 10",
+        "avg_gf": 2.1,
+        "avg_ga": 1.0,
+        "btts": "60 %",
+        "cs": "40 %",
+        "fts": "0 %",
+        "h1_goals": "8 : 7",
+        "h1_gf_avg": 0.8,
+        "h1_ga_avg": 0.7,
+        "h1_any": "80 %",
+        "h1_sc_conc": "60 % / 50 %",
+        "h2_goals": "13 : 3",
+        "h2_gf_avg": 1.3,
+        "h2_ga_avg": 0.3,
+        "h2_any": "90 %",
+        "h2_sc_conc": "80 % / 30 %",
+        "gf_dist": {
+          "0": "0 %",
+          "1": "40 %",
+          "2": "40 %",
+          "3": "0 %",
+          "4+": "20 %"
+        },
+        "ga_dist": {
+          "0": "40 %",
+          "1": "30 %",
+          "2": "20 %",
+          "3+": "10 %"
+        },
+        "corners_avg_for_against": [
+          4.6,
+          3.4
+        ],
+        "big_chances_avg_for_against": [
+          3.0,
+          1.9
+        ],
+        "yellows_avg": 2.0,
+        "reds_total": 1,
+        "fouls_avg": 9.8
+      }
+    },
+    "causal_facts_auto": [
+      {
+        "team": "Freiburg",
+        "num": "10",
+        "fact": "matchs consécutifs en marquant",
+        "why": "Pourquoi : adv. récents : Augsburg, Union Berlin, Elversberg ; 3.0 gr. occ. créées/m vs 1.9 subies/m ; 2 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Freiburg",
+        "num": "3",
+        "fact": "matchs consécutifs sans défaite",
+        "why": "Pourquoi : adv. récents : Augsburg, Union Berlin, Elversberg ; 2.7 gr. occ. créées/m vs 1.7 subies/m ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Freiburg",
+        "num": "4",
+        "fact": "matchs de suite sans marquer en 1re mi-temps",
+        "why": "Pourquoi : adv. récents : Augsburg, Union Berlin, Elversberg ; 2.0 gr. occ. créées/m vs 2.8 subies/m ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Freiburg (Dom.)",
+        "num": "5",
+        "fact": "matchs (dom.) de suite en marquant",
+        "why": "Pourquoi : adv. récents : Schalke 04, Bayern München, Union Berlin ; 3.6 gr. occ. créées/m vs 1.8 subies/m ; 2 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Freiburg (Dom.)",
+        "num": "4/5",
+        "fact": "matchs (dom.) avec but en 1re mi-temps (5 M : 3 E)",
+        "why": "Pourquoi : adv. récents : Schalke 04, Bayern München, Union Berlin ; 3.6 gr. occ. créées/m vs 1.8 subies/m ; 2 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      }
+    ],
+    "venue_halftime_scores_history": [
+      {
+        "match_id": "5881148",
+        "utc_time": "2026-08-30T13:30:00.000Z",
+        "opponent": "Werder Bremen",
+        "ht_score": "2 - 0",
+        "ft_score": "4 - 1"
+      },
+      {
+        "match_id": "5881165",
+        "utc_time": "2026-09-12T13:30:00.000Z",
+        "opponent": "Borussia Mönchengladbach",
+        "ht_score": "2 - 0",
+        "ft_score": "5 - 0"
+      },
+      {
+        "match_id": "5881182",
+        "utc_time": "2026-10-11T15:30:00.000Z",
+        "opponent": "Schalke 04",
+        "ht_score": "1 - 1",
+        "ft_score": "2 - 1"
+      },
+      {
+        "match_id": "5881200",
+        "utc_time": "2026-10-25T16:30:00.000Z",
+        "opponent": "Bayern München",
+        "ht_score": "0 - 2",
+        "ft_score": "1 - 3"
+      },
+      {
+        "match_id": "5881217",
+        "utc_time": "2026-11-08T16:30:00.000Z",
+        "opponent": "Union Berlin",
+        "ht_score": "0 - 0",
+        "ft_score": "2 - 0"
+      }
+    ],
+    "last_5_league_matches": [
+      {
+        "tag": "M-1",
+        "match_id": "5881229",
+        "utc_time": "2026-11-21T14:30:00.000Z",
+        "is_home": false,
+        "opponent": "Elversberg",
+        "ht_score": "0 - 0",
+        "ft_score": "1 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 0.87,
+        "xg_against": 1.15,
+        "xgot_for": 0.27,
+        "xgot_against": 0.42,
+        "big_chances_for": 0,
+        "big_chances_against": 2,
+        "shots_total_for_against": [
+          9,
+          10
+        ],
+        "shots_on_target_for_against": [
+          1,
+          2
+        ],
+        "shots_blocked_for_against": [
+          4,
+          3
+        ],
+        "corners_for_against": [
+          3,
+          5
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Mio Backhaus",
+          "saves": 1,
+          "goals_prevented": 0.42
+        },
+        "minute_events_summary": [
+          "68' But Équipe: Igor Matanović"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-2",
+        "match_id": "5881217",
+        "utc_time": "2026-11-08T16:30:00.000Z",
+        "is_home": true,
+        "opponent": "Union Berlin",
+        "ht_score": "0 - 0",
+        "ft_score": "2 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-1-3-2",
+        "xg_for": 2.58,
+        "xg_against": 0.34,
+        "xgot_for": 3.11,
+        "xgot_against": 0.0,
+        "big_chances_for": 5,
+        "big_chances_against": 1,
+        "shots_total_for_against": [
+          20,
+          4
+        ],
+        "shots_on_target_for_against": [
+          9,
+          0
+        ],
+        "shots_blocked_for_against": [
+          5,
+          2
+        ],
+        "corners_for_against": [
+          5,
+          1
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Mio Backhaus",
+          "saves": 1,
+          "goals_prevented": null
+        },
+        "minute_events_summary": [
+          "55' But Équipe: Rani Khedira (CSC)",
+          "67' But Équipe: Yuito Suzuki",
+          "84' Penalty manqué Équipe: Vincenzo Grifo"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-3",
+        "match_id": "5881206",
+        "utc_time": "2026-10-31T14:30:00.000Z",
+        "is_home": false,
+        "opponent": "Augsburg",
+        "ht_score": "0 - 1",
+        "ft_score": "2 - 1",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "3-4-2-1",
+        "xg_for": 1.19,
+        "xg_against": 1.19,
+        "xgot_for": 1.33,
+        "xgot_against": 1.49,
+        "big_chances_for": 3,
+        "big_chances_against": 2,
+        "shots_total_for_against": [
+          10,
+          15
+        ],
+        "shots_on_target_for_against": [
+          2,
+          5
+        ],
+        "shots_blocked_for_against": [
+          4,
+          4
+        ],
+        "corners_for_against": [
+          2,
+          1
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Mio Backhaus",
+          "saves": 4,
+          "goals_prevented": 0.49
+        },
+        "minute_events_summary": [
+          "18' But Adv.: Michael Gregoritsch",
+          "65' But Équipe: Igor Matanović",
+          "85' But Équipe: Cyriaque Irié"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-4",
+        "match_id": "5881200",
+        "utc_time": "2026-10-25T16:30:00.000Z",
+        "is_home": true,
+        "opponent": "Bayern München",
+        "ht_score": "0 - 2",
+        "ft_score": "1 - 3",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 1.01,
+        "xg_against": 2.91,
+        "xgot_for": 1.05,
+        "xgot_against": 3.22,
+        "big_chances_for": 0,
+        "big_chances_against": 6,
+        "shots_total_for_against": [
+          16,
+          17
+        ],
+        "shots_on_target_for_against": [
+          4,
+          9
+        ],
+        "shots_blocked_for_against": [
+          7,
+          1
+        ],
+        "corners_for_against": [
+          5,
+          6
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Mio Backhaus",
+          "saves": 6,
+          "goals_prevented": 0.22
+        },
+        "minute_events_summary": [
+          "16' But Adv.: Dayot Upamecano",
+          "42' But Adv.: Serge Gnabry",
+          "82' But Équipe: Tom Bischof (CSC)",
+          "90 + 5' But Adv.: Michael Olise"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-5",
+        "match_id": "5881188",
+        "utc_time": "2026-10-18T13:30:00.000Z",
+        "is_home": false,
+        "opponent": "Bayer Leverkusen",
+        "ht_score": "1 - 1",
+        "ft_score": "1 - 2",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 1.21,
+        "xg_against": 1.64,
+        "xgot_for": 0.58,
+        "xgot_against": 2.27,
+        "big_chances_for": 4,
+        "big_chances_against": 3,
+        "shots_total_for_against": [
+          11,
+          12
+        ],
+        "shots_on_target_for_against": [
+          2,
+          5
+        ],
+        "shots_blocked_for_against": [
+          1,
+          3
+        ],
+        "corners_for_against": [
+          3,
+          4
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Mio Backhaus",
+          "saves": 3,
+          "goals_prevented": 0.27
+        },
+        "minute_events_summary": [
+          "14' But Équipe: Derry Scherhant",
+          "19' But Adv.: Ibrahim Maza",
+          "76' But Adv.: Patrik Schick"
+        ],
+        "suspect_flag": false
+      }
+    ],
+    "pressure_summary_last_5_6": {
+      "matches_analyzed": 6,
+      "matches": [
+        {
+          "match_id": "5881182",
+          "venue": "Dom.",
+          "opponent": "Schalke 04",
+          "score": "2 - 1",
+          "h1_team_vs_opp": [
+            36.2,
+            10.4
+          ],
+          "h2_team_vs_opp": [
+            18.4,
+            24.8
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 62.7,
+              "opp_pressure": 0.9,
+              "intensity": 56.6
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 33.9,
+              "opp_pressure": 10.0,
+              "intensity": 36.4
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 11.9,
+              "opp_pressure": 20.2,
+              "intensity": 26.4
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 6.6,
+              "opp_pressure": 34.5,
+              "intensity": 35.2
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 12.4,
+              "opp_pressure": 29.8,
+              "intensity": 35.9
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 36.2,
+              "opp_pressure": 10.0,
+              "intensity": 38.8
+            }
+          ],
+          "red_cards": {
+            "home_min": 64,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5881188",
+          "venue": "Ext.",
+          "opponent": "Bayer Leverkusen",
+          "score": "1 - 2",
+          "h1_team_vs_opp": [
+            27.7,
+            20.2
+          ],
+          "h2_team_vs_opp": [
+            30.9,
+            39.4
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 30.8,
+              "opp_pressure": 4.4,
+              "intensity": 28.9
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 24.4,
+              "opp_pressure": 32.3,
+              "intensity": 44.9
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 28.0,
+              "opp_pressure": 23.8,
+              "intensity": 40.4
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 51.2,
+              "opp_pressure": 43.5,
+              "intensity": 68.7
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 13.7,
+              "opp_pressure": 16.5,
+              "intensity": 24.3
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 28.0,
+              "opp_pressure": 58.1,
+              "intensity": 63.3
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5881200",
+          "venue": "Dom.",
+          "opponent": "Bayern München",
+          "score": "1 - 3",
+          "h1_team_vs_opp": [
+            18.9,
+            36.5
+          ],
+          "h2_team_vs_opp": [
+            28.7,
+            46.1
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 2.9,
+              "opp_pressure": 15.7,
+              "intensity": 15.6
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 44.8,
+              "opp_pressure": 46.8,
+              "intensity": 66.0
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 9.0,
+              "opp_pressure": 47.2,
+              "intensity": 46.8
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 30.9,
+              "opp_pressure": 25.5,
+              "intensity": 43.6
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 5.9,
+              "opp_pressure": 55.8,
+              "intensity": 52.0
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 49.3,
+              "opp_pressure": 57.1,
+              "intensity": 80.2
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5881206",
+          "venue": "Ext.",
+          "opponent": "Augsburg",
+          "score": "2 - 1",
+          "h1_team_vs_opp": [
+            33.1,
+            19.9
+          ],
+          "h2_team_vs_opp": [
+            30.0,
+            31.2
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 24.8,
+              "opp_pressure": 23.4,
+              "intensity": 35.9
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 52.5,
+              "opp_pressure": 14.5,
+              "intensity": 51.2
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 22.0,
+              "opp_pressure": 21.8,
+              "intensity": 33.5
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 27.1,
+              "opp_pressure": 46.1,
+              "intensity": 61.7
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 23.5,
+              "opp_pressure": 28.3,
+              "intensity": 44.2
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 39.3,
+              "opp_pressure": 19.4,
+              "intensity": 50.1
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5881217",
+          "venue": "Dom.",
+          "opponent": "Union Berlin",
+          "score": "2 - 0",
+          "h1_team_vs_opp": [
+            59.7,
+            1.8
+          ],
+          "h2_team_vs_opp": [
+            44.3,
+            20.7
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 44.8,
+              "opp_pressure": 4.7,
+              "intensity": 42.9
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 66.6,
+              "opp_pressure": 0.7,
+              "intensity": 60.0
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 67.9,
+              "opp_pressure": 0.0,
+              "intensity": 62.0
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 52.3,
+              "opp_pressure": 13.3,
+              "intensity": 53.5
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 33.9,
+              "opp_pressure": 22.2,
+              "intensity": 45.5
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 46.7,
+              "opp_pressure": 26.6,
+              "intensity": 59.5
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5881229",
+          "venue": "Ext.",
+          "opponent": "Elversberg",
+          "score": "1 - 0",
+          "h1_team_vs_opp": [
+            15.0,
+            39.9
+          ],
+          "h2_team_vs_opp": [
+            24.3,
+            21.9
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 23.3,
+              "opp_pressure": 7.6,
+              "intensity": 25.5
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 19.2,
+              "opp_pressure": 67.6,
+              "intensity": 70.5
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 2.3,
+              "opp_pressure": 44.4,
+              "intensity": 40.6
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 28.8,
+              "opp_pressure": 21.3,
+              "intensity": 37.7
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 28.0,
+              "opp_pressure": 19.7,
+              "intensity": 37.3
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 16.0,
+              "opp_pressure": 24.6,
+              "intensity": 33.7
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        }
+      ],
+      "piste_19_post_score_behavior": {
+        "after_conceding_first": [
+          "vs Bayern München (1-3, 1er but encaissé 16')",
+          "vs Augsburg (2-1, 1er but encaissé 18')"
+        ],
+        "when_leading_by_2_plus": [
+          "vs Union Berlin (menant +2 à la 67', final 2-0)"
+        ]
+      }
+    },
+    "game_phase_breakdown_season": {
+      "matches_with_shotmap": 10,
+      "attack": {
+        "open_play_and_fastbreak": {
+          "goals": 16,
+          "shots": 99,
+          "xg": 11.07,
+          "xgot": 14.1,
+          "goal_share_pct": 76.2
+        },
+        "set_pieces": {
+          "goals": 3,
+          "shots": 52,
+          "xg": 5.49,
+          "xgot": 4.33,
+          "goal_share_pct": 14.3
+        },
+        "penalties": {
+          "goals": 0,
+          "shots": 1,
+          "xg": 0.79,
+          "xgot": 0.92,
+          "goal_share_pct": 0.0
+        },
+        "own_goals": {
+          "goals": 2,
+          "goal_share_pct": 9.5
+        }
+      },
+      "defense": {
+        "open_play_and_fastbreak": {
+          "goals": 7,
+          "shots": 72,
+          "xg": 8.84,
+          "xgot": 8.6,
+          "goal_share_pct": 70.0
+        },
+        "set_pieces": {
+          "goals": 3,
+          "shots": 29,
+          "xg": 2.41,
+          "xgot": 2.3,
+          "goal_share_pct": 30.0
+        },
+        "penalties": {
+          "goals": 0,
+          "shots": 0,
+          "xg": 0.0,
+          "xgot": 0.0,
+          "goal_share_pct": 0.0
+        },
+        "own_goals": {
+          "goals": 0,
+          "goal_share_pct": 0.0
+        }
+      },
+      "unknown_situations": [],
+      "goals_accounting_check": {
+        "gf_records": 21,
+        "gf_shotmap": 21,
+        "ga_records": 10,
+        "ga_shotmap": 10,
+        "exact_match": true
+      }
+    },
+    "piste_21b_shooting_form": {
+      "window": "last_5_league",
+      "per_match": [
+        {
+          "tag": "M-1",
+          "match_id": "5881229",
+          "opponent": "Elversberg",
+          "shots": 9,
+          "on_target": 5,
+          "xg_pre_shot": 0.87,
+          "xgot_post_shot": 0.27,
+          "goals": 1,
+          "shot_quality_delta": -0.6,
+          "conversion_delta": 0.73
+        },
+        {
+          "tag": "M-2",
+          "match_id": "5881217",
+          "opponent": "Union Berlin",
+          "shots": 20,
+          "on_target": 14,
+          "xg_pre_shot": 2.58,
+          "xgot_post_shot": 3.11,
+          "goals": 1,
+          "shot_quality_delta": 0.53,
+          "conversion_delta": -2.11
+        },
+        {
+          "tag": "M-3",
+          "match_id": "5881206",
+          "opponent": "Augsburg",
+          "shots": 10,
+          "on_target": 6,
+          "xg_pre_shot": 1.19,
+          "xgot_post_shot": 1.33,
+          "goals": 2,
+          "shot_quality_delta": 0.14,
+          "conversion_delta": 0.67
+        },
+        {
+          "tag": "M-4",
+          "match_id": "5881200",
+          "opponent": "Bayern München",
+          "shots": 16,
+          "on_target": 11,
+          "xg_pre_shot": 1.01,
+          "xgot_post_shot": 1.05,
+          "goals": 0,
+          "shot_quality_delta": 0.04,
+          "conversion_delta": -1.05
+        },
+        {
+          "tag": "M-5",
+          "match_id": "5881188",
+          "opponent": "Bayer Leverkusen",
+          "shots": 11,
+          "on_target": 3,
+          "xg_pre_shot": 1.21,
+          "xgot_post_shot": 0.58,
+          "goals": 1,
+          "shot_quality_delta": -0.63,
+          "conversion_delta": 0.42
+        }
+      ],
+      "aggregate": {
+        "shots": 66,
+        "on_target": 39,
+        "xg_pre_shot": 6.85,
+        "xgot_post_shot": 6.33,
+        "goals": 5,
+        "shot_quality_delta": -0.52,
+        "conversion_delta": -1.33
+      },
+      "top_clinical_shooters": [
+        {
+          "player_id": 1526221,
+          "name": "Cyriaque Irié",
+          "shots": 4,
+          "on_target": 2,
+          "xg": 0.5,
+          "xgot": 0.77,
+          "goals": 1,
+          "delta_xgot_minus_xg": 0.26,
+          "delta_goals_minus_xg": 0.5
+        },
+        {
+          "player_id": 1134467,
+          "name": "Yuito Suzuki",
+          "shots": 5,
+          "on_target": 3,
+          "xg": 0.64,
+          "xgot": 0.99,
+          "goals": 1,
+          "delta_xgot_minus_xg": 0.35,
+          "delta_goals_minus_xg": 0.36
+        },
+        {
+          "player_id": 1302666,
+          "name": "Derry Scherhant",
+          "shots": 8,
+          "on_target": 8,
+          "xg": 0.65,
+          "xgot": 0.91,
+          "goals": 1,
+          "delta_xgot_minus_xg": 0.26,
+          "delta_goals_minus_xg": 0.35
+        }
+      ],
+      "top_wasteful_shooters": [
+        {
+          "player_id": 400625,
+          "name": "Vincenzo Grifo",
+          "shots": 4,
+          "on_target": 3,
+          "xg": 1.01,
+          "xgot": 0.97,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.04,
+          "delta_goals_minus_xg": -1.01
+        },
+        {
+          "player_id": 556524,
+          "name": "Lucas Höler",
+          "shots": 7,
+          "on_target": 3,
+          "xg": 0.95,
+          "xgot": 0.26,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.69,
+          "delta_goals_minus_xg": -0.95
+        },
+        {
+          "player_id": 864157,
+          "name": "Jan-Niklas Beste",
+          "shots": 7,
+          "on_target": 3,
+          "xg": 0.54,
+          "xgot": 0.0,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.54,
+          "delta_goals_minus_xg": -0.54
+        }
+      ]
+    },
+    "tactical_and_1v1_duels_last_3": {
+      "formation_frequent": "4-2-3-1",
+      "key_attackers_creators": [
+        {
+          "player_id": 1302666,
+          "name": "Derry Scherhant",
+          "position": "att",
+          "mins": 211,
+          "chances_created": 4,
+          "xa": 0.57,
+          "successful_dribbles": 3,
+          "was_fouled": 8,
+          "dispossessed": 1,
+          "dribbled_past": 0,
+          "ground_duels_won": 15,
+          "fouls_committed": 4,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 864157,
+          "name": "Jan-Niklas Beste",
+          "position": "att",
+          "mins": 244,
+          "chances_created": 7,
+          "xa": 0.43,
+          "successful_dribbles": 5,
+          "was_fouled": 2,
+          "dispossessed": 0,
+          "dribbled_past": 5,
+          "ground_duels_won": 12,
+          "fouls_committed": 0,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1269497,
+          "name": "Yannik Engelhardt",
+          "position": "mid",
+          "mins": 255,
+          "chances_created": 6,
+          "xa": 0.85,
+          "successful_dribbles": 0,
+          "was_fouled": 2,
+          "dispossessed": 2,
+          "dribbled_past": 2,
+          "ground_duels_won": 8,
+          "fouls_committed": 4,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1210893,
+          "name": "Igor Matanović",
+          "position": "att",
+          "mins": 194,
+          "chances_created": 1,
+          "xa": 0.07,
+          "successful_dribbles": 3,
+          "was_fouled": 3,
+          "dispossessed": 8,
+          "dribbled_past": 0,
+          "ground_duels_won": 13,
+          "fouls_committed": 4,
+          "yellow_cards": 2,
+          "red_cards": 0
+        },
+        {
+          "player_id": 556524,
+          "name": "Lucas Höler",
+          "position": "att",
+          "mins": 121,
+          "chances_created": 0,
+          "xa": 0.03,
+          "successful_dribbles": 1,
+          "was_fouled": 3,
+          "dispossessed": 0,
+          "dribbled_past": 0,
+          "ground_duels_won": 9,
+          "fouls_committed": 2,
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      ],
+      "key_defenders_pivots": [
+        {
+          "player_id": 1269497,
+          "name": "Yannik Engelhardt",
+          "position": "mid",
+          "mins": 255,
+          "chances_created": 6,
+          "xa": 0.85,
+          "successful_dribbles": 0,
+          "was_fouled": 2,
+          "dispossessed": 2,
+          "dribbled_past": 2,
+          "ground_duels_won": 8,
+          "fouls_committed": 4,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 303912,
+          "name": "Matthias Ginter",
+          "position": "def",
+          "mins": 270,
+          "chances_created": 0,
+          "xa": 0.06,
+          "successful_dribbles": 0,
+          "was_fouled": 3,
+          "dispossessed": 0,
+          "dribbled_past": 3,
+          "ground_duels_won": 7,
+          "fouls_committed": 1,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 643724,
+          "name": "Philipp Lienhart",
+          "position": "def",
+          "mins": 270,
+          "chances_created": 0,
+          "xa": 0.21,
+          "successful_dribbles": 0,
+          "was_fouled": 3,
+          "dispossessed": 0,
+          "dribbled_past": 2,
+          "ground_duels_won": 6,
+          "fouls_committed": 2,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1281090,
+          "name": "Philipp Treu",
+          "position": "def",
+          "mins": 175,
+          "chances_created": 3,
+          "xa": 0.11,
+          "successful_dribbles": 0,
+          "was_fouled": 5,
+          "dispossessed": 0,
+          "dribbled_past": 0,
+          "ground_duels_won": 9,
+          "fouls_committed": 1,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 307209,
+          "name": "Lukas Kübler",
+          "position": "def",
+          "mins": 81,
+          "chances_created": 0,
+          "xa": 0.01,
+          "successful_dribbles": 0,
+          "was_fouled": 0,
+          "dispossessed": 0,
+          "dribbled_past": 1,
+          "ground_duels_won": 5,
+          "fouls_committed": 4,
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      ],
+      "crosses_and_wing_share": {
+        "avg_crosses_per_match": 15.0,
+        "cross_accuracy_pct": 20.0
+      }
+    },
+    "defensive_anchors_season_audit": {
+      "total_league_matches": 10,
+      "anchors": [
+        {
+          "player_id": 1352996,
+          "name": "Mio Backhaus",
+          "role": "GK",
+          "starts_in_comp": 10,
+          "mins_in_comp": 900,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 303912,
+          "name": "Matthias Ginter",
+          "role": "DEF",
+          "starts_in_comp": 10,
+          "mins_in_comp": 900,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1281108,
+          "name": "Jordy Makengo",
+          "role": "DEF",
+          "starts_in_comp": 10,
+          "mins_in_comp": 900,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 602523,
+          "name": "Maximilian Eggestein",
+          "role": "MID",
+          "starts_in_comp": 10,
+          "mins_in_comp": 900,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 643724,
+          "name": "Philipp Lienhart",
+          "role": "DEF",
+          "starts_in_comp": 10,
+          "mins_in_comp": 866,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1269497,
+          "name": "Yannik Engelhardt",
+          "role": "MID",
+          "starts_in_comp": 9,
+          "mins_in_comp": 753,
+          "starts_share_pct": 90.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1281090,
+          "name": "Philipp Treu",
+          "role": "DEF",
+          "starts_in_comp": 8,
+          "mins_in_comp": 674,
+          "starts_share_pct": 80.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1134467,
+          "name": "Yuito Suzuki",
+          "role": "MID",
+          "starts_in_comp": 8,
+          "mins_in_comp": 624,
+          "starts_share_pct": 80.0,
+          "available_today": true
+        }
+      ]
+    },
+    "squad_and_availability": {
+      "top_season_producers": [
+        {
+          "player_id": 1210893,
+          "name": "Igor Matanović",
+          "role": "att",
+          "goals": 5,
+          "assists": 1,
+          "rating": 7.39,
+          "starts": 8,
+          "mins": 706,
+          "available_today": true
+        },
+        {
+          "player_id": 1302666,
+          "name": "Derry Scherhant",
+          "role": "att",
+          "goals": 2,
+          "assists": 3,
+          "rating": 7.38,
+          "starts": 10,
+          "mins": 762,
+          "available_today": true
+        },
+        {
+          "player_id": 1134467,
+          "name": "Yuito Suzuki",
+          "role": "mid",
+          "goals": 5,
+          "assists": 0,
+          "rating": 7.26,
+          "starts": 8,
+          "mins": 643,
+          "available_today": true
+        },
+        {
+          "player_id": 303912,
+          "name": "Matthias Ginter",
+          "role": "def",
+          "goals": 0,
+          "assists": 3,
+          "rating": 7.65,
+          "starts": 10,
+          "mins": 900,
+          "available_today": true
+        },
+        {
+          "player_id": 602523,
+          "name": "Maximilian Eggestein",
+          "role": "mid",
+          "goals": 3,
+          "assists": 0,
+          "rating": 7.35,
+          "starts": 10,
+          "mins": 900,
+          "available_today": true
+        },
+        {
+          "player_id": 1269497,
+          "name": "Yannik Engelhardt",
+          "role": "mid",
+          "goals": 2,
+          "assists": 1,
+          "rating": 7.25,
+          "starts": 9,
+          "mins": 753,
+          "available_today": true
+        },
+        {
+          "player_id": 1281108,
+          "name": "Jordy Makengo",
+          "role": "def",
+          "goals": 0,
+          "assists": 2,
+          "rating": 7.31,
+          "starts": 10,
+          "mins": 900,
+          "available_today": true
+        },
+        {
+          "player_id": 864157,
+          "name": "Jan-Niklas Beste",
+          "role": "att",
+          "goals": 0,
+          "assists": 2,
+          "rating": 7.28,
+          "starts": 10,
+          "mins": 726,
+          "available_today": true
+        }
+      ],
+      "unavailable_fotmob": [
+        {
+          "player_id": 848666,
+          "name": "Florent Muslija",
+          "type": "injury",
+          "expected_return": "Late December 2026",
+          "season_rating": null,
+          "starts_in_comp": 0
+        }
+      ],
+      "predicted_or_official_lineup": {
+        "lineup_type": "predicted",
+        "formation": "4-2-3-1",
+        "starters": [
+          {
+            "player_id": 1352996,
+            "name": "Mio Backhaus",
+            "position_id": 11,
+            "shirt_number": "1"
+          },
+          {
+            "player_id": 1281090,
+            "name": "Philipp Treu",
+            "position_id": 32,
+            "shirt_number": "29"
+          },
+          {
+            "player_id": 303912,
+            "name": "Matthias Ginter",
+            "position_id": 34,
+            "shirt_number": "28"
+          },
+          {
+            "player_id": 643724,
+            "name": "Philipp Lienhart",
+            "position_id": 36,
+            "shirt_number": "3"
+          },
+          {
+            "player_id": 1281108,
+            "name": "Jordy Makengo",
+            "position_id": 38,
+            "shirt_number": "33"
+          },
+          {
+            "player_id": 602523,
+            "name": "Maximilian Eggestein",
+            "position_id": 64,
+            "shirt_number": "8"
+          },
+          {
+            "player_id": 1269497,
+            "name": "Yannik Engelhardt",
+            "position_id": 66,
+            "shirt_number": "16"
+          },
+          {
+            "player_id": 864157,
+            "name": "Jan-Niklas Beste",
+            "position_id": 83,
+            "shirt_number": "19"
+          },
+          {
+            "player_id": 1134467,
+            "name": "Yuito Suzuki",
+            "position_id": 85,
+            "shirt_number": "14"
+          },
+          {
+            "player_id": 1302666,
+            "name": "Derry Scherhant",
+            "position_id": 87,
+            "shirt_number": "7"
+          },
+          {
+            "player_id": 1210893,
+            "name": "Igor Matanović",
+            "position_id": 115,
+            "shirt_number": "31"
+          }
+        ],
+        "bench": []
+      },
+      "piste_20_workload_flags": [
+        {
+          "player_id": 303912,
+          "name": "Matthias Ginter",
+          "last_3_league_mins": 270,
+          "season_mins": 900
+        },
+        {
+          "player_id": 602523,
+          "name": "Maximilian Eggestein",
+          "last_3_league_mins": 270,
+          "season_mins": 900
+        },
+        {
+          "player_id": 643724,
+          "name": "Philipp Lienhart",
+          "last_3_league_mins": 270,
+          "season_mins": 866
+        },
+        {
+          "player_id": 1281108,
+          "name": "Jordy Makengo",
+          "last_3_league_mins": 270,
+          "season_mins": 900
+        },
+        {
+          "player_id": 1352996,
+          "name": "Mio Backhaus",
+          "last_3_league_mins": 270,
+          "season_mins": 900
+        }
+      ],
+      "piste_21a_disciplinary_risks": [
+        {
+          "player_id": 1269497,
+          "name": "Yannik Engelhardt",
+          "last_3_fouls": 4,
+          "last_3_yellows": 1,
+          "last_3_dribbled_past": 2,
+          "referee_yellows_per_match": 3.97
+        },
+        {
+          "player_id": 307209,
+          "name": "Lukas Kübler",
+          "last_3_fouls": 4,
+          "last_3_yellows": 0,
+          "last_3_dribbled_past": 1,
+          "referee_yellows_per_match": 3.97
+        }
+      ]
+    },
+    "local_press": {
+      "status": "OK",
+      "city": "Freiburg im Breisgau",
+      "articles": [
+        {
+          "media_source": "TAG24",
+          "published_at_raw": "Sat, 28 Nov 2026 23:24:00 GMT",
+          "published_at_utc": "2026-11-28T23:24:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "RB Leipzig: Nach Sieg beim SC Freiburg Tabellenführer?",
+          "summary": "RB Leipzig könnte mit einem Sieg beim SC Freiburg am Ende des Tages durchaus Tabellenführer der Bundesliga werden. | TAG24 ...",
+          "quotes": "« Wir müssen auf unsere Situation schauen und uns auf unsere Spiele konzentrieren. Wir müssen nicht auf den FC Bayern schauen, sondern nur auf uns selbst » | « Wir wollen dominant auftreten, aggressiv spielen und nach vorne verteidigen. Am Ende müssen wir besser sein als der Gegner. »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 311,
+          "text": "RB Leipzig könnte mit einem Sieg beim SC Freiburg am Ende des Tages durchaus Tabellenführer der Bundesliga werden.\nLeipzig/Freiburg - Wie fit ist RB Leipzig am Ende der Englischen Woche? Wie oft wird Trainer Martin Demichelis (45) rotieren? Können sich die Sachsen ganz nach oben schieben? Fragen über Fragen vor dem Duell der Roten Bullen am Sonntagnachmittag beim SC Freiburg (15.30 Uhr/DAZN).\nKlar scheint aber schon jetzt, dass diese Spielzeit eine derjenigen sein könnte, wo die Tür aufgeht und die Meisterschaft durchaus drin ist. Die Bayern haben enormes Verletzungspech und haben auch am Samstag beim HSV wieder Punkte liegen lassen.\nDortmund, Freiburg, Leverkusen und eben RB sind in Lauerstellung und wollen konstant punkten, bis sich die Münchner eventuell rehabilitiert haben.\n\"Wir müssen auf unsere Situation schauen und uns auf unsere Spiele konzentrieren. Wir müssen nicht auf den FC Bayern schauen, sondern nur auf uns selbst\", sagte Demichelis zwar auf der Pressekonferenz vor dem Spiel im Breisgau. Doch ganz klar: Die Rasenballer wollen da sein, wenn die anderen patzen.\nSo hat es sich Red-Bull-Boss Oliver Mintzlaff (51) immer gewünscht, bislang konnten die Leipziger die Möglichkeiten in der Bundesliga aber noch nicht nutzen.\nEin Sieg beim formstarken SC wäre jedenfalls ein dickes Ausrufezeichen. Patzt auch der BVB am Sonntag gegen Bayer, wäre mit einem Sieg der Sprung an die Tabellenspitze für RB möglich.\nDemichelis: \"Wir wollen dominant auftreten, aggressiv spielen und nach vorne verteidigen. Am Ende müssen wir besser sein als der Gegner.\"\nTrotz angekündigter Rotation wird die Innenverteidigung der Sachsen gegen Freiburg im Vergleich zum 3:1 gegen Lens wohl aber gleich bleiben. Demichelis konnte verkünden, dass Abwehrmann Maxime Esteve (24) fit ist und spielen kann. Da Castello Lukeba (23) noch ausfällt, wird Willi Orban (34) neben dem Franzosen starten.\nMit recht großer Sicherheit wird auch Christopher Nkunku (29) wieder in der Startelf stehen, der zuletzt oft erst von der Bank gekommen war.",
+          "url": "https://www.tag24.de/sport/fussball/verein/rb-leipzig/rb-leipzig-bundesliga-tabellenfuehrer-jetzt-geht-der-blick-nach-ganz-oben-3553201",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Süddeutsche Zeitung",
+          "published_at_raw": "Sat, 28 Nov 2026 19:30:00 GMT",
+          "published_at_utc": "2026-11-28T19:30:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Fußball-Bundesliga - RB mit Respekt und ohne Lukeba zum Top-Spiel nach Freiburg",
+          "summary": "Leipzig (dpa) - Mit gehörigem Respekt und ohne Innenverteidiger Castello Lukeba reist Fußball -Bundesligist RB Leipzig am Sonntag (15.30 Uhr/DAZN) zum Top-Spiel zum SC Freiburg. Beim Tabellendritten ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 153,
+          "text": "Nur selten gewinnen die Leipziger Duelle gegen die Spitzenmannschaften der Bundesliga. Das soll sich in der Partie beim Tabellendritten ändern.\n.css-kju29b{font-weight:700;} Direkt aus dem dpa-Newskanal: Dieser Text wurde automatisch von der Deutschen Presse-Agentur (dpa) übernommen und von der SZ-Redaktion nicht bearbeitet.\nLeipzig (dpa) - Mit gehörigem Respekt und ohne Innenverteidiger Castello Lukeba reist Fußball -Bundesligist RB Leipzig am Sonntag (15.30 Uhr/DAZN) zum Top-Spiel zum SC Freiburg . Beim Tabellendritten wollen die Sachsen ihre starken Ergebnisse der vergangenen Wochen bestätigen und den unmittelbaren Kontakt zur Tabellenspitze behalten.\nTrainer Martin Demichelis fordert von seinem Team einen erwachsenen Auftritt und endlich mal einen Dreier in einem Top-Spiel. Sein Team habe die Chance, einen großen Schritt nach vorn zu machen gegen eine sehr gute Mannschaft, sagte der Argentinier, der als Spieler sowohl sein erstes Bundesliga -Tor als auch sein letztes gegen die Breisgauer erzielt hatte. Verzichten muss er weiter auf Lukeba, dessen Knieprellung noch nicht auskuriert ist.",
+          "url": "https://www.sueddeutsche.de/sport/fussball-bundesliga-rb-mit-respekt-und-ohne-lukeba-zum-top-spiel-nach-freiburg-dpa.urn-newsml-dpa-com-20090101-261129-930-66967",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "feverpitch",
+          "published_at_raw": "Sat, 28 Nov 2026 16:00:00 GMT",
+          "published_at_utc": "2026-11-28T16:00:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "SC Freiburg – RB Leipzig im TV: Anstoßzeit, Sender und Statistik",
+          "summary": "statt. Fever Pit'ch analysiert, was man zu SC Freiburg – RB Leipzig wissen muss. Freiburg hat in Elversberg 1:0 gewonnen, Igor Matanovic traf nach 68 Minuten, die besseren Chancen hatte Elversberg. Ma ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 317,
+          "text": "Alles Wichtige, was man zu SC Freiburg – RB Leipzig wissen muss\nDie Bundesliga-Paarung SC Freiburg – RB Leipzig findet\nstatt. Fever Pit'ch analysiert, was man zu SC Freiburg – RB Leipzig wissen muss.\nFreiburg hat in Elversberg 1:0 gewonnen , Igor Matanovic traf nach 68 Minuten, die besseren Chancen hatte Elversberg. Matanovic: „Jetzt gewinnst du halt die dreckigen Dinger.“ In der Conference League schlug Freiburg am Donnerstag Twente Enschede 2:1 , Jan-Niklas Beste traf in der Nachspielzeit. Es war der sechste Pflichtspielsieg in Folge, Trainer Julian Schuster: „Wer darauf keinen Bock hat, den muss man nicht verstehen.“ Am Mittwoch folgt das Achtelfinale im DFB-Pokal in Kaiserslautern. Freiburg ist mit 22 Punkten Dritter, punktgleich mit Bayern. Leipzig hat Union 5:1 geschlagen , der vierte Bundesliga-Sieg in Folge; Brajan Gruda traf und bereitete ein Tor vor, mit seiner Wahl zum Spieler des Spiels war Trainer Martín Demichelis „nicht der Meinung“ . In der Champions League gewann Leipzig am Dienstag 3:1 gegen Lens . 32 Tore in zehn Bundesligaspielen sind die meisten der Liga, im Fever Pit'ch Podcast vermisst Leipzig-Insider Ullrich Kroemer trotzdem das Pressing : „RB braucht hohe Balleroberungen .“ Auswärts hat Leipzig in dieser Bundesliga-Saison zwei von fünf Spielen gewonnen. Leipzig ist mit 21 Punkten Vierter.\n24 Pflichtspiele: fünf Siege für Freiburg, fünf Remis, 14 Siege für Leipzig, 26:50 Tore. Die letzten beiden gewann jeweils die Heimmannschaft, Leipzig 2:0 im Januar 2026, Freiburg 4:1 im Mai 2026.\nAlle neun Spiele des Spieltags im Überblick: 11. Bundesliga-Spieltag: Alle Spiele, alle Termine und alle TV-Übertragungen\nDer 22-Jährige erzielt als erster Spieler für Paderborn einen Dreierpack in der Bundesliga.\nFußball als existenzielles Geschehen: Texte aus 25 Jahren, die über das Spiel lachen, ohne es lächerlich zu machen.\nDie Fußball-Woche war schon Geschichte. Jetzt startet sie mit Liveübertragungen, Digitalangeboten und Fokus auf Berlins Amateure neu. Gerd Thomas war dabei.\nAlles Wichtige, was man zu Borussia Dortmund – Bayer Leverkusen wissen muss",
+          "url": "https://www.feverpitch.de/sc-freiburg-rb-leipzig-2026-27/",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "news.de",
+          "published_at_raw": "Sat, 28 Nov 2026 12:28:00 GMT",
+          "published_at_utc": "2026-11-28T12:28:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "SC Freiburg - RB Leipzig im Live-Stream und TV: Gehen die Punkte heute nach Leipzig oder bleiben bei Freiburg?",
+          "summary": "Das heutige Spiel des SC Freiburg und von RB Leipzig vor dem Start: Hier finden Sie alle Teaminfos, die Tabelle und Übertragungszeiten in TV und Stream zur Begegnung des 11. Spieltags der Bundesliga.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 568,
+          "text": "Das heutige Spiel des SC Freiburg und von RB Leipzig vor dem Start: Hier finden Sie alle Teaminfos, die Tabelle und Übertragungszeiten in TV und Stream zur Begegnung des 11. Spieltags der Bundesliga.\nErstellt von Danny Büchel - 29.11.2026, 10.28 Uhr\nZum 11. Spieltag der Bundesliga gastiert heute Nachmittag, 29.11.2026 um 15:30 Uhr RB Leipzig im Europa-Park-Stadion beim Hausherren SC Freiburg . Beide Teams wollen hier natürlich etwas der Begegnung mitnehmen, bestenfalls also einen Sieg und 3 Punkte. 5°C soll es heute in Freiburg haben. Laut Wettervorhersage wird es zum Spielbeginn leicht regnerisch. Dem Spiel und auch der Stimmung im Stadion wird das trübe Wetter aber sicherlich keinen Abbruch tun. Auf entsprechende Kleidung sollte man als Zuschauer im Stadion vielleicht trotzdem nicht vberzichten.\nDrei Siege und zwei Niederlagen können die Breisgauer aus den letzten Spielen vorweisen. Doch diese Bilanz ist durchaus ausbaufähig. Beim letzten Match gab es für die heutigen Hausherren einen Auswärtssieg. Mit 1:0 gewann der SC Freiburg gegen SV 07 Elversberg. Die Leipziger hingegen konnten in ihre Bilanz zuletzt vier Siege und eine Niederlage eintragen. Mit 5:1 gab es am letzten Spieltag für RB Leipzig einen Sieg gegen 1. FC Union Berlin. Ein Blick auf die Tabelle der Bundesliga verrät: Beide Teams sind hier vor dem Match Tabellennachbarn. Rang 3 hat der SC Freiburg inne (22 Punkte). Leipzig landete nach dem letzten Spiel mit 21 Zählern auf dem 4. Platz der Tabelle. window.cleverpushEmailConfig = { channelId: 'xTgcMLd3hAjeZJwqP' };\nFußballfans kommen als Abonnenten von Sky beziehungsweise DAZN in gewohnter Weise in den Genuss von Live- Fußball der Bundesliga der Saison 26/27.\nSchauen Sie auch auf den Online-Kanälen des SC Freiburg und von RB Leipzig vorbei, um besondere Einblicke und eigene Spieltags-Zusammenfassungen zu erhalten.\nTickets für Heimspiele und auch Auswärtsfahrten Ihres Lieblingsvereins erhalten Sie natürlich über den offiziellen Ticketshop auf der Vereinswebseite. Verzichten Sie wenn möglich auf den Kartenkauf bei externen Ticketbörsen und –vermittlern. Hier müssen Sie mit teils erheblichen Mehrkosten rechnen und tragen zudem meist das gesamte Risiko, wenn es Probleme mit den Tickets gibt. Mit etwas Glück und unter bestimmten Umständen erhalten Sie auch kurzfristig noch Tickets über den offiziellen Shop des Vereins.\nEintrittskarten für Freiburg und weiterführende Infos, wie auch für das anstehende Spiel am 11. Spieltag gegen RBL, finden Sie im Onlineshop des SC Freiburg . Ebenso hält RB Leipzig Stadiontickets und alles Wissenswerte dazu auf der offiziellen Webpräsenz für Sie bereit. Oftmals existiert auch eine offizielle Ticketbörse, in der man unter Umständen noch kurz vor dem Spieltag ein Ticket von einem verhinderten Fan ergattern kann.\nIm Allgemeinen sind Sie bei einer Stadionanreise mit dem Öffentlichen Personennahverkehr gut beraten. In einigen Eintrittskarten steckt das ÖPNV-Ticket sogar schon mit drin. Infos hierzu erhalten Sie möglicherweise direkt auf dem Ticket oder im Ticket-Shop des des SC Freiburg . Bei einer Anreise mit Bus oder Bahn umgehen Sie den oft massiven und lästigen Verkehr rund ums Stadion. Beachten Sie auch die Hinweise zu Shuttle- und Sonderbussen, die viele Vereine anbieten. Beispielsweise vom Hauptbahnhof zur Spielstätte und ähnliches. Auf der Vereins-Webseite finden Sie natürlich auch alles Wissenswerte zu den restlichen Park- und Anfahrtsmöglichkeiten.\n+++ Redaktioneller Hinweis: Dieser Bericht der Bundesliga wurde auf der Basis von aktuellen FuPa-Daten generiert und wird nach Abpfiff mit allen Infos zum Spiel aktualisiert. Zeitpunkt der Datenübermittlung: 29.11.2026, 10:28 Uhr. Bei Fragen oder Anmerkungen wenden Sie sich bitte an hinweis@news.de +++\nErfahren Sie hier mehr über die journalistischen Standards und die Redaktion von news.de.",
+          "url": "https://www.news.de/sport/860224903/sc-freiburg-rb-leipzig-heute-im-live-stream-tv-uebertragung-vorbericht-und-tabelle-am-29-11-2026-in-der-bundesliga-26-27/1/",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Südwestrundfunk",
+          "published_at_raw": "Sat, 28 Nov 2026 01:56:00 GMT",
+          "published_at_utc": "2026-11-28T01:56:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Der SC Freiburg ein Spitzenteam? Nur eine Sache fehlt noch",
+          "summary": "Der SC Freiburg hat sich in der Bundesliga oben festgesetzt. Nur in den Top-Spielen setzte es bislang Niederlagen. In der Partie gegen RB Leipzig soll nun der erste Big Win her. Und die Chancen stehen ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 617,
+          "text": "Der SC Freiburg hat sich in der Bundesliga oben festgesetzt. Nur in den Top-Spielen setzte es bislang Niederlagen. In der Partie gegen RB Leipzig soll nun der erste Big Win her. Und die Chancen stehen gut.\nZehn Spiele, 22 Punkte und Tabellenplatz drei. Die Zahlen sprechen eine klare Sprache: Auf dem Papier ist der SC Freiburg in dieser Spielzeit ein Top-Club. Nach knapp einem Drittel der Saison liegt das Team von Julian Schuster gleichauf mit dem FC Bayern.\nIm direkten Duell mit dem Rekordmeister setzte es jedoch eine 1:3-Niederlage in der heimischen Arena. Auch beim 1:2 bei Bayer Leverkusen (aktuell Fünfter) gab es nichts zu holen. Die Spitzenspiele gingen bisher also an den Gegner, das soll sich am Sonntag ab 15:30 Uhr ändern, wenn der Vierte RB Leipzig in Freiburg gastiert ( Liveticker und Audiostream auf sportschau.de ).\nSchon in der vergangenen Saison hatte es für die Breisgauer in den Spielen gegen die Top-Clubs der Liga nur wenig Zählbares gegeben. In den acht Spielen gegen die ersten Vier gelangen zwei Siege: Ganz früh in der Spielzeit gegen den VfB Stuttgart und am letzten Spieltag gegen Leipzig (4:1), das zu diesem Zeitpunkt bereits für die Königsklasse qualifiziert war.\nAm Sonntag werden die Sachsen wohl ein deutlich härterer Gegner sein als seinerzeit im Mai. Für die Freiburger ist es die nächste Reifeprüfung, auf die sich das Schuster-Team jedoch sehr gut vorbereitet präsentiert. In den beiden Spielen nach der Länderspielpause zeigte der Sport-Club eben jene Qualität, die Spitzenteams zugeschrieben wird. Weder beim 1:0 in Elversberg noch beim 2:1 gegen Twente Enschede in der Conference League spielten die Breisgauer die Sterne vom Himmel, setzten sich letztlich aber trotzdem durch.\nIn beiden Spielen zeigten sich die Akteure effizient und holten das Maximum heraus. Schon nach dem Abpfiff in Elversberg antwortete Matchwinner Igor Matanovic auf die Frage, ob der Sport-Club ein Spitzenteam sei, sehr knapp: \"Ja.\" Dass er mit dieser Einschätzung zumindest nicht ganz verkehrt liegt, bewies der Bundesligist gegen Enschede. Die Niederländer triezten den Sport-Club mit extrem aggressivem Pressing und vertikalem Spiel in die Spitze. In der ersten Halbzeit bewahrte Keeper Mio Backhaus die Gastgeber gleich mehrmals vor einem Gegentreffer. In der Offensive zeigten sich die Freiburger eiskalt: Einen traumhaften Konter über Matanovic und Yuito Suzuki schloss Cyriaque Irié zur Führung ab.\nNach dem Ausgleich in der zweiten Halbzeit drängte der SC auf den Siegtreffer und wurde spät belohnt. Trainer Julian Schuster kam dabei einmal mehr die Breite des Kaders zugute. Mit Derry Scherhant konnte er einen Akteur aufs Feld schicken, der aktuell zum Stammpersonal der deutschen Nationalmannschaft gehört - schon verrückt. Und eben dieser holte in der Schlussminute den Elfmeter heraus, in dessen Folge Niklas Beste nach Matthias Ginters Fehlschuss den Ball zum umjubelten 2:1 ins kurze Eck drosch.\nEinmal mehr hatte der Sport-Club ein enges Spiel gewonnen, weil er bis zum Abpfiff an den Sieg glaubte und die 90 Minuten ebenso geduldig wie intensiv zu Ende brachte. Auch beim Erfolg gegen den FC Schalke 04 setzte sich das Schuster-Team spät, aber verdient durch. Weil es einen extrem ausgeprägten Glauben an die eigene Stärke hat, wie es Schuster schon mehrmals betont hat - was den Trainer zurecht stolz macht.\nDer SC Freiburg gewinnt ein am Ende dramatisches Duell gegen Twente Enschede. Im Mittelpunkt steht auch eine Unsportlichkeit, gegen die Christian Günter härtere Sanktionen fordert.\nGegen Enschede bewiesen die Freiburger zudem eine bemerkenswerte Resilienz. Die starken Niederländer brachten den Bundesligisten zwar zum Wanken, gefallen ist er aber nicht. Neben Mio Backhaus durften sich das vor allem zwei andere Akteure auf die Fahne schreiben: Suzuki und Matanovic.\nBeide Profis wurden vor den Freiburger Treffern hart attackiert, verzichteten aber darauf, billig ein Foul zu ziehen, sondern setzten sich durch und spielten weiter. Matanovic wurde",
+          "url": "https://www.swr.de/sport/fussball/sc-freiburg-spitzenteam-100.html",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "RBlive",
+          "published_at_raw": "Fri, 27 Nov 2026 07:38:00 GMT",
+          "published_at_utc": "2026-11-27T07:38:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Bundesliga-Topspiel RB Leipzig gegen SC Freiburg: Übertragung live in Stream, TV und Radio",
+          "summary": "RB Leipzig spielt an diesem Sonntag (29. November 2026) gegen den SC Freiburg. Hier können Sie das Spiel live verfolgen – im TV, Radio und Livestream.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 348,
+          "text": "RB Leipzig spielt an diesem Sonntag (29. November 2026) gegen den SC Freiburg. Hier können Sie das Spiel live verfolgen – im TV, Radio und Livestream.\nLeipzig/Freiburg/sid/ukr – Martin Demichelis sieht im Spitzenspiel beim SC Freiburg eine Bewährungsprobe für den Fußball-Bundesligisten RB Leipzig. Nach vier Bundesligasiegen in Serie will der Trainer am Sonntag (15.30 Uhr) auch gegen einen direkten Konkurrenten aus der Spitzengruppe bestehen. „Jetzt sind wir eine andere Mannschaft”, sagte der Argentinier mit Blick auf die bisherigen Auswärtsniederlagen bei Bayern München (1:6) und Bayer Leverkusen (0:2): „Jetzt ist es eine Möglichkeit, um zu wachsen.”\nLesen Sie hier: Demichelis ruft den Vormärz aus\nMit einem Sieg beim Tabellendritten würden die Sachsen, die mit 32 Treffern die beste Offensive der Bundesliga stellen, an den Breisgauern vorbeiziehen. Doch auch Freiburg, das am Donnerstag in der Conference League durch ein Last-Minute-Sieg gegen Twente Enschede (2:1) den sechsten Pflichtspielerfolg in Serie gefeiert hatte, strotzt vor Selbstvertrauen. „Sie haben keinen Starspieler, sind alle fleißig”, sagte Demichelis: „Wenn man sich den Siegtreffer ansieht, wie sie gefeiert haben, dann sieht man, dass sie ein Team sind.”\nLesen Sie hier: Die mögliche RB-Aufstellung gegen Freiburg\nHier erfahren Sie, wo Sie die Begegnung zwischen RB Leipzig und dem SC Freiburg im Fernsehen, Radio und Livestream live verfolgen können.\nDas Spiel an diesem Sonntag, 29. November 2026 , wird exklusiv bei DAZN 1 im Pay-TV gezeigt. Die Vorberichte sehen Sie schon ab 14.45 Uhr. Als Kommentator begleitet Tom Kirsten die Begegnung, Experte ist der ehemalige Freiburger Torjäger Nils Petersen, Moderator Tobi Wahnschaffe. DAZN zeigt das Spiel zwischen RB Leipzig und dem SC Freiburg auch im Live-Stream.\nEine Übertragung im frei empfangbaren Fernsehen oder im kostenlosen Live-Stream gibt es für SC Freiburg gegen RB Leipzig am Sonntag nicht. Nach Spielschluss gibt es Zusammenfassungen im Free-TV. Am Sonntagabend fassen ARD sowie dritte Programme ab frühestens 21.15 Uhr die beiden Sonntagspartien zusammen.\nAlle Partien von RB Leipzig überträgt das Vereinsradio bullenfunk.fm . Zudem übertragen die dritten Programme der ARD wie MDR aktuell und SWR info live im Hörfunk. Die ARD-Sportschau streamt die Spiele auch live im Audiostream als Einzelspiel oder Konferenz.",
+          "url": "https://rblive.de/live/bundesliga-topspiel-rb-leipzig-gegen-sc-freiburg-ubertragung-live-in-stream-tv-und-radio-3726875",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "BILD.de",
+          "published_at_raw": "Thu, 26 Nov 2026 15:20:00 GMT",
+          "published_at_utc": "2026-11-26T15:20:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "SC Freiburg: Beste trifft nach Elfer-Wahnsinn zum 2:1",
+          "summary": "Der SC Freiburg schlägt Twente Enschede 2:1 und feiert den 14. Europa-Heimsieg in Folge. Jan-Niklas Beste trifft in der Nachspielzeit nach Elfmeter-Drama.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 366,
+          "text": "Freiburg – Die Serie geht weiter! Der SC Freiburg besiegt Twente Enschede in der Conference League mit 2:1. Nach 13 Heimsiegen am Stück in Europa gelingt gegen den Holland-Klub auch Sieg Nummer 14. In der Nachspielzeit bringt Niklas Beste nach einem Elfer-Wahnsinn den umjubelten Siegtreffer. Grund für den Sieg ist wieder einmal die Effizienz der Breisgauer – und ein starker Mio Backhaus. Fass mir den Artikel zusammen\nEin blitzsauberer Konter über drei Stationen bringt das frühe 1:0. Nach einer Vorlage von Suzuki vollendet Cyriaque Irié eiskalt (11.). Nur wenige Momente zuvor bewahrt Torwart Mio Backhaus die Freiburger mit einer Top-Parade vor dem Rückstand. In der ersten Hälfte spricht nur das Ergebnis für den SC, denn Enschede ist besser im Spiel. Freiburg kann sich aber auf Backhaus verlassen.\nMio Backhaus (22/r.) parierte einige Male glänzend\nCyriaque Irié (21) überwindet Enschede-Keeper Joel Drommel (30) beim 1:0\nBeim Tabellendritten der holländischen Eredivisie stürmt mit Wout Weghorst ein alter Bekannter aus der Bundesliga. Für Wolfsburg und Hoffenheim lief der Oranje-Nationalspieler auf, lieferte sich mit Freiburgs Innenverteidiger Matthias Ginter schon so einige Duelle im deutschen Oberhaus. Er kann in der ersten Halbzeit aber nicht treffen, genauso wie seine Nebenleute. In der zweiten Halbzeit drückt Enschede weiter und belohnt sich. Ein Traum-Freistoß von Younes Taha bringt das 1:1 (62.).\nAm Ende drückt Freiburg mehr und belohnt sich! Matthias Ginter tritt in der Nachspielzeit zum Elfmeter an – und vergibt. Doch im folgenden Gewusel trifft Jan-Niklas Beste zum 2:1-Siegtreffer. Riesen-Jubel bricht aus. Zuvor bearbeiten die Holländer den Elfmeterpunkt, es kommt zu einer Rudelbildung. Ginter bleibt nicht kalt, doch Beste schon! Warum Beste nach Ginters Elfmeter treffen durfte\nVor dem Spiel setzt die Freiburger Fanszene das erste Statement. Mit einem riesigen Banner „UEFA Mafia: Football for fans - not for profit“ zeigen sie ihre Ablehnung gegen den aus ihrer Sicht profitgierigen Verband. Was könnte ich als Nächstes lesen?\nDie Choreo der Freiburger Fans vor dem Anpfiff\nSC-Coach Julian Schuster wechselt im Vergleich zum 1:0-Sieg gegen Elversberg auf sechs Positionen. Auch der zweite Anzug sitzt. Freiburg schiebt sich mit dem Sieg in Richtung der Spitzenplätze der Conference League, ist punktgleich mit Enschede.\nHaben Sie Fehler entdeckt? Möchten Sie etwas kritisieren? Dann schreiben Sie uns gerne!",
+          "url": "https://www.bild.de/sport/fussball/sc-freiburg-beste-trifft-nach-elfer-wahnsinn-zum-2-1-6b08908016547ab44c00e953",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "WELT",
+          "published_at_raw": "Thu, 26 Nov 2026 07:44:00 GMT",
+          "published_at_utc": "2026-11-26T07:44:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "SC Freiburg - RB Leipzig: Duell der Schwergewichte - Bundesliga",
+          "summary": "Beendet der SC Freiburg den jüngsten Triumphzug des Gegners? RB Leipzig wandelte zuletzt auf dem Erfolgspfad. Letzte Woche siegte der SCF gegen den SV 07 Elversberg mit 1:0.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 239,
+          "text": "Beendet der SC Freiburg den jüngsten Triumphzug des Gegners? RB Leipzig wandelte zuletzt auf dem Erfolgspfad. Letzte Woche siegte der SCF gegen den SV 07 Elversberg mit 1:0.\nSomit nimmt Freiburg mit 22 Punkten den dritten Tabellenplatz ein. Am letzten Samstag holte Leipzig drei Punkte gegen den 1. FC Union Berlin (5:1).\nAngesichts der guten Heimstatistik (4-0-1) dürfte der SC Freiburg selbstbewusst antreten. Wer das Heimteam als Gegner hat, kann sich auf eine harte Partie einstellen. Schon 22 Gelbe Karten kassierte die Mannschaft in dieser Saison. Dass die Abwehr ein gut funktionierender Mannschaftsteil von Freiburg ist, zeigt sich daran, dass sie bislang nur zehn Gegentore zugelassen hat. Der Ertrag der letzten Spiele ist grundsolide – neun Punkte aus den letzten fünf Partien holte der SCF.\nMit beeindruckenden 32 Treffern stellt RB den besten Angriff der Bundesliga. Mit vier Siegen in Folge ist der Gast so etwas wie die „Mannschaft der Stunde“.\nÜber drei Treffer pro Spiel – diese Wahnsinnstorausbeute legt RB Leipzig vor. Der SC Freiburg muss sich definitiv etwas einfallen lassen, um die Offensivabteilung von Leipzig zu stoppen. RB liegt Freiburg dicht auf den Fersen und könnte den SC Freiburg bei einem Sieg in der Tabelle überholen. Beide Teams fuhren in dieser Saison bisher sieben Siege ein.\nAuf dem Papier ist ein Favorit nicht auszumachen. Welches Team holt sich auf dem Platz am Ende den Sieg?\nDieser Artikel wurde automatisch von unserem Partner Retresco anhand von Spieldaten erstellt.",
+          "url": "https://www.welt.de/sport/fussball/bundesliga/article6b08539b78855274ac4abaa9/sc-freiburg-rb-leipzig-duell-der-schwergewichte-bundesliga.html",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        }
+      ]
+    }
+  },
+  "away": {
+    "team_id": 178475,
+    "name": "RB Leipzig",
+    "canonical_press_name": "RB Leipzig",
+    "coach": {
+      "current_name": "Martín Demichelis",
+      "matches_in_comp": 10,
+      "record_in_comp": "7W-0D-3L",
+      "piste_7_new_coach_active": false,
+      "coach_history": [
+        {
+          "season": "2026/2027",
+          "coach_name": "Martín Demichelis",
+          "league": "Bundesliga",
+          "wins": 7,
+          "draws": 0,
+          "losses": 3,
+          "points_per_game": 2.1,
+          "win_pct": 0.7
+        },
+        {
+          "season": "2025/2026",
+          "coach_name": "Ole Werner",
+          "league": "Bundesliga",
+          "wins": 20,
+          "draws": 5,
+          "losses": 9,
+          "points_per_game": 1.91,
+          "win_pct": 0.59
+        },
+        {
+          "season": "2024/2025",
+          "coach_name": "Zsolt Löw",
+          "league": "Bundesliga",
+          "wins": 2,
+          "draws": 3,
+          "losses": 2,
+          "points_per_game": 1.29,
+          "win_pct": 0.29
+        },
+        {
+          "season": "2024/2025",
+          "coach_name": "Marco Rose",
+          "league": "Bundesliga",
+          "wins": 11,
+          "draws": 9,
+          "losses": 7,
+          "points_per_game": 1.56,
+          "win_pct": 0.41
+        },
+        {
+          "season": "2023/2024",
+          "coach_name": "Marco Rose",
+          "league": "Bundesliga",
+          "wins": 19,
+          "draws": 8,
+          "losses": 7,
+          "points_per_game": 1.91,
+          "win_pct": 0.56
+        }
+      ]
+    },
+    "rest_and_fatigue_piste_5": {
+      "hours_since_last_match_all_comps": 114.5,
+      "last_match_all_comps": {
+        "match_id": "6106325",
+        "competition": "Champions League",
+        "utc_time": "2026-11-24T20:00:00Z",
+        "is_home": true,
+        "opponent": "Lens",
+        "score": "3 - 1"
+      },
+      "under_96h": false,
+      "recent_14d_matches_count": 2,
+      "line_by_line_minutes_last_midweek": {
+        "applicable": false,
+        "defense_midfield_starters_mins": [],
+        "attack_starters_mins": []
+      }
+    },
+    "season_splits": {
+      "home": {
+        "n": 5,
+        "wdl": "5 - 0 - 0",
+        "win_pct": "100 %",
+        "points_total": 15,
+        "points_per_match": 3.0,
+        "goals": "23 : 2",
+        "avg_gf": 4.6,
+        "avg_ga": 0.4,
+        "btts": "20 %",
+        "cs": "80 %",
+        "fts": "0 %",
+        "h1_goals": "10 : 1",
+        "h1_gf_avg": 2.0,
+        "h1_ga_avg": 0.2,
+        "h1_any": "80 %",
+        "h1_sc_conc": "80 % / 20 %",
+        "h2_goals": "13 : 1",
+        "h2_gf_avg": 2.6,
+        "h2_ga_avg": 0.2,
+        "h2_any": "100 %",
+        "h2_sc_conc": "100 % / 20 %",
+        "gf_dist": {
+          "0": "0 %",
+          "1": "0 %",
+          "2": "0 %",
+          "3": "20 %",
+          "4+": "80 %"
+        },
+        "ga_dist": {
+          "0": "80 %",
+          "1": "0 %",
+          "2": "20 %",
+          "3+": "0 %"
+        },
+        "corners_avg_for_against": [
+          4.6,
+          5.4
+        ],
+        "big_chances_avg_for_against": [
+          5.0,
+          2.4
+        ],
+        "yellows_avg": 1.0,
+        "reds_total": 0,
+        "fouls_avg": 10.6
+      },
+      "away": {
+        "n": 5,
+        "wdl": "2 - 0 - 3",
+        "win_pct": "40 %",
+        "points_total": 6,
+        "points_per_match": 1.2,
+        "goals": "9 : 12",
+        "avg_gf": 1.8,
+        "avg_ga": 2.4,
+        "btts": "60 %",
+        "cs": "20 %",
+        "fts": "20 %",
+        "h1_goals": "2 : 6",
+        "h1_gf_avg": 0.4,
+        "h1_ga_avg": 1.2,
+        "h1_any": "100 %",
+        "h1_sc_conc": "40 % / 80 %",
+        "h2_goals": "7 : 6",
+        "h2_gf_avg": 1.4,
+        "h2_ga_avg": 1.2,
+        "h2_any": "100 %",
+        "h2_sc_conc": "80 % / 60 %",
+        "gf_dist": {
+          "0": "20 %",
+          "1": "40 %",
+          "2": "20 %",
+          "3": "0 %",
+          "4+": "20 %"
+        },
+        "ga_dist": {
+          "0": "20 %",
+          "1": "20 %",
+          "2": "20 %",
+          "3+": "40 %"
+        },
+        "corners_avg_for_against": [
+          6.2,
+          5.8
+        ],
+        "big_chances_avg_for_against": [
+          4.0,
+          3.6
+        ],
+        "yellows_avg": 1.0,
+        "reds_total": 0,
+        "fouls_avg": 10.0
+      },
+      "total": {
+        "n": 10,
+        "wdl": "7 - 0 - 3",
+        "win_pct": "70 %",
+        "points_total": 21,
+        "points_per_match": 2.1,
+        "goals": "32 : 14",
+        "avg_gf": 3.2,
+        "avg_ga": 1.4,
+        "btts": "40 %",
+        "cs": "50 %",
+        "fts": "10 %",
+        "h1_goals": "12 : 7",
+        "h1_gf_avg": 1.2,
+        "h1_ga_avg": 0.7,
+        "h1_any": "90 %",
+        "h1_sc_conc": "60 % / 50 %",
+        "h2_goals": "20 : 7",
+        "h2_gf_avg": 2.0,
+        "h2_ga_avg": 0.7,
+        "h2_any": "100 %",
+        "h2_sc_conc": "90 % / 40 %",
+        "gf_dist": {
+          "0": "10 %",
+          "1": "20 %",
+          "2": "10 %",
+          "3": "10 %",
+          "4+": "50 %"
+        },
+        "ga_dist": {
+          "0": "50 %",
+          "1": "10 %",
+          "2": "20 %",
+          "3+": "20 %"
+        },
+        "corners_avg_for_against": [
+          5.4,
+          5.6
+        ],
+        "big_chances_avg_for_against": [
+          4.5,
+          3.0
+        ],
+        "yellows_avg": 1.0,
+        "reds_total": 0,
+        "fouls_avg": 10.3
+      }
+    },
+    "causal_facts_auto": [
+      {
+        "team": "RB Leipzig",
+        "num": "6",
+        "fact": "matchs consécutifs en marquant",
+        "why": "Pourquoi : adv. récents : Schalke 04, Augsburg, Union Berlin ; 5.5 gr. occ. créées/m vs 3.7 subies/m ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "RB Leipzig",
+        "num": "4",
+        "fact": "matchs consécutifs sans défaite",
+        "why": "Pourquoi : adv. récents : Schalke 04, Augsburg, Union Berlin ; 6.2 gr. occ. créées/m vs 2.5 subies/m ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "RB Leipzig (Ext.)",
+        "num": "3",
+        "fact": "matchs (ext.) de suite en marquant",
+        "why": "Pourquoi : adv. récents : Bayern München, Schalke 04, Union Berlin ; 6.0 gr. occ. créées/m vs 4.0 subies/m ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "RB Leipzig (Ext.)",
+        "num": "5/5",
+        "fact": "matchs (ext.) avec but en 1re mi-temps (2 M : 6 E)",
+        "why": "Pourquoi : adv. récents : Bayern München, Schalke 04, Union Berlin ; 4.0 gr. occ. créées/m vs 3.6 subies/m ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "RB Leipzig (Ext.)",
+        "num": "7/9",
+        "fact": "buts marqués (ext.) en 2e mi-temps (2 en 1re MT)",
+        "why": "Pourquoi : montée de pression après la pause et impact du banc ; attention aux 6 but(s) encaissé(s) en 1re MT."
+      }
+    ],
+    "venue_halftime_scores_history": [
+      {
+        "match_id": "5881160",
+        "utc_time": "2026-09-05T13:30:00.000Z",
+        "opponent": "Werder Bremen",
+        "ht_score": "0 - 1",
+        "ft_score": "1 - 3"
+      },
+      {
+        "match_id": "5881170",
+        "utc_time": "2026-09-20T13:30:00.000Z",
+        "opponent": "Bayer Leverkusen",
+        "ht_score": "0 - 1",
+        "ft_score": "0 - 2"
+      },
+      {
+        "match_id": "5881189",
+        "utc_time": "2026-10-17T16:30:00.000Z",
+        "opponent": "Bayern München",
+        "ht_score": "0 - 3",
+        "ft_score": "1 - 6"
+      },
+      {
+        "match_id": "5881212",
+        "utc_time": "2026-10-31T14:30:00.000Z",
+        "opponent": "Schalke 04",
+        "ht_score": "1 - 0",
+        "ft_score": "2 - 0"
+      },
+      {
+        "match_id": "5881231",
+        "utc_time": "2026-11-21T14:30:00.000Z",
+        "opponent": "Union Berlin",
+        "ht_score": "1 - 1",
+        "ft_score": "5 - 1"
+      }
+    ],
+    "last_5_league_matches": [
+      {
+        "tag": "M-1",
+        "match_id": "5881231",
+        "utc_time": "2026-11-21T14:30:00.000Z",
+        "is_home": false,
+        "opponent": "Union Berlin",
+        "ht_score": "1 - 1",
+        "ft_score": "5 - 1",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-1-3-2",
+        "xg_for": 5.94,
+        "xg_against": 0.86,
+        "xgot_for": 5.38,
+        "xgot_against": 1.79,
+        "big_chances_for": 12,
+        "big_chances_against": 3,
+        "shots_total_for_against": [
+          32,
+          14
+        ],
+        "shots_on_target_for_against": [
+          10,
+          8
+        ],
+        "shots_blocked_for_against": [
+          8,
+          2
+        ],
+        "corners_for_against": [
+          8,
+          4
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          1,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Maarten Vandevoordt",
+          "saves": 6,
+          "goals_prevented": 0.79
+        },
+        "minute_events_summary": [
+          "18' But Équipe: Antonio Nusa (Pen.)",
+          "41' But Adv.: Michel Aebischer",
+          "50' But Équipe: Rômulo",
+          "72' But Équipe: Brajan Gruda",
+          "76' But Équipe: Rocco Reitz",
+          "89' But Équipe: Ridle Baku"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-2",
+        "match_id": "5881222",
+        "utc_time": "2026-11-07T14:30:00.000Z",
+        "is_home": true,
+        "opponent": "Augsburg",
+        "ht_score": "3 - 1",
+        "ft_score": "5 - 2",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "3-4-2-1",
+        "xg_for": 2.23,
+        "xg_against": 2.03,
+        "xgot_for": 3.29,
+        "xgot_against": 3.42,
+        "big_chances_for": 3,
+        "big_chances_against": 5,
+        "shots_total_for_against": [
+          17,
+          13
+        ],
+        "shots_on_target_for_against": [
+          7,
+          8
+        ],
+        "shots_blocked_for_against": [
+          4,
+          1
+        ],
+        "corners_for_against": [
+          2,
+          2
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Maarten Vandevoordt",
+          "saves": 6,
+          "goals_prevented": 1.42
+        },
+        "minute_events_summary": [
+          "1' But Adv.: Anton Kade",
+          "34' But Équipe: Ezechiel Banzuzi",
+          "35' But Équipe: Christopher Nkunku",
+          "45 + 1' But Équipe: David Raum",
+          "60' But Équipe: Rômulo",
+          "66' But Équipe: Christoph Baumgartner",
+          "90 + 2' But Adv.: Uchenna Ogundu"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-3",
+        "match_id": "5881212",
+        "utc_time": "2026-10-31T14:30:00.000Z",
+        "is_home": false,
+        "opponent": "Schalke 04",
+        "ht_score": "1 - 0",
+        "ft_score": "2 - 0",
+        "formation_team": "4-5-1",
+        "formation_opp": "4-3-2-1",
+        "xg_for": 3.66,
+        "xg_against": 0.49,
+        "xgot_for": 3.79,
+        "xgot_against": 0.11,
+        "big_chances_for": 6,
+        "big_chances_against": 1,
+        "shots_total_for_against": [
+          18,
+          6
+        ],
+        "shots_on_target_for_against": [
+          10,
+          1
+        ],
+        "shots_blocked_for_against": [
+          4,
+          3
+        ],
+        "corners_for_against": [
+          7,
+          3
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          1,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Maarten Vandevoordt",
+          "saves": 1,
+          "goals_prevented": 0.11
+        },
+        "minute_events_summary": [
+          "37' But Équipe: Antonio Nusa (Pen.)",
+          "78' But Équipe: Rômulo"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-4",
+        "match_id": "5881204",
+        "utc_time": "2026-10-24T13:30:00.000Z",
+        "is_home": true,
+        "opponent": "Elversberg",
+        "ht_score": "0 - 0",
+        "ft_score": "4 - 0",
+        "formation_team": "4-5-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 2.87,
+        "xg_against": 0.8,
+        "xgot_for": 2.57,
+        "xgot_against": 0.03,
+        "big_chances_for": 4,
+        "big_chances_against": 1,
+        "shots_total_for_against": [
+          13,
+          5
+        ],
+        "shots_on_target_for_against": [
+          6,
+          1
+        ],
+        "shots_blocked_for_against": [
+          1,
+          0
+        ],
+        "corners_for_against": [
+          4,
+          6
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Ørjan Håskjold Nyland",
+          "saves": 1,
+          "goals_prevented": 0.03
+        },
+        "minute_events_summary": [
+          "48' But Équipe: Tidiam Gomis",
+          "66' But Équipe: Rômulo",
+          "84' But Équipe: Christoph Baumgartner",
+          "90 + 4' But Équipe: Rômulo"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-5",
+        "match_id": "5881189",
+        "utc_time": "2026-10-17T16:30:00.000Z",
+        "is_home": false,
+        "opponent": "Bayern München",
+        "ht_score": "0 - 3",
+        "ft_score": "1 - 6",
+        "formation_team": "4-5-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 0.84,
+        "xg_against": 3.4,
+        "xgot_for": 0.73,
+        "xgot_against": 3.19,
+        "big_chances_for": 0,
+        "big_chances_against": 8,
+        "shots_total_for_against": [
+          12,
+          29
+        ],
+        "shots_on_target_for_against": [
+          4,
+          17
+        ],
+        "shots_blocked_for_against": [
+          5,
+          9
+        ],
+        "corners_for_against": [
+          3,
+          11
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Maarten Vandevoordt",
+          "saves": 11,
+          "goals_prevented": -2.81
+        },
+        "minute_events_summary": [
+          "12' But Adv.: Luis Díaz",
+          "26' But Adv.: Aleksandar Pavlović",
+          "34' But Adv.: Michael Olise",
+          "47' But Adv.: Luis Díaz",
+          "53' But Adv.: Harry Kane",
+          "69' But Adv.: Luis Díaz",
+          "90 + 1' But Équipe: Andrija Maksimović"
+        ],
+        "suspect_flag": true
+      }
+    ],
+    "pressure_summary_last_5_6": {
+      "matches_analyzed": 6,
+      "matches": [
+        {
+          "match_id": "5881186",
+          "venue": "Dom.",
+          "opponent": "Eintracht Frankfurt",
+          "score": "6 - 0",
+          "h1_team_vs_opp": [
+            34.0,
+            35.1
+          ],
+          "h2_team_vs_opp": [
+            51.5,
+            35.1
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 52.0,
+              "opp_pressure": 5.3,
+              "intensity": 51.2
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 9.3,
+              "opp_pressure": 41.5,
+              "intensity": 39.6
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 40.8,
+              "opp_pressure": 58.7,
+              "intensity": 75.6
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 56.1,
+              "opp_pressure": 31.6,
+              "intensity": 65.7
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 54.6,
+              "opp_pressure": 34.2,
+              "intensity": 66.3
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 43.8,
+              "opp_pressure": 39.5,
+              "intensity": 59.7
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5881189",
+          "venue": "Ext.",
+          "opponent": "Bayern München",
+          "score": "1 - 6",
+          "h1_team_vs_opp": [
+            10.2,
+            71.1
+          ],
+          "h2_team_vs_opp": [
+            23.6,
+            59.7
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 30.7,
+              "opp_pressure": 56.1,
+              "intensity": 66.8
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 0.0,
+              "opp_pressure": 84.5,
+              "intensity": 78.3
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 0.0,
+              "opp_pressure": 72.8,
+              "intensity": 65.8
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 21.9,
+              "opp_pressure": 64.9,
+              "intensity": 65.8
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 1.6,
+              "opp_pressure": 68.7,
+              "intensity": 63.5
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 47.2,
+              "opp_pressure": 45.4,
+              "intensity": 69.1
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5881204",
+          "venue": "Dom.",
+          "opponent": "Elversberg",
+          "score": "4 - 0",
+          "h1_team_vs_opp": [
+            15.6,
+            20.4
+          ],
+          "h2_team_vs_opp": [
+            39.4,
+            19.2
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 23.2,
+              "opp_pressure": 5.6,
+              "intensity": 24.0
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 15.9,
+              "opp_pressure": 30.4,
+              "intensity": 37.3
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 7.6,
+              "opp_pressure": 25.3,
+              "intensity": 26.8
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 44.5,
+              "opp_pressure": 25.7,
+              "intensity": 54.6
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 19.3,
+              "opp_pressure": 29.1,
+              "intensity": 38.3
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 54.4,
+              "opp_pressure": 2.9,
+              "intensity": 50.4
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5881212",
+          "venue": "Ext.",
+          "opponent": "Schalke 04",
+          "score": "2 - 0",
+          "h1_team_vs_opp": [
+            36.0,
+            18.7
+          ],
+          "h2_team_vs_opp": [
+            45.4,
+            12.9
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 26.6,
+              "opp_pressure": 30.1,
+              "intensity": 43.9
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 34.3,
+              "opp_pressure": 19.5,
+              "intensity": 43.8
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 46.9,
+              "opp_pressure": 6.5,
+              "intensity": 44.3
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 59.5,
+              "opp_pressure": 9.3,
+              "intensity": 57.7
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 15.6,
+              "opp_pressure": 28.0,
+              "intensity": 34.9
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 61.0,
+              "opp_pressure": 1.5,
+              "intensity": 55.1
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5881222",
+          "venue": "Dom.",
+          "opponent": "Augsburg",
+          "score": "5 - 2",
+          "h1_team_vs_opp": [
+            54.4,
+            14.2
+          ],
+          "h2_team_vs_opp": [
+            40.2,
+            31.6
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 47.1,
+              "opp_pressure": 19.0,
+              "intensity": 56.5
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 49.4,
+              "opp_pressure": 20.4,
+              "intensity": 53.0
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 66.5,
+              "opp_pressure": 3.3,
+              "intensity": 61.4
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 32.9,
+              "opp_pressure": 37.1,
+              "intensity": 57.7
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 65.3,
+              "opp_pressure": 31.9,
+              "intensity": 70.7
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 22.5,
+              "opp_pressure": 25.8,
+              "intensity": 37.7
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5881231",
+          "venue": "Ext.",
+          "opponent": "Union Berlin",
+          "score": "5 - 1",
+          "h1_team_vs_opp": [
+            52.7,
+            16.2
+          ],
+          "h2_team_vs_opp": [
+            60.4,
+            34.2
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 27.4,
+              "opp_pressure": 25.2,
+              "intensity": 42.1
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 70.7,
+              "opp_pressure": 2.9,
+              "intensity": 64.7
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 60.1,
+              "opp_pressure": 20.7,
+              "intensity": 60.6
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 60.5,
+              "opp_pressure": 36.9,
+              "intensity": 74.9
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 39.9,
+              "opp_pressure": 42.4,
+              "intensity": 59.2
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 80.8,
+              "opp_pressure": 23.2,
+              "intensity": 81.4
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        }
+      ],
+      "piste_19_post_score_behavior": {
+        "after_conceding_first": [
+          "vs Bayern München (1-6, 1er but encaissé 12')",
+          "vs Augsburg (5-2, 1er but encaissé 1')"
+        ],
+        "when_leading_by_2_plus": [
+          "vs Eintracht Frankfurt (menant +2 à la 5', final 6-0)",
+          "vs Elversberg (menant +2 à la 66', final 4-0)",
+          "vs Schalke 04 (menant +2 à la 78', final 2-0)",
+          "vs Augsburg (menant +2 à la 45', final 5-2)",
+          "vs Union Berlin (menant +2 à la 72', final 5-1)"
+        ]
+      }
+    },
+    "game_phase_breakdown_season": {
+      "matches_with_shotmap": 10,
+      "attack": {
+        "open_play_and_fastbreak": {
+          "goals": 26,
+          "shots": 132,
+          "xg": 21.24,
+          "xgot": 22.35,
+          "goal_share_pct": 81.2
+        },
+        "set_pieces": {
+          "goals": 4,
+          "shots": 53,
+          "xg": 6.55,
+          "xgot": 5.32,
+          "goal_share_pct": 12.5
+        },
+        "penalties": {
+          "goals": 2,
+          "shots": 2,
+          "xg": 1.58,
+          "xgot": 1.77,
+          "goal_share_pct": 6.2
+        },
+        "own_goals": {
+          "goals": 0,
+          "goal_share_pct": 0.0
+        }
+      },
+      "defense": {
+        "open_play_and_fastbreak": {
+          "goals": 12,
+          "shots": 106,
+          "xg": 13.12,
+          "xgot": 14.5,
+          "goal_share_pct": 85.7
+        },
+        "set_pieces": {
+          "goals": 2,
+          "shots": 34,
+          "xg": 1.91,
+          "xgot": 1.74,
+          "goal_share_pct": 14.3
+        },
+        "penalties": {
+          "goals": 0,
+          "shots": 0,
+          "xg": 0.0,
+          "xgot": 0.0,
+          "goal_share_pct": 0.0
+        },
+        "own_goals": {
+          "goals": 0,
+          "goal_share_pct": 0.0
+        }
+      },
+      "unknown_situations": [],
+      "goals_accounting_check": {
+        "gf_records": 32,
+        "gf_shotmap": 32,
+        "ga_records": 14,
+        "ga_shotmap": 14,
+        "exact_match": true
+      }
+    },
+    "piste_21b_shooting_form": {
+      "window": "last_5_league",
+      "per_match": [
+        {
+          "tag": "M-1",
+          "match_id": "5881231",
+          "opponent": "Union Berlin",
+          "shots": 32,
+          "on_target": 18,
+          "xg_pre_shot": 6.02,
+          "xgot_post_shot": 5.38,
+          "goals": 5,
+          "shot_quality_delta": -0.63,
+          "conversion_delta": -0.38
+        },
+        {
+          "tag": "M-2",
+          "match_id": "5881222",
+          "opponent": "Augsburg",
+          "shots": 17,
+          "on_target": 11,
+          "xg_pre_shot": 2.23,
+          "xgot_post_shot": 3.29,
+          "goals": 5,
+          "shot_quality_delta": 1.05,
+          "conversion_delta": 1.71
+        },
+        {
+          "tag": "M-3",
+          "match_id": "5881212",
+          "opponent": "Schalke 04",
+          "shots": 18,
+          "on_target": 14,
+          "xg_pre_shot": 3.66,
+          "xgot_post_shot": 3.79,
+          "goals": 2,
+          "shot_quality_delta": 0.13,
+          "conversion_delta": -1.79
+        },
+        {
+          "tag": "M-4",
+          "match_id": "5881204",
+          "opponent": "Elversberg",
+          "shots": 13,
+          "on_target": 7,
+          "xg_pre_shot": 2.87,
+          "xgot_post_shot": 2.57,
+          "goals": 4,
+          "shot_quality_delta": -0.3,
+          "conversion_delta": 1.43
+        },
+        {
+          "tag": "M-5",
+          "match_id": "5881189",
+          "opponent": "Bayern München",
+          "shots": 12,
+          "on_target": 9,
+          "xg_pre_shot": 0.88,
+          "xgot_post_shot": 0.81,
+          "goals": 1,
+          "shot_quality_delta": -0.07,
+          "conversion_delta": 0.19
+        }
+      ],
+      "aggregate": {
+        "shots": 92,
+        "on_target": 59,
+        "xg_pre_shot": 15.66,
+        "xgot_post_shot": 15.84,
+        "goals": 17,
+        "shot_quality_delta": 0.18,
+        "conversion_delta": 1.16
+      },
+      "top_clinical_shooters": [
+        {
+          "player_id": 1314412,
+          "name": "Rômulo",
+          "shots": 12,
+          "on_target": 9,
+          "xg": 3.86,
+          "xgot": 4.18,
+          "goals": 5,
+          "delta_xgot_minus_xg": 0.33,
+          "delta_goals_minus_xg": 1.14
+        },
+        {
+          "player_id": 1482209,
+          "name": "Andrija Maksimović",
+          "shots": 1,
+          "on_target": 1,
+          "xg": 0.22,
+          "xgot": 0.52,
+          "goals": 1,
+          "delta_xgot_minus_xg": 0.3,
+          "delta_goals_minus_xg": 0.78
+        },
+        {
+          "player_id": 806669,
+          "name": "David Raum",
+          "shots": 3,
+          "on_target": 3,
+          "xg": 0.29,
+          "xgot": 0.63,
+          "goals": 1,
+          "delta_xgot_minus_xg": 0.34,
+          "delta_goals_minus_xg": 0.71
+        }
+      ],
+      "top_wasteful_shooters": [
+        {
+          "player_id": 1482733,
+          "name": "Tidiam Gomis",
+          "shots": 15,
+          "on_target": 11,
+          "xg": 1.93,
+          "xgot": 1.52,
+          "goals": 1,
+          "delta_xgot_minus_xg": -0.41,
+          "delta_goals_minus_xg": -0.93
+        },
+        {
+          "player_id": 278856,
+          "name": "Willi Orbán",
+          "shots": 6,
+          "on_target": 2,
+          "xg": 0.5,
+          "xgot": 0.0,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.5,
+          "delta_goals_minus_xg": -0.5
+        },
+        {
+          "player_id": 1248482,
+          "name": "Antonio Nusa",
+          "shots": 12,
+          "on_target": 7,
+          "xg": 2.36,
+          "xgot": 2.31,
+          "goals": 2,
+          "delta_xgot_minus_xg": -0.05,
+          "delta_goals_minus_xg": -0.36
+        }
+      ]
+    },
+    "tactical_and_1v1_duels_last_3": {
+      "formation_frequent": "4-2-3-1",
+      "key_attackers_creators": [
+        {
+          "player_id": 1430151,
+          "name": "Brajan Gruda",
+          "position": "mid",
+          "mins": 216,
+          "chances_created": 10,
+          "xa": 1.37,
+          "successful_dribbles": 26,
+          "was_fouled": 1,
+          "dispossessed": 9,
+          "dribbled_past": 0,
+          "ground_duels_won": 28,
+          "fouls_committed": 5,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1248482,
+          "name": "Antonio Nusa",
+          "position": "mid",
+          "mins": 205,
+          "chances_created": 7,
+          "xa": 1.19,
+          "successful_dribbles": 11,
+          "was_fouled": 2,
+          "dispossessed": 4,
+          "dribbled_past": 1,
+          "ground_duels_won": 14,
+          "fouls_committed": 1,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1274060,
+          "name": "Neil El Aynaoui",
+          "position": "mid",
+          "mins": 250,
+          "chances_created": 3,
+          "xa": 0.26,
+          "successful_dribbles": 4,
+          "was_fouled": 6,
+          "dispossessed": 3,
+          "dribbled_past": 3,
+          "ground_duels_won": 14,
+          "fouls_committed": 2,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1310001,
+          "name": "Ezechiel Banzuzi",
+          "position": "mid",
+          "mins": 236,
+          "chances_created": 2,
+          "xa": 0.4,
+          "successful_dribbles": 4,
+          "was_fouled": 6,
+          "dispossessed": 5,
+          "dribbled_past": 4,
+          "ground_duels_won": 16,
+          "fouls_committed": 8,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1482733,
+          "name": "Tidiam Gomis",
+          "position": "att",
+          "mins": 124,
+          "chances_created": 2,
+          "xa": 0.36,
+          "successful_dribbles": 5,
+          "was_fouled": 3,
+          "dispossessed": 1,
+          "dribbled_past": 0,
+          "ground_duels_won": 9,
+          "fouls_committed": 0,
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      ],
+      "key_defenders_pivots": [
+        {
+          "player_id": 1430151,
+          "name": "Brajan Gruda",
+          "position": "mid",
+          "mins": 216,
+          "chances_created": 10,
+          "xa": 1.37,
+          "successful_dribbles": 26,
+          "was_fouled": 1,
+          "dispossessed": 9,
+          "dribbled_past": 0,
+          "ground_duels_won": 28,
+          "fouls_committed": 5,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1310001,
+          "name": "Ezechiel Banzuzi",
+          "position": "mid",
+          "mins": 236,
+          "chances_created": 2,
+          "xa": 0.4,
+          "successful_dribbles": 4,
+          "was_fouled": 6,
+          "dispossessed": 5,
+          "dribbled_past": 4,
+          "ground_duels_won": 16,
+          "fouls_committed": 8,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1274060,
+          "name": "Neil El Aynaoui",
+          "position": "mid",
+          "mins": 250,
+          "chances_created": 3,
+          "xa": 0.26,
+          "successful_dribbles": 4,
+          "was_fouled": 6,
+          "dispossessed": 3,
+          "dribbled_past": 3,
+          "ground_duels_won": 14,
+          "fouls_committed": 2,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1248482,
+          "name": "Antonio Nusa",
+          "position": "mid",
+          "mins": 205,
+          "chances_created": 7,
+          "xa": 1.19,
+          "successful_dribbles": 11,
+          "was_fouled": 2,
+          "dispossessed": 4,
+          "dribbled_past": 1,
+          "ground_duels_won": 14,
+          "fouls_committed": 1,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 883087,
+          "name": "Ridle Baku",
+          "position": "def",
+          "mins": 169,
+          "chances_created": 2,
+          "xa": 0.83,
+          "successful_dribbles": 6,
+          "was_fouled": 3,
+          "dispossessed": 2,
+          "dribbled_past": 2,
+          "ground_duels_won": 11,
+          "fouls_committed": 1,
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      ],
+      "crosses_and_wing_share": {
+        "avg_crosses_per_match": 11.0,
+        "cross_accuracy_pct": 18.2
+      }
+    },
+    "defensive_anchors_season_audit": {
+      "total_league_matches": 10,
+      "anchors": [
+        {
+          "player_id": 278856,
+          "name": "Willi Orbán",
+          "role": "DEF",
+          "starts_in_comp": 10,
+          "mins_in_comp": 883,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1310001,
+          "name": "Ezechiel Banzuzi",
+          "role": "MID",
+          "starts_in_comp": 10,
+          "mins_in_comp": 756,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 972200,
+          "name": "Maarten Vandevoordt",
+          "role": "GK",
+          "starts_in_comp": 9,
+          "mins_in_comp": 810,
+          "starts_share_pct": 90.0,
+          "available_today": true
+        },
+        {
+          "player_id": 806669,
+          "name": "David Raum",
+          "role": "DEF",
+          "starts_in_comp": 9,
+          "mins_in_comp": 810,
+          "starts_share_pct": 90.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1274060,
+          "name": "Neil El Aynaoui",
+          "role": "MID",
+          "starts_in_comp": 9,
+          "mins_in_comp": 743,
+          "starts_share_pct": 90.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1253852,
+          "name": "Castello Lukeba",
+          "role": "DEF",
+          "starts_in_comp": 7,
+          "mins_in_comp": 600,
+          "starts_share_pct": 70.0,
+          "available_today": false
+        },
+        {
+          "player_id": 883087,
+          "name": "Ridle Baku",
+          "role": "DEF",
+          "starts_in_comp": 6,
+          "mins_in_comp": 460,
+          "starts_share_pct": 60.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1486541,
+          "name": "Assan Ouédraogo",
+          "role": "MID",
+          "starts_in_comp": 1,
+          "mins_in_comp": 35,
+          "starts_share_pct": 10.0,
+          "available_today": false
+        }
+      ]
+    },
+    "squad_and_availability": {
+      "top_season_producers": [
+        {
+          "player_id": 1248482,
+          "name": "Antonio Nusa",
+          "role": "att",
+          "goals": 5,
+          "assists": 7,
+          "rating": 8.03,
+          "starts": 9,
+          "mins": 743,
+          "available_today": true
+        },
+        {
+          "player_id": 704523,
+          "name": "Christopher Nkunku",
+          "role": "att",
+          "goals": 5,
+          "assists": 3,
+          "rating": 7.5,
+          "starts": 5,
+          "mins": 477,
+          "available_today": true
+        },
+        {
+          "player_id": 1430151,
+          "name": "Brajan Gruda",
+          "role": "att",
+          "goals": 1,
+          "assists": 5,
+          "rating": 7.82,
+          "starts": 7,
+          "mins": 523,
+          "available_today": true
+        },
+        {
+          "player_id": 1482733,
+          "name": "Tidiam Gomis",
+          "role": "att",
+          "goals": 3,
+          "assists": 3,
+          "rating": 7.14,
+          "starts": 4,
+          "mins": 511,
+          "available_today": true
+        },
+        {
+          "player_id": 1314412,
+          "name": "Rômulo",
+          "role": "att",
+          "goals": 6,
+          "assists": 0,
+          "rating": 7.57,
+          "starts": 5,
+          "mins": 468,
+          "available_today": true
+        },
+        {
+          "player_id": 1310001,
+          "name": "Ezechiel Banzuzi",
+          "role": "mid",
+          "goals": 2,
+          "assists": 2,
+          "rating": 7.27,
+          "starts": 10,
+          "mins": 756,
+          "available_today": true
+        },
+        {
+          "player_id": 883087,
+          "name": "Ridle Baku",
+          "role": "def",
+          "goals": 3,
+          "assists": 0,
+          "rating": 7.15,
+          "starts": 6,
+          "mins": 490,
+          "available_today": true
+        },
+        {
+          "player_id": 806669,
+          "name": "David Raum",
+          "role": "def",
+          "goals": 1,
+          "assists": 1,
+          "rating": 7.42,
+          "starts": 9,
+          "mins": 810,
+          "available_today": true
+        }
+      ],
+      "unavailable_fotmob": [
+        {
+          "player_id": 1253852,
+          "name": "Castello Lukeba",
+          "type": "injury",
+          "expected_return": "About 1-2 weeks",
+          "season_rating": null,
+          "starts_in_comp": 7
+        },
+        {
+          "player_id": 1486541,
+          "name": "Assan Ouédraogo",
+          "type": "injury",
+          "expected_return": "Late December 2026",
+          "season_rating": null,
+          "starts_in_comp": 1
+        },
+        {
+          "player_id": 1412137,
+          "name": "Marc Guiu",
+          "type": "injury",
+          "expected_return": "A few weeks",
+          "season_rating": null,
+          "starts_in_comp": 0
+        }
+      ],
+      "predicted_or_official_lineup": {
+        "lineup_type": "predicted",
+        "formation": "4-2-3-1",
+        "starters": [
+          {
+            "player_id": 972200,
+            "name": "Maarten Vandevoordt",
+            "position_id": 11,
+            "shirt_number": "26"
+          },
+          {
+            "player_id": 883087,
+            "name": "Ridle Baku",
+            "position_id": 32,
+            "shirt_number": "17"
+          },
+          {
+            "player_id": 278856,
+            "name": "Willi Orbán",
+            "position_id": 34,
+            "shirt_number": "4"
+          },
+          {
+            "player_id": 1250443,
+            "name": "Maxime Estève",
+            "position_id": 36,
+            "shirt_number": "3"
+          },
+          {
+            "player_id": 806669,
+            "name": "David Raum",
+            "position_id": 38,
+            "shirt_number": "22"
+          },
+          {
+            "player_id": 1274060,
+            "name": "Neil El Aynaoui",
+            "position_id": 64,
+            "shirt_number": "21"
+          },
+          {
+            "player_id": 1310001,
+            "name": "Ezechiel Banzuzi",
+            "position_id": 66,
+            "shirt_number": "6"
+          },
+          {
+            "player_id": 1430151,
+            "name": "Brajan Gruda",
+            "position_id": 83,
+            "shirt_number": "10"
+          },
+          {
+            "player_id": 704523,
+            "name": "Christopher Nkunku",
+            "position_id": 85,
+            "shirt_number": "28"
+          },
+          {
+            "player_id": 1248482,
+            "name": "Antonio Nusa",
+            "position_id": 87,
+            "shirt_number": "7"
+          },
+          {
+            "player_id": 1314412,
+            "name": "Rômulo",
+            "position_id": 115,
+            "shirt_number": "40"
+          }
+        ],
+        "bench": []
+      },
+      "piste_20_workload_flags": [
+        {
+          "player_id": 806669,
+          "name": "David Raum",
+          "last_3_league_mins": 270,
+          "season_mins": 810
+        },
+        {
+          "player_id": 972200,
+          "name": "Maarten Vandevoordt",
+          "last_3_league_mins": 270,
+          "season_mins": 810
+        }
+      ],
+      "piste_21a_disciplinary_risks": [
+        {
+          "player_id": 1430151,
+          "name": "Brajan Gruda",
+          "last_3_fouls": 5,
+          "last_3_yellows": 1,
+          "last_3_dribbled_past": 0,
+          "referee_yellows_per_match": 3.97
+        },
+        {
+          "player_id": 1310001,
+          "name": "Ezechiel Banzuzi",
+          "last_3_fouls": 8,
+          "last_3_yellows": 1,
+          "last_3_dribbled_past": 4,
+          "referee_yellows_per_match": 3.97
+        }
+      ]
+    },
+    "local_press": {
+      "status": "OK",
+      "city": "Leipzig",
+      "articles": [
+        {
+          "media_source": "Süddeutsche Zeitung",
+          "published_at_raw": "Sat, 28 Nov 2026 19:30:00 GMT",
+          "published_at_utc": "2026-11-28T19:30:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Fußball-Bundesliga - RB mit Respekt und ohne Lukeba zum Top-Spiel nach Freiburg",
+          "summary": "Leipzig (dpa) - Mit gehörigem Respekt und ohne Innenverteidiger Castello Lukeba reist Fußball -Bundesligist RB Leipzig am Sonntag (15.30 Uhr/DAZN) zum Top-Spiel zum SC Freiburg. Beim Tabellendritten ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 153,
+          "text": "Nur selten gewinnen die Leipziger Duelle gegen die Spitzenmannschaften der Bundesliga. Das soll sich in der Partie beim Tabellendritten ändern.\n.css-kju29b{font-weight:700;} Direkt aus dem dpa-Newskanal: Dieser Text wurde automatisch von der Deutschen Presse-Agentur (dpa) übernommen und von der SZ-Redaktion nicht bearbeitet.\nLeipzig (dpa) - Mit gehörigem Respekt und ohne Innenverteidiger Castello Lukeba reist Fußball -Bundesligist RB Leipzig am Sonntag (15.30 Uhr/DAZN) zum Top-Spiel zum SC Freiburg . Beim Tabellendritten wollen die Sachsen ihre starken Ergebnisse der vergangenen Wochen bestätigen und den unmittelbaren Kontakt zur Tabellenspitze behalten.\nTrainer Martin Demichelis fordert von seinem Team einen erwachsenen Auftritt und endlich mal einen Dreier in einem Top-Spiel. Sein Team habe die Chance, einen großen Schritt nach vorn zu machen gegen eine sehr gute Mannschaft, sagte der Argentinier, der als Spieler sowohl sein erstes Bundesliga -Tor als auch sein letztes gegen die Breisgauer erzielt hatte. Verzichten muss er weiter auf Lukeba, dessen Knieprellung noch nicht auskuriert ist.",
+          "url": "https://www.sueddeutsche.de/sport/fussball-bundesliga-rb-mit-respekt-und-ohne-lukeba-zum-top-spiel-nach-freiburg-dpa.urn-newsml-dpa-com-20090101-261129-930-66967",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "feverpitch",
+          "published_at_raw": "Sat, 28 Nov 2026 16:00:00 GMT",
+          "published_at_utc": "2026-11-28T16:00:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "SC Freiburg – RB Leipzig im TV: Anstoßzeit, Sender und Statistik",
+          "summary": "statt. Fever Pit'ch analysiert, was man zu SC Freiburg – RB Leipzig wissen muss. Freiburg hat in Elversberg 1:0 gewonnen, Igor Matanovic traf nach 68 Minuten, die besseren Chancen hatte Elversberg. Ma ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 317,
+          "text": "Alles Wichtige, was man zu SC Freiburg – RB Leipzig wissen muss\nDie Bundesliga-Paarung SC Freiburg – RB Leipzig findet\nstatt. Fever Pit'ch analysiert, was man zu SC Freiburg – RB Leipzig wissen muss.\nFreiburg hat in Elversberg 1:0 gewonnen , Igor Matanovic traf nach 68 Minuten, die besseren Chancen hatte Elversberg. Matanovic: „Jetzt gewinnst du halt die dreckigen Dinger.“ In der Conference League schlug Freiburg am Donnerstag Twente Enschede 2:1 , Jan-Niklas Beste traf in der Nachspielzeit. Es war der sechste Pflichtspielsieg in Folge, Trainer Julian Schuster: „Wer darauf keinen Bock hat, den muss man nicht verstehen.“ Am Mittwoch folgt das Achtelfinale im DFB-Pokal in Kaiserslautern. Freiburg ist mit 22 Punkten Dritter, punktgleich mit Bayern. Leipzig hat Union 5:1 geschlagen , der vierte Bundesliga-Sieg in Folge; Brajan Gruda traf und bereitete ein Tor vor, mit seiner Wahl zum Spieler des Spiels war Trainer Martín Demichelis „nicht der Meinung“ . In der Champions League gewann Leipzig am Dienstag 3:1 gegen Lens . 32 Tore in zehn Bundesligaspielen sind die meisten der Liga, im Fever Pit'ch Podcast vermisst Leipzig-Insider Ullrich Kroemer trotzdem das Pressing : „RB braucht hohe Balleroberungen .“ Auswärts hat Leipzig in dieser Bundesliga-Saison zwei von fünf Spielen gewonnen. Leipzig ist mit 21 Punkten Vierter.\n24 Pflichtspiele: fünf Siege für Freiburg, fünf Remis, 14 Siege für Leipzig, 26:50 Tore. Die letzten beiden gewann jeweils die Heimmannschaft, Leipzig 2:0 im Januar 2026, Freiburg 4:1 im Mai 2026.\nAlle neun Spiele des Spieltags im Überblick: 11. Bundesliga-Spieltag: Alle Spiele, alle Termine und alle TV-Übertragungen\nDer 22-Jährige erzielt als erster Spieler für Paderborn einen Dreierpack in der Bundesliga.\nFußball als existenzielles Geschehen: Texte aus 25 Jahren, die über das Spiel lachen, ohne es lächerlich zu machen.\nDie Fußball-Woche war schon Geschichte. Jetzt startet sie mit Liveübertragungen, Digitalangeboten und Fokus auf Berlins Amateure neu. Gerd Thomas war dabei.\nAlles Wichtige, was man zu Borussia Dortmund – Bayer Leverkusen wissen muss",
+          "url": "https://www.feverpitch.de/sc-freiburg-rb-leipzig-2026-27/",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Südwestrundfunk",
+          "published_at_raw": "Sat, 28 Nov 2026 01:56:00 GMT",
+          "published_at_utc": "2026-11-28T01:56:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Der SC Freiburg ein Spitzenteam? Nur eine Sache fehlt noch",
+          "summary": "Der SC Freiburg hat sich in der Bundesliga oben festgesetzt. Nur in den Top-Spielen setzte es bislang Niederlagen. In der Partie gegen RB Leipzig soll nun der erste Big Win her. Und die Chancen stehen ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 617,
+          "text": "Der SC Freiburg hat sich in der Bundesliga oben festgesetzt. Nur in den Top-Spielen setzte es bislang Niederlagen. In der Partie gegen RB Leipzig soll nun der erste Big Win her. Und die Chancen stehen gut.\nZehn Spiele, 22 Punkte und Tabellenplatz drei. Die Zahlen sprechen eine klare Sprache: Auf dem Papier ist der SC Freiburg in dieser Spielzeit ein Top-Club. Nach knapp einem Drittel der Saison liegt das Team von Julian Schuster gleichauf mit dem FC Bayern.\nIm direkten Duell mit dem Rekordmeister setzte es jedoch eine 1:3-Niederlage in der heimischen Arena. Auch beim 1:2 bei Bayer Leverkusen (aktuell Fünfter) gab es nichts zu holen. Die Spitzenspiele gingen bisher also an den Gegner, das soll sich am Sonntag ab 15:30 Uhr ändern, wenn der Vierte RB Leipzig in Freiburg gastiert ( Liveticker und Audiostream auf sportschau.de ).\nSchon in der vergangenen Saison hatte es für die Breisgauer in den Spielen gegen die Top-Clubs der Liga nur wenig Zählbares gegeben. In den acht Spielen gegen die ersten Vier gelangen zwei Siege: Ganz früh in der Spielzeit gegen den VfB Stuttgart und am letzten Spieltag gegen Leipzig (4:1), das zu diesem Zeitpunkt bereits für die Königsklasse qualifiziert war.\nAm Sonntag werden die Sachsen wohl ein deutlich härterer Gegner sein als seinerzeit im Mai. Für die Freiburger ist es die nächste Reifeprüfung, auf die sich das Schuster-Team jedoch sehr gut vorbereitet präsentiert. In den beiden Spielen nach der Länderspielpause zeigte der Sport-Club eben jene Qualität, die Spitzenteams zugeschrieben wird. Weder beim 1:0 in Elversberg noch beim 2:1 gegen Twente Enschede in der Conference League spielten die Breisgauer die Sterne vom Himmel, setzten sich letztlich aber trotzdem durch.\nIn beiden Spielen zeigten sich die Akteure effizient und holten das Maximum heraus. Schon nach dem Abpfiff in Elversberg antwortete Matchwinner Igor Matanovic auf die Frage, ob der Sport-Club ein Spitzenteam sei, sehr knapp: \"Ja.\" Dass er mit dieser Einschätzung zumindest nicht ganz verkehrt liegt, bewies der Bundesligist gegen Enschede. Die Niederländer triezten den Sport-Club mit extrem aggressivem Pressing und vertikalem Spiel in die Spitze. In der ersten Halbzeit bewahrte Keeper Mio Backhaus die Gastgeber gleich mehrmals vor einem Gegentreffer. In der Offensive zeigten sich die Freiburger eiskalt: Einen traumhaften Konter über Matanovic und Yuito Suzuki schloss Cyriaque Irié zur Führung ab.\nNach dem Ausgleich in der zweiten Halbzeit drängte der SC auf den Siegtreffer und wurde spät belohnt. Trainer Julian Schuster kam dabei einmal mehr die Breite des Kaders zugute. Mit Derry Scherhant konnte er einen Akteur aufs Feld schicken, der aktuell zum Stammpersonal der deutschen Nationalmannschaft gehört - schon verrückt. Und eben dieser holte in der Schlussminute den Elfmeter heraus, in dessen Folge Niklas Beste nach Matthias Ginters Fehlschuss den Ball zum umjubelten 2:1 ins kurze Eck drosch.\nEinmal mehr hatte der Sport-Club ein enges Spiel gewonnen, weil er bis zum Abpfiff an den Sieg glaubte und die 90 Minuten ebenso geduldig wie intensiv zu Ende brachte. Auch beim Erfolg gegen den FC Schalke 04 setzte sich das Schuster-Team spät, aber verdient durch. Weil es einen extrem ausgeprägten Glauben an die eigene Stärke hat, wie es Schuster schon mehrmals betont hat - was den Trainer zurecht stolz macht.\nDer SC Freiburg gewinnt ein am Ende dramatisches Duell gegen Twente Enschede. Im Mittelpunkt steht auch eine Unsportlichkeit, gegen die Christian Günter härtere Sanktionen fordert.\nGegen Enschede bewiesen die Freiburger zudem eine bemerkenswerte Resilienz. Die starken Niederländer brachten den Bundesligisten zwar zum Wanken, gefallen ist er aber nicht. Neben Mio Backhaus durften sich das vor allem zwei andere Akteure auf die Fahne schreiben: Suzuki und Matanovic.\nBeide Profis wurden vor den Freiburger Treffern hart attackiert, verzichteten aber darauf, billig ein Foul zu ziehen, sondern setzten sich durch und spielten weiter. Matanovic wurde",
+          "url": "https://www.swr.de/sport/fussball/sc-freiburg-spitzenteam-100.html",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "RBlive",
+          "published_at_raw": "Fri, 27 Nov 2026 07:38:00 GMT",
+          "published_at_utc": "2026-11-27T07:38:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Bundesliga-Topspiel RB Leipzig gegen SC Freiburg: Übertragung live in Stream, TV und Radio",
+          "summary": "RB Leipzig spielt an diesem Sonntag (29. November 2026) gegen den SC Freiburg. Hier können Sie das Spiel live verfolgen – im TV, Radio und Livestream.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 348,
+          "text": "RB Leipzig spielt an diesem Sonntag (29. November 2026) gegen den SC Freiburg. Hier können Sie das Spiel live verfolgen – im TV, Radio und Livestream.\nLeipzig/Freiburg/sid/ukr – Martin Demichelis sieht im Spitzenspiel beim SC Freiburg eine Bewährungsprobe für den Fußball-Bundesligisten RB Leipzig. Nach vier Bundesligasiegen in Serie will der Trainer am Sonntag (15.30 Uhr) auch gegen einen direkten Konkurrenten aus der Spitzengruppe bestehen. „Jetzt sind wir eine andere Mannschaft”, sagte der Argentinier mit Blick auf die bisherigen Auswärtsniederlagen bei Bayern München (1:6) und Bayer Leverkusen (0:2): „Jetzt ist es eine Möglichkeit, um zu wachsen.”\nLesen Sie hier: Demichelis ruft den Vormärz aus\nMit einem Sieg beim Tabellendritten würden die Sachsen, die mit 32 Treffern die beste Offensive der Bundesliga stellen, an den Breisgauern vorbeiziehen. Doch auch Freiburg, das am Donnerstag in der Conference League durch ein Last-Minute-Sieg gegen Twente Enschede (2:1) den sechsten Pflichtspielerfolg in Serie gefeiert hatte, strotzt vor Selbstvertrauen. „Sie haben keinen Starspieler, sind alle fleißig”, sagte Demichelis: „Wenn man sich den Siegtreffer ansieht, wie sie gefeiert haben, dann sieht man, dass sie ein Team sind.”\nLesen Sie hier: Die mögliche RB-Aufstellung gegen Freiburg\nHier erfahren Sie, wo Sie die Begegnung zwischen RB Leipzig und dem SC Freiburg im Fernsehen, Radio und Livestream live verfolgen können.\nDas Spiel an diesem Sonntag, 29. November 2026 , wird exklusiv bei DAZN 1 im Pay-TV gezeigt. Die Vorberichte sehen Sie schon ab 14.45 Uhr. Als Kommentator begleitet Tom Kirsten die Begegnung, Experte ist der ehemalige Freiburger Torjäger Nils Petersen, Moderator Tobi Wahnschaffe. DAZN zeigt das Spiel zwischen RB Leipzig und dem SC Freiburg auch im Live-Stream.\nEine Übertragung im frei empfangbaren Fernsehen oder im kostenlosen Live-Stream gibt es für SC Freiburg gegen RB Leipzig am Sonntag nicht. Nach Spielschluss gibt es Zusammenfassungen im Free-TV. Am Sonntagabend fassen ARD sowie dritte Programme ab frühestens 21.15 Uhr die beiden Sonntagspartien zusammen.\nAlle Partien von RB Leipzig überträgt das Vereinsradio bullenfunk.fm . Zudem übertragen die dritten Programme der ARD wie MDR aktuell und SWR info live im Hörfunk. Die ARD-Sportschau streamt die Spiele auch live im Audiostream als Einzelspiel oder Konferenz.",
+          "url": "https://rblive.de/live/bundesliga-topspiel-rb-leipzig-gegen-sc-freiburg-ubertragung-live-in-stream-tv-und-radio-3726875",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "WELT",
+          "published_at_raw": "Thu, 26 Nov 2026 07:44:00 GMT",
+          "published_at_utc": "2026-11-26T07:44:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "SC Freiburg - RB Leipzig: Duell der Schwergewichte - Bundesliga",
+          "summary": "Beendet der SC Freiburg den jüngsten Triumphzug des Gegners? RB Leipzig wandelte zuletzt auf dem Erfolgspfad. Letzte Woche siegte der SCF gegen den SV 07 Elversberg mit 1:0.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 239,
+          "text": "Beendet der SC Freiburg den jüngsten Triumphzug des Gegners? RB Leipzig wandelte zuletzt auf dem Erfolgspfad. Letzte Woche siegte der SCF gegen den SV 07 Elversberg mit 1:0.\nSomit nimmt Freiburg mit 22 Punkten den dritten Tabellenplatz ein. Am letzten Samstag holte Leipzig drei Punkte gegen den 1. FC Union Berlin (5:1).\nAngesichts der guten Heimstatistik (4-0-1) dürfte der SC Freiburg selbstbewusst antreten. Wer das Heimteam als Gegner hat, kann sich auf eine harte Partie einstellen. Schon 22 Gelbe Karten kassierte die Mannschaft in dieser Saison. Dass die Abwehr ein gut funktionierender Mannschaftsteil von Freiburg ist, zeigt sich daran, dass sie bislang nur zehn Gegentore zugelassen hat. Der Ertrag der letzten Spiele ist grundsolide – neun Punkte aus den letzten fünf Partien holte der SCF.\nMit beeindruckenden 32 Treffern stellt RB den besten Angriff der Bundesliga. Mit vier Siegen in Folge ist der Gast so etwas wie die „Mannschaft der Stunde“.\nÜber drei Treffer pro Spiel – diese Wahnsinnstorausbeute legt RB Leipzig vor. Der SC Freiburg muss sich definitiv etwas einfallen lassen, um die Offensivabteilung von Leipzig zu stoppen. RB liegt Freiburg dicht auf den Fersen und könnte den SC Freiburg bei einem Sieg in der Tabelle überholen. Beide Teams fuhren in dieser Saison bisher sieben Siege ein.\nAuf dem Papier ist ein Favorit nicht auszumachen. Welches Team holt sich auf dem Platz am Ende den Sieg?\nDieser Artikel wurde automatisch von unserem Partner Retresco anhand von Spieldaten erstellt.",
+          "url": "https://www.welt.de/sport/fussball/bundesliga/article6b08539b78855274ac4abaa9/sc-freiburg-rb-leipzig-duell-der-schwergewichte-bundesliga.html",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Eurosport",
+          "published_at_raw": "Wed, 25 Nov 2026 18:24:00 GMT",
+          "published_at_utc": "2026-11-25T18:24:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Der nächste 100-Millionen-Mann? Wie Flügelflitzer Antonio Nusa RB Leipzig verzaubert - 17 Scorer in 17 Spielen",
+          "summary": "Antonio Nusa steht bei RB Leipzig im Mittelpunkt: In 17 Saisonspielen lieferte der Norweger bislang 17 Scorer. Folgt bald der Wechsel des 21-Jährigen?",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 49,
+          "text": "Leipzig-Trainer Demichelis begeistert von Flügelstar Nusa\nAuch vom Punkt erfolgreich: Antonio Nusa gegen Union Berlin\nEin gut funktionierendes Duo: Antonio Nusa und David Raum\nAntonio Nusa und dessen Vorgänger Yan Diomande\nAntonio Nusa, Brajan Gruda und Christoph Baumgartner mit dem Surfer-Jubel\nIlzer über Wiedersehen mit Sturm Graz: \"Beinharter Fight\"",
+          "url": "https://www.eurosport.de/fussball/bundesliga/2026-2027/antonio-nusa-verzaubert-rb-leipzig-naechster-100-millionen-mann-fluegelflitzer-17-scorer-17-spiele_sto23358767/story.shtml",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "WELT",
+          "published_at_raw": "Wed, 18 Nov 2026 07:43:00 GMT",
+          "published_at_utc": "2026-11-18T07:43:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "1. FC Union Berlin - RB Leipzig: Ausgleichstor von Aebischer bleibt nur ein Ehrentreffer - Bundesliga",
+          "summary": "RB Leipzig erreichte einen deutlichen 5:1-Erfolg gegen den 1. FC Union Berlin. Wem die Favoritenrolle bei diesem Match zusteht, war vorab klar. Leipzig enttäuschte die Erwartungen nicht.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 346,
+          "text": "RB Leipzig erreichte einen deutlichen 5:1-Erfolg gegen den 1. FC Union Berlin. Wem die Favoritenrolle bei diesem Match zusteht, war vorab klar. Leipzig enttäuschte die Erwartungen nicht.\nIn der 18. Minute verwandelte Antonio Nusa vor 22.012 Zuschauern einen Elfmeter zum 1:0 für den Gast. Ehe es in die Kabinen ging, markierte Michel Aebischer das 1:1 für Union Berlin (41.). Zum Seitenwechsel hatte keine Mannschaft die Oberhand gewonnen. Unentschieden lautete der Zwischenstand. Rômulo stellte die Weichen für RB auf Sieg, als er in Minute 50 mit dem 2:1 zur Stelle war. In der 61. Minute stellte RB Leipzig personell um: Per Doppelwechsel kamen Christopher Nkunku und Nicolas Seiwald auf den Platz und ersetzten Christoph Baumgartner und Ezechiel Banzuzi. Brajan Gruda beförderte das Leder mit einem Linksschuss zum 3:1 zugunsten von Leipzig über die Linie (72.). In der 76. Minute legte Reitz mit dem linken Fuß zum 4:1 zugunsten von RB nach. Mit dem linken Fuß besorgte Ridle Baku in der Schlussphase schließlich den fünften Treffer für RB Leipzig (89.). Letzten Endes holte Leipzig gegen Union drei Zähler.\nDer 1. FC Union Berlin muss sich ohne Zweifel um die eigene Abwehr kümmern. Im Schnitt kassierte das Team mehr als zwei Gegentreffer pro Spiel. Die Abwehrprobleme des Gastgebers bleiben akut, sodass man weiter in der unteren Tabellenregion herumkrebst. Im Angriff weist Union Berlin deutliche Schwächen auf, was die nur acht geschossenen Treffer eindeutig belegen. Ein Sieg, vier Remis und fünf Niederlagen tragen zur Momentaufnahme von Union bei. Die Bilanz der letzten fünf Begegnungen ist beim 1. FC Union Berlin noch ausbaufähig. Nur drei von möglichen 15 Zählern beanspruchte man für sich.\nRB stabilisiert nach dem Erfolg über Union Berlin die eigene Position im Klassement. RB Leipzig präsentierte sich im bisherigen Saisonverlauf überaus torhungrig. Bereits 32 geschossene Treffer gehen auf das Konto von Leipzig. Mit vier Siegen in Folge ist RB Leipzig so etwas wie die „Mannschaft der Stunde“.\nAm kommenden Samstag trifft Union auf den 1. FSV Mainz 05, Leipzig spielt tags darauf gegen den SC Freiburg.\nDieser Artikel wurde automatisch von unserem Partner Retresco anhand von Spieldaten erstellt.",
+          "url": "https://www.welt.de/sport/fussball/bundesliga/article6afdc7a0ff9ae12be89e136c/1-fc-union-berlin-rb-leipzig-ausgleichstor-von-aebischer-bleibt-nur-ein-ehrentreffer-bundesliga.html",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        }
+      ]
+    }
+  },
+  "score_distribution_compass": {
+    "inputs_used": {
+      "home_venue_rates": {
+        "name": "Freiburg",
+        "h1_gf": 1.0,
+        "h1_ga": 0.6,
+        "h2_gf": 1.8,
+        "h2_ga": 0.4,
+        "h1_xg_for": 0.82,
+        "h1_xg_against": 0.298,
+        "h2_xg_for": 1.118,
+        "h2_xg_against": 0.56,
+        "h1_xgot_for": 1.068,
+        "h1_xgot_against": 0.44,
+        "h2_xgot_for": 1.518,
+        "h2_xgot_against": 0.398
+      },
+      "away_venue_rates": {
+        "name": "RB Leipzig",
+        "h1_gf": 0.4,
+        "h1_ga": 1.2,
+        "h2_gf": 1.4,
+        "h2_ga": 1.2,
+        "h1_xg_for": 1.32,
+        "h1_xg_against": 0.698,
+        "h2_xg_for": 1.26,
+        "h2_xg_against": 0.894,
+        "h1_xgot_for": 0.68,
+        "h1_xgot_against": 0.688,
+        "h2_xgot_for": 1.54,
+        "h2_xgot_against": 1.11
+      }
+    },
+    "baseline_neutral": {
+      "home_name": "Freiburg",
+      "away_name": "RB Leipzig",
+      "scenario_label": "Neutre (données pures)",
+      "exp_h1": [
+        1.1,
+        0.5
+      ],
+      "exp_h2": [
+        1.5,
+        0.9
+      ],
+      "exp_ft": [
+        2.6,
+        1.4
+      ],
+      "home_h1_probs": {
+        "0": 0.36126606132891803,
+        "1": 0.34110958580412915,
+        "2": 0.18519468928850782,
+        "3+": 0.112429663578445
+      },
+      "away_h1_probs": {
+        "0": 0.6174620043042892,
+        "1": 0.28719162990897207,
+        "2": 0.0768070638128646,
+        "3+": 0.01853930197387413
+      },
+      "home_ft_probs": {
+        "0": 0.0933798645378083,
+        "1": 0.20251252044811568,
+        "2": 0.23633867231627956,
+        "3+": 0.4677689426977965
+      },
+      "away_ft_probs": {
+        "0": 0.2654429293553914,
+        "1": 0.33394520771275565,
+        "2": 0.22688740188585754,
+        "3+": 0.17372446104599545
+      },
+      "h1_top_scores": [
+        [
+          "0 - 0",
+          0.22306806631526999
+        ],
+        [
+          "1 - 0",
+          0.2106222085380235
+        ],
+        [
+          "2 - 0",
+          0.11435068403459211
+        ],
+        [
+          "0 - 1",
+          0.10375258898384664
+        ],
+        [
+          "1 - 1",
+          0.09796381792466222
+        ],
+        [
+          "2 - 1",
+          0.05318636466725221
+        ]
+      ],
+      "ft_top_scores": [
+        [
+          "2 - 1",
+          0.07892416701721687
+        ],
+        [
+          "1 - 1",
+          0.06762808570547967
+        ],
+        [
+          "3 - 1",
+          0.06576503830842746
+        ],
+        [
+          "2 - 0",
+          0.06273442949959718
+        ],
+        [
+          "1 - 0",
+          0.05375551665889142
+        ],
+        [
+          "2 - 2",
+          0.05362226732699372
+        ]
+      ],
+      "h1_1x2": [
+        0.48910111150460944,
+        0.33650006726006204,
+        0.17439882123532843
+      ],
+      "ft_1x2": [
+        0.6189232056870482,
+        0.1747118556175481,
+        0.20636493869540384
+      ],
+      "h1_over_1_5": 0.46255713616285987,
+      "h1_home_2_plus": 0.2976243528669528,
+      "h1_away_2_plus": 0.09534636578673873,
+      "h1_zero_zero": 0.22306806631526999,
+      "ft_btts": 0.6659642308925259,
+      "ft_over_2_5": 0.7387244702376023,
+      "markdown": "### Boussole de distribution — Freiburg vs RB Leipzig (Neutre (données pures))\n- **1re mi-temps** : attendu `1.10 - 0.50` · `0 - 0` `22 %` · `2+` buts match `46 %` · `Freiburg 2+` `30 %` · `RB Leipzig 2+` `10 %`\n  - Scores MT les plus probables : `0 - 0` (22 %), `1 - 0` (21 %), `2 - 0` (11 %), `0 - 1` (10 %), `1 - 1` (10 %)\n- **Match complet** : attendu `2.60 - 1.40` · Issue (`1 / N / 2`) : `62 %` / `17 %` / `21 %` · Les deux marquent `67 %` · `3+` buts `74 %`\n  - Scores finaux les plus probables : `2 - 1` (8 %), `1 - 1` (7 %), `3 - 1` (7 %), `2 - 0` (6 %), `1 - 0` (5 %)"
+    },
+    "baseline_blended_xg_xgot": {
+      "summary": {
+        "home_name": "Freiburg",
+        "away_name": "RB Leipzig",
+        "scenario_label": "Neutre (données pures)",
+        "exp_h1": [
+          0.95,
+          0.6
+        ],
+        "exp_h2": [
+          1.31,
+          0.92
+        ],
+        "exp_ft": [
+          2.27,
+          1.52
+        ],
+        "home_h1_probs": {
+          "0": 0.4102398040518391,
+          "1": 0.3421551320894828,
+          "2": 0.16408775214853918,
+          "3+": 0.08351731171013901
+        },
+        "away_h1_probs": {
+          "0": 0.5605546675449646,
+          "1": 0.3107782649428034,
+          "2": 0.09907204942333167,
+          "3+": 0.029595018088900256
+        },
+        "home_ft_probs": {
+          "0": 0.1235806833286145,
+          "1": 0.2387712530173143,
+          "2": 0.2482889701935096,
+          "3+": 0.3893590934605615
+        },
+        "away_ft_probs": {
+          "0": 0.23744208566701833,
+          "1": 0.3230104923580383,
+          "2": 0.2367493689638979,
+          "3+": 0.20279805301104542
+        },
+        "h1_top_scores": [
+          [
+            "0 - 0",
+            0.22996183697399009
+          ],
+          [
+            "1 - 0",
+            0.19179665631722348
+          ],
+          [
+            "0 - 1",
+            0.1274936145137062
+          ],
+          [
+            "1 - 1",
+            0.10633437829204517
+          ],
+          [
+            "2 - 0",
+            0.09198015535382494
+          ],
+          [
+            "2 - 1",
+            0.050994906911087774
+          ]
+        ],
+        "ft_top_scores": [
+          [
+            "2 - 1",
+            0.08019994250927584
+          ],
+          [
+            "1 - 1",
+            0.07712561999806844
+          ],
+          [
+            "3 - 1",
+            0.0595539857319735
+          ],
+          [
+            "2 - 0",
+            0.05895425093086307
+          ],
+          [
+            "2 - 2",
+            0.05878225701400946
+          ],
+          [
+            "1 - 0",
+            0.05669434431375846
+          ]
+        ],
+        "h1_1x2": [
+          0.4164249793851514,
+          0.35405432326971886,
+          0.22952069734512973
+        ],
+        "ft_1x2": [
+          0.5374861428175771,
+          0.1950212701895108,
+          0.2674925869929118
+        ],
+        "h1_over_1_5": 0.45074789219508027,
+        "h1_home_2_plus": 0.2476050638586782,
+        "h1_away_2_plus": 0.12866706751223192,
+        "h1_zero_zero": 0.22996183697399009,
+        "ft_btts": 0.6683204862020686,
+        "ft_over_2_5": 0.708707023397513
+      },
+      "markdown": "### Boussole de distribution — Freiburg vs RB Leipzig (Neutre (données pures))\n- **1re mi-temps** : attendu `0.95 - 0.60` · `0 - 0` `23 %` · `2+` buts match `45 %` · `Freiburg 2+` `25 %` · `RB Leipzig 2+` `13 %`\n  - Scores MT les plus probables : `0 - 0` (23 %), `1 - 0` (19 %), `0 - 1` (13 %), `1 - 1` (11 %), `2 - 0` (9 %)\n- **Match complet** : attendu `2.27 - 1.52` · Issue (`1 / N / 2`) : `54 %` / `20 %` / `27 %` · Les deux marquent `67 %` · `3+` buts `71 %`\n  - Scores finaux les plus probables : `2 - 1` (8 %), `1 - 1` (8 %), `3 - 1` (6 %), `2 - 0` (6 %), `2 - 2` (6 %)"
+    }
+  },
+  "visual_artifacts": {
+    "01_faits_et_tendances": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/10_fribourg_vs_rb_leipzig_01_faits_et_tendances.png",
+    "02_stats_domicile": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/10_fribourg_vs_rb_leipzig_02_stats_domicile.png",
+    "03_stats_exterieur": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/10_fribourg_vs_rb_leipzig_03_stats_exterieur.png",
+    "pression_dom": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/10_fribourg_vs_rb_leipzig_pression_dom_8358.png",
+    "pression_ext": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/10_fribourg_vs_rb_leipzig_pression_ext_178475.png"
+  }
+}

@@ -1,0 +1,12 @@
+# Bastien Dechepy — Arbitre
+
+- **Contexte actuel** : Ligue 1 (`2026/2027`) *(mis à jour le `2026-11-28`)*
+
+## Traits durables observés
+- **Sifflet très sensible dans la surface (`Piste 8`)** : moyenne au-dessus de la Ligue 1 sur les avertissements (`3.83` cartons jaunes par match contre `3.47`) et propension marquée à sanctionner les contacts dans les seize mètres.
+
+## Tendances temporaires (à re-vérifier avant chaque match)
+- **Série extrême sur les penaltys en début de saison `2026/2027`** : **`5` penaltys sifflés en `6` matchs de Ligue 1 (`0.83` par match)** avant le `28/11/2026`. Facteur de vigilance majeur dès qu'une équipe de dribbles accule un bloc bas dans sa surface.
+
+## Journal des matchs marquants
+- **`28/11/2026` — PSG – FC Lorient (avant-match)** : identifié comme levier de risque penalty face aux percussions de `Dembélé`, `Godts` et `Hakimi` contre le `5-4-1` bas de Lorient.

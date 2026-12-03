@@ -1,0 +1,563 @@
+{
+  "hybrid_v1_2": {
+    "match_id": "5749755",
+    "label": "P3",
+    "mode": "retrospective_played",
+    "kickoff_utc": "2026-11-21T14:00:00.000Z",
+    "frozen_at_utc": "2026-11-25T19:51:24Z",
+    "competition_name": "Serie A",
+    "is_neutral_venue": false,
+    "inter_league_ratio_r": 1.0,
+    "lambda_home_0": 1.9436,
+    "lambda_away_0": 1.1073,
+    "lambda_home_1": 2.0095,
+    "lambda_away_1": 1.3264,
+    "home_power": {
+      "alpha_season": 1.3597,
+      "beta_season": 1.2686,
+      "alpha_base": 1.3552,
+      "beta_base": 1.2947,
+      "alpha_1": 1.3499,
+      "beta_1": 1.5796,
+      "sigma_1": 0.34,
+      "roster_audit": {
+        "xi_season_ids": [
+          915156,
+          1307957,
+          970565,
+          1388071,
+          815431,
+          541555,
+          1333331,
+          957118,
+          1282285,
+          1016093,
+          1186228
+        ],
+        "xi_season_names": [
+          "Christos Mandas",
+          "Romano Floriani",
+          "Kenneth Taylor",
+          "Reda Belahyane",
+          "Davide Frattesi",
+          "Mattia Zaccagni",
+          "Oliver Provstgaard",
+          "Nuno Tavares",
+          "Tijjani Noslin",
+          "Gustav Isaksen",
+          "Josip Šutalo"
+        ],
+        "xi_recent_ids": [
+          915156,
+          1388071,
+          1282285,
+          815431,
+          1016093,
+          1307957,
+          1186228,
+          970565,
+          957118,
+          541555,
+          1333331
+        ],
+        "transition": "A->B_lourd_rupture",
+        "regime": 2,
+        "non_neutral_absences": 4,
+        "cb_absences": 2,
+        "missing_xg_xa_share": 0.2879,
+        "changes_vs_season": [
+          {
+            "out_player_id": 541555,
+            "out_player_name": "Mattia Zaccagni",
+            "out_season_minutes": 844,
+            "in_player_id": 750030,
+            "in_player_name": "Andrea Pinamonti",
+            "in_season_minutes": 259,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": -0.0039,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 1333331,
+            "out_player_name": "Oliver Provstgaard",
+            "out_season_minutes": 811,
+            "in_player_id": 724196,
+            "in_player_name": "Danilho Doekhi",
+            "in_season_minutes": 323,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 957118,
+            "out_player_name": "Nuno Tavares",
+            "out_season_minutes": 757,
+            "in_player_id": 629594,
+            "in_player_name": "Alfonso Pedraza",
+            "in_season_minutes": 251,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 1186228,
+            "out_player_name": "Josip Šutalo",
+            "out_season_minutes": 597,
+            "in_player_id": 824635,
+            "in_player_name": "Diogo Leite",
+            "in_season_minutes": 249,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          }
+        ],
+        "returning_starters_count": 0,
+        "rotated_past_match_ids": [],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": []
+    },
+    "away_power": {
+      "alpha_season": 1.2412,
+      "beta_season": 1.8179,
+      "alpha_base": 1.2093,
+      "beta_base": 1.7379,
+      "alpha_1": 1.2089,
+      "beta_1": 1.8074,
+      "sigma_1": 0.14,
+      "roster_audit": {
+        "xi_season_ids": [
+          362200,
+          1306664,
+          879065,
+          1332538,
+          1574492,
+          789243,
+          1185260,
+          1206806,
+          664587,
+          1027594,
+          1311977
+        ],
+        "xi_season_names": [
+          "Wladimiro Falcone",
+          "Danilo Veiga",
+          "Antonino Gallo",
+          "Oumar Ngom",
+          "Tiago Gabriel",
+          "Youssef Maleh",
+          "Jamil Siebert",
+          "Kialonda Gaspar",
+          "Lassana Coulibaly",
+          "Konan N’Dri",
+          "Amar Fatah"
+        ],
+        "xi_recent_ids": [
+          362200,
+          1306664,
+          879065,
+          1332538,
+          1574492,
+          789243,
+          1027594,
+          1311977,
+          1206806,
+          1185260,
+          1299869
+        ],
+        "transition": "A->B_leger",
+        "regime": 1,
+        "non_neutral_absences": 2,
+        "cb_absences": 1,
+        "missing_xg_xa_share": 0.0716,
+        "changes_vs_season": [
+          {
+            "out_player_id": 1332538,
+            "out_player_name": "Oumar Ngom",
+            "out_season_minutes": 755,
+            "in_player_id": 1299869,
+            "in_player_name": "Mohamed Kaba",
+            "in_season_minutes": 232,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": -0.0003,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 1206806,
+            "out_player_name": "Kialonda Gaspar",
+            "out_season_minutes": 606,
+            "in_player_id": 883824,
+            "in_player_name": "Willem Geubbels",
+            "in_season_minutes": 315,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          }
+        ],
+        "returning_starters_count": 1,
+        "rotated_past_match_ids": [
+          "5749723"
+        ],
+        "notes": []
+      },
+      "causal_adjustments": [
+        {
+          "player_id": 1206806,
+          "player_name": "Kialonda Gaspar",
+          "role": "aerial_anchor",
+          "severity": "minor",
+          "target_side": "beta",
+          "alpha_delta": 0.0,
+          "beta_delta": 0.04,
+          "epistemic_tag": "[PROUVÉ]",
+          "factual_evidence": "Kialonda Gaspar (DEF, 606 min, npxG=0.54, xA=0.17, 0.105/90) remplacé par Willem Geubbels (ATT, 315 min, 0.869/90, VORP=None).",
+          "causal_mechanism": "Remplacement hors poste d un défenseur central titulaire par un attaquant, atténué par le maintien de 2 centraux naturels."
+        }
+      ],
+      "degraded_alerts": [
+        "VORP remplaçant [NULL] (+0.06 sigma)"
+      ]
+    },
+    "distribution": {
+      "p_home": 0.496855,
+      "p_draw": 0.211252,
+      "p_away": 0.291893,
+      "dominant_outcome": "1",
+      "predicted_score_coherent": "1-0",
+      "top3_raw_scores": [
+        [
+          "1-1",
+          0.0855
+        ],
+        [
+          "1-0",
+          0.0765
+        ],
+        [
+          "0-1",
+          0.0716
+        ]
+      ],
+      "ht_ft_predicted": "1/1",
+      "top3_ht_ft": [
+        [
+          "1/1",
+          0.326
+        ],
+        [
+          "2/2",
+          0.1714
+        ],
+        [
+          "N/1",
+          0.1427
+        ]
+      ],
+      "ht_ft_column_error": 1.3877787807814457e-15,
+      "confidence_10": 3.86
+    },
+    "causal_mode": "hybrid_v1_2"
+  },
+  "quantitative_only": {
+    "match_id": "5749755",
+    "label": "P3",
+    "mode": "retrospective_played",
+    "kickoff_utc": "2026-11-21T14:00:00.000Z",
+    "frozen_at_utc": "2026-11-25T19:51:24Z",
+    "competition_name": "Serie A",
+    "is_neutral_venue": false,
+    "inter_league_ratio_r": 1.0,
+    "lambda_home_0": 1.9436,
+    "lambda_away_0": 1.1073,
+    "lambda_home_1": 1.9364,
+    "lambda_away_1": 1.3264,
+    "home_power": {
+      "alpha_season": 1.3597,
+      "beta_season": 1.2686,
+      "alpha_base": 1.3552,
+      "beta_base": 1.2947,
+      "alpha_1": 1.3499,
+      "beta_1": 1.5796,
+      "sigma_1": 0.34,
+      "roster_audit": {
+        "xi_season_ids": [
+          915156,
+          1307957,
+          970565,
+          1388071,
+          815431,
+          541555,
+          1333331,
+          957118,
+          1282285,
+          1016093,
+          1186228
+        ],
+        "xi_season_names": [
+          "Christos Mandas",
+          "Romano Floriani",
+          "Kenneth Taylor",
+          "Reda Belahyane",
+          "Davide Frattesi",
+          "Mattia Zaccagni",
+          "Oliver Provstgaard",
+          "Nuno Tavares",
+          "Tijjani Noslin",
+          "Gustav Isaksen",
+          "Josip Šutalo"
+        ],
+        "xi_recent_ids": [
+          915156,
+          1388071,
+          1282285,
+          815431,
+          1016093,
+          1307957,
+          1186228,
+          970565,
+          957118,
+          541555,
+          1333331
+        ],
+        "transition": "A->B_lourd_rupture",
+        "regime": 2,
+        "non_neutral_absences": 4,
+        "cb_absences": 2,
+        "missing_xg_xa_share": 0.2879,
+        "changes_vs_season": [
+          {
+            "out_player_id": 541555,
+            "out_player_name": "Mattia Zaccagni",
+            "out_season_minutes": 844,
+            "in_player_id": 750030,
+            "in_player_name": "Andrea Pinamonti",
+            "in_season_minutes": 259,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": -0.0039,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 1333331,
+            "out_player_name": "Oliver Provstgaard",
+            "out_season_minutes": 811,
+            "in_player_id": 724196,
+            "in_player_name": "Danilho Doekhi",
+            "in_season_minutes": 323,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 957118,
+            "out_player_name": "Nuno Tavares",
+            "out_season_minutes": 757,
+            "in_player_id": 629594,
+            "in_player_name": "Alfonso Pedraza",
+            "in_season_minutes": 251,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 1186228,
+            "out_player_name": "Josip Šutalo",
+            "out_season_minutes": 597,
+            "in_player_id": 824635,
+            "in_player_name": "Diogo Leite",
+            "in_season_minutes": 249,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          }
+        ],
+        "returning_starters_count": 0,
+        "rotated_past_match_ids": [],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": []
+    },
+    "away_power": {
+      "alpha_season": 1.2412,
+      "beta_season": 1.8179,
+      "alpha_base": 1.2093,
+      "beta_base": 1.7379,
+      "alpha_1": 1.2089,
+      "beta_1": 1.7379,
+      "sigma_1": 0.14,
+      "roster_audit": {
+        "xi_season_ids": [
+          362200,
+          1306664,
+          879065,
+          1332538,
+          1574492,
+          789243,
+          1185260,
+          1206806,
+          664587,
+          1027594,
+          1311977
+        ],
+        "xi_season_names": [
+          "Wladimiro Falcone",
+          "Danilo Veiga",
+          "Antonino Gallo",
+          "Oumar Ngom",
+          "Tiago Gabriel",
+          "Youssef Maleh",
+          "Jamil Siebert",
+          "Kialonda Gaspar",
+          "Lassana Coulibaly",
+          "Konan N’Dri",
+          "Amar Fatah"
+        ],
+        "xi_recent_ids": [
+          362200,
+          1306664,
+          879065,
+          1332538,
+          1574492,
+          789243,
+          1027594,
+          1311977,
+          1206806,
+          1185260,
+          1299869
+        ],
+        "transition": "A->B_leger",
+        "regime": 1,
+        "non_neutral_absences": 2,
+        "cb_absences": 1,
+        "missing_xg_xa_share": 0.0716,
+        "changes_vs_season": [
+          {
+            "out_player_id": 1332538,
+            "out_player_name": "Oumar Ngom",
+            "out_season_minutes": 755,
+            "in_player_id": 1299869,
+            "in_player_name": "Mohamed Kaba",
+            "in_season_minutes": 232,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": -0.0003,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 1206806,
+            "out_player_name": "Kialonda Gaspar",
+            "out_season_minutes": 606,
+            "in_player_id": 883824,
+            "in_player_name": "Willem Geubbels",
+            "in_season_minutes": 315,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          }
+        ],
+        "returning_starters_count": 1,
+        "rotated_past_match_ids": [
+          "5749723"
+        ],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": [
+        "VORP remplaçant [NULL] (+0.06 sigma)"
+      ]
+    },
+    "distribution": {
+      "p_home": 0.484084,
+      "p_draw": 0.215435,
+      "p_away": 0.300481,
+      "dominant_outcome": "1",
+      "predicted_score_coherent": "1-0",
+      "top3_raw_scores": [
+        [
+          "1-1",
+          0.0874
+        ],
+        [
+          "1-0",
+          0.0781
+        ],
+        [
+          "0-1",
+          0.0748
+        ]
+      ],
+      "ht_ft_predicted": "1/1",
+      "top3_ht_ft": [
+        [
+          "1/1",
+          0.3152
+        ],
+        [
+          "2/2",
+          0.1766
+        ],
+        [
+          "N/1",
+          0.1415
+        ]
+      ],
+      "ht_ft_column_error": 7.216449660063518e-16,
+      "confidence_10": 3.83
+    },
+    "causal_mode": "quantitative_only"
+  },
+  "naive_baseline": {
+    "lambda_home": 4.6173,
+    "lambda_away": 0.7778,
+    "distribution": {
+      "p_home": 0.937202,
+      "p_draw": 0.042834,
+      "p_away": 0.019965,
+      "dominant_outcome": "1",
+      "predicted_score_coherent": "4-0",
+      "top3_raw_scores": [
+        [
+          "4-0",
+          0.086
+        ],
+        [
+          "5-0",
+          0.0794
+        ],
+        [
+          "3-0",
+          0.0745
+        ]
+      ],
+      "ht_ft_predicted": "1/1",
+      "top3_ht_ft": [
+        [
+          "1/1",
+          0.7647
+        ],
+        [
+          "N/1",
+          0.1421
+        ],
+        [
+          "2/1",
+          0.0305
+        ]
+      ],
+      "ht_ft_column_error": 3.9968028886505635e-15,
+      "confidence_10": 8.88
+    }
+  }
+}

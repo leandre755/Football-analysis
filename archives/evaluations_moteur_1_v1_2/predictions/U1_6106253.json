@@ -1,0 +1,556 @@
+{
+  "hybrid_v1_2": {
+    "match_id": "6106253",
+    "label": "U1",
+    "mode": "prospective_unplayed",
+    "kickoff_utc": "2026-11-25T20:00:00.000Z",
+    "frozen_at_utc": "2026-11-25T19:51:18Z",
+    "competition_name": "Champions League",
+    "is_neutral_venue": false,
+    "inter_league_ratio_r": 1.0102,
+    "lambda_home_0": 4.2946,
+    "lambda_away_0": 1.3662,
+    "lambda_home_1": 4.2689,
+    "lambda_away_1": 1.3334,
+    "home_power": {
+      "alpha_season": 2.5378,
+      "beta_season": 1.046,
+      "alpha_base": 2.4608,
+      "beta_base": 1.0234,
+      "alpha_1": 2.4457,
+      "beta_1": 1.0234,
+      "sigma_1": 0.08,
+      "roster_audit": {
+        "xi_season_ids": [
+          772168,
+          541820,
+          805451,
+          521318,
+          621562,
+          940829,
+          889535,
+          605224,
+          1254297,
+          362212,
+          1367618
+        ],
+        "xi_season_names": [
+          "Josep Martínez",
+          "Nicolò Barella",
+          "Alessandro Bastoni",
+          "Manuel Akanji",
+          "Marcus Thuram",
+          "Carlos Augusto",
+          "Yann Aurel Bisseck",
+          "Federico Dimarco",
+          "Andy Diouf",
+          "Piotr Zieliński",
+          "Francesco Pio Esposito"
+        ],
+        "xi_recent_ids": [
+          772168,
+          940829,
+          621562,
+          805451,
+          541820,
+          521318,
+          304733,
+          894803,
+          605224,
+          1254297,
+          1367618
+        ],
+        "transition": "A->B_leger",
+        "regime": 1,
+        "non_neutral_absences": 2,
+        "cb_absences": 0,
+        "missing_xg_xa_share": 0.0855,
+        "changes_vs_season": [
+          {
+            "out_player_id": 605224,
+            "out_player_name": "Federico Dimarco",
+            "out_season_minutes": 948,
+            "in_player_id": 1382000,
+            "in_player_name": "Petar Sučić",
+            "in_season_minutes": 713,
+            "classification": "CO_TITULAIRE_NEUTRE",
+            "vorp_alpha_delta": 0.0,
+            "vorp_beta_delta": 0.0,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 1254297,
+            "out_player_name": "Andy Diouf",
+            "out_season_minutes": 905,
+            "in_player_id": 894803,
+            "in_player_name": "Djed Spence",
+            "in_season_minutes": 452,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": -0.0117,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 362212,
+            "out_player_name": "Piotr Zieliński",
+            "out_season_minutes": 850,
+            "in_player_id": 73167,
+            "in_player_name": "Henrikh Mkhitaryan",
+            "in_season_minutes": 409,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": 0.0056,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          }
+        ],
+        "returning_starters_count": 1,
+        "rotated_past_match_ids": [
+          "5749751",
+          "5749729"
+        ],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": []
+    },
+    "away_power": {
+      "alpha_season": 2.1623,
+      "beta_season": 2.375,
+      "alpha_base": 2.1019,
+      "beta_base": 2.3417,
+      "alpha_1": 2.047,
+      "beta_1": 2.3417,
+      "sigma_1": 0.14,
+      "roster_audit": {
+        "xi_season_ids": [
+          1478098,
+          867080,
+          661519,
+          625175,
+          1125187,
+          614384,
+          892679,
+          1487877,
+          1071186,
+          1340895,
+          840241
+        ],
+        "xi_season_names": [
+          "Dennis Seimen",
+          "Jeff Chabot",
+          "Deniz Undav",
+          "Grischa Prömel",
+          "Ramon Hendriks",
+          "Maximilian Mittelstädt",
+          "Chris Führich",
+          "Finn Jeltsch",
+          "Angelo Stiller",
+          "Bilal El Khannouss",
+          "Ermedin Demirović"
+        ],
+        "xi_recent_ids": [
+          1478098,
+          1125187,
+          661519,
+          867080,
+          892679,
+          840241,
+          1074968,
+          625175,
+          1487877,
+          614384,
+          1340895
+        ],
+        "transition": "A->B_leger",
+        "regime": 1,
+        "non_neutral_absences": 2,
+        "cb_absences": 0,
+        "missing_xg_xa_share": 0.1192,
+        "changes_vs_season": [
+          {
+            "out_player_id": 661519,
+            "out_player_name": "Deniz Undav",
+            "out_season_minutes": 1042,
+            "in_player_id": 928454,
+            "in_player_name": "Josha Vagnoman",
+            "in_season_minutes": 707,
+            "classification": "CO_TITULAIRE_NEUTRE",
+            "vorp_alpha_delta": 0.0,
+            "vorp_beta_delta": 0.0,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 625175,
+            "out_player_name": "Grischa Prömel",
+            "out_season_minutes": 1022,
+            "in_player_id": 1793638,
+            "in_player_name": "Yanik Spalt",
+            "in_season_minutes": 282,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": -0.0261,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 1071186,
+            "out_player_name": "Angelo Stiller",
+            "out_season_minutes": 832,
+            "in_player_id": 869298,
+            "in_player_name": "Nikolas Nartey",
+            "in_season_minutes": 85,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          }
+        ],
+        "returning_starters_count": 0,
+        "rotated_past_match_ids": [
+          "5881205"
+        ],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": [
+        "VORP remplaçant [NULL] (+0.06 sigma)"
+      ]
+    },
+    "distribution": {
+      "p_home": 0.823559,
+      "p_draw": 0.090529,
+      "p_away": 0.085912,
+      "dominant_outcome": "1",
+      "predicted_score_coherent": "3-1",
+      "top3_raw_scores": [
+        [
+          "3-1",
+          0.0566
+        ],
+        [
+          "4-1",
+          0.0558
+        ],
+        [
+          "3-0",
+          0.0504
+        ]
+      ],
+      "ht_ft_predicted": "1/1",
+      "top3_ht_ft": [
+        [
+          "1/1",
+          0.6331
+        ],
+        [
+          "N/1",
+          0.147
+        ],
+        [
+          "2/2",
+          0.0487
+        ]
+      ],
+      "ht_ft_column_error": 4.440892098500626e-16,
+      "confidence_10": 6.52
+    },
+    "causal_mode": "hybrid_v1_2"
+  },
+  "quantitative_only": {
+    "match_id": "6106253",
+    "label": "U1",
+    "mode": "prospective_unplayed",
+    "kickoff_utc": "2026-11-25T20:00:00.000Z",
+    "frozen_at_utc": "2026-11-25T19:51:18Z",
+    "competition_name": "Champions League",
+    "is_neutral_venue": false,
+    "inter_league_ratio_r": 1.0102,
+    "lambda_home_0": 4.2946,
+    "lambda_away_0": 1.3662,
+    "lambda_home_1": 4.2689,
+    "lambda_away_1": 1.3334,
+    "home_power": {
+      "alpha_season": 2.5378,
+      "beta_season": 1.046,
+      "alpha_base": 2.4608,
+      "beta_base": 1.0234,
+      "alpha_1": 2.4457,
+      "beta_1": 1.0234,
+      "sigma_1": 0.08,
+      "roster_audit": {
+        "xi_season_ids": [
+          772168,
+          541820,
+          805451,
+          521318,
+          621562,
+          940829,
+          889535,
+          605224,
+          1254297,
+          362212,
+          1367618
+        ],
+        "xi_season_names": [
+          "Josep Martínez",
+          "Nicolò Barella",
+          "Alessandro Bastoni",
+          "Manuel Akanji",
+          "Marcus Thuram",
+          "Carlos Augusto",
+          "Yann Aurel Bisseck",
+          "Federico Dimarco",
+          "Andy Diouf",
+          "Piotr Zieliński",
+          "Francesco Pio Esposito"
+        ],
+        "xi_recent_ids": [
+          772168,
+          940829,
+          621562,
+          805451,
+          541820,
+          521318,
+          304733,
+          894803,
+          605224,
+          1254297,
+          1367618
+        ],
+        "transition": "A->B_leger",
+        "regime": 1,
+        "non_neutral_absences": 2,
+        "cb_absences": 0,
+        "missing_xg_xa_share": 0.0855,
+        "changes_vs_season": [
+          {
+            "out_player_id": 605224,
+            "out_player_name": "Federico Dimarco",
+            "out_season_minutes": 948,
+            "in_player_id": 1382000,
+            "in_player_name": "Petar Sučić",
+            "in_season_minutes": 713,
+            "classification": "CO_TITULAIRE_NEUTRE",
+            "vorp_alpha_delta": 0.0,
+            "vorp_beta_delta": 0.0,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 1254297,
+            "out_player_name": "Andy Diouf",
+            "out_season_minutes": 905,
+            "in_player_id": 894803,
+            "in_player_name": "Djed Spence",
+            "in_season_minutes": 452,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": -0.0117,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 362212,
+            "out_player_name": "Piotr Zieliński",
+            "out_season_minutes": 850,
+            "in_player_id": 73167,
+            "in_player_name": "Henrikh Mkhitaryan",
+            "in_season_minutes": 409,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": 0.0056,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          }
+        ],
+        "returning_starters_count": 1,
+        "rotated_past_match_ids": [
+          "5749751",
+          "5749729"
+        ],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": []
+    },
+    "away_power": {
+      "alpha_season": 2.1623,
+      "beta_season": 2.375,
+      "alpha_base": 2.1019,
+      "beta_base": 2.3417,
+      "alpha_1": 2.047,
+      "beta_1": 2.3417,
+      "sigma_1": 0.14,
+      "roster_audit": {
+        "xi_season_ids": [
+          1478098,
+          867080,
+          661519,
+          625175,
+          1125187,
+          614384,
+          892679,
+          1487877,
+          1071186,
+          1340895,
+          840241
+        ],
+        "xi_season_names": [
+          "Dennis Seimen",
+          "Jeff Chabot",
+          "Deniz Undav",
+          "Grischa Prömel",
+          "Ramon Hendriks",
+          "Maximilian Mittelstädt",
+          "Chris Führich",
+          "Finn Jeltsch",
+          "Angelo Stiller",
+          "Bilal El Khannouss",
+          "Ermedin Demirović"
+        ],
+        "xi_recent_ids": [
+          1478098,
+          1125187,
+          661519,
+          867080,
+          892679,
+          840241,
+          1074968,
+          625175,
+          1487877,
+          614384,
+          1340895
+        ],
+        "transition": "A->B_leger",
+        "regime": 1,
+        "non_neutral_absences": 2,
+        "cb_absences": 0,
+        "missing_xg_xa_share": 0.1192,
+        "changes_vs_season": [
+          {
+            "out_player_id": 661519,
+            "out_player_name": "Deniz Undav",
+            "out_season_minutes": 1042,
+            "in_player_id": 928454,
+            "in_player_name": "Josha Vagnoman",
+            "in_season_minutes": 707,
+            "classification": "CO_TITULAIRE_NEUTRE",
+            "vorp_alpha_delta": 0.0,
+            "vorp_beta_delta": 0.0,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 625175,
+            "out_player_name": "Grischa Prömel",
+            "out_season_minutes": 1022,
+            "in_player_id": 1793638,
+            "in_player_name": "Yanik Spalt",
+            "in_season_minutes": 282,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": -0.0261,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 1071186,
+            "out_player_name": "Angelo Stiller",
+            "out_season_minutes": 832,
+            "in_player_id": 869298,
+            "in_player_name": "Nikolas Nartey",
+            "in_season_minutes": 85,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          }
+        ],
+        "returning_starters_count": 0,
+        "rotated_past_match_ids": [
+          "5881205"
+        ],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": [
+        "VORP remplaçant [NULL] (+0.06 sigma)"
+      ]
+    },
+    "distribution": {
+      "p_home": 0.823559,
+      "p_draw": 0.090529,
+      "p_away": 0.085912,
+      "dominant_outcome": "1",
+      "predicted_score_coherent": "3-1",
+      "top3_raw_scores": [
+        [
+          "3-1",
+          0.0566
+        ],
+        [
+          "4-1",
+          0.0558
+        ],
+        [
+          "3-0",
+          0.0504
+        ]
+      ],
+      "ht_ft_predicted": "1/1",
+      "top3_ht_ft": [
+        [
+          "1/1",
+          0.6331
+        ],
+        [
+          "N/1",
+          0.147
+        ],
+        [
+          "2/2",
+          0.0487
+        ]
+      ],
+      "ht_ft_column_error": 4.440892098500626e-16,
+      "confidence_10": 6.52
+    },
+    "causal_mode": "quantitative_only"
+  },
+  "naive_baseline": {
+    "lambda_home": 1.9012,
+    "lambda_away": 1.5,
+    "distribution": {
+      "p_home": 0.471925,
+      "p_draw": 0.22194,
+      "p_away": 0.306135,
+      "dominant_outcome": "1",
+      "predicted_score_coherent": "2-1",
+      "top3_raw_scores": [
+        [
+          "1-1",
+          0.0951
+        ],
+        [
+          "2-1",
+          0.0904
+        ],
+        [
+          "1-2",
+          0.0713
+        ]
+      ],
+      "ht_ft_predicted": "1/1",
+      "top3_ht_ft": [
+        [
+          "1/1",
+          0.2906
+        ],
+        [
+          "2/2",
+          0.1779
+        ],
+        [
+          "N/1",
+          0.1472
+        ]
+      ],
+      "ht_ft_column_error": 2.4980018054066022e-15,
+      "confidence_10": 5.7
+    }
+  }
+}

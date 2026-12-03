@@ -1,0 +1,466 @@
+{
+  "hybrid_v1_2": {
+    "match_id": "5803000",
+    "label": "U4",
+    "mode": "prospective_unplayed",
+    "kickoff_utc": "2026-11-28T16:15:00.000Z",
+    "frozen_at_utc": "2026-11-25T19:51:21Z",
+    "competition_name": "Ligue 1",
+    "is_neutral_venue": false,
+    "inter_league_ratio_r": 1.0,
+    "lambda_home_0": 1.3533,
+    "lambda_away_0": 2.0905,
+    "lambda_home_1": 1.2863,
+    "lambda_away_1": 2.5071,
+    "home_power": {
+      "alpha_season": 1.1945,
+      "beta_season": 1.8801,
+      "alpha_base": 1.0722,
+      "beta_base": 2.0091,
+      "alpha_1": 1.0722,
+      "beta_1": 2.0091,
+      "sigma_1": 0.07,
+      "roster_audit": {
+        "xi_season_ids": [
+          167035,
+          505059,
+          1242587,
+          1347791,
+          1178325,
+          1610106,
+          492116,
+          634110,
+          1011026,
+          1123505,
+          1748405
+        ],
+        "xi_season_names": [
+          "Anthony Lopes",
+          "Branco van den Boomen",
+          "Amine Sbaï",
+          "Yassin Belkhdim",
+          "Ousmane Camara",
+          "Joseph Kalulu",
+          "Jordan Lefort",
+          "Carlens Arcus",
+          "Jim Allevinah",
+          "Amine El Ouazzani",
+          "Prosper Peter"
+        ],
+        "xi_recent_ids": [
+          167035,
+          505059,
+          1242587,
+          634110,
+          1347791,
+          1610106,
+          1178325,
+          1431818,
+          561869,
+          492116,
+          1748405
+        ],
+        "transition": "A->A",
+        "regime": 0,
+        "non_neutral_absences": 0,
+        "cb_absences": 0,
+        "missing_xg_xa_share": 0.0,
+        "changes_vs_season": [],
+        "returning_starters_count": 2,
+        "rotated_past_match_ids": [
+          "5802997",
+          "5802955"
+        ],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": [
+        "feuille_de_match probable non officielle (+0.03 sigma)"
+      ]
+    },
+    "away_power": {
+      "alpha_season": 1.6298,
+      "beta_season": 1.6089,
+      "alpha_base": 1.5921,
+      "beta_base": 1.5323,
+      "alpha_1": 1.927,
+      "beta_1": 1.4498,
+      "sigma_1": 0.25,
+      "roster_audit": {
+        "xi_season_ids": [
+          1390336,
+          254308,
+          660326,
+          561046,
+          861445,
+          688830,
+          1685514,
+          1406645,
+          1276626,
+          1288907,
+          1002617
+        ],
+        "xi_season_names": [
+          "Robin Risser",
+          "Florian Thauvin",
+          "Matthieu Udol",
+          "Ruben Aguilar",
+          "Michaël Cuisance",
+          "Amadou Haidara",
+          "Kyllian Antonio",
+          "Ismaëlo Ganiou",
+          "Samson Baidoo",
+          "Yacine Titraoui",
+          "Saud Abdulhamid"
+        ],
+        "xi_recent_ids": [
+          1390336,
+          254308,
+          612699,
+          1276626,
+          955214,
+          660326,
+          561046,
+          1002617,
+          1288907,
+          688830,
+          861445
+        ],
+        "transition": "A->B_lourd_rupture",
+        "regime": 2,
+        "non_neutral_absences": 2,
+        "cb_absences": 0,
+        "missing_xg_xa_share": 0.0995,
+        "changes_vs_season": [
+          {
+            "out_player_id": 561046,
+            "out_player_name": "Ruben Aguilar",
+            "out_season_minutes": 916,
+            "in_player_id": 954190,
+            "in_player_name": "Michał Skóras",
+            "in_season_minutes": 607,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": 0.0204,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 861445,
+            "out_player_name": "Michaël Cuisance",
+            "out_season_minutes": 900,
+            "in_player_id": 612699,
+            "in_player_name": "Florian Sotoca",
+            "in_season_minutes": 580,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": 0.0448,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          }
+        ],
+        "returning_starters_count": 2,
+        "rotated_past_match_ids": [
+          "5802991",
+          "5802990",
+          "5802963"
+        ],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": [
+        "feuille_de_match probable non officielle (+0.03 sigma)"
+      ]
+    },
+    "distribution": {
+      "p_home": 0.222087,
+      "p_draw": 0.184131,
+      "p_away": 0.593782,
+      "dominant_outcome": "2",
+      "predicted_score_coherent": "1-2",
+      "top3_raw_scores": [
+        [
+          "1-1",
+          0.0758
+        ],
+        [
+          "1-2",
+          0.073
+        ],
+        [
+          "0-1",
+          0.0642
+        ]
+      ],
+      "ht_ft_predicted": "2/2",
+      "top3_ht_ft": [
+        [
+          "2/2",
+          0.4054
+        ],
+        [
+          "N/2",
+          0.154
+        ],
+        [
+          "1/1",
+          0.1275
+        ]
+      ],
+      "ht_ft_column_error": 1.2212453270876722e-15,
+      "confidence_10": 4.66
+    },
+    "causal_mode": "hybrid_v1_2"
+  },
+  "quantitative_only": {
+    "match_id": "5803000",
+    "label": "U4",
+    "mode": "prospective_unplayed",
+    "kickoff_utc": "2026-11-28T16:15:00.000Z",
+    "frozen_at_utc": "2026-11-25T19:51:21Z",
+    "competition_name": "Ligue 1",
+    "is_neutral_venue": false,
+    "inter_league_ratio_r": 1.0,
+    "lambda_home_0": 1.3533,
+    "lambda_away_0": 2.0905,
+    "lambda_home_1": 1.2863,
+    "lambda_away_1": 2.5071,
+    "home_power": {
+      "alpha_season": 1.1945,
+      "beta_season": 1.8801,
+      "alpha_base": 1.0722,
+      "beta_base": 2.0091,
+      "alpha_1": 1.0722,
+      "beta_1": 2.0091,
+      "sigma_1": 0.07,
+      "roster_audit": {
+        "xi_season_ids": [
+          167035,
+          505059,
+          1242587,
+          1347791,
+          1178325,
+          1610106,
+          492116,
+          634110,
+          1011026,
+          1123505,
+          1748405
+        ],
+        "xi_season_names": [
+          "Anthony Lopes",
+          "Branco van den Boomen",
+          "Amine Sbaï",
+          "Yassin Belkhdim",
+          "Ousmane Camara",
+          "Joseph Kalulu",
+          "Jordan Lefort",
+          "Carlens Arcus",
+          "Jim Allevinah",
+          "Amine El Ouazzani",
+          "Prosper Peter"
+        ],
+        "xi_recent_ids": [
+          167035,
+          505059,
+          1242587,
+          634110,
+          1347791,
+          1610106,
+          1178325,
+          1431818,
+          561869,
+          492116,
+          1748405
+        ],
+        "transition": "A->A",
+        "regime": 0,
+        "non_neutral_absences": 0,
+        "cb_absences": 0,
+        "missing_xg_xa_share": 0.0,
+        "changes_vs_season": [],
+        "returning_starters_count": 2,
+        "rotated_past_match_ids": [
+          "5802997",
+          "5802955"
+        ],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": [
+        "feuille_de_match probable non officielle (+0.03 sigma)"
+      ]
+    },
+    "away_power": {
+      "alpha_season": 1.6298,
+      "beta_season": 1.6089,
+      "alpha_base": 1.5921,
+      "beta_base": 1.5323,
+      "alpha_1": 1.927,
+      "beta_1": 1.4498,
+      "sigma_1": 0.25,
+      "roster_audit": {
+        "xi_season_ids": [
+          1390336,
+          254308,
+          660326,
+          561046,
+          861445,
+          688830,
+          1685514,
+          1406645,
+          1276626,
+          1288907,
+          1002617
+        ],
+        "xi_season_names": [
+          "Robin Risser",
+          "Florian Thauvin",
+          "Matthieu Udol",
+          "Ruben Aguilar",
+          "Michaël Cuisance",
+          "Amadou Haidara",
+          "Kyllian Antonio",
+          "Ismaëlo Ganiou",
+          "Samson Baidoo",
+          "Yacine Titraoui",
+          "Saud Abdulhamid"
+        ],
+        "xi_recent_ids": [
+          1390336,
+          254308,
+          612699,
+          1276626,
+          955214,
+          660326,
+          561046,
+          1002617,
+          1288907,
+          688830,
+          861445
+        ],
+        "transition": "A->B_lourd_rupture",
+        "regime": 2,
+        "non_neutral_absences": 2,
+        "cb_absences": 0,
+        "missing_xg_xa_share": 0.0995,
+        "changes_vs_season": [
+          {
+            "out_player_id": 561046,
+            "out_player_name": "Ruben Aguilar",
+            "out_season_minutes": 916,
+            "in_player_id": 954190,
+            "in_player_name": "Michał Skóras",
+            "in_season_minutes": 607,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": 0.0204,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 861445,
+            "out_player_name": "Michaël Cuisance",
+            "out_season_minutes": 900,
+            "in_player_id": 612699,
+            "in_player_name": "Florian Sotoca",
+            "in_season_minutes": 580,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": 0.0448,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          }
+        ],
+        "returning_starters_count": 2,
+        "rotated_past_match_ids": [
+          "5802991",
+          "5802990",
+          "5802963"
+        ],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": [
+        "feuille_de_match probable non officielle (+0.03 sigma)"
+      ]
+    },
+    "distribution": {
+      "p_home": 0.222087,
+      "p_draw": 0.184131,
+      "p_away": 0.593782,
+      "dominant_outcome": "2",
+      "predicted_score_coherent": "1-2",
+      "top3_raw_scores": [
+        [
+          "1-1",
+          0.0758
+        ],
+        [
+          "1-2",
+          0.073
+        ],
+        [
+          "0-1",
+          0.0642
+        ]
+      ],
+      "ht_ft_predicted": "2/2",
+      "top3_ht_ft": [
+        [
+          "2/2",
+          0.4054
+        ],
+        [
+          "N/2",
+          0.154
+        ],
+        [
+          "1/1",
+          0.1275
+        ]
+      ],
+      "ht_ft_column_error": 1.2212453270876722e-15,
+      "confidence_10": 4.66
+    },
+    "causal_mode": "quantitative_only"
+  },
+  "naive_baseline": {
+    "lambda_home": 0.4753,
+    "lambda_away": 3.0,
+    "distribution": {
+      "p_home": 0.034374,
+      "p_draw": 0.09355,
+      "p_away": 0.872077,
+      "dominant_outcome": "2",
+      "predicted_score_coherent": "0-2",
+      "top3_raw_scores": [
+        [
+          "0-2",
+          0.1393
+        ],
+        [
+          "0-3",
+          0.1393
+        ],
+        [
+          "0-4",
+          0.1045
+        ]
+      ],
+      "ht_ft_predicted": "2/2",
+      "top3_ht_ft": [
+        [
+          "2/2",
+          0.6428
+        ],
+        [
+          "N/2",
+          0.2056
+        ],
+        [
+          "N/N",
+          0.0601
+        ]
+      ],
+      "ht_ft_column_error": 3.3306690738754696e-16,
+      "confidence_10": 8.13
+    }
+  }
+}

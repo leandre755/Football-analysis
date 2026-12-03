@@ -1,0 +1,552 @@
+{
+  "hybrid_v1_2": {
+    "match_id": "5881228",
+    "label": "P4",
+    "mode": "retrospective_played",
+    "kickoff_utc": "2026-11-21T14:30:00.000Z",
+    "frozen_at_utc": "2026-11-25T19:51:25Z",
+    "competition_name": "Bundesliga",
+    "is_neutral_venue": false,
+    "inter_league_ratio_r": 1.0,
+    "lambda_home_0": 2.4561,
+    "lambda_away_0": 1.9021,
+    "lambda_home_1": 2.1857,
+    "lambda_away_1": 1.84,
+    "home_power": {
+      "alpha_season": 1.8749,
+      "beta_season": 1.9557,
+      "alpha_base": 1.8526,
+      "beta_base": 1.9234,
+      "alpha_1": 1.6391,
+      "beta_1": 1.9234,
+      "sigma_1": 0.14,
+      "roster_audit": {
+        "xi_season_ids": [
+          1281100,
+          1126768,
+          628201,
+          1073941,
+          947901,
+          629805,
+          1421821,
+          1447050,
+          1367924,
+          1627706,
+          1345875
+        ],
+        "xi_season_names": [
+          "Noah Atubolu",
+          "Raphael Onyedika",
+          "Robin Koch",
+          "Lilian Brassier",
+          "Jonathan Burkardt",
+          "Ritsu Doan",
+          "Elias Baum",
+          "Younes Ebnoutalib",
+          "Can Uzun",
+          "Keita Kosugi",
+          "Farès Chaïbi"
+        ],
+        "xi_recent_ids": [
+          1281100,
+          1073941,
+          1126768,
+          628201,
+          629805,
+          1345875,
+          947901,
+          1447050,
+          1596359,
+          1421821,
+          1176780
+        ],
+        "transition": "A->B_leger",
+        "regime": 1,
+        "non_neutral_absences": 2,
+        "cb_absences": 0,
+        "missing_xg_xa_share": 0.191,
+        "changes_vs_season": [
+          {
+            "out_player_id": 1421821,
+            "out_player_name": "Elias Baum",
+            "out_season_minutes": 615,
+            "in_player_id": 1175708,
+            "in_player_name": "Ansgar Knauff",
+            "in_season_minutes": 241,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 1367924,
+            "out_player_name": "Can Uzun",
+            "out_season_minutes": 580,
+            "in_player_id": 1596359,
+            "in_player_name": "Noël Aséko",
+            "in_season_minutes": 414,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": -0.0721,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          }
+        ],
+        "returning_starters_count": 1,
+        "rotated_past_match_ids": [],
+        "notes": []
+      },
+      "causal_adjustments": [
+        {
+          "player_id": 1367924,
+          "player_name": "Can Uzun",
+          "role": "primary_creator",
+          "severity": "moderate",
+          "target_side": "alpha",
+          "alpha_delta": -0.09,
+          "beta_delta": 0.0,
+          "epistemic_tag": "[PROUVÉ]",
+          "factual_evidence": "Can Uzun (MID, 580 min, npxG=2.7, xA=1.71, 0.684/90) remplacé par Noël Aséko (MID, 414 min, 0.074/90, VORP=-0.0721).",
+          "causal_mechanism": "Perte nette et documentée du deuxième créateur remplacé par un milieu conservateur."
+        }
+      ],
+      "degraded_alerts": [
+        "VORP remplaçant [NULL] (+0.06 sigma)"
+      ]
+    },
+    "away_power": {
+      "alpha_season": 1.6603,
+      "beta_season": 1.8138,
+      "alpha_base": 1.6611,
+      "beta_base": 1.8472,
+      "alpha_1": 1.6035,
+      "beta_1": 1.8472,
+      "sigma_1": 0.14,
+      "roster_audit": {
+        "xi_season_ids": [
+          178778,
+          1478148,
+          845990,
+          947884,
+          307317,
+          1353000,
+          1445416,
+          727817,
+          1124825,
+          969870,
+          1219540
+        ],
+        "xi_season_names": [
+          "Oliver Baumann",
+          "Leon Avdullahu",
+          "Ozan Kabak",
+          "Wouter Burger",
+          "Vladimír Coufal",
+          "Adam Daghim",
+          "Mats Rots",
+          "Koki Machida",
+          "Tim Lemperle",
+          "Adam Hložek",
+          "Fisnik Asllani"
+        ],
+        "xi_recent_ids": [
+          178778,
+          1478148,
+          727817,
+          1219540,
+          845990,
+          307317,
+          1445416,
+          947884,
+          1027194,
+          1353000,
+          1124825
+        ],
+        "transition": "A->B_leger",
+        "regime": 1,
+        "non_neutral_absences": 3,
+        "cb_absences": 0,
+        "missing_xg_xa_share": 0.2455,
+        "changes_vs_season": [
+          {
+            "out_player_id": 1353000,
+            "out_player_name": "Adam Daghim",
+            "out_season_minutes": 791,
+            "in_player_id": 173461,
+            "in_player_name": "Andrej Kramarić",
+            "in_season_minutes": 541,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": 0.0053,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 1445416,
+            "out_player_name": "Mats Rots",
+            "out_season_minutes": 788,
+            "in_player_id": 637716,
+            "in_player_name": "Bernardo",
+            "in_season_minutes": 234,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 969870,
+            "out_player_name": "Adam Hložek",
+            "out_season_minutes": 679,
+            "in_player_id": 1027194,
+            "in_player_name": "Alexander Prass",
+            "in_season_minutes": 483,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          }
+        ],
+        "returning_starters_count": 0,
+        "rotated_past_match_ids": [],
+        "notes": []
+      },
+      "causal_adjustments": [
+        {
+          "player_id": 969870,
+          "player_name": "Adam Hložek",
+          "role": "primary_finisher",
+          "severity": "minor",
+          "target_side": "alpha",
+          "alpha_delta": -0.04,
+          "beta_delta": 0.0,
+          "epistemic_tag": "[PROUVÉ]",
+          "factual_evidence": "Adam Hložek (ATT, 679 min, npxG=4.32, xA=0.95, 0.699/90) remplacé par Alexander Prass (MID, 483 min, 0.512/90, VORP=None).",
+          "causal_mechanism": "Sortie du meilleur finisseur remplacé hors poste par un milieu productif, impact borné."
+        }
+      ],
+      "degraded_alerts": [
+        "VORP remplaçant [NULL] (+0.06 sigma)"
+      ]
+    },
+    "distribution": {
+      "p_home": 0.462343,
+      "p_draw": 0.191049,
+      "p_away": 0.346608,
+      "dominant_outcome": "1",
+      "predicted_score_coherent": "2-1",
+      "top3_raw_scores": [
+        [
+          "1-1",
+          0.0708
+        ],
+        [
+          "2-1",
+          0.0675
+        ],
+        [
+          "1-2",
+          0.059
+        ]
+      ],
+      "ht_ft_predicted": "1/1",
+      "top3_ht_ft": [
+        [
+          "1/1",
+          0.2979
+        ],
+        [
+          "2/2",
+          0.2139
+        ],
+        [
+          "N/1",
+          0.1297
+        ]
+      ],
+      "ht_ft_column_error": 1.4432899320127035e-15,
+      "confidence_10": 4.44
+    },
+    "causal_mode": "hybrid_v1_2"
+  },
+  "quantitative_only": {
+    "match_id": "5881228",
+    "label": "P4",
+    "mode": "retrospective_played",
+    "kickoff_utc": "2026-11-21T14:30:00.000Z",
+    "frozen_at_utc": "2026-11-25T19:51:25Z",
+    "competition_name": "Bundesliga",
+    "is_neutral_venue": false,
+    "inter_league_ratio_r": 1.0,
+    "lambda_home_0": 2.4561,
+    "lambda_away_0": 1.9021,
+    "lambda_home_1": 2.2869,
+    "lambda_away_1": 1.9116,
+    "home_power": {
+      "alpha_season": 1.8749,
+      "beta_season": 1.9557,
+      "alpha_base": 1.8526,
+      "beta_base": 1.9234,
+      "alpha_1": 1.719,
+      "beta_1": 1.9234,
+      "sigma_1": 0.14,
+      "roster_audit": {
+        "xi_season_ids": [
+          1281100,
+          1126768,
+          628201,
+          1073941,
+          947901,
+          629805,
+          1421821,
+          1447050,
+          1367924,
+          1627706,
+          1345875
+        ],
+        "xi_season_names": [
+          "Noah Atubolu",
+          "Raphael Onyedika",
+          "Robin Koch",
+          "Lilian Brassier",
+          "Jonathan Burkardt",
+          "Ritsu Doan",
+          "Elias Baum",
+          "Younes Ebnoutalib",
+          "Can Uzun",
+          "Keita Kosugi",
+          "Farès Chaïbi"
+        ],
+        "xi_recent_ids": [
+          1281100,
+          1073941,
+          1126768,
+          628201,
+          629805,
+          1345875,
+          947901,
+          1447050,
+          1596359,
+          1421821,
+          1176780
+        ],
+        "transition": "A->B_leger",
+        "regime": 1,
+        "non_neutral_absences": 2,
+        "cb_absences": 0,
+        "missing_xg_xa_share": 0.191,
+        "changes_vs_season": [
+          {
+            "out_player_id": 1421821,
+            "out_player_name": "Elias Baum",
+            "out_season_minutes": 615,
+            "in_player_id": 1175708,
+            "in_player_name": "Ansgar Knauff",
+            "in_season_minutes": 241,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 1367924,
+            "out_player_name": "Can Uzun",
+            "out_season_minutes": 580,
+            "in_player_id": 1596359,
+            "in_player_name": "Noël Aséko",
+            "in_season_minutes": 414,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": -0.0721,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          }
+        ],
+        "returning_starters_count": 1,
+        "rotated_past_match_ids": [],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": [
+        "VORP remplaçant [NULL] (+0.06 sigma)"
+      ]
+    },
+    "away_power": {
+      "alpha_season": 1.6603,
+      "beta_season": 1.8138,
+      "alpha_base": 1.6611,
+      "beta_base": 1.8472,
+      "alpha_1": 1.6699,
+      "beta_1": 1.8472,
+      "sigma_1": 0.14,
+      "roster_audit": {
+        "xi_season_ids": [
+          178778,
+          1478148,
+          845990,
+          947884,
+          307317,
+          1353000,
+          1445416,
+          727817,
+          1124825,
+          969870,
+          1219540
+        ],
+        "xi_season_names": [
+          "Oliver Baumann",
+          "Leon Avdullahu",
+          "Ozan Kabak",
+          "Wouter Burger",
+          "Vladimír Coufal",
+          "Adam Daghim",
+          "Mats Rots",
+          "Koki Machida",
+          "Tim Lemperle",
+          "Adam Hložek",
+          "Fisnik Asllani"
+        ],
+        "xi_recent_ids": [
+          178778,
+          1478148,
+          727817,
+          1219540,
+          845990,
+          307317,
+          1445416,
+          947884,
+          1027194,
+          1353000,
+          1124825
+        ],
+        "transition": "A->B_leger",
+        "regime": 1,
+        "non_neutral_absences": 3,
+        "cb_absences": 0,
+        "missing_xg_xa_share": 0.2455,
+        "changes_vs_season": [
+          {
+            "out_player_id": 1353000,
+            "out_player_name": "Adam Daghim",
+            "out_season_minutes": 791,
+            "in_player_id": 173461,
+            "in_player_name": "Andrej Kramarić",
+            "in_season_minutes": 541,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": 0.0053,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[PROUVÉ]"
+          },
+          {
+            "out_player_id": 1445416,
+            "out_player_name": "Mats Rots",
+            "out_season_minutes": 788,
+            "in_player_id": 637716,
+            "in_player_name": "Bernardo",
+            "in_season_minutes": 234,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          },
+          {
+            "out_player_id": 969870,
+            "out_player_name": "Adam Hložek",
+            "out_season_minutes": 679,
+            "in_player_id": 1027194,
+            "in_player_name": "Alexander Prass",
+            "in_season_minutes": 483,
+            "classification": "TRUE_ABSENCE_A_TO_B",
+            "vorp_alpha_delta": null,
+            "vorp_beta_delta": null,
+            "vorp_tag": "[NULL]"
+          }
+        ],
+        "returning_starters_count": 0,
+        "rotated_past_match_ids": [],
+        "notes": []
+      },
+      "causal_adjustments": [],
+      "degraded_alerts": [
+        "VORP remplaçant [NULL] (+0.06 sigma)"
+      ]
+    },
+    "distribution": {
+      "p_home": 0.468501,
+      "p_draw": 0.185575,
+      "p_away": 0.345923,
+      "dominant_outcome": "1",
+      "predicted_score_coherent": "2-1",
+      "top3_raw_scores": [
+        [
+          "1-1",
+          0.066
+        ],
+        [
+          "2-1",
+          0.0652
+        ],
+        [
+          "1-2",
+          0.0568
+        ]
+      ],
+      "ht_ft_predicted": "1/1",
+      "top3_ht_ft": [
+        [
+          "1/1",
+          0.3042
+        ],
+        [
+          "2/2",
+          0.2146
+        ],
+        [
+          "N/1",
+          0.1282
+        ]
+      ],
+      "ht_ft_column_error": 9.43689570931383e-16,
+      "confidence_10": 4.47
+    },
+    "causal_mode": "quantitative_only"
+  },
+  "naive_baseline": {
+    "lambda_home": 1.8107,
+    "lambda_away": 2.2222,
+    "distribution": {
+      "p_home": 0.320171,
+      "p_draw": 0.202362,
+      "p_away": 0.477466,
+      "dominant_outcome": "2",
+      "predicted_score_coherent": "1-2",
+      "top3_raw_scores": [
+        [
+          "1-2",
+          0.0792
+        ],
+        [
+          "2-2",
+          0.0717
+        ],
+        [
+          "1-1",
+          0.0713
+        ]
+      ],
+      "ht_ft_predicted": "2/2",
+      "top3_ht_ft": [
+        [
+          "2/2",
+          0.3001
+        ],
+        [
+          "1/1",
+          0.1906
+        ],
+        [
+          "N/2",
+          0.1369
+        ]
+      ],
+      "ht_ft_column_error": 1.7763568394002505e-15,
+      "confidence_10": 5.74
+    }
+  }
+}

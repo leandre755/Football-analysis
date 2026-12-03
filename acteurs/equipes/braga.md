@@ -1,0 +1,16 @@
+# SC Braga — Équipe
+
+- **Contexte actuel** : Liga Portugal (`Franclim Carvalho`, `3-4-3`) *(mis à jour le `2026-11-30`)*
+
+## Traits durables observés
+- **Solidité axiale en `3-4-3` et accélération en `2e` mi-temps** : `4 : 2` après la pause sur `6` déplacements de championnat (`9 : 7` au total en `2e` MT).
+
+## Tendances temporaires (à re-vérifier avant chaque match)
+- **Usure après match européen sans rotation (`30/11/2026`)** : quatre jours après le `4 - 0` contre KuPS, Braga a reconduit **`10` titulaires sur `11`** à Casa Pia (seul `Ricardo Horta` remplaçant `Mario Dorgeles`, sans `Carvalho` ni `Niakaté` pour faire souffler) et a basculé du `3-4-3` au `4-2-3-1`. Résultat : baisse à la fois en défense et en attaque (`1 - 1` final, mené `1 - 0` à la `41e`, penalty manqué de `Horta` à la `52e`, `Diogo Travassos` expulsé à la `69e`, égalisation arrachée seulement à la `90e` par `Gustaf Lagerbielke`). Ne pas sous-estimer la fatigue d'un match européen même gagné largement quand le onze ne tourne pas.
+- **Verrouillage défensif total en novembre `2026` (avant Casa Pia)** : `0` grosse occasion concédée sur ses `3` derniers matchs de Liga Portugal (`Rio Ave 0 - 1`, `Famalicão 3 - 0`, `Nacional 0 - 1`), prolongé par `4 - 0` contre KuPS en Ligue Conférence (`26/11/2026`).
+- **`2` indisponibles confirmés à `H-1` (`30/11/2026`)** : le milieu `Carvalho` (`8` titularisations) et `Sikou Niakaté` — en l'absence de `Niakaté`, la défense est passée à quatre (`Víctor Gómez – Barišić – Lagerbielke – Diogo Travassos`) avec `Moutinho – Gorby` devant. (À ne pas confondre avec l'entraîneur `Franclim Carvalho`, lui bien présent sur le banc.)
+
+## Journal des matchs marquants
+- **`30/11/2026` — Casa Pia AC `1 - 1` Braga (`1 - 0` MT)** : `10/11` titulaires reconduits `96` h après KuPS (`4 - 0`), baisse nette derrière et devant, penalty manqué par `Horta` (`52e`), `Travassos` expulsé (`69e`), égalisation tardive de `Lagerbielke` (`90e`).
+- **`08/11/2026` — Rio Ave `0 - 1` Braga (`0 - 0` MT)** : `3` grosses occasions à `0`, `8 - 0` aux corners, verrouille la `1re` période avant de frapper après la pause.
+- **`01/11/2026` — Braga `3 - 0` Famalicão (`0 - 0` MT)** : `3` grosses occasions à `0`, `7 - 1` aux corners, `3` buts inscrits en `2e` mi-temps.

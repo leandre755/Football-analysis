@@ -1,0 +1,175 @@
+# Analyse pré-match (10) — Fribourg vs RB Leipzig
+
+- **Compétition** : Bundesliga (`10` matchs disputés chacun, `5` réceptions pour Fribourg, `5` déplacements pour RB Leipzig — seuils minimaux de `6` et `3` largement respectés)
+- **Date et coup d'envoi** : Dimanche `29 novembre 2026` à `14:30` heure universelle
+- **Stade, météo et arbitre** :
+  - **Enceinte et trajet** : `Europa-Park Stadion` (`Freiburg im Breisgau`, `34 700` places, pelouse naturelle, `237` mètres d'altitude). Long trajet de `641,4` kilomètres par la route (`6,29` heures) depuis la Saxe pour RB Leipzig.
+  - **Météo horaire au coup d'envoi** : froid sec d'hiver (`0,6` degré Celsius à `14:00` heure universelle et `0,8` degré à `15:00`, ressenti `-2,0` à `-1,6` degrés, `0,0` millimètre de pluie malgré un ancien bulletin presse local annonçant de la pluie, vent quasi nul de `1,1` puis `0,8` kilomètre par heure, humidité `81` à `84` pour cent). Terrain frais mais sec et sans vent.
+  - **Arbitre** : `Benjamin Brand` (`29` matchs de référence : `3,97` cartons jaunes par match contre `3,78` de moyenne de ligue, `20,83` fautes sifflées par match contre `21,14`, `2` cartons rouges au total dont `1` direct et `1` double jaune, `7` penaltys soit `0,24` par match). Arbitrage équilibré et très proche des standards de Bundesliga.
+- **État des groupes et compositions (`statut avant H-1`, collecte arrêtée à `09:44:01` heure universelle)** :
+  - **Fribourg** (`Julian Schuster`, `4-2-3-1` pressenti : `Mio Backhaus` ; `Philipp Treu`, `Matthias Ginter`, `Philipp Lienhart`, `Jordy Makengo` ; `Maximilian Eggestein`, `Yannik Engelhardt` ; `Jan-Niklas Beste`, `Yuito Suzuki`, `Derry Scherhant` ; `Igor Matanović`) : un seul absent signalé sur les listes médicales (`Florent Muslija`, `0` titularisation cette saison). L'ossature défensive complète est apte, mais plusieurs titulaires ont disputé `90` minutes jeudi en coupe d'Europe.
+  - **RB Leipzig** (`Martín Demichelis`, `4-2-3-1` pressenti : `Maarten Vandevoordt` ; `Ridle Baku`, `Willi Orbán`, `Maxime Estève`, `David Raum` ; `Neil El Aynaoui`, `Ezechiel Banzuzi` ; `Brajan Gruda`, `Christopher Nkunku`, `Antonio Nusa` ; `Rômulo`) : `Castello Lukeba` (`7` titularisations, genou) reste forfait (`Süddeutsche Zeitung`, `28/11/2026`), ainsi que `Assan Ouédraogo` (`1` titularisation) et `Marc Guiu`. `Martín Demichelis` a confirmé que `Maxime Estève` est apte pour épauler `Willi Orbán`, tandis que `Christopher Nkunku` devrait retrouver une place de titulaire (`TAG24`, `28/11/2026`).
+- **Planches visuelles obligatoires inspectées avant rédaction** :
+  - [Faits et tendances](planches/10_fribourg_vs_rb_leipzig_01_faits_et_tendances.png)
+  - [Statistiques domicile — Fribourg](planches/10_fribourg_vs_rb_leipzig_02_stats_domicile.png)
+  - [Statistiques extérieur — RB Leipzig](planches/10_fribourg_vs_rb_leipzig_03_stats_exterieur.png)
+  - [Courbes de pression — Fribourg](planches/10_fribourg_vs_rb_leipzig_pression_dom_8358.png)
+  - [Courbes de pression — RB Leipzig](planches/10_fribourg_vs_rb_leipzig_pression_ext_178475.png)
+- **Garantie Double-Aveugle** : aucune donnée de marché ni référence extérieure au jeu présente, `17` articles hors-sujet écartés lors du filtrage préalable.
+
+---
+
+## 1. Check-list Active (`7` Principes causaux prouvés)
+
+### Ligne 1 — Force propre à Domicile vs Force propre à l'Extérieur (stabilisée par la saison globale)
+- **État du signal** : `Signal fort d'ouverture des deux côtés (0 % sans marquer à Fribourg, 100 % de premières et secondes mi-temps avec but en déplacement pour Leipzig)`
+- **Preuve factuelle** :
+  - **Fribourg à domicile (`5` matchs)** : `4` victoires, `0` nul, `1` défaite (`2,40` points par match), `14` buts marqués pour `5` encaissés (`2,80` marqués contre `1,00` encaissé), **`0 %` sans marquer (`5` réceptions sur `5`)**, `60 %` avec buts des deux équipes, `40 %` de cages inviolées et `3,6` grosses occasions créées contre `1,8` subies. En `1re` mi-temps chez lui, Fribourg affiche `5 : 3` (`60 %` marquées, `40 %` encaissées, `80 %` avec but) ; en `2e` mi-temps, **`9 : 2` (`100 %` de réceptions avec but inscrit après le repos)** ! Distribution des buts marqués chez lui : `0` (`0 %`), `1` (`20 %`), `2` (`40 %`), `3` (`0 %`), `4+` (`40 %`) ; encaissés : `0` (`40 %`), `1` (`40 %`), `2` (`0 %`), `3+` (`20 %`). Sur la saison globale (`10` journées) : `7` victoires, `1` nul, `2` défaites (`2,20` points par match), `21 : 10`, `13 : 3` en `2e` mi-temps.
+  - **RB Leipzig à l'extérieur (`5` matchs)** : `2` victoires, `0` nul, `3` défaites (`1,20` point par match), **`9` buts marqués pour `12` encaissés** (`1,80` marqué contre `2,40` encaissé), `60 %` avec buts des deux équipes, `20 %` de cages inviolées, `20 %` sans marquer et `4,0` grosses occasions créées contre `3,6` subies. En `1re` mi-temps dehors, Leipzig affiche **`2 : 6` (`100 %` de voyages avec but avant la pause, `40 %` marquées contre `80 %` encaissées)** ; en `2e` mi-temps, il passe à **`7 : 6` (`7` de ses `9` buts extérieurs inscrits après le repos, `80 %` marquées / `60 %` encaissées)**. Distribution des buts marqués dehors : `0` (`20 %`), `1` (`40 %`), `2` (`20 %`), `3` (`0 %`), `4+` (`20 %`) ; encaissés : `0` (`20 %`), `1` (`20 %`), `2` (`20 %`), `3+` (`40 %`). Sur la saison globale (`10` journées) : `7` victoires, `0` nul, `3` défaites (`2,10` points par match), `32 : 14`, `20 : 7` en `2e` mi-temps.
+
+### Ligne 2 — Forme récente (`6` derniers matchs de Bundesliga)
+- **État du signal** : `Signal fort pour RB Leipzig offensivement face à un Fribourg réaliste`
+- **Preuve factuelle** : RB Leipzig reste sur `4` victoires consécutives en Bundesliga (`4 - 0` Elversberg, `2 - 0` à Schalke, `5 - 2` Augsburg, `5 - 1` à Union Berlin, soit `16` buts à `3`), prolongées par un `3 - 1` contre Lens en Ligue des champions. Fribourg reste lui aussi sur `3` succès d'affilée en championnat (`2 - 1` à Augsburg, `2 - 0` Union Berlin, `1 - 0` à Elversberg) et `2 - 1` jeudi contre Twente, mais n'a plus marqué en `1re` mi-temps sur ses `4` dernières journées.
+
+### Ligne 3 — Distinction selon la compétition disputée
+- **État du signal** : `Cloison vérifiée`
+- **Preuve factuelle** : Toutes les moyennes de force, de forme et de distributions portent strictement sur les `10` journées de Bundesliga (`5` réceptions pour Fribourg, `5` déplacements pour RB Leipzig). Les matchs européens de la semaine (`Fribourg 2 - 1 Twente` jeudi et `Leipzig 3 - 1 Lens` mardi) sont exclus des moyennes et servent uniquement à évaluer la récupération physique (`Piste 5`) et la presse datée (`Piste 14`).
+
+### Ligne 4 — Pondération des buts marqués et encaissés selon l'adversaire
+- **État du signal** : `Signal fort qui corrige la lecture brute de la Ligne 1 en faveur de RB Leipzig`
+- **Preuve factuelle** : Fribourg a bâti son `4 - 0 - 1` à domicile et sa série récente contre des adversaires du bas ou milieu de tableau (`Werder` `4 - 1`, `Gladbach` `5 - 0`, `Schalke` `2 - 1`, `Union Berlin` `2 - 0`, `Elversberg` `1 - 0`), mais **a perdu ses `2` seuls tests contre des équipes du top `5` (`1 - 3` à domicile contre le `Bayern` avec `0` grosse occasion contre `6`, et `1 - 2` à `Leverkusen`)**. À l'opposé, si Leipzig avait perdu ses gros déplacements initiaux (`1 - 6` au `Bayern`, `0 - 2` à `Leverkusen`, `1 - 3` à `Werder`), il vient d'écraser `Schalke` (`2 - 0`, `3,66` attendus) et surtout `Union Berlin` à l'extérieur (`5 - 1`, `5,94` attendus et `12` grosses occasions).
+
+### Ligne 5 — Détection des scores récents trompeurs (gardiens et surrégime offensif)
+- **État du signal** : `Signal modéré — solidité réelle de Backhaus et succès minimaliste de Fribourg à Elversberg face au volume massif de Leipzig`
+- **Preuve factuelle** : `Mio Backhaus` reste sur `5` sorties positives ou propres en championnat (`+0,42` à Elversberg, `0,0` tir cadré dangereux subi avec `1` arrêt contre Union Berlin, `+0,49` à Augsburg, `+0,22` contre le Bayern Munich et `+0,27` à Leverkusen, plus plusieurs parades jeudi contre Twente) et a protégé un Fribourg vainqueur `1 - 0` à Elversberg sans la moindre grosse occasion (`0` contre `2`, `0,27` cadré contre `0,42`). À l'inverse, le `5 - 1` de Leipzig à Union Berlin n'a rien d'un mirage (`32` tirs, `5,94` attendus avant frappe, `12` grosses occasions), tandis que `Maarten Vandevoordt` a enchaîné `+0,79` à Union, `+1,42` contre Augsburg (où Leipzig avait concédé `5` grosses occasions) et `+0,11` à Schalke.
+
+### Ligne 6 — Lecture réelle de la feuille de match (`avant H-1`)
+- **État du signal** : `Signal fort — retour probable de Nkunku et absence de Lukeba à Leipzig, axe central de Fribourg sollicité jeudi`
+- **Preuve factuelle** : Fribourg ne compte qu'un absent (`Florent Muslija`, `0` titularisation), mais son axe central complet a disputé `90` minutes jeudi soir (`Backhaus`, `Kübler`, `Ginter`, `Eggestein`, `Engelhardt`, `Matanović`). Côté Leipzig, le défenseur central `Castello Lukeba` (`7` titularisations sur `10`) est forfait (genou), remplacé par `Maxime Estève` (`TAG24`, `28/11`) aux côtés de `Willi Orbán` (`10/10`), tandis que **`Christopher Nkunku` (`5` buts, `3` passes en `477` minutes) est annoncé de retour titulaire** pour alimenter `Rômulo`, `Brajan Gruda` et `Antonio Nusa`.
+
+### Ligne 7 — Production de corners
+- **État du signal** : `Signal modéré — alerte ciblée sur les phases arrêtées défensives de Fribourg`
+- **Preuve factuelle** : Fribourg obtient `5,8` corners par réception (`3,2` concédés, `15,0` centres par match à `20,0 %` de réussite) contre `6,2` obtenus (`5,8` concédés, `11,0` centres à `18,2 %`) pour Leipzig dehors. Sans mur `5-4-1` passif, l'angle le plus net concerne la vulnérabilité aérienne de Fribourg, qui encaisse **`30,0 %` de ses buts sur coups de pied arrêtés (`3` sur `10`)** face aux ballons de `David Raum` pour `Willi Orbán` (`6` tirs sur `5` matchs) et `Estève`.
+
+---
+
+## 2. Pistes à l'essai appliquées
+
+*(Rappel de numérotation : les anciennes pistes `3`, `4` et `15` ont été promues de façon autonome en Lignes `6`, `5` et `7` de la Check-list Active.)*
+
+- **Piste 1 — Défense recomposée** : Signal modéré sur RB Leipzig : `Castello Lukeba` (`7` titularisations) est forfait, mais la paire `Maxime Estève – Willi Orbán` (`10/10`) a déjà débuté ensemble mardi en Ligue des champions contre Lens (`3 - 1`), ce qui réduit la vitesse de couverture sans désorganiser tout l'axe. Fribourg aligne son axe intact (`Ginter`, `Lienhart`, `Makengo`, `Backhaus`).
+- **Piste 2 — Historique direct entre les deux clubs** : `feverpitch` (`28/11/2026`) relève les deux confrontations de `2026` à l'avantage du receveur (`2 - 0` Leipzig en janvier, `4 - 1` Fribourg en mai).
+- **Piste 5 — Fatigue et enchaînement de matchs (`66,5` heures contre `114,5` heures, ventilée ligne par ligne)** : **Avantage physique net de `48` heures pour Leipzig**. Vainqueur mardi contre Lens (`114,5` heures), Leipzig arrive frais face à un Fribourg qui a arraché la victoire jeudi soir contre Twente (`2 - 1` dans le temps additionnel, avec un huitième de finale de Coupe dès mercredi à Kaiserslautern) : même avec `6` changements de `Julian Schuster`, **`Backhaus`, `Kübler`, `Ginter`, `Eggestein`, `Engelhardt` et `Matanović` ont joué `90` minutes pleines**, exposant le cœur du bloc local à une baisse d'intensité en seconde mi-temps face au rythme visiteur.
+- **Piste 6 — Enjeu réel** : Duel direct du top `4` (`3e` à `22` points contre `4e` à `21` points), sans relâchement possible malgré l'échéance de Coupe mercredi pour Fribourg.
+- **Piste 7 — Changement d'entraîneur récent** : Non applicable (`Julian Schuster` et `Martín Demichelis` sont en place sur la durée).
+- **Piste 8 — Conditions extérieures nettes (météo, pelouse, arbitrage)** : Froid sec (`0,6` à `0,8 °C`, `0,0` millimètre de pluie, vent quasi nul `1,1` kilomètre par heure) et long trajet pour Leipzig (`641,4` kilomètres). L'arbitre `Benjamin Brand` (`3,97` jaunes contre `3,78`, `20,83` fautes, `2` rouges en `29` matchs) maintient un arbitrage standard.
+- **Pistes 11 et 12 — Total de buts attendus trompeur et crise d'efficacité** : Fribourg a gagné `M-1` à Elversberg sans grosse occasion (`0` contre `2`), mais conserve un vrai réalisme chez lui (`14` buts en `5` réceptions) malgré le mutisme récent de `Grifo` (`0` but sur `1,01` attendu) et `Höler` (`0` but sur `0,95`). Leipzig convertit un volume réel immense (`15,66` attendus avant frappe sur `5` matchs).
+- **Piste 13 — Tendances temporaires par mi-temps (mécanisme compris)** : Fribourg reste sur `4` matchs de ligue sans marquer avant la pause (`0 - 2` Bayern, `0 - 1` Augsburg, `0 - 0` Union, `0 - 0` Elversberg) mais marque en `2e` mi-temps dans `100 %` de ses réceptions (`9 : 2`), par prudence initiale puis gestion des fins de match avec ses entrants (`Scherhant`, `Irié`). Leipzig marque `78 %` de ses buts extérieurs après la pause (`7 : 6`), mais ses déplacements restent ouverts dès la `1re` période (`5` sur `5` avec but en `1re` mi-temps dehors, `2 : 6`).
+- **Piste 14 — Facteur de changement (presse locale datée)** :
+  - `TAG24` (`28/11/2026`, `23:24`) et `Süddeutsche Zeitung` (`28/11/2026`, `19:30`) confirment le forfait de `Castello Lukeba`, la disponibilité de `Maxime Estève` auprès d'`Orbán`, le retour probable de `Christopher Nkunku` et la volonté de `Martín Demichelis` de gagner un choc du haut de tableau en défendant en avançant.
+  - `Südwestrundfunk` (`28/11/2026`, `01:56`) rappelle le bilan difficile de Fribourg contre le top `4` (`1 - 3` Bayern, `1 - 2` Leverkusen) et la part de réussite à Elversberg et contre Twente ; `feverpitch` (`28/11/2026`) note que Leipzig manque encore de récupérations hautes constantes ; `BILD` (`26/11/2026`) et `RBlive` (`27/11/2026`) confirment les `6` rotations contre Twente et les arrêts de `Backhaus`.
+  - Éléments écartés : `Eurosport` (`25/11/2026`, simple galerie de légendes photo de `354` caractères sans analyse tactique) et `news.de` (`28/11/2026`, prévision pluvieuse automatisée contredite par le capteur horaire sec à `0,0` millimètre).
+- **Piste 16 — Mutation réactive d'un `4-2-3-1` en bloc bas `5-4-1`** : Pas de bloc `5-4-1` passif attendu. Fribourg aligne un `4-2-3-1` très stable (`5` fois sur ses `5` derniers matchs de championnat), tandis que **RB Leipzig a utilisé un `4-5-1` lors de `M-3` (`Schalke 2 - 0`), `M-4` (`Elversberg 4 - 0`) et `M-5` (`Bayern 1 - 6`) avant de revenir au `4-2-3-1` sur `M-2` (`Augsburg 5 - 2`) et `M-1` (`Union Berlin 5 - 1`)** avec `Gruda`, `Nusa` et `Rômulo`.
+- **Piste 17 — Contrecoup moral** : Non activée.
+- **Piste 18 — Milieu résistant au pressing et verrouillage `1`-contre-`1`** : **Atout majeur de RB Leipzig sur les couloirs et demi-espaces**. Sur les `3` derniers matchs, **`Brajan Gruda` réussit `26` dribbles (`0` fois éliminé, `10` occasions créées, `28` duels gagnés)** et **`Antonio Nusa` réussit `11` dribbles (`7` occasions créées)** face à **`Jan-Niklas Beste` (`5` fois éliminé en dribble)** et aux centraux `Matthias Ginter` (`3` fois éliminé) et `Philipp Lienhart` (`2` fois éliminé). À l'inverse, au milieu visiteur, **`Ezechiel Banzuzi` (`4` fois éliminé, `5` ballons perdus, `8` fautes) et `Neil El Aynaoui` (`3` fois éliminé, `3` ballons perdus)** laissent des brèches en transition aux courses de `Derry Scherhant` (`8` fautes subies, `0` fois éliminé) et `Yuito Suzuki`.
+- **Piste 19 — Mentalité de l'équipe selon l'état du score** : RB Leipzig présente un **profil rouleau compresseur et réaction immédiate** (`5 - 2` après avoir été mené à la `1re` minute contre Augsburg ; `5 - 1` à Union avec `80,8` de pression dans le dernier quart d'heure ; `4 - 0` Elversberg ; `6 - 0` Frankfurt). Fribourg est également très résilient (`2 - 1` à Augsburg après `0 - 1` à la pause, `2 - 1` à la `90+'` contre Twente).
+- **Piste 20 — Surveillance de la charge physique et risque individuel** : `Mio Backhaus`, `Matthias Ginter` et `Maximilian Eggestein` cumulent `270` minutes sur `3` journées de ligue et `90` minutes jeudi (`66,5` heures), avant un huitième de Coupe mercredi — vigilance sur la fraîcheur axiale de Fribourg en fin de match. Côté Leipzig, seuls `David Raum` et `Maarten Vandevoordt` atteignent `270` minutes sur `3` journées (`114,5` heures de repos).
+- **Piste 21a — Croisement Discipline × Arbitre (`Benjamin Brand`)** : Faible risque global (`1,0` jaune par match pour Leipzig, `1,6` chez lui pour Fribourg, arbitrage mesuré de `Benjamin Brand` à `3,97` jaunes). Seul point chaud ciblé : `Ezechiel Banzuzi` (`8` fautes, `4` fois éliminé) face à `Derry Scherhant` (`8` fautes subies).
+- **Piste 21b — Forme réelle de finition tir par tir (`5` derniers matchs)** : Leipzig (`92` tirs, `37` cadrés, `15,66` attendus avant frappe → `15,84` cadrés, `17` buts) est porté par `Rômulo` (`5` buts sur `3,86` → `4,18` cadrés), `Raum` (`+0,34`) et le retour de `Nkunku`, quand `Gomis` (`-0,41` sur la qualité de frappe) cède sa place. Fribourg (`66` tirs, `18` cadrés, `6,85` → `6,33` cadrés, `5` buts personnels plus `2` contre son camp adverses) s'appuie sur `Suzuki` (`+0,35`), `Irié` (`+0,26`) et `Scherhant` (`+0,26`), tandis que `Grifo` (`1,01` attendu, `0` but) et `Höler` (`-0,69`) peinent.
+- **Piste 22 — Équipes instables par leur composition** : Équilibre à surveiller une heure avant le coup d'envoi pour Leipzig si `Martín Demichelis` aligne simultanément `Gruda`, `Nkunku`, `Nusa` et `Rômulo` devant `El Aynaoui` et `Banzuzi` : puissance offensive maximale, mais vulnérabilité possible à la perte de balle sans `Lukeba` derrière (`feverpitch`, `28/11`). Fribourg conserve une structure stable autour de `Schuster`.
+
+---
+
+## 3. Audit des `5` derniers matchs, tri des dynamiques et Analyse Tactique
+
+### A. Décryptage concret des `5` derniers matchs (`M-1` et `M-2` en exergue)
+
+**Fribourg (série championnat : `V - V - V - D - D`)** :
+- **`M-1` — Victoire `1 - 0` à Elversberg (`0 - 0` mi-temps) — Signal offensif modeste** : Fribourg ne crée aucune grosse occasion (`0` contre `2`, `1` seul tir cadré sur `0,87` attendu contre `1,15`), s'appuie sur `Backhaus` (`+0,42`) et arrache la victoire sur une action clinique de `Matanović` (`68e`).
+- **`M-2` — Victoire `2 - 0` contre Union Berlin (`0 - 0` mi-temps) — Signal confirmé en deuxième mi-temps** : Écrasante domination (`20` tirs dont `9` cadrés, `2,58` attendus et `5` grosses occasions contre `0,34`), mais verrouillage en première mi-temps (`0 - 0`) avant un but contre son camp de `Khedira` (`55e`), un but de `Suzuki` (`67e`) et un penalty manqué de `Grifo` (`84e`).
+- **`M-3` — Victoire `2 - 1` à Augsburg (`0 - 1` mi-temps)** : Mené à la pause, Fribourg s'appuie sur `Backhaus` (`+0,49`) et renverse le match en seconde période (`Matanović` `65e`, `Irié` `85e`).
+- **`M-4` — Défaite `1 - 3` contre Bayern München (`0 - 2` mi-temps) — Test face au haut de tableau** : Subi (`0` grosse occasion contre `6`, `1,01` attendu contre `2,91`), sauvé du zéro par un but contre son camp de `Bischof` (`82e`).
+- **`M-5` — Défaite `1 - 2` à Bayer Leverkusen (`1 - 1` mi-temps)** : Match ouvert (`4` grosses occasions à `3`), cédé sur une frappe de `Schick` à la `76e` (`0,58` attendu cadré seulement côté Fribourg).
+
+**RB Leipzig (série championnat : `V - V - V - V - D`)** :
+- **`M-1` — Victoire `5 - 1` à Union Berlin (`1 - 1` mi-temps) — Signal offensif extrême** : `32` tirs, `12` grosses occasions, `5,94`–`6,02` buts attendus ! Après une pause à `1 - 1` (penalty de `Nusa` `18e`), Leipzig explose après le repos (`Rômulo` `50e`, `Gruda` `72e`, `Reitz` `76e`, `Baku` `89e`) avec un `Vandevoordt` solide (`+0,79`).
+- **`M-2` — Victoire `5 - 2` contre Augsburg (`3 - 1` mi-temps) — Signal à nuancer défensivement** : Mené dès la `1re` minute, Leipzig renverse avant la pause (`34e`, `35e`, `45+1'`) mais concède `5` grosses occasions et `2,03` attendus avant frappe (`3,42` cadrés, sauvé par `+1,42` de `Vandevoordt`).
+- **`M-3` — Victoire `2 - 0` à Schalke 04 (`1 - 0` mi-temps) — Signal confirmé** : Maîtrise totale (`3,66` attendus contre `0,49`, `6` grosses occasions contre `1`), penalty de `Nusa` (`37e`) puis `Rômulo` (`78e`).
+- **`M-4` — Victoire `4 - 0` contre Elversberg (`0 - 0` mi-temps)** : `0 - 0` à la pause, puis festival en deuxième mi-temps (`48e`, `66e`, `84e`, `90+4'`).
+- **`M-5` — Défaite `1 - 6` à Bayern München (`0 - 3` mi-temps) — Accident face à un ogre** : Balayé (`17` tirs cadrés et `8` grosses occasions subis, `Vandevoordt` à `-2,81`).
+
+### B bis. Lecture des courbes de pression sur les `6` derniers matchs
+
+- **Fribourg (courbe de pression de la série récente)** : Fribourg a subi en première période contre le Bayern (`18,9` contre `36,5`, notamment `9,0` contre `47,2` en `31–45'`) et à Elversberg (`15,0` contre `39,9`, dont `19,2` contre `67,6` en `16–30'`), avant d'élever son niveau après la pause à Elversberg (`24,3` contre `21,9`), à Leverkusen (`30,9` contre `39,4`, avec `51,2` contre `43,5` en `46–60'` après un `27,7` contre `20,2` en `1re` mi-temps), à Augsburg (`30,0` contre `31,2`, avec `39,3` contre `19,4` en `76–90+'`), contre le Bayern (`49,3` en `76–90+'`) et surtout chez lui contre Schalke (`36,2` contre `10,4` avant la pause puis `36,2` contre `10,0` en `76–90+'`) et Union Berlin (`59,7` contre `1,8` puis `44,3` contre `20,7`).
+- **RB Leipzig (courbe de pression de la série récente)** : Leipzig présente une signature nette de montée en puissance : sa pression est plus forte en `2e` mi-temps qu'en `1re` dans `5` de ses `6` derniers matchs (Francfort `51,5` contre `34,0`, Bayern `23,6` contre `10,2`, Elversberg `39,4` contre `15,6`, Schalke `45,4` contre `36,0` et Union Berlin `60,4` contre `52,7`), avec des fins de match écrasantes en `76–90+'` (`80,8` contre `23,2` à Union Berlin, `61,0` contre `1,5` à Schalke et `54,4` contre `2,9` contre Elversberg), la seule exception étant Augsburg (`54,4` contre `14,2` avant la pause puis `40,2` contre `31,6` après avoir déjà mené `3 - 1`).
+
+### B. Tri explicite des dynamiques (`Continuent` vs `S'arrêtent`)
+
+| Dynamiques qui CONTINUENT | Dynamiques qui S'ARRÊTENT |
+|---|---|
+| **Fribourg marque à domicile et particulièrement en `2e` mi-temps** (`10` matchs sur `10` en marquant cette saison, `5` réceptions sur `5` avec but en seconde période, `9 : 2` après la pause chez lui) : privé de `Castello Lukeba`, Leipzig encaisse dans `80 %` de ses déplacements (`9 : 12`) et laisse des brèches dès qu'il défend en avançant. | **La série de victoires de Fribourg contre des adversaires moins armés (`Elversberg`, `Union`, `Augsburg`, `Twente`)** : dès que Fribourg affronte une attaque du top `4` (`Bayern 1 - 3`, `Leverkusen 1 - 2`), son bloc bas subit trop de grosses occasions, surtout avec `48` heures de récupération en moins que Leipzig. |
+| **La puissance offensive de RB Leipzig et son impact après la pause** (`4` victoires de rang en championnat, `17` buts sur `5` matchs, `7` buts sur `9` dehors marqués en `2e` mi-temps) : `Gruda`, `Nusa`, `Nkunku` et `Rômulo` ont le profil de vitesse exact pour déstabiliser un Fribourg émoussé par jeudi soir. | **La série de `2` cages inviolées consécutives de Fribourg en championnat (`2 - 0` Union, `1 - 0` Elversberg)** : ni Union (`0` tir cadré) ni Elversberg (`2` cadrés) ne possèdent la qualité de percussion de Leipzig (`37` tirs cadrés sur `5` matchs), et Twente a déjà fissuré la défense jeudi. |
+
+### C. Analyse Tactique (`Systèmes, duels 1-contre-1 et partage des buts par phase de jeu`)
+
+- **Opposition des systèmes et couloirs clés** : Double `4-2-3-1`. Fribourg cherche à compacter l'axe avec `Eggestein` et `Engelhardt`, puis à centrer (`15,0` centres par match, `20,0 %` de précision) et à attaquer la profondeur par `Scherhant` et `Matanović`. Leipzig utilise beaucoup moins les centres (`11,0` par match seulement, `18,2 %` de précision) et privilégie le un-contre-un intérieur avec `Brajan Gruda` (`26` dribbles réussis !), `Antonio Nusa` (`11` dribbles) et le jeu entre les lignes de `Nkunku` vers `Rômulo`, tout en laissant des espaces dans le dos de `David Raum` et d'`Ezechiel Banzuzi` lors des pertes de balle.
+- **Duels `1`-contre-`1` sur les `3` derniers matchs** :
+  - **Côté Fribourg** : `Derry Scherhant` (`15` duels gagnés, `8` fautes subies, `0` fois éliminé), `Jan-Niklas Beste` (`7` occasions créées, `5` dribbles réussis, mais **`5` fois éliminé** en repli), `Yannik Engelhardt` (`6` occasions créées, `4` fautes, `2` fois éliminé), `Igor Matanović` (`13` duels gagnés, mais `8` ballons perdus), `Matthias Ginter` (`3` fois éliminé) et `Philipp Lienhart` (`2` fois éliminé).
+  - **Côté RB Leipzig** : `Brajan Gruda` (`26` dribbles réussis, `28` duels gagnés, `10` occasions créées, `0` fois éliminé — chiffre exceptionnel), `Antonio Nusa` (`11` dribbles réussis, `7` occasions créées, `1` seule fois éliminé), `Ezechiel Banzuzi` (`16` duels gagnés, mais `8` fautes et `4` fois éliminé), `Neil El Aynaoui` (`14` duels, `3` fois éliminé) et `Ridle Baku` (`6` dribbles réussis).
+- **Partage des buts par phase de jeu (saison)** :
+  - **Fribourg** : `76,2 %` en jeu placé/rapide (`16` buts), `14,3 %` sur coups de pied arrêtés (`3` buts sur `52` tirs), `0,0 %` sur penalty (`1` manqué), `9,5 %` sur buts contre son camp adverses (`2`). En défense : `70,0 %` dans le jeu (`7` buts) et **`30,0 %` sur coups de pied arrêtés (`3` buts sur `10`)**.
+  - **RB Leipzig** : **`81,2 %` en jeu placé/rapide (`26` buts sur `32`)**, `12,5 %` sur coups de pied arrêtés (`4`), `6,2 %` sur penaltys (`2`). En défense : **`85,7 %` dans le jeu (`12` buts)** et `14,3 %` sur coups de pied arrêtés (`2`).
+
+---
+
+## 4. Garde-fou contre le lissage, Verrous `1` et `2`, Boussole statistique et Note de lisibilité (`/ 10`)
+
+1. **Verrou 1 — Garde-fou contre le score lissé (`2 - 1` Fribourg / `1 - 1`) et symétrie *Occasions ≠ Buts*** :
+   - Pourquoi RB Leipzig `2` buts plutôt que `1` ou `3` ? Leipzig inscrit `3,20` buts par match cette saison et a marqué `2` buts ou plus sur ses `4` dernières sorties de Bundesliga (`4, 2, 5, 5`) grâce à `15,84` attendus cadrés sur `5` matchs. Même en tenant compte de son rendement moindre à l'extérieur (`1,80` but par match) et de la solidité de `Mio Backhaus` (`5` sorties propres ou positives de suite en championnat), la combinaison d'`Estève – Orbán – Nkunku – Gruda – Nusa – Rômulo` reposée `114,5` heures face à une ossature de Fribourg sollicitée `90` minutes jeudi soir (`66,5` heures) rend `2` buts visiteurs très cohérents — sans monter à `3` buts car Fribourg reste bien structuré chez lui (`1,0` but encaissé par réception hors Bayern).
+   - Pourquoi Fribourg `1` but plutôt que `0` ou `2` ? Symétriquement, Fribourg a marqué dans **`100 %` de ses matchs de Bundesliga (`10` sur `10`)** et dans **`100 %` de ses deuxièmes mi-temps à domicile (`5` sur `5`)**, tout en affrontant une charnière visiteuse privée de `Castello Lukeba` qui concède `2,4` buts par déplacement. Toutefois, Fribourg a mis `1` seul but contre le Bayern, `1` à Leverkusen et `1` à Elversberg, avec `Grifo` et `Höler` muets (`0` but sur `1,96` attendu cumulé) et un `Vandevoordt` en confiance (`+0,79` et `+1,42`), ce qui plafonne plus raisonnablement Fribourg à `1` but plutôt que `2`.
+2. **Verrou 2 — Cohérence stricte entre `1re` mi-temps, `2e` mi-temps et score final** :
+   - **Hypothèse `1re` mi-temps** : **`0 - 1`** pour RB Leipzig. Fribourg n'a pas marqué un seul but avant la pause sur ses **`4` derniers matchs de championnat** (`0 - 2` Bayern, `0 - 1` Augsburg, `0 - 0` Union, `0 - 0` Elversberg) et a souffert durant les `45` premières minutes jeudi contre Twente (`Backhaus` décisif), tandis que Leipzig a vu au moins un but dans **`5` premières périodes sur `5` à l'extérieur** et arrive avec `48` heures de repos supplémentaires et le retour de `Nkunku`.
+   - **Hypothèse `Score final`** : **`1 - 2`** pour RB Leipzig.
+   - **Vérification arithmétique obligatoire** : `Score 2e mi-temps implicite = Score final (1 - 2) − Score 1re mi-temps (0 - 1) = 1 - 1` après la pause.
+   - **Contrôle de réalisme de cette `2e` mi-temps (`1 - 1`)** : Ce `1 - 1` après la pause respecte scrupuleusement les deux signatures statistiques les plus fortes du match : d'une part, **Fribourg a marqué en deuxième mi-temps dans `100 %` de ses `5` réceptions (`9 : 2`)** et a encore renversé ou plié `Augsburg`, `Union` et `Twente` après la pause ; d'autre part, **Leipzig inscrit `7` de ses `9` buts extérieurs en deuxième mi-temps (`80 %` marque / `60 %` encaisse après le repos)** et voit son pressing monter encore après la `60e` minute sur la quasi-totalité de ses matchs récents.
+3. **Confrontation avec la boussole statistique des scores** :
+   - **Neutre** : `1,10 - 0,50` en `1re` mi-temps (`0 - 0` `22 %`, `1 - 0` `21 %`) et `2,60 - 1,40` final (`62 % / 17 % / 21 %`, `67 %` de buts des deux côtés, score `2 - 1` à `8 %`).
+   - **Mixé** : `0,95 - 0,60` en `1re` mi-temps et `2,27 - 1,52` final (`54 % / 20 % / 27 %`, `67 %` de buts des deux côtés).
+   - **Lecture critique de l'écart** : C'est un cas d'école où **la boussole statistique est piégée par le début de saison et les accidents**. Elle donne Fribourg largement favori (`54 %`–`62 %`) parce qu'elle additionne le `4 - 1` Werder et le `5 - 0` Gladbach d'août-septembre avec le `1 - 6` de Leipzig à Munich (`M-5`), sans intégrer que Fribourg reste sur `4` matchs sans but avant la pause, a perdu ses deux tests face au top `4` (`Bayern`, `Leverkusen`), sort de `66,5` heures après Twente et affronte un Leipzig reposé `114,5` heures qui vient d'inscrire `16` buts sur ses `4` dernières journées ! La boussole valide toutefois le fort signal de **buts des deux côtés (`67 %`)**.
+4. **Évaluation sévère de la Note de lisibilité du match (`/ 10`)** :
+   - **Clarté du levier causal** : **`1,5 / 2`** — convergence très nette sur les buts des deux équipes (`100 %` de matchs avec but pour Fribourg, `60 %` de matchs avec buts des deux côtés chez les deux clubs sur ces terrains, absence de `Lukeba`, attaque de Leipzig à `32` buts) et avantage physique pour Leipzig.
+   - **Cohérence entre jeu produit et dynamique récente** : **`1,0 / 2`** — la série de `6` victoires de Fribourg toutes compétitions confondues masque des matchs très subis (`Elversberg`, `Twente` en `1re` mi-temps, défaites contre `Bayern` et `Leverkusen`), tandis que Leipzig alterne `5 - 1` à Union et `1 - 6` à Munich.
+   - **Stabilité des compositions et poids des absents** : **`1,5 / 2`** — effectifs très lisibles (`Lukeba` absent côté Leipzig avec `Estève – Orbán` confirmés, retour probable de `Nkunku` ; Fribourg au complet hormis `Muslija`).
+   - **Absence de facteurs chaotiques** : **`1,5 / 2`** — météo sèche sans vent, arbitrage équilibré de `Benjamin Brand` (`3,97` jaunes), seul point de vigilance sur la gestion de l'effort après les `66,5` heures de Fribourg.
+   - **Convergence de la `1re` mi-temps et de la `2e` mi-temps** : **`1,0 / 2`** — si Fribourg retrouve son efficacité d'entame d'août-septembre face à une charnière sans `Lukeba`, un `1 - 1` dès la pause puis `2 - 2` reste possible entre deux équipes du top `4`.
+   - **Total : `6,5 / 10` (*Match piégeux / partagé*)** — belle opposition offensive avec un avantage physique et créatif pour Leipzig et de solides garanties pour voir les deux équipes marquer, tout en gardant de la prudence sur l'issue exacte d'un choc entre le `3e` et le `4e`.
+
+---
+
+## 5. Synthèse finale
+
+### 1. Scénario probable du match (première et deuxième mi-temps)
+Dans un Europa-Park Stadion sec et froid, Fribourg adopte une approche prudente en début de match comme sur ses `4` dernières journées de championnat (`0` but marqué en première mi-temps) et ressent le contrecoup des `90` minutes de jeudi contre Twente (`66,5` heures de repos pour son axe `Ginter – Eggestein – Engelhardt – Matanović`). Plus frais (`114,5` heures) et armé du duo de dribbleurs `Brajan Gruda – Antonio Nusa` ainsi que du retour pressenti de `Christopher Nkunku` derrière `Rômulo`, RB Leipzig trouve une ouverture avant la pause (`0 - 1`). En deuxième mi-temps, comme à chaque réception cette saison (`5` sur `5`), Fribourg pousse et exploite l'absence de `Castello Lukeba` pour égaliser via `Matanović`, `Suzuki` ou `Scherhant`, mais la capacité d'accélération de Leipzig après la pause (`7` de ses `9` buts extérieurs inscrits en seconde période) fait basculer la rencontre d'un but (`1 - 2`).
+
+### 2. Conclusion logique
+Le levier le plus fiable de cette rencontre est **les deux équipes marquent**, dans un match où la fraîcheur (`114,5` heures contre `66,5` heures) et la supériorité créative de **RB Leipzig** lui donnent l'avantage pour venir s'imposer d'un but (`1 - 2`).
+
+### 3. Points de fragilité et angles morts
+- **Confirmation `H-1` de la paire `Estève – Orbán` et du retour de `Nkunku`** : si `Estève` n'est pas à `100 %` physiquement ou si Fribourg attaque avec `Scherhant` titulaire d'entrée face à une défense sans `Lukeba`, Fribourg peut frapper dès la première mi-temps (`1 - 1` à la pause puis `2 - 2` ou `2 - 1`).
+- **Impact de `Mio Backhaus` vs `Maarten Vandevoordt`** : les deux gardiens sortent d'une série très positive ; s'ils rééditent leurs arrêts de la semaine passée, le score pourrait rester serré (`1 - 1`).
+
+### 4. Estimation de bon sens sur `10` matchs
+- **RB Leipzig gagne** : `4` matchs sur `10` (souvent dans un match à buts des deux côtés type `1 - 2` ou `1 - 3`).
+- **Match nul** : `3` matchs sur `10` (`1 - 1` ou `2 - 2` grâce à la résilience de Fribourg chez lui).
+- **Fribourg gagne** : `3` matchs sur `10` (si Fribourg survit au premier acte grâce à `Backhaus` et punit la vulnérabilité extérieure de Leipzig en contre après la pause).
+
+---
+
+## En bref (TL;DR)
+
+1. **Scénario le plus probable** : Leipzig profite de ses `48` heures de récupération supplémentaires et de l'absence de but de Fribourg avant la pause depuis `4` journées pour prendre les devants en première mi-temps (`0 - 1`), avant une deuxième période très ouverte où Fribourg maintient son `100 %` de buts après la pause à domicile mais cède d'un but face à la puissance offensive visiteuse.
+2. **Scores et issues probables par mi-temps** :
+   - **À la mi-temps** : **`0 - 1` pour RB Leipzig** (Fribourg muet avant la pause sur ses `4` derniers matchs de Bundesliga face à un adversaire frais).
+   - **Score et issue finale** : **`1 - 2` — Victoire de RB Leipzig** (`1 - 1` sur la seule deuxième mi-temps).
+3. **Prédiction causale la plus probable** : **Condition et cause :** Fribourg marque dans `100 %` de ses matchs de Bundesliga et dans `5` réceptions sur `5` en deuxième mi-temps face à une défense visiteuse privée de `Castello Lukeba` qui concède `2,4` buts par déplacement, mais RB Leipzig possède la meilleure attaque de ligue (`32` buts, `17` buts sur ses `5` derniers matchs avec `Gruda`, `Nusa`, `Rômulo` et `Nkunku`) et arrive avec `114,5` heures de repos contre `66,5` heures pour l'axe central de Fribourg **→ Conséquence :** **Les deux équipes marquent**.
+4. **Note de lisibilité du match** : **`6,5 / 10` (*Match piégeux / partagé*)** — fort appui statistique et tactique pour des buts des deux côtés, issue finale plus serrée entre le `3e` et le `4e`.

@@ -1,0 +1,1669 @@
+{
+  "generated_utc": "2026-12-01T22:02:00Z",
+  "count": 24,
+  "matches": [
+    {
+      "index": 1,
+      "slug": "01_coventry_city_vs_ipswich_town",
+      "league": "Premier League",
+      "espn_event_id": "401879221",
+      "fotmob_match_id": 5795539,
+      "status": "FT",
+      "state": "post",
+      "home": "Coventry City",
+      "away": "Ipswich Town",
+      "score_ft": "2-0",
+      "score_ht": "1-0",
+      "score_2h": "1-0",
+      "home_score": 2,
+      "away_score": 0,
+      "ht_home": 1,
+      "ht_away": 0,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T20:00",
+        "temperature_2m": 14.0,
+        "apparent_temperature": 10.6,
+        "precipitation": 0.0,
+        "wind_speed_10m": 28.4,
+        "wind_gusts_10m": 55.4,
+        "relative_humidity_2m": 90
+      },
+      "stats": {
+        "home": {
+          "possession": "46.2",
+          "corners": "4",
+          "shots": "21",
+          "shots_on_target": "8",
+          "fouls": "8",
+          "yellow_cards": "0",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "53.8",
+          "corners": "7",
+          "shots": "13",
+          "shots_on_target": "2",
+          "fouls": "13",
+          "yellow_cards": "2",
+          "red_cards": "0"
+        }
+      },
+      "goals": [
+        {
+          "clock": "42'",
+          "period": 1,
+          "side": "home",
+          "type": "Goal",
+          "text": "Goal! Coventry City 1, Ipswich Town 0. Brandon Thomas-Asante (Coventry City) right footed shot from the right side of the box to the bottom left corner.Goal confirmed following VAR Review."
+        },
+        {
+          "clock": "88'",
+          "period": 2,
+          "side": "home",
+          "type": "Goal",
+          "text": "Goal! Coventry City 2, Ipswich Town 0. Brandon Thomas-Asante (Coventry City) left footed shot from the centre of the box to the top left corner. Assisted by Jack Rudoni."
+        }
+      ],
+      "red_cards": []
+    },
+    {
+      "index": 2,
+      "slug": "02_leyton_orient_vs_peterborough_united",
+      "league": "League One",
+      "espn_event_id": "401880712",
+      "fotmob_match_id": null,
+      "status": "FT",
+      "state": "post",
+      "home": "Leyton Orient",
+      "away": "Peterborough United",
+      "score_ft": "2-1",
+      "score_ht": "1-0",
+      "score_2h": "1-1",
+      "home_score": 2,
+      "away_score": 1,
+      "ht_home": 1,
+      "ht_away": 0,
+      "referee": null,
+      "weather": {},
+      "stats": {
+        "home": {
+          "possession": "57.2",
+          "corners": "3",
+          "shots": "13",
+          "shots_on_target": "4",
+          "fouls": "11",
+          "yellow_cards": "4",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "42.8",
+          "corners": "2",
+          "shots": "12",
+          "shots_on_target": "3",
+          "fouls": "16",
+          "yellow_cards": "3",
+          "red_cards": "0"
+        }
+      },
+      "goals": [
+        {
+          "clock": "36'",
+          "period": 1,
+          "side": "home",
+          "type": "Goal",
+          "text": "Dane Scarlett (Leyton Orient) Goal at 36'"
+        },
+        {
+          "clock": "79'",
+          "period": 2,
+          "side": "away",
+          "type": "Penalty - Scored",
+          "text": "Harry Leonard (Peterborough United) Penalty - Scored at 79'"
+        },
+        {
+          "clock": "90'+2'",
+          "period": 2,
+          "side": "home",
+          "type": "Goal",
+          "text": "Fin Stevens (Leyton Orient) Goal at 90'+2'"
+        }
+      ],
+      "red_cards": [
+        {
+          "clock": "79'",
+          "period": 2,
+          "team_id": "342",
+          "text": "Harry Leonard (Peterborough United) Penalty - Scored at 79'"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "slug": "03_barnsley_vs_wycombe_wanderers",
+      "league": "League One",
+      "espn_event_id": "401880718",
+      "fotmob_match_id": 5837291,
+      "status": "FT",
+      "state": "post",
+      "home": "Barnsley",
+      "away": "Wycombe Wanderers",
+      "score_ft": "2-2",
+      "score_ht": "1-0",
+      "score_2h": "1-2",
+      "home_score": 2,
+      "away_score": 2,
+      "ht_home": 1,
+      "ht_away": 0,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T19:00",
+        "temperature_2m": 15.2,
+        "apparent_temperature": 11.5,
+        "precipitation": 0.0,
+        "wind_speed_10m": 28.4,
+        "wind_gusts_10m": 56.9,
+        "relative_humidity_2m": 79
+      },
+      "stats": {
+        "home": {
+          "possession": "53.1",
+          "corners": "7",
+          "shots": "18",
+          "shots_on_target": "5",
+          "fouls": "13",
+          "yellow_cards": "1",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "46.9",
+          "corners": "4",
+          "shots": "11",
+          "shots_on_target": "4",
+          "fouls": "12",
+          "yellow_cards": "1",
+          "red_cards": "0"
+        }
+      },
+      "goals": [
+        {
+          "clock": "36'",
+          "period": 1,
+          "side": "home",
+          "type": "Goal",
+          "text": "Luke Alker (Barnsley) Goal at 36'"
+        },
+        {
+          "clock": "49'",
+          "period": 2,
+          "side": "away",
+          "type": "Goal",
+          "text": "Fred Onyedinma (Wycombe Wanderers) Goal at 49'"
+        },
+        {
+          "clock": "65'",
+          "period": 2,
+          "side": "away",
+          "type": "Goal",
+          "text": "Malik Mothersille (Wycombe Wanderers) Goal at 65'"
+        },
+        {
+          "clock": "85'",
+          "period": 2,
+          "side": "home",
+          "type": "Goal",
+          "text": "Ben Touré (Barnsley) Goal at 85'"
+        }
+      ],
+      "red_cards": []
+    },
+    {
+      "index": 4,
+      "slug": "04_blackpool_vs_luton_town",
+      "league": "League One",
+      "espn_event_id": "401880717",
+      "fotmob_match_id": 5837292,
+      "status": "FT",
+      "state": "post",
+      "home": "Blackpool",
+      "away": "Luton Town",
+      "score_ft": "0-2",
+      "score_ht": "0-2",
+      "score_2h": "0-0",
+      "home_score": 0,
+      "away_score": 2,
+      "ht_home": 0,
+      "ht_away": 2,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T19:00",
+        "temperature_2m": 12.9,
+        "apparent_temperature": 9.4,
+        "precipitation": 1.4,
+        "wind_speed_10m": 28.8,
+        "wind_gusts_10m": 51.8,
+        "relative_humidity_2m": 94
+      },
+      "stats": {
+        "home": {
+          "possession": "36.4",
+          "corners": "3",
+          "shots": "7",
+          "shots_on_target": "2",
+          "fouls": "13",
+          "yellow_cards": "0",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "63.6",
+          "corners": "3",
+          "shots": "16",
+          "shots_on_target": "5",
+          "fouls": "9",
+          "yellow_cards": "1",
+          "red_cards": "0"
+        }
+      },
+      "goals": [
+        {
+          "clock": "16'",
+          "period": 1,
+          "side": "away",
+          "type": "Goal",
+          "text": "Nahki Wells (Luton Town) Goal at 16'"
+        },
+        {
+          "clock": "29'",
+          "period": 1,
+          "side": "away",
+          "type": "Goal",
+          "text": "Isaiah Jones (Luton Town) Goal at 29'"
+        }
+      ],
+      "red_cards": []
+    },
+    {
+      "index": 5,
+      "slug": "05_bradford_city_vs_milton_keynes_dons",
+      "league": "League One",
+      "espn_event_id": "401880716",
+      "fotmob_match_id": 5837293,
+      "status": "FT",
+      "state": "post",
+      "home": "Bradford City",
+      "away": "Milton Keynes Dons",
+      "score_ft": "1-1",
+      "score_ht": "1-1",
+      "score_2h": "0-0",
+      "home_score": 1,
+      "away_score": 1,
+      "ht_home": 1,
+      "ht_away": 1,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T19:00",
+        "temperature_2m": 14.5,
+        "apparent_temperature": 11.1,
+        "precipitation": 0.0,
+        "wind_speed_10m": 27.0,
+        "wind_gusts_10m": 56.2,
+        "relative_humidity_2m": 83
+      },
+      "stats": {
+        "home": {
+          "possession": "52",
+          "corners": "8",
+          "shots": "8",
+          "shots_on_target": "3",
+          "fouls": "5",
+          "yellow_cards": "0",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "48",
+          "corners": "7",
+          "shots": "14",
+          "shots_on_target": "4",
+          "fouls": "10",
+          "yellow_cards": "2",
+          "red_cards": "0"
+        }
+      },
+      "goals": [
+        {
+          "clock": "20'",
+          "period": 1,
+          "side": "home",
+          "type": "Own Goal",
+          "text": "Craig MacGillivray (Milton Keynes Dons) Own Goal at 20'"
+        },
+        {
+          "clock": "45'+6'",
+          "period": 1,
+          "side": "away",
+          "type": "Goal",
+          "text": "Aaron Collins (Milton Keynes Dons) Goal at 45'+6'"
+        }
+      ],
+      "red_cards": []
+    },
+    {
+      "index": 6,
+      "slug": "06_burton_albion_vs_wigan_athletic",
+      "league": "League One",
+      "espn_event_id": "401880715",
+      "fotmob_match_id": 5837294,
+      "status": "FT",
+      "state": "post",
+      "home": "Burton Albion",
+      "away": "Wigan Athletic",
+      "score_ft": "1-1",
+      "score_ht": "0-0",
+      "score_2h": "1-1",
+      "home_score": 1,
+      "away_score": 1,
+      "ht_home": 0,
+      "ht_away": 0,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T19:00",
+        "temperature_2m": 14.7,
+        "apparent_temperature": 11.3,
+        "precipitation": 0.0,
+        "wind_speed_10m": 28.4,
+        "wind_gusts_10m": 54.7,
+        "relative_humidity_2m": 87
+      },
+      "stats": {
+        "home": {
+          "possession": "46.5",
+          "corners": "3",
+          "shots": "10",
+          "shots_on_target": "4",
+          "fouls": "13",
+          "yellow_cards": "0",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "53.5",
+          "corners": "0",
+          "shots": "4",
+          "shots_on_target": "2",
+          "fouls": "17",
+          "yellow_cards": "1",
+          "red_cards": "0"
+        }
+      },
+      "goals": [
+        {
+          "clock": "71'",
+          "period": 2,
+          "side": "away",
+          "type": "Goal",
+          "text": "Jon Mellish (Wigan Athletic) Goal at 71'"
+        },
+        {
+          "clock": "88'",
+          "period": 2,
+          "side": "home",
+          "type": "Goal",
+          "text": "Mark O’Mahony (Burton Albion) Goal at 88'"
+        }
+      ],
+      "red_cards": []
+    },
+    {
+      "index": 7,
+      "slug": "07_cambridge_united_vs_leicester_city",
+      "league": "League One",
+      "espn_event_id": "401880714",
+      "fotmob_match_id": 5837295,
+      "status": "FT",
+      "state": "post",
+      "home": "Cambridge United",
+      "away": "Leicester City",
+      "score_ft": "3-0",
+      "score_ht": "2-0",
+      "score_2h": "1-0",
+      "home_score": 3,
+      "away_score": 0,
+      "ht_home": 2,
+      "ht_away": 0,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T19:00",
+        "temperature_2m": 13.5,
+        "apparent_temperature": 10.9,
+        "precipitation": 0.0,
+        "wind_speed_10m": 23.0,
+        "wind_gusts_10m": 46.1,
+        "relative_humidity_2m": 93
+      },
+      "stats": {
+        "home": {
+          "possession": "23.8",
+          "corners": "5",
+          "shots": "14",
+          "shots_on_target": "5",
+          "fouls": "5",
+          "yellow_cards": "1",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "76.2",
+          "corners": "3",
+          "shots": "18",
+          "shots_on_target": "3",
+          "fouls": "9",
+          "yellow_cards": "1",
+          "red_cards": "0"
+        }
+      },
+      "goals": [
+        {
+          "clock": "13'",
+          "period": 1,
+          "side": "home",
+          "type": "Goal",
+          "text": "Dominic Ball (Cambridge United) Goal at 13'"
+        },
+        {
+          "clock": "17'",
+          "period": 1,
+          "side": "home",
+          "type": "Goal",
+          "text": "Gassan Ahadme (Cambridge United) Goal at 17'"
+        },
+        {
+          "clock": "79'",
+          "period": 2,
+          "side": "home",
+          "type": "Goal",
+          "text": "Zak Bradshaw (Cambridge United) Goal at 79'"
+        }
+      ],
+      "red_cards": []
+    },
+    {
+      "index": 8,
+      "slug": "08_huddersfield_town_vs_stevenage",
+      "league": "League One",
+      "espn_event_id": "401880713",
+      "fotmob_match_id": 5837296,
+      "status": "FT",
+      "state": "post",
+      "home": "Huddersfield Town",
+      "away": "Stevenage",
+      "score_ft": "1-0",
+      "score_ht": "1-0",
+      "score_2h": "0-0",
+      "home_score": 1,
+      "away_score": 0,
+      "ht_home": 1,
+      "ht_away": 0,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T19:00",
+        "temperature_2m": 15.2,
+        "apparent_temperature": 12.1,
+        "precipitation": 0.0,
+        "wind_speed_10m": 25.6,
+        "wind_gusts_10m": 53.3,
+        "relative_humidity_2m": 81
+      },
+      "stats": {
+        "home": {
+          "possession": "43.2",
+          "corners": "5",
+          "shots": "21",
+          "shots_on_target": "7",
+          "fouls": "14",
+          "yellow_cards": "2",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "56.8",
+          "corners": "1",
+          "shots": "7",
+          "shots_on_target": "1",
+          "fouls": "13",
+          "yellow_cards": "0",
+          "red_cards": "0"
+        }
+      },
+      "goals": [
+        {
+          "clock": "40'",
+          "period": 1,
+          "side": "home",
+          "type": "Goal",
+          "text": "Sean Roughan (Huddersfield Town) Goal at 40'"
+        }
+      ],
+      "red_cards": []
+    },
+    {
+      "index": 9,
+      "slug": "09_mansfield_town_vs_stockport_county",
+      "league": "League One",
+      "espn_event_id": "401880711",
+      "fotmob_match_id": 5837298,
+      "status": "FT",
+      "state": "post",
+      "home": "Mansfield Town",
+      "away": "Stockport County",
+      "score_ft": "0-2",
+      "score_ht": "0-0",
+      "score_2h": "0-2",
+      "home_score": 0,
+      "away_score": 2,
+      "ht_home": 0,
+      "ht_away": 0,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T19:00",
+        "temperature_2m": 13.9,
+        "apparent_temperature": 10.4,
+        "precipitation": 0.0,
+        "wind_speed_10m": 29.9,
+        "wind_gusts_10m": 58.7,
+        "relative_humidity_2m": 91
+      },
+      "stats": {
+        "home": {
+          "possession": "53.9",
+          "corners": "4",
+          "shots": "8",
+          "shots_on_target": "3",
+          "fouls": "9",
+          "yellow_cards": "0",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "46.1",
+          "corners": "2",
+          "shots": "7",
+          "shots_on_target": "3",
+          "fouls": "16",
+          "yellow_cards": "2",
+          "red_cards": "0"
+        }
+      },
+      "goals": [
+        {
+          "clock": "65'",
+          "period": 2,
+          "side": "away",
+          "type": "Goal",
+          "text": "Kyle Wootton (Stockport County) Goal at 65'"
+        },
+        {
+          "clock": "85'",
+          "period": 2,
+          "side": "away",
+          "type": "Goal",
+          "text": "Lewis Fiorini (Stockport County) Goal at 85'"
+        }
+      ],
+      "red_cards": []
+    },
+    {
+      "index": 10,
+      "slug": "10_notts_county_vs_afc_wimbledon",
+      "league": "League One",
+      "espn_event_id": "401880710",
+      "fotmob_match_id": 5837299,
+      "status": "FT",
+      "state": "post",
+      "home": "Notts County",
+      "away": "AFC Wimbledon",
+      "score_ft": "1-1",
+      "score_ht": "1-0",
+      "score_2h": "0-1",
+      "home_score": 1,
+      "away_score": 1,
+      "ht_home": 1,
+      "ht_away": 0,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T19:00",
+        "temperature_2m": 14.8,
+        "apparent_temperature": 11.8,
+        "precipitation": 0.0,
+        "wind_speed_10m": 26.3,
+        "wind_gusts_10m": 53.6,
+        "relative_humidity_2m": 86
+      },
+      "stats": {
+        "home": {
+          "possession": "52.1",
+          "corners": "4",
+          "shots": "11",
+          "shots_on_target": "4",
+          "fouls": "10",
+          "yellow_cards": "0",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "47.9",
+          "corners": "3",
+          "shots": "7",
+          "shots_on_target": "2",
+          "fouls": "14",
+          "yellow_cards": "1",
+          "red_cards": "0"
+        }
+      },
+      "goals": [
+        {
+          "clock": "6'",
+          "period": 1,
+          "side": "home",
+          "type": "Goal",
+          "text": "Callum Roberts (Notts County) Goal at 6'"
+        },
+        {
+          "clock": "77'",
+          "period": 2,
+          "side": "away",
+          "type": "Goal",
+          "text": "Harry Hedges (AFC Wimbledon) Goal at 77'"
+        }
+      ],
+      "red_cards": []
+    },
+    {
+      "index": 11,
+      "slug": "11_oxford_united_vs_sheffield_wednesday",
+      "league": "League One",
+      "espn_event_id": "401880709",
+      "fotmob_match_id": 5837300,
+      "status": "FT",
+      "state": "post",
+      "home": "Oxford United",
+      "away": "Sheffield Wednesday",
+      "score_ft": "2-1",
+      "score_ht": "1-1",
+      "score_2h": "1-0",
+      "home_score": 2,
+      "away_score": 1,
+      "ht_home": 1,
+      "ht_away": 1,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T19:00",
+        "temperature_2m": 13.8,
+        "apparent_temperature": 10.9,
+        "precipitation": 0.0,
+        "wind_speed_10m": 25.6,
+        "wind_gusts_10m": 48.2,
+        "relative_humidity_2m": 93
+      },
+      "stats": {
+        "home": {
+          "possession": "50.2",
+          "corners": "3",
+          "shots": "15",
+          "shots_on_target": "3",
+          "fouls": "8",
+          "yellow_cards": "0",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "49.8",
+          "corners": "7",
+          "shots": "13",
+          "shots_on_target": "3",
+          "fouls": "12",
+          "yellow_cards": "5",
+          "red_cards": "0"
+        }
+      },
+      "goals": [
+        {
+          "clock": "19'",
+          "period": 1,
+          "side": "away",
+          "type": "Goal",
+          "text": "Davis Kellior-Dunn (Sheffield Wednesday) Goal at 19'"
+        },
+        {
+          "clock": "43'",
+          "period": 1,
+          "side": "home",
+          "type": "Goal",
+          "text": "Louie Sibley (Oxford United) Goal at 43'"
+        },
+        {
+          "clock": "59'",
+          "period": 2,
+          "side": "home",
+          "type": "Goal",
+          "text": "Gatlin O'Donkor (Oxford United) Goal at 59'"
+        }
+      ],
+      "red_cards": []
+    },
+    {
+      "index": 12,
+      "slug": "12_plymouth_argyle_vs_bromley",
+      "league": "League One",
+      "espn_event_id": "401880708",
+      "fotmob_match_id": 5837301,
+      "status": "FT",
+      "state": "post",
+      "home": "Plymouth Argyle",
+      "away": "Bromley",
+      "score_ft": "2-2",
+      "score_ht": "2-0",
+      "score_2h": "0-2",
+      "home_score": 2,
+      "away_score": 2,
+      "ht_home": 2,
+      "ht_away": 0,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T19:00",
+        "temperature_2m": 13.9,
+        "apparent_temperature": 10.9,
+        "precipitation": 0.0,
+        "wind_speed_10m": 24.8,
+        "wind_gusts_10m": 51.1,
+        "relative_humidity_2m": 89
+      },
+      "stats": {
+        "home": {
+          "possession": "47.7",
+          "corners": "4",
+          "shots": "12",
+          "shots_on_target": "4",
+          "fouls": "16",
+          "yellow_cards": "3",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "52.3",
+          "corners": "4",
+          "shots": "11",
+          "shots_on_target": "4",
+          "fouls": "14",
+          "yellow_cards": "5",
+          "red_cards": "0"
+        }
+      },
+      "goals": [
+        {
+          "clock": "2'",
+          "period": 1,
+          "side": "home",
+          "type": "Goal",
+          "text": "Mathias Ross (Plymouth Argyle) Goal at 2'"
+        },
+        {
+          "clock": "24'",
+          "period": 1,
+          "side": "home",
+          "type": "Goal",
+          "text": "Aribim Pepple (Plymouth Argyle) Goal at 24'"
+        },
+        {
+          "clock": "64'",
+          "period": 2,
+          "side": "away",
+          "type": "Goal",
+          "text": "Omar Sowunmi (Bromley) Goal at 64'"
+        },
+        {
+          "clock": "86'",
+          "period": 2,
+          "side": "away",
+          "type": "Goal",
+          "text": "Omar Sowunmi (Bromley) Goal at 86'"
+        }
+      ],
+      "red_cards": []
+    },
+    {
+      "index": 13,
+      "slug": "13_reading_vs_doncaster_rovers",
+      "league": "League One",
+      "espn_event_id": "401880707",
+      "fotmob_match_id": 5837302,
+      "status": "FT",
+      "state": "post",
+      "home": "Reading",
+      "away": "Doncaster Rovers",
+      "score_ft": "1-2",
+      "score_ht": "0-0",
+      "score_2h": "1-2",
+      "home_score": 1,
+      "away_score": 2,
+      "ht_home": 0,
+      "ht_away": 0,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T20:00",
+        "temperature_2m": 13.5,
+        "apparent_temperature": 10.4,
+        "precipitation": 0.0,
+        "wind_speed_10m": 26.6,
+        "wind_gusts_10m": 49.7,
+        "relative_humidity_2m": 94
+      },
+      "stats": {
+        "home": {
+          "possession": "69.4",
+          "corners": "8",
+          "shots": "14",
+          "shots_on_target": "4",
+          "fouls": "13",
+          "yellow_cards": "2",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "30.6",
+          "corners": "5",
+          "shots": "9",
+          "shots_on_target": "4",
+          "fouls": "15",
+          "yellow_cards": "2",
+          "red_cards": "0"
+        }
+      },
+      "goals": [
+        {
+          "clock": "81'",
+          "period": 2,
+          "side": "away",
+          "type": "Goal",
+          "text": "Brandon Hanlan (Doncaster Rovers) Goal at 81'"
+        },
+        {
+          "clock": "86'",
+          "period": 2,
+          "side": "home",
+          "type": "Goal",
+          "text": "Josh Knight (Reading) Goal at 86'"
+        },
+        {
+          "clock": "90'+4'",
+          "period": 2,
+          "side": "away",
+          "type": "Own Goal",
+          "text": "Jamie Reid (Reading) Own Goal at 90'+4'"
+        }
+      ],
+      "red_cards": []
+    },
+    {
+      "index": 14,
+      "slug": "14_accrington_stanley_vs_crewe_alexandra",
+      "league": "League Two",
+      "espn_event_id": "401881240",
+      "fotmob_match_id": 5838063,
+      "status": "FT",
+      "state": "post",
+      "home": "Accrington Stanley",
+      "away": "Crewe Alexandra",
+      "score_ft": "0-2",
+      "score_ht": "0-1",
+      "score_2h": "0-1",
+      "home_score": 0,
+      "away_score": 2,
+      "ht_home": 0,
+      "ht_away": 1,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T19:00",
+        "temperature_2m": 13.6,
+        "apparent_temperature": 10.2,
+        "precipitation": 0.5,
+        "wind_speed_10m": 27.4,
+        "wind_gusts_10m": 53.6,
+        "relative_humidity_2m": 90
+      },
+      "stats": {
+        "home": {
+          "possession": "63.6",
+          "corners": "2",
+          "shots": "13",
+          "shots_on_target": "3",
+          "fouls": "20",
+          "yellow_cards": "4",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "36.4",
+          "corners": "1",
+          "shots": "12",
+          "shots_on_target": "4",
+          "fouls": "15",
+          "yellow_cards": "2",
+          "red_cards": "0"
+        }
+      },
+      "goals": [
+        {
+          "clock": "24'",
+          "period": 1,
+          "side": "away",
+          "type": "Goal",
+          "text": "Charlie McNeill (Crewe Alexandra) Goal at 24'"
+        },
+        {
+          "clock": "85'",
+          "period": 2,
+          "side": "away",
+          "type": "Goal",
+          "text": "Adrien Thibaut (Crewe Alexandra) Goal at 85'"
+        }
+      ],
+      "red_cards": []
+    },
+    {
+      "index": 15,
+      "slug": "15_barnet_vs_rotherham_united",
+      "league": "League Two",
+      "espn_event_id": "401881239",
+      "fotmob_match_id": 5838064,
+      "status": "FT",
+      "state": "post",
+      "home": "Barnet",
+      "away": "Rotherham United",
+      "score_ft": "3-0",
+      "score_ht": "1-0",
+      "score_2h": "2-0",
+      "home_score": 3,
+      "away_score": 0,
+      "ht_home": 1,
+      "ht_away": 0,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T19:00",
+        "temperature_2m": 12.6,
+        "apparent_temperature": 10.4,
+        "precipitation": 0.1,
+        "wind_speed_10m": 20.9,
+        "wind_gusts_10m": 41.0,
+        "relative_humidity_2m": 99
+      },
+      "stats": {
+        "home": {
+          "possession": "50.7",
+          "corners": "8",
+          "shots": "17",
+          "shots_on_target": "6",
+          "fouls": "11",
+          "yellow_cards": "3",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "49.3",
+          "corners": "6",
+          "shots": "13",
+          "shots_on_target": "6",
+          "fouls": "12",
+          "yellow_cards": "3",
+          "red_cards": "0"
+        }
+      },
+      "goals": [
+        {
+          "clock": "42'",
+          "period": 1,
+          "side": "home",
+          "type": "Goal",
+          "text": "Charlie Lakin (Barnet) Goal at 42'"
+        },
+        {
+          "clock": "56'",
+          "period": 2,
+          "side": "home",
+          "type": "Goal",
+          "text": "Jack Reagan Maskell (Barnet) Goal at 56'"
+        },
+        {
+          "clock": "90'+2'",
+          "period": 2,
+          "side": "home",
+          "type": "Goal",
+          "text": "Michael Williams (Barnet) Goal at 90'+2'"
+        }
+      ],
+      "red_cards": []
+    },
+    {
+      "index": 16,
+      "slug": "16_cheltenham_town_vs_rochdale",
+      "league": "League Two",
+      "espn_event_id": "401881238",
+      "fotmob_match_id": 5838065,
+      "status": "FT",
+      "state": "post",
+      "home": "Cheltenham Town",
+      "away": "Rochdale",
+      "score_ft": "1-2",
+      "score_ht": "0-2",
+      "score_2h": "1-0",
+      "home_score": 1,
+      "away_score": 2,
+      "ht_home": 0,
+      "ht_away": 2,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T19:00",
+        "temperature_2m": 14.2,
+        "apparent_temperature": 11.2,
+        "precipitation": 0.0,
+        "wind_speed_10m": 26.3,
+        "wind_gusts_10m": 49.7,
+        "relative_humidity_2m": 90
+      },
+      "stats": {
+        "home": {
+          "possession": "42.9",
+          "corners": "8",
+          "shots": "12",
+          "shots_on_target": "5",
+          "fouls": "9",
+          "yellow_cards": "1",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "57.1",
+          "corners": "3",
+          "shots": "7",
+          "shots_on_target": "2",
+          "fouls": "7",
+          "yellow_cards": "3",
+          "red_cards": "0"
+        }
+      },
+      "goals": [
+        {
+          "clock": "20'",
+          "period": 1,
+          "side": "away",
+          "type": "Goal",
+          "text": "Harvey Gilmour (Rochdale) Goal at 20'"
+        },
+        {
+          "clock": "38'",
+          "period": 1,
+          "side": "away",
+          "type": "Penalty - Scored",
+          "text": "Luke Hannant (Rochdale) Penalty - Scored at 38'"
+        },
+        {
+          "clock": "50'",
+          "period": 2,
+          "side": "home",
+          "type": "Goal",
+          "text": "Jake Evans (Cheltenham Town) Goal at 50'"
+        }
+      ],
+      "red_cards": [
+        {
+          "clock": "38'",
+          "period": 1,
+          "team_id": "303",
+          "text": "Luke Hannant (Rochdale) Penalty - Scored at 38'"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "slug": "17_chesterfield_vs_exeter_city",
+      "league": "League Two",
+      "espn_event_id": "401881237",
+      "fotmob_match_id": 5838066,
+      "status": "FT",
+      "state": "post",
+      "home": "Chesterfield",
+      "away": "Exeter City",
+      "score_ft": "1-0",
+      "score_ht": "0-0",
+      "score_2h": "1-0",
+      "home_score": 1,
+      "away_score": 0,
+      "ht_home": 0,
+      "ht_away": 0,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T19:00",
+        "temperature_2m": 14.7,
+        "apparent_temperature": 11.8,
+        "precipitation": 0.0,
+        "wind_speed_10m": 24.5,
+        "wind_gusts_10m": 49.7,
+        "relative_humidity_2m": 86
+      },
+      "stats": {
+        "home": {
+          "possession": "71.4",
+          "corners": "5",
+          "shots": "18",
+          "shots_on_target": "3",
+          "fouls": "8",
+          "yellow_cards": "1",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "28.6",
+          "corners": "2",
+          "shots": "0",
+          "shots_on_target": "0",
+          "fouls": "14",
+          "yellow_cards": "2",
+          "red_cards": "0"
+        }
+      },
+      "goals": [
+        {
+          "clock": "57'",
+          "period": 2,
+          "side": "home",
+          "type": "Goal",
+          "text": "Liam Mandeville (Chesterfield) Goal at 57'"
+        }
+      ],
+      "red_cards": []
+    },
+    {
+      "index": 18,
+      "slug": "18_crawley_town_vs_port_vale",
+      "league": "League Two",
+      "espn_event_id": "401881236",
+      "fotmob_match_id": 5838067,
+      "status": "FT",
+      "state": "post",
+      "home": "Crawley Town",
+      "away": "Port Vale",
+      "score_ft": "0-3",
+      "score_ht": "0-1",
+      "score_2h": "0-2",
+      "home_score": 0,
+      "away_score": 3,
+      "ht_home": 0,
+      "ht_away": 1,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T19:00",
+        "temperature_2m": 12.4,
+        "apparent_temperature": 9.4,
+        "precipitation": 0.0,
+        "wind_speed_10m": 24.5,
+        "wind_gusts_10m": 49.0,
+        "relative_humidity_2m": 97
+      },
+      "stats": {
+        "home": {
+          "possession": "36.6",
+          "corners": "1",
+          "shots": "3",
+          "shots_on_target": "0",
+          "fouls": "11",
+          "yellow_cards": "2",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "63.4",
+          "corners": "3",
+          "shots": "18",
+          "shots_on_target": "7",
+          "fouls": "14",
+          "yellow_cards": "3",
+          "red_cards": "0"
+        }
+      },
+      "goals": [
+        {
+          "clock": "38'",
+          "period": 1,
+          "side": "away",
+          "type": "Goal",
+          "text": "Jaheim Headley (Port Vale) Goal at 38'"
+        },
+        {
+          "clock": "55'",
+          "period": 2,
+          "side": "away",
+          "type": "Goal",
+          "text": "Kyle Dempsey (Port Vale) Goal at 55'"
+        },
+        {
+          "clock": "68'",
+          "period": 2,
+          "side": "away",
+          "type": "Goal",
+          "text": "Oliver Lynch (Port Vale) Goal at 68'"
+        }
+      ],
+      "red_cards": []
+    },
+    {
+      "index": 19,
+      "slug": "19_gillingham_vs_swindon_town",
+      "league": "League Two",
+      "espn_event_id": "401881235",
+      "fotmob_match_id": 5838068,
+      "status": "FT",
+      "state": "post",
+      "home": "Gillingham",
+      "away": "Swindon Town",
+      "score_ft": "1-0",
+      "score_ht": "0-0",
+      "score_2h": "1-0",
+      "home_score": 1,
+      "away_score": 0,
+      "ht_home": 0,
+      "ht_away": 0,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T19:00",
+        "temperature_2m": 12.5,
+        "apparent_temperature": 9.6,
+        "precipitation": 0.0,
+        "wind_speed_10m": 23.8,
+        "wind_gusts_10m": 46.8,
+        "relative_humidity_2m": 94
+      },
+      "stats": {
+        "home": {
+          "possession": "50.5",
+          "corners": "5",
+          "shots": "12",
+          "shots_on_target": "5",
+          "fouls": "7",
+          "yellow_cards": "1",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "49.5",
+          "corners": "6",
+          "shots": "6",
+          "shots_on_target": "2",
+          "fouls": "11",
+          "yellow_cards": "4",
+          "red_cards": "0"
+        }
+      },
+      "goals": [
+        {
+          "clock": "87'",
+          "period": 2,
+          "side": "home",
+          "type": "Goal",
+          "text": "Logan Dobbs (Gillingham) Goal at 87'"
+        }
+      ],
+      "red_cards": []
+    },
+    {
+      "index": 20,
+      "slug": "20_grimsby_town_vs_colchester_united",
+      "league": "League Two",
+      "espn_event_id": "401881234",
+      "fotmob_match_id": 5838069,
+      "status": "FT",
+      "state": "post",
+      "home": "Grimsby Town",
+      "away": "Colchester United",
+      "score_ft": "2-1",
+      "score_ht": "0-1",
+      "score_2h": "2-0",
+      "home_score": 2,
+      "away_score": 1,
+      "ht_home": 0,
+      "ht_away": 1,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T19:00",
+        "temperature_2m": 14.9,
+        "apparent_temperature": 11.6,
+        "precipitation": 0.0,
+        "wind_speed_10m": 27.4,
+        "wind_gusts_10m": 54.4,
+        "relative_humidity_2m": 84
+      },
+      "stats": {
+        "home": {
+          "possession": "61.8",
+          "corners": "8",
+          "shots": "17",
+          "shots_on_target": "4",
+          "fouls": "7",
+          "yellow_cards": "1",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "38.2",
+          "corners": "4",
+          "shots": "6",
+          "shots_on_target": "3",
+          "fouls": "12",
+          "yellow_cards": "4",
+          "red_cards": "1"
+        }
+      },
+      "goals": [
+        {
+          "clock": "12'",
+          "period": 1,
+          "side": "away",
+          "type": "Goal",
+          "text": "Ellis Iandolo (Colchester United) Goal at 12'"
+        },
+        {
+          "clock": "82'",
+          "period": 2,
+          "side": "home",
+          "type": "Goal",
+          "text": "Josh Andrews (Grimsby Town) Goal at 82'"
+        },
+        {
+          "clock": "90'",
+          "period": 2,
+          "side": "home",
+          "type": "Goal",
+          "text": "Charles Vernam (Grimsby Town) Goal at 90'"
+        }
+      ],
+      "red_cards": [
+        {
+          "clock": "74'",
+          "period": 2,
+          "team_id": "339",
+          "text": "Ben Perry (Colchester United) Red Card at 74'"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "slug": "21_newport_county_vs_walsall",
+      "league": "League Two",
+      "espn_event_id": "401881233",
+      "fotmob_match_id": 5838070,
+      "status": "FT",
+      "state": "post",
+      "home": "Newport County",
+      "away": "Walsall",
+      "score_ft": "2-2",
+      "score_ht": "2-0",
+      "score_2h": "0-2",
+      "home_score": 2,
+      "away_score": 2,
+      "ht_home": 2,
+      "ht_away": 0,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T19:00",
+        "temperature_2m": 13.3,
+        "apparent_temperature": 11.5,
+        "precipitation": 0.1,
+        "wind_speed_10m": 17.6,
+        "wind_gusts_10m": 37.4,
+        "relative_humidity_2m": 94
+      },
+      "stats": {
+        "home": {
+          "possession": "26.7",
+          "corners": "4",
+          "shots": "13",
+          "shots_on_target": "3",
+          "fouls": "15",
+          "yellow_cards": "3",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "73.3",
+          "corners": "1",
+          "shots": "10",
+          "shots_on_target": "4",
+          "fouls": "15",
+          "yellow_cards": "3",
+          "red_cards": "0"
+        }
+      },
+      "goals": [
+        {
+          "clock": "24'",
+          "period": 1,
+          "side": "home",
+          "type": "Penalty - Scored",
+          "text": "Yahya Bamba (Newport County) Penalty - Scored at 24'"
+        },
+        {
+          "clock": "43'",
+          "period": 1,
+          "side": "home",
+          "type": "Goal",
+          "text": "Michael Adu-Poku (Newport County) Goal at 43'"
+        },
+        {
+          "clock": "62'",
+          "period": 2,
+          "side": "away",
+          "type": "Goal",
+          "text": "Charlie Crew (Walsall) Goal at 62'"
+        },
+        {
+          "clock": "70'",
+          "period": 2,
+          "side": "away",
+          "type": "Goal",
+          "text": "Andrew Dallas (Walsall) Goal at 70'"
+        }
+      ],
+      "red_cards": [
+        {
+          "clock": "24'",
+          "period": 1,
+          "team_id": "635",
+          "text": "Yahya Bamba (Newport County) Penalty - Scored at 24'"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "slug": "22_northampton_town_vs_fleetwood_town",
+      "league": "League Two",
+      "espn_event_id": "401881232",
+      "fotmob_match_id": 5838071,
+      "status": "FT",
+      "state": "post",
+      "home": "Northampton Town",
+      "away": "Fleetwood Town",
+      "score_ft": "0-1",
+      "score_ht": "0-0",
+      "score_2h": "0-1",
+      "home_score": 0,
+      "away_score": 1,
+      "ht_home": 0,
+      "ht_away": 0,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T19:00",
+        "temperature_2m": 13.9,
+        "apparent_temperature": 10.9,
+        "precipitation": 0.0,
+        "wind_speed_10m": 26.3,
+        "wind_gusts_10m": 50.4,
+        "relative_humidity_2m": 92
+      },
+      "stats": {
+        "home": {
+          "possession": "54.9",
+          "corners": "0",
+          "shots": "5",
+          "shots_on_target": "1",
+          "fouls": "13",
+          "yellow_cards": "1",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "45.1",
+          "corners": "11",
+          "shots": "8",
+          "shots_on_target": "2",
+          "fouls": "19",
+          "yellow_cards": "1",
+          "red_cards": "0"
+        }
+      },
+      "goals": [
+        {
+          "clock": "52'",
+          "period": 2,
+          "side": "away",
+          "type": "Goal",
+          "text": "Rhys Bennett (Fleetwood Town) Goal at 52'"
+        }
+      ],
+      "red_cards": []
+    },
+    {
+      "index": 23,
+      "slug": "23_oldham_athletic_vs_bristol_rovers",
+      "league": "League Two",
+      "espn_event_id": "401881231",
+      "fotmob_match_id": 5838072,
+      "status": "FT",
+      "state": "post",
+      "home": "Oldham Athletic",
+      "away": "Bristol Rovers",
+      "score_ft": "0-0",
+      "score_ht": "0-0",
+      "score_2h": "0-0",
+      "home_score": 0,
+      "away_score": 0,
+      "ht_home": 0,
+      "ht_away": 0,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T19:00",
+        "temperature_2m": 14.1,
+        "apparent_temperature": 10.7,
+        "precipitation": 0.0,
+        "wind_speed_10m": 27.4,
+        "wind_gusts_10m": 54.4,
+        "relative_humidity_2m": 85
+      },
+      "stats": {
+        "home": {
+          "possession": "51.2",
+          "corners": "6",
+          "shots": "8",
+          "shots_on_target": "0",
+          "fouls": "15",
+          "yellow_cards": "2",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "48.8",
+          "corners": "4",
+          "shots": "6",
+          "shots_on_target": "1",
+          "fouls": "19",
+          "yellow_cards": "3",
+          "red_cards": "0"
+        }
+      },
+      "goals": [],
+      "red_cards": []
+    },
+    {
+      "index": 24,
+      "slug": "24_york_city_vs_shrewsbury_town",
+      "league": "League Two",
+      "espn_event_id": "401881229",
+      "fotmob_match_id": 5838074,
+      "status": "FT",
+      "state": "post",
+      "home": "York City",
+      "away": "Shrewsbury Town",
+      "score_ft": "4-1",
+      "score_ht": "2-0",
+      "score_2h": "2-1",
+      "home_score": 4,
+      "away_score": 1,
+      "ht_home": 2,
+      "ht_away": 0,
+      "referee": null,
+      "weather": {
+        "time_utc": "2026-12-01T19:00",
+        "temperature_2m": 15.2,
+        "apparent_temperature": 12.0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 25.6,
+        "wind_gusts_10m": 47.9,
+        "relative_humidity_2m": 80
+      },
+      "stats": {
+        "home": {
+          "possession": "59.2",
+          "corners": "8",
+          "shots": "11",
+          "shots_on_target": "4",
+          "fouls": "9",
+          "yellow_cards": "0",
+          "red_cards": "0"
+        },
+        "away": {
+          "possession": "40.8",
+          "corners": "4",
+          "shots": "11",
+          "shots_on_target": "4",
+          "fouls": "16",
+          "yellow_cards": "3",
+          "red_cards": "0"
+        }
+      },
+      "goals": [
+        {
+          "clock": "9'",
+          "period": 1,
+          "side": "home",
+          "type": "Penalty - Scored",
+          "text": "Ollie Pearce (York City) Penalty - Scored at 9'"
+        },
+        {
+          "clock": "43'",
+          "period": 1,
+          "side": "home",
+          "type": "Goal",
+          "text": "Josh Stones (York City) Goal at 43'"
+        },
+        {
+          "clock": "67'",
+          "period": 2,
+          "side": "home",
+          "type": "Own Goal",
+          "text": "Jay Turner-Cook (Shrewsbury Town) Own Goal at 67'"
+        },
+        {
+          "clock": "81'",
+          "period": 2,
+          "side": "away",
+          "type": "Goal",
+          "text": "Isaac Fletcher (Shrewsbury Town) Goal at 81'"
+        },
+        {
+          "clock": "89'",
+          "period": 2,
+          "side": "home",
+          "type": "Goal",
+          "text": "Ryan Fallowfield (York City) Goal at 89'"
+        }
+      ],
+      "red_cards": [
+        {
+          "clock": "9'",
+          "period": 1,
+          "team_id": "315",
+          "text": "Ollie Pearce (York City) Penalty - Scored at 9'"
+        }
+      ]
+    }
+  ]
+}

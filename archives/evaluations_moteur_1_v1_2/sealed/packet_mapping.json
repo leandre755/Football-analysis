@@ -1,0 +1,2472 @@
+[
+  {
+    "packet_id": "M01",
+    "label": "U1",
+    "match_id": "6106253",
+    "home_team": "Inter",
+    "away_team": "VfB Stuttgart",
+    "alias_to_player": {
+      "HOME_P01": {
+        "player_id": 772168,
+        "name": "Josep Martínez",
+        "side": "home"
+      },
+      "HOME_P02": {
+        "player_id": 541820,
+        "name": "Nicolò Barella",
+        "side": "home"
+      },
+      "HOME_P03": {
+        "player_id": 805451,
+        "name": "Alessandro Bastoni",
+        "side": "home"
+      },
+      "HOME_P04": {
+        "player_id": 521318,
+        "name": "Manuel Akanji",
+        "side": "home"
+      },
+      "HOME_P05": {
+        "player_id": 621562,
+        "name": "Marcus Thuram",
+        "side": "home"
+      },
+      "HOME_P06": {
+        "player_id": 940829,
+        "name": "Carlos Augusto",
+        "side": "home"
+      },
+      "HOME_P07": {
+        "player_id": 889535,
+        "name": "Yann Aurel Bisseck",
+        "side": "home"
+      },
+      "HOME_P08": {
+        "player_id": 605224,
+        "name": "Federico Dimarco",
+        "side": "home"
+      },
+      "HOME_P09": {
+        "player_id": 1254297,
+        "name": "Andy Diouf",
+        "side": "home"
+      },
+      "HOME_P10": {
+        "player_id": 362212,
+        "name": "Piotr Zieliński",
+        "side": "home"
+      },
+      "HOME_P11": {
+        "player_id": 1367618,
+        "name": "Francesco Pio Esposito",
+        "side": "home"
+      },
+      "HOME_P12": {
+        "player_id": 304733,
+        "name": "Hakan Çalhanoğlu",
+        "side": "home"
+      },
+      "HOME_P13": {
+        "player_id": 1382000,
+        "name": "Petar Sučić",
+        "side": "home"
+      },
+      "HOME_P14": {
+        "player_id": 690230,
+        "name": "Lautaro Martínez",
+        "side": "home"
+      },
+      "HOME_P15": {
+        "player_id": 894803,
+        "name": "Djed Spence",
+        "side": "home"
+      },
+      "HOME_P16": {
+        "player_id": 73167,
+        "name": "Henrikh Mkhitaryan",
+        "side": "home"
+      },
+      "HOME_P17": {
+        "player_id": 1199383,
+        "name": "Ange-Yoan Bonny",
+        "side": "home"
+      },
+      "HOME_P18": {
+        "player_id": 611223,
+        "name": "Benjamin Pavard",
+        "side": "home"
+      },
+      "HOME_P19": {
+        "player_id": 933768,
+        "name": "Curtis Jones",
+        "side": "home"
+      },
+      "HOME_P20": {
+        "player_id": 1114635,
+        "name": "Luis Henrique",
+        "side": "home"
+      },
+      "HOME_P21": {
+        "player_id": 364822,
+        "name": "Ivan Provedel",
+        "side": "home"
+      },
+      "HOME_P22": {
+        "player_id": 263653,
+        "name": "John Stones",
+        "side": "home"
+      },
+      "HOME_P23": {
+        "player_id": 1410437,
+        "name": "Aleksandar Stanković",
+        "side": "home"
+      },
+      "HOME_P24": {
+        "player_id": 1682320,
+        "name": "Matteo Lavelli",
+        "side": "home"
+      },
+      "AWAY_P01": {
+        "player_id": 867080,
+        "name": "Jeff Chabot",
+        "side": "away"
+      },
+      "AWAY_P02": {
+        "player_id": 661519,
+        "name": "Deniz Undav",
+        "side": "away"
+      },
+      "AWAY_P03": {
+        "player_id": 625175,
+        "name": "Grischa Prömel",
+        "side": "away"
+      },
+      "AWAY_P04": {
+        "player_id": 1125187,
+        "name": "Ramon Hendriks",
+        "side": "away"
+      },
+      "AWAY_P05": {
+        "player_id": 614384,
+        "name": "Maximilian Mittelstädt",
+        "side": "away"
+      },
+      "AWAY_P06": {
+        "player_id": 892679,
+        "name": "Chris Führich",
+        "side": "away"
+      },
+      "AWAY_P07": {
+        "player_id": 1487877,
+        "name": "Finn Jeltsch",
+        "side": "away"
+      },
+      "AWAY_P08": {
+        "player_id": 1071186,
+        "name": "Angelo Stiller",
+        "side": "away"
+      },
+      "AWAY_P09": {
+        "player_id": 1340895,
+        "name": "Bilal El Khannouss",
+        "side": "away"
+      },
+      "AWAY_P10": {
+        "player_id": 840241,
+        "name": "Ermedin Demirović",
+        "side": "away"
+      },
+      "AWAY_P11": {
+        "player_id": 1074968,
+        "name": "Jamie Leweling",
+        "side": "away"
+      },
+      "AWAY_P12": {
+        "player_id": 928454,
+        "name": "Josha Vagnoman",
+        "side": "away"
+      },
+      "AWAY_P13": {
+        "player_id": 1478098,
+        "name": "Dennis Seimen",
+        "side": "away"
+      },
+      "AWAY_P14": {
+        "player_id": 522236,
+        "name": "Fabian Bredlow",
+        "side": "away"
+      },
+      "AWAY_P15": {
+        "player_id": 1366602,
+        "name": "Dženan Pejčinović",
+        "side": "away"
+      },
+      "AWAY_P16": {
+        "player_id": 684983,
+        "name": "Atakan Karazor",
+        "side": "away"
+      },
+      "AWAY_P17": {
+        "player_id": 1793638,
+        "name": "Yanik Spalt",
+        "side": "away"
+      },
+      "AWAY_P18": {
+        "player_id": 1425998,
+        "name": "Leo Sauer",
+        "side": "away"
+      },
+      "AWAY_P19": {
+        "player_id": 1270002,
+        "name": "Luca Jaquez",
+        "side": "away"
+      },
+      "AWAY_P20": {
+        "player_id": 1192406,
+        "name": "Lorenz Assignon",
+        "side": "away"
+      },
+      "AWAY_P21": {
+        "player_id": 1164506,
+        "name": "Tiago Tomás",
+        "side": "away"
+      },
+      "AWAY_P22": {
+        "player_id": 869298,
+        "name": "Nikolas Nartey",
+        "side": "away"
+      },
+      "AWAY_P23": {
+        "player_id": 1019947,
+        "name": "Leonidas Stergiou",
+        "side": "away"
+      },
+      "AWAY_P24": {
+        "player_id": 1279764,
+        "name": "Ameen Al Dakhil",
+        "side": "away"
+      },
+      "AWAY_P25": {
+        "player_id": 1586552,
+        "name": "Chema Andrés",
+        "side": "away"
+      }
+    }
+  },
+  {
+    "packet_id": "M02",
+    "label": "P1",
+    "match_id": "5795515",
+    "home_team": "AFC Bournemouth",
+    "away_team": "Nottingham Forest",
+    "alias_to_player": {
+      "HOME_P01": {
+        "player_id": 959407,
+        "name": "James Hill",
+        "side": "home"
+      },
+      "HOME_P02": {
+        "player_id": 1292092,
+        "name": "António Silva",
+        "side": "home"
+      },
+      "HOME_P03": {
+        "player_id": 1177358,
+        "name": "Adrien Truffert",
+        "side": "home"
+      },
+      "HOME_P04": {
+        "player_id": 789630,
+        "name": "Marcus Tavernier",
+        "side": "home"
+      },
+      "HOME_P05": {
+        "player_id": 1067256,
+        "name": "Djordje Petrović",
+        "side": "home"
+      },
+      "HOME_P06": {
+        "player_id": 1098096,
+        "name": "Evanilson",
+        "side": "home"
+      },
+      "HOME_P07": {
+        "player_id": 160447,
+        "name": "Adam Smith",
+        "side": "home"
+      },
+      "HOME_P08": {
+        "player_id": 1478295,
+        "name": "Rayan",
+        "side": "home"
+      },
+      "HOME_P09": {
+        "player_id": 729769,
+        "name": "Tyler Adams",
+        "side": "home"
+      },
+      "HOME_P10": {
+        "player_id": 794253,
+        "name": "Justin Kluivert",
+        "side": "home"
+      },
+      "HOME_P11": {
+        "player_id": 439369,
+        "name": "Ryan Christie",
+        "side": "home"
+      },
+      "HOME_P12": {
+        "player_id": 562724,
+        "name": "Lewis Cook",
+        "side": "home"
+      },
+      "HOME_P13": {
+        "player_id": 1233655,
+        "name": "Alex Scott",
+        "side": "home"
+      },
+      "HOME_P14": {
+        "player_id": 1324871,
+        "name": "Ben Gannon-Doak",
+        "side": "home"
+      },
+      "HOME_P15": {
+        "player_id": 979752,
+        "name": "Bafodé Diakité",
+        "side": "home"
+      },
+      "HOME_P16": {
+        "player_id": 1327406,
+        "name": "Álvaro Rodríguez",
+        "side": "home"
+      },
+      "HOME_P17": {
+        "player_id": 766062,
+        "name": "Michele Di Gregorio",
+        "side": "home"
+      },
+      "HOME_P18": {
+        "player_id": 674014,
+        "name": "David Brooks",
+        "side": "home"
+      },
+      "HOME_P19": {
+        "player_id": 1358655,
+        "name": "Julio Soler",
+        "side": "home"
+      },
+      "HOME_P20": {
+        "player_id": 1079557,
+        "name": "Amine Adli",
+        "side": "home"
+      },
+      "HOME_P21": {
+        "player_id": 1460534,
+        "name": "Junior Kroupi",
+        "side": "home"
+      },
+      "HOME_P22": {
+        "player_id": 1449690,
+        "name": "Alex Tóth",
+        "side": "home"
+      },
+      "HOME_P23": {
+        "player_id": 1253827,
+        "name": "Daniel Jebbison",
+        "side": "home"
+      },
+      "HOME_P24": {
+        "player_id": 1158512,
+        "name": "Juanlu Sánchez",
+        "side": "home"
+      },
+      "AWAY_P01": {
+        "player_id": 181069,
+        "name": "Matz Sels",
+        "side": "away"
+      },
+      "AWAY_P02": {
+        "player_id": 1458711,
+        "name": "Murillo",
+        "side": "away"
+      },
+      "AWAY_P03": {
+        "player_id": 1078788,
+        "name": "Neco Williams",
+        "side": "away"
+      },
+      "AWAY_P04": {
+        "player_id": 1107648,
+        "name": "James McAtee",
+        "side": "away"
+      },
+      "AWAY_P05": {
+        "player_id": 789502,
+        "name": "Morgan Gibbs-White",
+        "side": "away"
+      },
+      "AWAY_P06": {
+        "player_id": 620027,
+        "name": "Xaver Schlager",
+        "side": "away"
+      },
+      "AWAY_P07": {
+        "player_id": 1391209,
+        "name": "Jair Cunha",
+        "side": "away"
+      },
+      "AWAY_P08": {
+        "player_id": 1113903,
+        "name": "Liam Delap",
+        "side": "away"
+      },
+      "AWAY_P09": {
+        "player_id": 1022649,
+        "name": "Dan Ndoye",
+        "side": "away"
+      },
+      "AWAY_P10": {
+        "player_id": 859282,
+        "name": "Daniel Muñoz",
+        "side": "away"
+      },
+      "AWAY_P11": {
+        "player_id": 766611,
+        "name": "Nikola Milenković",
+        "side": "away"
+      },
+      "AWAY_P12": {
+        "player_id": 682548,
+        "name": "Ola Aina",
+        "side": "away"
+      },
+      "AWAY_P13": {
+        "player_id": 1425182,
+        "name": "Ousmane Diomande",
+        "side": "away"
+      },
+      "AWAY_P14": {
+        "player_id": 1082102,
+        "name": "Igor Jesus",
+        "side": "away"
+      },
+      "AWAY_P15": {
+        "player_id": 795371,
+        "name": "Ibrahim Sangaré",
+        "side": "away"
+      },
+      "AWAY_P16": {
+        "player_id": 775614,
+        "name": "Ryan Yates",
+        "side": "away"
+      },
+      "AWAY_P17": {
+        "player_id": 169719,
+        "name": "Chris Wood",
+        "side": "away"
+      },
+      "AWAY_P18": {
+        "player_id": 827315,
+        "name": "Nicolás Domínguez",
+        "side": "away"
+      },
+      "AWAY_P19": {
+        "player_id": 1155130,
+        "name": "Luca Netz",
+        "side": "away"
+      },
+      "AWAY_P20": {
+        "player_id": 1095445,
+        "name": "Arnaud Kalimuendo-Muinga",
+        "side": "away"
+      },
+      "AWAY_P21": {
+        "player_id": 846383,
+        "name": "Callum Hudson-Odoi",
+        "side": "away"
+      }
+    }
+  },
+  {
+    "packet_id": "M03",
+    "label": "U2",
+    "match_id": "6106310",
+    "home_team": "Lille",
+    "away_team": "Bayern München",
+    "alias_to_player": {
+      "HOME_P01": {
+        "player_id": 815912,
+        "name": "Berke Özer",
+        "side": "home"
+      },
+      "HOME_P02": {
+        "player_id": 1252070,
+        "name": "Nathan Ngoy",
+        "side": "home"
+      },
+      "HOME_P03": {
+        "player_id": 1044470,
+        "name": "Hákon Arnar Haraldsson",
+        "side": "home"
+      },
+      "HOME_P04": {
+        "player_id": 1186553,
+        "name": "Alexsandro",
+        "side": "home"
+      },
+      "HOME_P05": {
+        "player_id": 500520,
+        "name": "Nabil Bentaleb",
+        "side": "home"
+      },
+      "HOME_P06": {
+        "player_id": 1428153,
+        "name": "Ngal Ayel Mukau",
+        "side": "home"
+      },
+      "HOME_P07": {
+        "player_id": 148830,
+        "name": "Benjamin André",
+        "side": "home"
+      },
+      "HOME_P08": {
+        "player_id": 815465,
+        "name": "Romain Perraud",
+        "side": "home"
+      },
+      "HOME_P09": {
+        "player_id": 1079539,
+        "name": "Dilane Bakwa",
+        "side": "home"
+      },
+      "HOME_P10": {
+        "player_id": 1426809,
+        "name": "Ethan Mbappé",
+        "side": "home"
+      },
+      "HOME_P11": {
+        "player_id": 1397857,
+        "name": "Tiago Santos",
+        "side": "home"
+      },
+      "HOME_P12": {
+        "player_id": 46469,
+        "name": "Olivier Giroud",
+        "side": "home"
+      },
+      "HOME_P13": {
+        "player_id": 1070617,
+        "name": "Tanguy Nianzou",
+        "side": "home"
+      },
+      "HOME_P14": {
+        "player_id": 1684579,
+        "name": "Soriba Diaoune",
+        "side": "home"
+      },
+      "HOME_P15": {
+        "player_id": 1793784,
+        "name": "Maxima Goffi",
+        "side": "home"
+      },
+      "HOME_P16": {
+        "player_id": 942393,
+        "name": "Ayase Ueda",
+        "side": "home"
+      },
+      "HOME_P17": {
+        "player_id": 622137,
+        "name": "Calvin Verdonk",
+        "side": "home"
+      },
+      "HOME_P18": {
+        "player_id": 1070404,
+        "name": "Maurits Kjærgaard",
+        "side": "home"
+      },
+      "HOME_P19": {
+        "player_id": 1347229,
+        "name": "Başar Önal",
+        "side": "home"
+      },
+      "HOME_P20": {
+        "player_id": 708435,
+        "name": "Gaëtan Perrin",
+        "side": "home"
+      },
+      "HOME_P21": {
+        "player_id": 988160,
+        "name": "Osame Sahraoui",
+        "side": "home"
+      },
+      "HOME_P22": {
+        "player_id": 1680590,
+        "name": "Isaac Cossier",
+        "side": "home"
+      },
+      "HOME_P23": {
+        "player_id": 942358,
+        "name": "Félix Correia",
+        "side": "home"
+      },
+      "HOME_P24": {
+        "player_id": 1683391,
+        "name": "Orlando Gill",
+        "side": "home"
+      },
+      "HOME_P25": {
+        "player_id": 1882264,
+        "name": "Angel Yondjo",
+        "side": "home"
+      },
+      "AWAY_P01": {
+        "player_id": 658554,
+        "name": "Dayot Upamecano",
+        "side": "away"
+      },
+      "AWAY_P02": {
+        "player_id": 194165,
+        "name": "Harry Kane",
+        "side": "away"
+      },
+      "AWAY_P03": {
+        "player_id": 1029063,
+        "name": "Michael Olise",
+        "side": "away"
+      },
+      "AWAY_P04": {
+        "player_id": 460632,
+        "name": "Joshua Kimmich",
+        "side": "away"
+      },
+      "AWAY_P05": {
+        "player_id": 526827,
+        "name": "Konrad Laimer",
+        "side": "away"
+      },
+      "AWAY_P06": {
+        "player_id": 1473580,
+        "name": "Aleksandar Pavlović",
+        "side": "away"
+      },
+      "AWAY_P07": {
+        "player_id": 469700,
+        "name": "Jonathan Tah",
+        "side": "away"
+      },
+      "AWAY_P08": {
+        "player_id": 950824,
+        "name": "Josip Stanišić",
+        "side": "away"
+      },
+      "AWAY_P09": {
+        "player_id": 751202,
+        "name": "Alphonso Davies",
+        "side": "away"
+      },
+      "AWAY_P10": {
+        "player_id": 1395447,
+        "name": "Nathaniel Brown",
+        "side": "away"
+      },
+      "AWAY_P11": {
+        "player_id": 27299,
+        "name": "Manuel Neuer",
+        "side": "away"
+      },
+      "AWAY_P12": {
+        "player_id": 860914,
+        "name": "Luis Díaz",
+        "side": "away"
+      },
+      "AWAY_P13": {
+        "player_id": 1286183,
+        "name": "Tom Bischof",
+        "side": "away"
+      },
+      "AWAY_P14": {
+        "player_id": 1285872,
+        "name": "Jonas Urbig",
+        "side": "away"
+      },
+      "AWAY_P15": {
+        "player_id": 1737700,
+        "name": "Lennart Karl",
+        "side": "away"
+      },
+      "AWAY_P16": {
+        "player_id": 828159,
+        "name": "Kim Min-Jae",
+        "side": "away"
+      },
+      "AWAY_P17": {
+        "player_id": 1180288,
+        "name": "Ismael Saibari",
+        "side": "away"
+      },
+      "AWAY_P18": {
+        "player_id": 1156141,
+        "name": "Jamal Musiala",
+        "side": "away"
+      },
+      "AWAY_P19": {
+        "player_id": 385437,
+        "name": "Serge Gnabry",
+        "side": "away"
+      },
+      "AWAY_P20": {
+        "player_id": 1034808,
+        "name": "Sacha Boey",
+        "side": "away"
+      },
+      "AWAY_P21": {
+        "player_id": 1740666,
+        "name": "Tim Binder",
+        "side": "away"
+      },
+      "AWAY_P22": {
+        "player_id": 851626,
+        "name": "Hiroki Ito",
+        "side": "away"
+      },
+      "AWAY_P23": {
+        "player_id": 1845066,
+        "name": "Noah Codjo-Evora",
+        "side": "away"
+      },
+      "AWAY_P24": {
+        "player_id": 1798782,
+        "name": "Bara Ndiaye",
+        "side": "away"
+      }
+    }
+  },
+  {
+    "packet_id": "M04",
+    "label": "P2",
+    "match_id": "5868138",
+    "home_team": "Rayo Vallecano",
+    "away_team": "Valencia",
+    "alias_to_player": {
+      "HOME_P01": {
+        "player_id": 184521,
+        "name": "Florian Lejeune",
+        "side": "home"
+      },
+      "HOME_P02": {
+        "player_id": 872396,
+        "name": "Pathé Ciss",
+        "side": "home"
+      },
+      "HOME_P03": {
+        "player_id": 571615,
+        "name": "Unai López",
+        "side": "home"
+      },
+      "HOME_P04": {
+        "player_id": 980422,
+        "name": "Sergio Camello",
+        "side": "home"
+      },
+      "HOME_P05": {
+        "player_id": 474658,
+        "name": "Álvaro García",
+        "side": "home"
+      },
+      "HOME_P06": {
+        "player_id": 970578,
+        "name": "Andrei Rațiu",
+        "side": "home"
+      },
+      "HOME_P07": {
+        "player_id": 927646,
+        "name": "Adrià Pedrosa",
+        "side": "home"
+      },
+      "HOME_P08": {
+        "player_id": 797901,
+        "name": "Jorge de Frutos",
+        "side": "home"
+      },
+      "HOME_P09": {
+        "player_id": 602845,
+        "name": "Emil Audero",
+        "side": "home"
+      },
+      "HOME_P10": {
+        "player_id": 715069,
+        "name": "Pedro Díaz",
+        "side": "home"
+      },
+      "HOME_P11": {
+        "player_id": 939427,
+        "name": "Mujaid Sadick",
+        "side": "home"
+      },
+      "HOME_P12": {
+        "player_id": 956622,
+        "name": "Óscar Valentín",
+        "side": "home"
+      },
+      "HOME_P13": {
+        "player_id": 939061,
+        "name": "Giorgi Tsitaishvili",
+        "side": "home"
+      },
+      "HOME_P14": {
+        "player_id": 264885,
+        "name": "Iván Balliu",
+        "side": "home"
+      },
+      "HOME_P15": {
+        "player_id": 1889232,
+        "name": "Gnangoro Bouare",
+        "side": "home"
+      },
+      "HOME_P16": {
+        "player_id": 638010,
+        "name": "Isi Palazón",
+        "side": "home"
+      },
+      "HOME_P17": {
+        "player_id": 1041445,
+        "name": "Dani Cárdenas",
+        "side": "home"
+      },
+      "HOME_P18": {
+        "player_id": 1255090,
+        "name": "Jozhua Vertrouwd",
+        "side": "home"
+      },
+      "HOME_P19": {
+        "player_id": 924300,
+        "name": "Alemão",
+        "side": "home"
+      },
+      "HOME_P20": {
+        "player_id": 915264,
+        "name": "Randy Nteka",
+        "side": "home"
+      },
+      "HOME_P21": {
+        "player_id": 1284430,
+        "name": "Fran Pérez",
+        "side": "home"
+      },
+      "HOME_P22": {
+        "player_id": 621415,
+        "name": "Augusto Batalla",
+        "side": "home"
+      },
+      "HOME_P23": {
+        "player_id": 1411818,
+        "name": "Pelayo Fernández",
+        "side": "home"
+      },
+      "HOME_P24": {
+        "player_id": 1553404,
+        "name": "Rayane Belaid",
+        "side": "home"
+      },
+      "AWAY_P01": {
+        "player_id": 254241,
+        "name": "Stole Dimitrievski",
+        "side": "away"
+      },
+      "AWAY_P02": {
+        "player_id": 673689,
+        "name": "Pepelu",
+        "side": "away"
+      },
+      "AWAY_P03": {
+        "player_id": 1284429,
+        "name": "Javier Guerra",
+        "side": "away"
+      },
+      "AWAY_P04": {
+        "player_id": 704151,
+        "name": "Arnaut Danjuma",
+        "side": "away"
+      },
+      "AWAY_P05": {
+        "player_id": 391058,
+        "name": "José Gayà",
+        "side": "away"
+      },
+      "AWAY_P06": {
+        "player_id": 586768,
+        "name": "Guido Rodríguez",
+        "side": "away"
+      },
+      "AWAY_P07": {
+        "player_id": 673356,
+        "name": "Pablo Maffeo",
+        "side": "away"
+      },
+      "AWAY_P08": {
+        "player_id": 1311985,
+        "name": "César Tárrega",
+        "side": "away"
+      },
+      "AWAY_P09": {
+        "player_id": 800615,
+        "name": "Filip Ugrinic",
+        "side": "away"
+      },
+      "AWAY_P10": {
+        "player_id": 969711,
+        "name": "Justin De Haas",
+        "side": "away"
+      },
+      "AWAY_P11": {
+        "player_id": 929838,
+        "name": "Hugo Duro",
+        "side": "away"
+      },
+      "AWAY_P12": {
+        "player_id": 1194892,
+        "name": "Arnau Martínez",
+        "side": "away"
+      },
+      "AWAY_P13": {
+        "player_id": 638070,
+        "name": "Luis Rioja",
+        "side": "away"
+      },
+      "AWAY_P14": {
+        "player_id": 1220187,
+        "name": "Jesús Vázquez",
+        "side": "away"
+      },
+      "AWAY_P15": {
+        "player_id": 1905203,
+        "name": "Aaron Mayol",
+        "side": "away"
+      },
+      "AWAY_P16": {
+        "player_id": 1600732,
+        "name": "David Otorbi",
+        "side": "away"
+      },
+      "AWAY_P17": {
+        "player_id": 561198,
+        "name": "Mouctar Diakhaby",
+        "side": "away"
+      },
+      "AWAY_P18": {
+        "player_id": 1611149,
+        "name": "Ryunosuke Sato",
+        "side": "away"
+      },
+      "AWAY_P19": {
+        "player_id": 590494,
+        "name": "Umar Sadiq",
+        "side": "away"
+      },
+      "AWAY_P20": {
+        "player_id": 723148,
+        "name": "Aliou Dieng",
+        "side": "away"
+      },
+      "AWAY_P21": {
+        "player_id": 784246,
+        "name": "Dani Raba",
+        "side": "away"
+      },
+      "AWAY_P22": {
+        "player_id": 963964,
+        "name": "Harvey Elliott",
+        "side": "away"
+      },
+      "AWAY_P23": {
+        "player_id": 1637860,
+        "name": "Iker Córdoba",
+        "side": "away"
+      },
+      "AWAY_P24": {
+        "player_id": 1793871,
+        "name": "Aimar Blázquez",
+        "side": "away"
+      },
+      "AWAY_NEW01": {
+        "player_id": 896402,
+        "name": "José Copete",
+        "side": "away"
+      }
+    }
+  },
+  {
+    "packet_id": "M05",
+    "label": "U3",
+    "match_id": "6106235",
+    "home_team": "Paris Saint-Germain",
+    "away_team": "Roma",
+    "alias_to_player": {
+      "HOME_P01": {
+        "player_id": 800880,
+        "name": "Matvey Safonov",
+        "side": "home"
+      },
+      "HOME_P02": {
+        "player_id": 1061249,
+        "name": "Vítinha",
+        "side": "home"
+      },
+      "HOME_P03": {
+        "player_id": 1137670,
+        "name": "Willian Pacho",
+        "side": "home"
+      },
+      "HOME_P04": {
+        "player_id": 770881,
+        "name": "Achraf Hakimi",
+        "side": "home"
+      },
+      "HOME_P05": {
+        "player_id": 605654,
+        "name": "Fabián Ruiz",
+        "side": "home"
+      },
+      "HOME_P06": {
+        "player_id": 1367615,
+        "name": "Warren Zaïre-Emery",
+        "side": "home"
+      },
+      "HOME_P07": {
+        "player_id": 881771,
+        "name": "Ferrán Torres",
+        "side": "home"
+      },
+      "HOME_P08": {
+        "player_id": 1305618,
+        "name": "Maghnes Akliouche",
+        "side": "home"
+      },
+      "HOME_P09": {
+        "player_id": 1342757,
+        "name": "João Neves",
+        "side": "home"
+      },
+      "HOME_P10": {
+        "player_id": 1339208,
+        "name": "Désiré Doué",
+        "side": "home"
+      },
+      "HOME_P11": {
+        "player_id": 504606,
+        "name": "Lucas Hernández",
+        "side": "home"
+      },
+      "HOME_P12": {
+        "player_id": 1140003,
+        "name": "Ilya Zabarnyi",
+        "side": "home"
+      },
+      "HOME_P13": {
+        "player_id": 267365,
+        "name": "Marquinhos",
+        "side": "home"
+      },
+      "HOME_P14": {
+        "player_id": 900433,
+        "name": "Khvicha Kvaratskhelia",
+        "side": "home"
+      },
+      "HOME_P15": {
+        "player_id": 1396372,
+        "name": "Mika Godts",
+        "side": "home"
+      },
+      "HOME_P16": {
+        "player_id": 1158945,
+        "name": "Nuno Mendes",
+        "side": "home"
+      },
+      "HOME_P17": {
+        "player_id": 692984,
+        "name": "Ousmane Dembélé",
+        "side": "home"
+      },
+      "HOME_P18": {
+        "player_id": 1574189,
+        "name": "Senny Mayulu",
+        "side": "home"
+      },
+      "HOME_P19": {
+        "player_id": 1682313,
+        "name": "Dro Fernández",
+        "side": "home"
+      },
+      "HOME_P20": {
+        "player_id": 1255209,
+        "name": "Beraldo",
+        "side": "home"
+      },
+      "HOME_P21": {
+        "player_id": 210111,
+        "name": "Lucas Digne",
+        "side": "home"
+      },
+      "HOME_P22": {
+        "player_id": 1699549,
+        "name": "Quentin Ndjantou",
+        "side": "home"
+      },
+      "HOME_P23": {
+        "player_id": 1830689,
+        "name": "David Boly",
+        "side": "home"
+      },
+      "AWAY_P01": {
+        "player_id": 671203,
+        "name": "Mario Hermoso",
+        "side": "away"
+      },
+      "AWAY_P02": {
+        "player_id": 1320176,
+        "name": "Wesley",
+        "side": "away"
+      },
+      "AWAY_P03": {
+        "player_id": 1280082,
+        "name": "Matías Soulé",
+        "side": "away"
+      },
+      "AWAY_P04": {
+        "player_id": 660301,
+        "name": "Donyell Malen",
+        "side": "away"
+      },
+      "AWAY_P05": {
+        "player_id": 299799,
+        "name": "Bryan Cristante",
+        "side": "away"
+      },
+      "AWAY_P06": {
+        "player_id": 588687,
+        "name": "Gianluca Mancini",
+        "side": "away"
+      },
+      "AWAY_P07": {
+        "player_id": 787242,
+        "name": "Evan N'Dicka",
+        "side": "away"
+      },
+      "AWAY_P08": {
+        "player_id": 726345,
+        "name": "Nahuel Molina",
+        "side": "away"
+      },
+      "AWAY_P09": {
+        "player_id": 198559,
+        "name": "Marten de Roon",
+        "side": "away"
+      },
+      "AWAY_P10": {
+        "player_id": 1451196,
+        "name": "Niccolò Pisilli",
+        "side": "away"
+      },
+      "AWAY_P11": {
+        "player_id": 958464,
+        "name": "Leonardo Balerdi",
+        "side": "away"
+      },
+      "AWAY_P12": {
+        "player_id": 325916,
+        "name": "Paulo Dybala",
+        "side": "away"
+      },
+      "AWAY_P13": {
+        "player_id": 1525065,
+        "name": "Rodrigo Mora",
+        "side": "away"
+      },
+      "AWAY_P14": {
+        "player_id": 1016132,
+        "name": "Manu Koné",
+        "side": "away"
+      },
+      "AWAY_P15": {
+        "player_id": 768474,
+        "name": "Mile Svilar",
+        "side": "away"
+      },
+      "AWAY_P16": {
+        "player_id": 553849,
+        "name": "Pierluigi Gollini",
+        "side": "away"
+      },
+      "AWAY_P17": {
+        "player_id": 1800491,
+        "name": "Emanuele Lulli",
+        "side": "away"
+      },
+      "AWAY_P18": {
+        "player_id": 1282008,
+        "name": "Santiago Castro",
+        "side": "away"
+      },
+      "AWAY_P19": {
+        "player_id": 1386006,
+        "name": "Daniele Ghilardi",
+        "side": "away"
+      },
+      "AWAY_P20": {
+        "player_id": 1180321,
+        "name": "Devyne Rensch",
+        "side": "away"
+      },
+      "AWAY_P21": {
+        "player_id": 1337884,
+        "name": "Konstantinos Koulierakis",
+        "side": "away"
+      },
+      "AWAY_P22": {
+        "player_id": 1186685,
+        "name": "Devis Vásquez",
+        "side": "away"
+      },
+      "AWAY_P23": {
+        "player_id": 540307,
+        "name": "Lorenzo Pellegrini",
+        "side": "away"
+      },
+      "AWAY_P24": {
+        "player_id": 1274060,
+        "name": "Neil El Aynaoui",
+        "side": "away"
+      },
+      "AWAY_P25": {
+        "player_id": 2026491,
+        "name": "Alessandro Di Nunzio",
+        "side": "away"
+      }
+    }
+  },
+  {
+    "packet_id": "M06",
+    "label": "P3",
+    "match_id": "5749755",
+    "home_team": "Lazio",
+    "away_team": "Lecce",
+    "alias_to_player": {
+      "HOME_P01": {
+        "player_id": 915156,
+        "name": "Christos Mandas",
+        "side": "home"
+      },
+      "HOME_P02": {
+        "player_id": 1307957,
+        "name": "Romano Floriani",
+        "side": "home"
+      },
+      "HOME_P03": {
+        "player_id": 970565,
+        "name": "Kenneth Taylor",
+        "side": "home"
+      },
+      "HOME_P04": {
+        "player_id": 1388071,
+        "name": "Reda Belahyane",
+        "side": "home"
+      },
+      "HOME_P05": {
+        "player_id": 815431,
+        "name": "Davide Frattesi",
+        "side": "home"
+      },
+      "HOME_P06": {
+        "player_id": 541555,
+        "name": "Mattia Zaccagni",
+        "side": "home"
+      },
+      "HOME_P07": {
+        "player_id": 1333331,
+        "name": "Oliver Provstgaard",
+        "side": "home"
+      },
+      "HOME_P08": {
+        "player_id": 957118,
+        "name": "Nuno Tavares",
+        "side": "home"
+      },
+      "HOME_P09": {
+        "player_id": 1282285,
+        "name": "Tijjani Noslin",
+        "side": "home"
+      },
+      "HOME_P10": {
+        "player_id": 1016093,
+        "name": "Gustav Isaksen",
+        "side": "home"
+      },
+      "HOME_P11": {
+        "player_id": 1186228,
+        "name": "Josip Šutalo",
+        "side": "home"
+      },
+      "HOME_P12": {
+        "player_id": 1146500,
+        "name": "Matteo Cancellieri",
+        "side": "home"
+      },
+      "HOME_P13": {
+        "player_id": 724196,
+        "name": "Danilho Doekhi",
+        "side": "home"
+      },
+      "HOME_P14": {
+        "player_id": 750030,
+        "name": "Andrea Pinamonti",
+        "side": "home"
+      },
+      "HOME_P15": {
+        "player_id": 629594,
+        "name": "Alfonso Pedraza",
+        "side": "home"
+      },
+      "HOME_P16": {
+        "player_id": 824635,
+        "name": "Diogo Leite",
+        "side": "home"
+      },
+      "HOME_P17": {
+        "player_id": 1091907,
+        "name": "Fisayo Dele-Bashiru",
+        "side": "home"
+      },
+      "HOME_P18": {
+        "player_id": 972120,
+        "name": "Boulaye Dia",
+        "side": "home"
+      },
+      "HOME_P19": {
+        "player_id": 1020963,
+        "name": "Nicolò Rovella",
+        "side": "home"
+      },
+      "HOME_P20": {
+        "player_id": 662205,
+        "name": "Manuel Lazzari",
+        "side": "home"
+      },
+      "HOME_P21": {
+        "player_id": 665188,
+        "name": "Albert Guðmundsson",
+        "side": "home"
+      },
+      "HOME_P22": {
+        "player_id": 478447,
+        "name": "Adam Marušić",
+        "side": "home"
+      },
+      "HOME_P23": {
+        "player_id": 362120,
+        "name": "Danilo Cataldi",
+        "side": "home"
+      },
+      "AWAY_P01": {
+        "player_id": 362200,
+        "name": "Wladimiro Falcone",
+        "side": "away"
+      },
+      "AWAY_P02": {
+        "player_id": 1306664,
+        "name": "Danilo Veiga",
+        "side": "away"
+      },
+      "AWAY_P03": {
+        "player_id": 879065,
+        "name": "Antonino Gallo",
+        "side": "away"
+      },
+      "AWAY_P04": {
+        "player_id": 1332538,
+        "name": "Oumar Ngom",
+        "side": "away"
+      },
+      "AWAY_P05": {
+        "player_id": 1574492,
+        "name": "Tiago Gabriel",
+        "side": "away"
+      },
+      "AWAY_P06": {
+        "player_id": 789243,
+        "name": "Youssef Maleh",
+        "side": "away"
+      },
+      "AWAY_P07": {
+        "player_id": 1185260,
+        "name": "Jamil Siebert",
+        "side": "away"
+      },
+      "AWAY_P08": {
+        "player_id": 1206806,
+        "name": "Kialonda Gaspar",
+        "side": "away"
+      },
+      "AWAY_P09": {
+        "player_id": 664587,
+        "name": "Lassana Coulibaly",
+        "side": "away"
+      },
+      "AWAY_P10": {
+        "player_id": 1027594,
+        "name": "Konan N’Dri",
+        "side": "away"
+      },
+      "AWAY_P11": {
+        "player_id": 1311977,
+        "name": "Amar Fatah",
+        "side": "away"
+      },
+      "AWAY_P12": {
+        "player_id": 1039403,
+        "name": "Santiago Pierotti",
+        "side": "away"
+      },
+      "AWAY_P13": {
+        "player_id": 1178314,
+        "name": "Nikola Štulić",
+        "side": "away"
+      },
+      "AWAY_P14": {
+        "player_id": 1187691,
+        "name": "Joël Monteiro",
+        "side": "away"
+      },
+      "AWAY_P15": {
+        "player_id": 883824,
+        "name": "Willem Geubbels",
+        "side": "away"
+      },
+      "AWAY_P16": {
+        "player_id": 1036182,
+        "name": "Ivan Ilić",
+        "side": "away"
+      },
+      "AWAY_P17": {
+        "player_id": 1417101,
+        "name": "Paco Esteban",
+        "side": "away"
+      },
+      "AWAY_P18": {
+        "player_id": 1299869,
+        "name": "Mohamed Kaba",
+        "side": "away"
+      },
+      "AWAY_P19": {
+        "player_id": 1041508,
+        "name": "Corrie Ndaba",
+        "side": "away"
+      },
+      "AWAY_P20": {
+        "player_id": 1414124,
+        "name": "Olaf Gorter",
+        "side": "away"
+      },
+      "AWAY_P21": {
+        "player_id": 1429871,
+        "name": "Ali Dembélé",
+        "side": "away"
+      },
+      "AWAY_P22": {
+        "player_id": 1202114,
+        "name": "Omri Gandelman",
+        "side": "away"
+      },
+      "AWAY_P23": {
+        "player_id": 1395728,
+        "name": "Medon Berisha",
+        "side": "away"
+      },
+      "AWAY_P24": {
+        "player_id": 1285732,
+        "name": "Sadik Fofana",
+        "side": "away"
+      }
+    }
+  },
+  {
+    "packet_id": "M07",
+    "label": "U4",
+    "match_id": "5803000",
+    "home_team": "Angers",
+    "away_team": "Lens",
+    "alias_to_player": {
+      "HOME_P01": {
+        "player_id": 167035,
+        "name": "Anthony Lopes",
+        "side": "home"
+      },
+      "HOME_P02": {
+        "player_id": 505059,
+        "name": "Branco van den Boomen",
+        "side": "home"
+      },
+      "HOME_P03": {
+        "player_id": 1242587,
+        "name": "Amine Sbaï",
+        "side": "home"
+      },
+      "HOME_P04": {
+        "player_id": 1347791,
+        "name": "Yassin Belkhdim",
+        "side": "home"
+      },
+      "HOME_P05": {
+        "player_id": 1178325,
+        "name": "Ousmane Camara",
+        "side": "home"
+      },
+      "HOME_P06": {
+        "player_id": 1610106,
+        "name": "Joseph Kalulu",
+        "side": "home"
+      },
+      "HOME_P07": {
+        "player_id": 492116,
+        "name": "Jordan Lefort",
+        "side": "home"
+      },
+      "HOME_P08": {
+        "player_id": 634110,
+        "name": "Carlens Arcus",
+        "side": "home"
+      },
+      "HOME_P09": {
+        "player_id": 1011026,
+        "name": "Jim Allevinah",
+        "side": "home"
+      },
+      "HOME_P10": {
+        "player_id": 1123505,
+        "name": "Amine El Ouazzani",
+        "side": "home"
+      },
+      "HOME_P11": {
+        "player_id": 1748405,
+        "name": "Prosper Peter",
+        "side": "home"
+      },
+      "HOME_P12": {
+        "player_id": 1431818,
+        "name": "Lilian Rao-Lisoa",
+        "side": "home"
+      },
+      "HOME_P13": {
+        "player_id": 561869,
+        "name": "Haris Belkebla",
+        "side": "home"
+      },
+      "HOME_P14": {
+        "player_id": 1573544,
+        "name": "Anthony Bermont",
+        "side": "home"
+      },
+      "HOME_P15": {
+        "player_id": 1946407,
+        "name": "Maël Gernigon",
+        "side": "home"
+      },
+      "HOME_P16": {
+        "player_id": 1832893,
+        "name": "Harouna Djibirin",
+        "side": "home"
+      },
+      "HOME_P17": {
+        "player_id": 1169692,
+        "name": "Usman Simbakoli",
+        "side": "home"
+      },
+      "HOME_P18": {
+        "player_id": 1428420,
+        "name": "Emmanuel Biumla",
+        "side": "home"
+      },
+      "HOME_P19": {
+        "player_id": 1958964,
+        "name": "Bané Diatta",
+        "side": "home"
+      },
+      "HOME_P20": {
+        "player_id": 1327156,
+        "name": "Jacques Ekomié",
+        "side": "home"
+      },
+      "HOME_P21": {
+        "player_id": 1329255,
+        "name": "Louis Mouton",
+        "side": "home"
+      },
+      "HOME_P22": {
+        "player_id": 1688980,
+        "name": "Marius Louër",
+        "side": "home"
+      },
+      "HOME_P23": {
+        "player_id": 2173845,
+        "name": "Jules Bouffandeau",
+        "side": "home"
+      },
+      "AWAY_P01": {
+        "player_id": 1390336,
+        "name": "Robin Risser",
+        "side": "away"
+      },
+      "AWAY_P02": {
+        "player_id": 254308,
+        "name": "Florian Thauvin",
+        "side": "away"
+      },
+      "AWAY_P03": {
+        "player_id": 660326,
+        "name": "Matthieu Udol",
+        "side": "away"
+      },
+      "AWAY_P04": {
+        "player_id": 561046,
+        "name": "Ruben Aguilar",
+        "side": "away"
+      },
+      "AWAY_P05": {
+        "player_id": 861445,
+        "name": "Michaël Cuisance",
+        "side": "away"
+      },
+      "AWAY_P06": {
+        "player_id": 688830,
+        "name": "Amadou Haidara",
+        "side": "away"
+      },
+      "AWAY_P07": {
+        "player_id": 1685514,
+        "name": "Kyllian Antonio",
+        "side": "away"
+      },
+      "AWAY_P08": {
+        "player_id": 1406645,
+        "name": "Ismaëlo Ganiou",
+        "side": "away"
+      },
+      "AWAY_P09": {
+        "player_id": 1276626,
+        "name": "Samson Baidoo",
+        "side": "away"
+      },
+      "AWAY_P10": {
+        "player_id": 1288907,
+        "name": "Yacine Titraoui",
+        "side": "away"
+      },
+      "AWAY_P11": {
+        "player_id": 1002617,
+        "name": "Saud Abdulhamid",
+        "side": "away"
+      },
+      "AWAY_P12": {
+        "player_id": 954190,
+        "name": "Michał Skóras",
+        "side": "away"
+      },
+      "AWAY_P13": {
+        "player_id": 612699,
+        "name": "Florian Sotoca",
+        "side": "away"
+      },
+      "AWAY_P14": {
+        "player_id": 955214,
+        "name": "Jean-Clair Todibo",
+        "side": "away"
+      },
+      "AWAY_P15": {
+        "player_id": 1189856,
+        "name": "Abdallah Sima",
+        "side": "away"
+      },
+      "AWAY_P16": {
+        "player_id": 1406419,
+        "name": "Franjo Ivanović",
+        "side": "away"
+      },
+      "AWAY_P17": {
+        "player_id": 264190,
+        "name": "Thorgan Hazard",
+        "side": "away"
+      },
+      "AWAY_P18": {
+        "player_id": 1634789,
+        "name": "Andrija Bulatović",
+        "side": "away"
+      },
+      "AWAY_P19": {
+        "player_id": 1334534,
+        "name": "Junior Kadile",
+        "side": "away"
+      },
+      "AWAY_P20": {
+        "player_id": 637746,
+        "name": "Odsonne Édouard",
+        "side": "away"
+      },
+      "AWAY_P21": {
+        "player_id": 1980586,
+        "name": "Mezian Mesloub Soares",
+        "side": "away"
+      },
+      "AWAY_P22": {
+        "player_id": 1727044,
+        "name": "Souleymane Sagnan",
+        "side": "away"
+      },
+      "AWAY_P23": {
+        "player_id": 513072,
+        "name": "Jonathan Gradit",
+        "side": "away"
+      },
+      "AWAY_P24": {
+        "player_id": 1053713,
+        "name": "Maik Nawrocki",
+        "side": "away"
+      },
+      "AWAY_P25": {
+        "player_id": 1191194,
+        "name": "Jhoanner Chávez",
+        "side": "away"
+      }
+    }
+  },
+  {
+    "packet_id": "M08",
+    "label": "P4",
+    "match_id": "5881228",
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "Hoffenheim",
+    "alias_to_player": {
+      "HOME_P01": {
+        "player_id": 1281100,
+        "name": "Noah Atubolu",
+        "side": "home"
+      },
+      "HOME_P02": {
+        "player_id": 1126768,
+        "name": "Raphael Onyedika",
+        "side": "home"
+      },
+      "HOME_P03": {
+        "player_id": 628201,
+        "name": "Robin Koch",
+        "side": "home"
+      },
+      "HOME_P04": {
+        "player_id": 1073941,
+        "name": "Lilian Brassier",
+        "side": "home"
+      },
+      "HOME_P05": {
+        "player_id": 947901,
+        "name": "Jonathan Burkardt",
+        "side": "home"
+      },
+      "HOME_P06": {
+        "player_id": 629805,
+        "name": "Ritsu Doan",
+        "side": "home"
+      },
+      "HOME_P07": {
+        "player_id": 1421821,
+        "name": "Elias Baum",
+        "side": "home"
+      },
+      "HOME_P08": {
+        "player_id": 1447050,
+        "name": "Younes Ebnoutalib",
+        "side": "home"
+      },
+      "HOME_P09": {
+        "player_id": 1367924,
+        "name": "Can Uzun",
+        "side": "home"
+      },
+      "HOME_P10": {
+        "player_id": 1627706,
+        "name": "Keita Kosugi",
+        "side": "home"
+      },
+      "HOME_P11": {
+        "player_id": 1345875,
+        "name": "Farès Chaïbi",
+        "side": "home"
+      },
+      "HOME_P12": {
+        "player_id": 1596359,
+        "name": "Noël Aséko",
+        "side": "home"
+      },
+      "HOME_P13": {
+        "player_id": 1176780,
+        "name": "Nnamdi Collins",
+        "side": "home"
+      },
+      "HOME_P14": {
+        "player_id": 1175708,
+        "name": "Ansgar Knauff",
+        "side": "home"
+      },
+      "HOME_P15": {
+        "player_id": 1671553,
+        "name": "Jeremiaha Maluze",
+        "side": "home"
+      },
+      "HOME_P16": {
+        "player_id": 177714,
+        "name": "Mario Götze",
+        "side": "home"
+      },
+      "HOME_P17": {
+        "player_id": 1680173,
+        "name": "Ayoube Amaimouni-Echghouyab",
+        "side": "home"
+      },
+      "HOME_P18": {
+        "player_id": 1336529,
+        "name": "Oscar Højlund",
+        "side": "home"
+      },
+      "HOME_P19": {
+        "player_id": 1717491,
+        "name": "Love Arrhov",
+        "side": "home"
+      },
+      "HOME_P20": {
+        "player_id": 1844912,
+        "name": "Niko Iličević",
+        "side": "home"
+      },
+      "HOME_P21": {
+        "player_id": 1690128,
+        "name": "Malik Pimpong",
+        "side": "home"
+      },
+      "HOME_P22": {
+        "player_id": 158234,
+        "name": "Timothy Chandler",
+        "side": "home"
+      },
+      "HOME_P23": {
+        "player_id": 1738366,
+        "name": "Otávio",
+        "side": "home"
+      },
+      "AWAY_P01": {
+        "player_id": 178778,
+        "name": "Oliver Baumann",
+        "side": "away"
+      },
+      "AWAY_P02": {
+        "player_id": 1478148,
+        "name": "Leon Avdullahu",
+        "side": "away"
+      },
+      "AWAY_P03": {
+        "player_id": 845990,
+        "name": "Ozan Kabak",
+        "side": "away"
+      },
+      "AWAY_P04": {
+        "player_id": 947884,
+        "name": "Wouter Burger",
+        "side": "away"
+      },
+      "AWAY_P05": {
+        "player_id": 307317,
+        "name": "Vladimír Coufal",
+        "side": "away"
+      },
+      "AWAY_P06": {
+        "player_id": 1353000,
+        "name": "Adam Daghim",
+        "side": "away"
+      },
+      "AWAY_P07": {
+        "player_id": 1445416,
+        "name": "Mats Rots",
+        "side": "away"
+      },
+      "AWAY_P08": {
+        "player_id": 727817,
+        "name": "Koki Machida",
+        "side": "away"
+      },
+      "AWAY_P09": {
+        "player_id": 1124825,
+        "name": "Tim Lemperle",
+        "side": "away"
+      },
+      "AWAY_P10": {
+        "player_id": 969870,
+        "name": "Adam Hložek",
+        "side": "away"
+      },
+      "AWAY_P11": {
+        "player_id": 1219540,
+        "name": "Fisnik Asllani",
+        "side": "away"
+      },
+      "AWAY_P12": {
+        "player_id": 1338957,
+        "name": "Bambasé Conté",
+        "side": "away"
+      },
+      "AWAY_P13": {
+        "player_id": 173461,
+        "name": "Andrej Kramarić",
+        "side": "away"
+      },
+      "AWAY_P14": {
+        "player_id": 1027194,
+        "name": "Alexander Prass",
+        "side": "away"
+      },
+      "AWAY_P15": {
+        "player_id": 1186015,
+        "name": "Albian Hajdari",
+        "side": "away"
+      },
+      "AWAY_P16": {
+        "player_id": 1073498,
+        "name": "Patrick Wimmer",
+        "side": "away"
+      },
+      "AWAY_P17": {
+        "player_id": 1225995,
+        "name": "Robin Hranác",
+        "side": "away"
+      },
+      "AWAY_P18": {
+        "player_id": 637716,
+        "name": "Bernardo",
+        "side": "away"
+      },
+      "AWAY_P19": {
+        "player_id": 1899713,
+        "name": "Natnael Abraha",
+        "side": "away"
+      },
+      "AWAY_P20": {
+        "player_id": 1486537,
+        "name": "Max Moerstedt",
+        "side": "away"
+      },
+      "AWAY_P21": {
+        "player_id": 1664759,
+        "name": "Nathan De Cat",
+        "side": "away"
+      },
+      "AWAY_P22": {
+        "player_id": 1077653,
+        "name": "Valentin Gendrey",
+        "side": "away"
+      },
+      "AWAY_P23": {
+        "player_id": 1793498,
+        "name": "Cajetan Lenz",
+        "side": "away"
+      },
+      "AWAY_P24": {
+        "player_id": 1858963,
+        "name": "Jykese Fields",
+        "side": "away"
+      },
+      "AWAY_P25": {
+        "player_id": 1804095,
+        "name": "Yasin Zor",
+        "side": "away"
+      },
+      "AWAY_P26": {
+        "player_id": 1457957,
+        "name": "Valentin Lässig",
+        "side": "away"
+      }
+    }
+  },
+  {
+    "packet_id": "M09",
+    "label": "U5",
+    "match_id": "5881238",
+    "home_team": "Mainz 05",
+    "away_team": "Union Berlin",
+    "alias_to_player": {
+      "HOME_P01": {
+        "player_id": 1033111,
+        "name": "Kaishu Sano",
+        "side": "home"
+      },
+      "HOME_P02": {
+        "player_id": 614449,
+        "name": "Nadiem Amiri",
+        "side": "home"
+      },
+      "HOME_P03": {
+        "player_id": 686315,
+        "name": "Phillip Tietz",
+        "side": "home"
+      },
+      "HOME_P04": {
+        "player_id": 1800401,
+        "name": "Kacper Potulski",
+        "side": "home"
+      },
+      "HOME_P05": {
+        "player_id": 423812,
+        "name": "Phillipp Mwene",
+        "side": "home"
+      },
+      "HOME_P06": {
+        "player_id": 771401,
+        "name": "Anthony Caci",
+        "side": "home"
+      },
+      "HOME_P07": {
+        "player_id": 495222,
+        "name": "Sheraldo Becker",
+        "side": "home"
+      },
+      "HOME_P08": {
+        "player_id": 557325,
+        "name": "Stefan Posch",
+        "side": "home"
+      },
+      "HOME_P09": {
+        "player_id": 240537,
+        "name": "Danny da Costa",
+        "side": "home"
+      },
+      "HOME_P10": {
+        "player_id": 1362417,
+        "name": "Fabio Gruber",
+        "side": "home"
+      },
+      "HOME_P11": {
+        "player_id": 523749,
+        "name": "Lee Jae-Sung",
+        "side": "home"
+      },
+      "HOME_P12": {
+        "player_id": 556505,
+        "name": "Robin Zentner",
+        "side": "home"
+      },
+      "HOME_P13": {
+        "player_id": 248437,
+        "name": "Alexander Schwolow",
+        "side": "home"
+      },
+      "HOME_P14": {
+        "player_id": 1121170,
+        "name": "Ransford Königsdörffer",
+        "side": "home"
+      },
+      "HOME_P15": {
+        "player_id": 1175939,
+        "name": "Paul Nebel",
+        "side": "home"
+      },
+      "HOME_P16": {
+        "player_id": 275034,
+        "name": "Silvan Widmer",
+        "side": "home"
+      },
+      "HOME_P17": {
+        "player_id": 1199283,
+        "name": "Eric Martel",
+        "side": "home"
+      },
+      "HOME_P18": {
+        "player_id": 1185568,
+        "name": "Benedict Hollerbach",
+        "side": "home"
+      },
+      "HOME_P19": {
+        "player_id": 303905,
+        "name": "Dominik Kohr",
+        "side": "home"
+      },
+      "HOME_P20": {
+        "player_id": 2140397,
+        "name": "Rael Nakuzola",
+        "side": "home"
+      },
+      "HOME_P21": {
+        "player_id": 921197,
+        "name": "Lennard Maloney",
+        "side": "home"
+      },
+      "HOME_P22": {
+        "player_id": 1347994,
+        "name": "Otto Ruoppi",
+        "side": "home"
+      },
+      "AWAY_P01": {
+        "player_id": 304348,
+        "name": "Rani Khedira",
+        "side": "away"
+      },
+      "AWAY_P02": {
+        "player_id": 186557,
+        "name": "Frederik Rønnow",
+        "side": "away"
+      },
+      "AWAY_P03": {
+        "player_id": 792756,
+        "name": "Michel Aebischer",
+        "side": "away"
+      },
+      "AWAY_P04": {
+        "player_id": 1231677,
+        "name": "Zeno Van Den Bosch",
+        "side": "away"
+      },
+      "AWAY_P05": {
+        "player_id": 836726,
+        "name": "András Schäfer",
+        "side": "away"
+      },
+      "AWAY_P06": {
+        "player_id": 1282582,
+        "name": "Tom Rothe",
+        "side": "away"
+      },
+      "AWAY_P07": {
+        "player_id": 304354,
+        "name": "Janik Haberer",
+        "side": "away"
+      },
+      "AWAY_P08": {
+        "player_id": 949673,
+        "name": "Jeong Woo-Yeong",
+        "side": "away"
+      },
+      "AWAY_P09": {
+        "player_id": 767800,
+        "name": "Felix Uduokhai",
+        "side": "away"
+      },
+      "AWAY_P10": {
+        "player_id": 658440,
+        "name": "Tim Skarke",
+        "side": "away"
+      },
+      "AWAY_P11": {
+        "player_id": 1520506,
+        "name": "Livan Burcu",
+        "side": "away"
+      },
+      "AWAY_P12": {
+        "player_id": 1199947,
+        "name": "Leopold Querfeld",
+        "side": "away"
+      },
+      "AWAY_P13": {
+        "player_id": 783585,
+        "name": "Emmanuel Latte Lath",
+        "side": "away"
+      },
+      "AWAY_P14": {
+        "player_id": 860260,
+        "name": "Derrick Köhn",
+        "side": "away"
+      },
+      "AWAY_P15": {
+        "player_id": 1403332,
+        "name": "Aljoscha Kemlein",
+        "side": "away"
+      },
+      "AWAY_P16": {
+        "player_id": 530858,
+        "name": "Marvin Friedrich",
+        "side": "away"
+      },
+      "AWAY_P17": {
+        "player_id": 852049,
+        "name": "Kastriot Imeri",
+        "side": "away"
+      },
+      "AWAY_P18": {
+        "player_id": 622373,
+        "name": "Josip Juranović",
+        "side": "away"
+      },
+      "AWAY_P19": {
+        "player_id": 1242198,
+        "name": "Marin Ljubičić",
+        "side": "away"
+      },
+      "AWAY_P20": {
+        "player_id": 609504,
+        "name": "Oliver Burke",
+        "side": "away"
+      },
+      "AWAY_P21": {
+        "player_id": 166733,
+        "name": "Christopher Trimmel",
+        "side": "away"
+      },
+      "AWAY_P22": {
+        "player_id": 2062767,
+        "name": "Mekhi Gray",
+        "side": "away"
+      },
+      "AWAY_P23": {
+        "player_id": 1156148,
+        "name": "Matheo Raab",
+        "side": "away"
+      },
+      "AWAY_P24": {
+        "player_id": 1047670,
+        "name": "Andrej Ilić",
+        "side": "away"
+      },
+      "AWAY_P25": {
+        "player_id": 1958812,
+        "name": "Linus Güther",
+        "side": "away"
+      },
+      "AWAY_P26": {
+        "player_id": 447959,
+        "name": "Robert Skov",
+        "side": "away"
+      }
+    }
+  },
+  {
+    "packet_id": "M10",
+    "label": "P5",
+    "match_id": "5802993",
+    "home_team": "Lorient",
+    "away_team": "Rennes",
+    "alias_to_player": {
+      "HOME_P01": {
+        "player_id": 274787,
+        "name": "Yvon Mvogo",
+        "side": "home"
+      },
+      "HOME_P02": {
+        "player_id": 846392,
+        "name": "Montassar Talbi",
+        "side": "home"
+      },
+      "HOME_P03": {
+        "player_id": 1640832,
+        "name": "Arsène Kouassi",
+        "side": "home"
+      },
+      "HOME_P04": {
+        "player_id": 1351065,
+        "name": "Nathaniel Adjei",
+        "side": "home"
+      },
+      "HOME_P05": {
+        "player_id": 1097446,
+        "name": "Noah Cadiou",
+        "side": "home"
+      },
+      "HOME_P06": {
+        "player_id": 1399999,
+        "name": "Dembo Sylla",
+        "side": "home"
+      },
+      "HOME_P07": {
+        "player_id": 699461,
+        "name": "Jean-Victor Makengo",
+        "side": "home"
+      },
+      "HOME_P08": {
+        "player_id": 1565010,
+        "name": "Arthur Avom",
+        "side": "home"
+      },
+      "HOME_P09": {
+        "player_id": 1668294,
+        "name": "Gabin Bernardeau",
+        "side": "home"
+      },
+      "HOME_P10": {
+        "player_id": 1180547,
+        "name": "Souleymane Touré",
+        "side": "home"
+      },
+      "HOME_P11": {
+        "player_id": 1888816,
+        "name": "Mamadou Koné",
+        "side": "home"
+      },
+      "HOME_P12": {
+        "player_id": 1282665,
+        "name": "Ibrahima Baldé",
+        "side": "home"
+      },
+      "HOME_P13": {
+        "player_id": 1292354,
+        "name": "Théo Le Bris",
+        "side": "home"
+      },
+      "HOME_P14": {
+        "player_id": 1107257,
+        "name": "Souleymane Faye",
+        "side": "home"
+      },
+      "HOME_P15": {
+        "player_id": 1427808,
+        "name": "Panos Katseris",
+        "side": "home"
+      },
+      "HOME_P16": {
+        "player_id": 1202070,
+        "name": "Isak Steiner Jensen",
+        "side": "home"
+      },
+      "HOME_P17": {
+        "player_id": 1225704,
+        "name": "Noah Mbamba",
+        "side": "home"
+      },
+      "HOME_P18": {
+        "player_id": 841395,
+        "name": "Aiyegun Tosin",
+        "side": "home"
+      },
+      "HOME_P19": {
+        "player_id": 688285,
+        "name": "Alec Georgen",
+        "side": "home"
+      },
+      "HOME_P20": {
+        "player_id": 1526621,
+        "name": "Nosa Edward Obaretin",
+        "side": "home"
+      },
+      "HOME_P21": {
+        "player_id": 1382364,
+        "name": "Srdjan Kuzmić",
+        "side": "home"
+      },
+      "AWAY_P01": {
+        "player_id": 1186444,
+        "name": "Charlie Cresswell",
+        "side": "away"
+      },
+      "AWAY_P02": {
+        "player_id": 279714,
+        "name": "Brice Samba",
+        "side": "away"
+      },
+      "AWAY_P03": {
+        "player_id": 562719,
+        "name": "Valentin Rongier",
+        "side": "away"
+      },
+      "AWAY_P04": {
+        "player_id": 770321,
+        "name": "Mahdi Camara",
+        "side": "away"
+      },
+      "AWAY_P05": {
+        "player_id": 1553514,
+        "name": "Mahamadou Nagida",
+        "side": "away"
+      },
+      "AWAY_P06": {
+        "player_id": 317062,
+        "name": "Adrien Thomasson",
+        "side": "away"
+      },
+      "AWAY_P07": {
+        "player_id": 813055,
+        "name": "Mousa Al Tamari",
+        "side": "away"
+      },
+      "AWAY_P08": {
+        "player_id": 1079554,
+        "name": "Anthony Rouault",
+        "side": "away"
+      },
+      "AWAY_P09": {
+        "player_id": 1581722,
+        "name": "Abdelhamid Aït Boudlal",
+        "side": "away"
+      },
+      "AWAY_P10": {
+        "player_id": 1280225,
+        "name": "Estéban Lepaul",
+        "side": "away"
+      },
+      "AWAY_P11": {
+        "player_id": 765466,
+        "name": "Sebastian Szymański",
+        "side": "away"
+      },
+      "AWAY_P12": {
+        "player_id": 402419,
+        "name": "Przemysław Frankowski",
+        "side": "away"
+      },
+      "AWAY_P13": {
+        "player_id": 924446,
+        "name": "Bryan Reynolds",
+        "side": "away"
+      },
+      "AWAY_P14": {
+        "player_id": 972120,
+        "name": "Boulaye Dia",
+        "side": "away"
+      },
+      "AWAY_P15": {
+        "player_id": 693171,
+        "name": "Ludovic Blas",
+        "side": "away"
+      },
+      "AWAY_P16": {
+        "player_id": 1103837,
+        "name": "Issa Soumaré",
+        "side": "away"
+      },
+      "AWAY_P17": {
+        "player_id": 1391052,
+        "name": "Eliezer Mayenda",
+        "side": "away"
+      },
+      "AWAY_P18": {
+        "player_id": 1233931,
+        "name": "Quentin Merlin",
+        "side": "away"
+      },
+      "AWAY_P19": {
+        "player_id": 625422,
+        "name": "Nicolas Lemaître",
+        "side": "away"
+      },
+      "AWAY_P20": {
+        "player_id": 1692872,
+        "name": "Gonçalo Oliveira",
+        "side": "away"
+      },
+      "AWAY_P21": {
+        "player_id": 1553515,
+        "name": "Djaoui Cissé",
+        "side": "away"
+      },
+      "AWAY_P22": {
+        "player_id": 770340,
+        "name": "Arnaud Nordin",
+        "side": "away"
+      },
+      "AWAY_P23": {
+        "player_id": 1707955,
+        "name": "Henrick Do Marcolino",
+        "side": "away"
+      }
+    }
+  }
+]

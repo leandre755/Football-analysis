@@ -1,0 +1,141 @@
+{
+  "U2": {
+    "home": [],
+    "away": [
+      {
+        "player_id": 194165,
+        "player_name": "Harry Kane",
+        "role": "primary_finisher",
+        "severity": "moderate",
+        "target_side": "alpha",
+        "alpha_delta": -0.09,
+        "beta_delta": 0.0,
+        "epistemic_tag": "[PROUVÉ]",
+        "factual_evidence": "Harry Kane (ATT, 1095 min, npxG=8.14, xA=3.73, 0.976/90) remplacé par Lennart Karl (MID, 556 min, 0.568/90, VORP=None).",
+        "causal_mechanism": "Perte du principal finisseur axial remplacé hors poste par un milieu moins décisif devant le but, laissant 0 ATT naturel aligné."
+      },
+      {
+        "player_id": 1029063,
+        "player_name": "Michael Olise",
+        "role": "primary_creator",
+        "severity": "moderate",
+        "target_side": "alpha",
+        "alpha_delta": -0.09,
+        "beta_delta": 0.0,
+        "epistemic_tag": "[PROUVÉ]",
+        "factual_evidence": "Michael Olise (MID, 1045 min, npxG=5.61, xA=6.42, 1.036/90) remplacé par Tom Bischof (MID, 611 min, 0.311/90, VORP=-0.1099).",
+        "causal_mechanism": "Chute nette de production offensive du principal créateur du milieu remplacé par une rotation moins créative."
+      }
+    ]
+  },
+  "P2": {
+    "home": [],
+    "away": [
+      {
+        "player_id": 969711,
+        "player_name": "Justin De Haas",
+        "role": "aerial_anchor",
+        "severity": "minor",
+        "target_side": "beta",
+        "alpha_delta": 0.0,
+        "beta_delta": 0.04,
+        "epistemic_tag": "[PROUVÉ]",
+        "factual_evidence": "Justin De Haas (DEF, 503 min, npxG=0.02, xA=0.05, 0.013/90) remplacé par Dani Raba (MID, 188 min, 0.282/90, VORP=None).",
+        "causal_mechanism": "Sortie d un défenseur central titulaire remplacé hors poste par un milieu à faible temps de jeu, avec maintien de 3 centraux."
+      }
+    ]
+  },
+  "U3": {
+    "home": [],
+    "away": [
+      {
+        "player_id": 660301,
+        "player_name": "Donyell Malen",
+        "role": "primary_finisher",
+        "severity": "structural",
+        "target_side": "alpha",
+        "alpha_delta": -0.16,
+        "beta_delta": 0.0,
+        "epistemic_tag": "[PROUVÉ]",
+        "factual_evidence": "Donyell Malen (ATT, 1056 min, npxG=13.07, xA=1.06, 1.204/90) remplacé par Santiago Castro (ATT, 370 min, 0.533/90, VORP=-0.0733).",
+        "causal_mechanism": "Absence de l unique attaquant titulaire du XI-Type remplacé par une doublure deux fois moins productive par 90 min."
+      }
+    ]
+  },
+  "P3": {
+    "home": [],
+    "away": [
+      {
+        "player_id": 1206806,
+        "player_name": "Kialonda Gaspar",
+        "role": "aerial_anchor",
+        "severity": "minor",
+        "target_side": "beta",
+        "alpha_delta": 0.0,
+        "beta_delta": 0.04,
+        "epistemic_tag": "[PROUVÉ]",
+        "factual_evidence": "Kialonda Gaspar (DEF, 606 min, npxG=0.54, xA=0.17, 0.105/90) remplacé par Willem Geubbels (ATT, 315 min, 0.869/90, VORP=None).",
+        "causal_mechanism": "Remplacement hors poste d un défenseur central titulaire par un attaquant, atténué par le maintien de 2 centraux naturels."
+      }
+    ]
+  },
+  "P4": {
+    "home": [
+      {
+        "player_id": 1367924,
+        "player_name": "Can Uzun",
+        "role": "primary_creator",
+        "severity": "moderate",
+        "target_side": "alpha",
+        "alpha_delta": -0.09,
+        "beta_delta": 0.0,
+        "epistemic_tag": "[PROUVÉ]",
+        "factual_evidence": "Can Uzun (MID, 580 min, npxG=2.7, xA=1.71, 0.684/90) remplacé par Noël Aséko (MID, 414 min, 0.074/90, VORP=-0.0721).",
+        "causal_mechanism": "Perte nette et documentée du deuxième créateur remplacé par un milieu conservateur."
+      }
+    ],
+    "away": [
+      {
+        "player_id": 969870,
+        "player_name": "Adam Hložek",
+        "role": "primary_finisher",
+        "severity": "minor",
+        "target_side": "alpha",
+        "alpha_delta": -0.04,
+        "beta_delta": 0.0,
+        "epistemic_tag": "[PROUVÉ]",
+        "factual_evidence": "Adam Hložek (ATT, 679 min, npxG=4.32, xA=0.95, 0.699/90) remplacé par Alexander Prass (MID, 483 min, 0.512/90, VORP=None).",
+        "causal_mechanism": "Sortie du meilleur finisseur remplacé hors poste par un milieu productif, impact borné."
+      }
+    ]
+  },
+  "P5": {
+    "home": [
+      {
+        "player_id": 1180547,
+        "player_name": "Souleymane Touré",
+        "role": "aerial_anchor",
+        "severity": "minor",
+        "target_side": "beta",
+        "alpha_delta": 0.0,
+        "beta_delta": 0.04,
+        "epistemic_tag": "[PROUVÉ]",
+        "factual_evidence": "Souleymane Touré (DEF, 429 min, npxG=0.47, xA=0.27, 0.155/90) remplacé par Nosa Edward Obaretin (DEF, 36 min, None/90, VORP=None).",
+        "causal_mechanism": "Remplacement d un défenseur central actif sur les 5 derniers matchs par un profil quasi inédit (36 min), limité par 2 autres centraux."
+      },
+      {
+        "player_id": 1888816,
+        "player_name": "Mamadou Koné",
+        "role": "primary_finisher",
+        "severity": "minor",
+        "target_side": "alpha",
+        "alpha_delta": -0.04,
+        "beta_delta": 0.0,
+        "epistemic_tag": "[PROUVÉ]",
+        "factual_evidence": "Mamadou Koné (ATT, 389 min, npxG=2.49, xA=0.2, 0.622/90) remplacé par Aiyegun Tosin (ATT, 134 min, 0.322/90, VORP=-0.0146).",
+        "causal_mechanism": "Perte de l unique attaquant du XI-Type remplacé par une doublure à faible temps de jeu (< 180 min)."
+      }
+    ],
+    "away": []
+  }
+}

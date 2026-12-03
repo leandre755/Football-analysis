@@ -1,0 +1,4119 @@
+{
+  "01_coventry_city_vs_ipswich_town": {
+    "index": 1,
+    "match_id": 5795539,
+    "league": "Premier League",
+    "kickoff_utc": "2026-12-01T20:00:00.000Z",
+    "home": {
+      "id": 8669,
+      "name": "Coventry City",
+      "rest_h": 77.0,
+      "last5": [
+        {
+          "id": 5795488,
+          "date": "2026-10-24",
+          "home": "Coventry",
+          "away": "Fulham",
+          "score": "0 - 1"
+        },
+        {
+          "id": 5795499,
+          "date": "2026-10-31",
+          "home": "Coventry",
+          "away": "Sunderland",
+          "score": "3 - 1"
+        },
+        {
+          "id": 5795508,
+          "date": "2026-11-06",
+          "home": "Everton",
+          "away": "Coventry",
+          "score": "3 - 1"
+        },
+        {
+          "id": 5795519,
+          "date": "2026-11-21",
+          "home": "Coventry",
+          "away": "Crystal Palace",
+          "score": "3 - 2"
+        },
+        {
+          "id": 5795531,
+          "date": "2026-11-28",
+          "home": "Leeds",
+          "away": "Coventry",
+          "score": "3 - 0"
+        }
+      ],
+      "unavailable": [
+        "Caleb Yirenkyi",
+        "Aurèle Amenda",
+        "Luke Woolfenden",
+        "Josh Eccles",
+        "Haji Wright",
+        "Taiwo Awoniyi"
+      ]
+    },
+    "away": {
+      "id": 9902,
+      "name": "Ipswich Town",
+      "rest_h": 74.5,
+      "last5": [
+        {
+          "id": 5795491,
+          "date": "2026-10-23",
+          "home": "Ipswich",
+          "away": "Nottm Forest",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5795500,
+          "date": "2026-10-31",
+          "home": "Hull",
+          "away": "Ipswich",
+          "score": "2 - 2"
+        },
+        {
+          "id": 5795510,
+          "date": "2026-11-08",
+          "home": "Ipswich",
+          "away": "Bournemouth",
+          "score": "1 - 2"
+        },
+        {
+          "id": 5795524,
+          "date": "2026-11-21",
+          "home": "Tottenham",
+          "away": "Ipswich",
+          "score": "2 - 0"
+        },
+        {
+          "id": 5795530,
+          "date": "2026-11-28",
+          "home": "Ipswich",
+          "away": "Aston Villa",
+          "score": "2 - 2"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "Coventry Building Society Arena",
+      "city": "Coventry, West Midlands",
+      "country": "England",
+      "lat": 52.448111389,
+      "long": -1.495629251,
+      "capacity": 32609,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Andrew Kitchen",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001071758,
+      "leagueId": 48,
+      "leagueName": "Championship",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 51,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 3.02,
+          "valueType": "perMatch",
+          "average": 3.81,
+          "total": 154,
+          "averageType": "below",
+          "fillPercentage": 28.16,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 4,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 1,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 8,
+          "valueType": "total"
+        },
+        {
+          "type": "fouls",
+          "value": 22.78,
+          "valueType": "perMatch",
+          "average": 21.99,
+          "total": 1162,
+          "averageType": "above",
+          "fillPercentage": 55.64,
+          "averagePercentage": 50
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T20:00",
+      "temp_c": 13.7,
+      "precip_mm": 0.0,
+      "wind_kmh": 26.3,
+      "gust_kmh": 50.8,
+      "humidity_pct": 90
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 30
+    },
+    "planches": [
+      "01_coventry_city_vs_ipswich_town_01_faits_et_tendances.png",
+      "01_coventry_city_vs_ipswich_town_02_stats_domicile.png",
+      "01_coventry_city_vs_ipswich_town_03_stats_exterieur.png",
+      "01_coventry_city_vs_ipswich_town_04_pression_domicile.png",
+      "01_coventry_city_vs_ipswich_town_05_pression_exterieur.png"
+    ]
+  },
+  "02_leyton_orient_vs_peterborough_united": {
+    "index": 2,
+    "match_id": 5837297,
+    "league": "League One",
+    "kickoff_utc": "2026-12-01T19:00:00.000Z",
+    "home": {
+      "id": 8351,
+      "name": "Leyton Orient",
+      "rest_h": 76.0,
+      "last5": [
+        {
+          "id": 5837230,
+          "date": "2026-10-21",
+          "home": "Reading",
+          "away": "Leyton Orient",
+          "score": "1 - 0"
+        },
+        {
+          "id": 5837234,
+          "date": "2026-10-24",
+          "home": "Burton",
+          "away": "Leyton Orient",
+          "score": "2 - 1"
+        },
+        {
+          "id": 5837246,
+          "date": "2026-10-31",
+          "home": "Leyton Orient",
+          "away": "Cambridge",
+          "score": "3 - 0"
+        },
+        {
+          "id": 5837273,
+          "date": "2026-11-21",
+          "home": "Leyton Orient",
+          "away": "Wimbledon",
+          "score": "4 - 1"
+        },
+        {
+          "id": 5837288,
+          "date": "2026-11-28",
+          "home": "Stockport County",
+          "away": "Leyton Orient",
+          "score": "1 - 2"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 8677,
+      "name": "Peterborough United",
+      "rest_h": 78.5,
+      "last5": [
+        {
+          "id": 5837225,
+          "date": "2026-10-20",
+          "home": "Huddersfield",
+          "away": "Peterborough",
+          "score": "4 - 1"
+        },
+        {
+          "id": 5837233,
+          "date": "2026-10-24",
+          "home": "Bromley",
+          "away": "Peterborough",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5837249,
+          "date": "2026-10-31",
+          "home": "Peterborough",
+          "away": "Luton",
+          "score": "0 - 2"
+        },
+        {
+          "id": 5837277,
+          "date": "2026-11-21",
+          "home": "Plymouth",
+          "away": "Peterborough",
+          "score": "0 - 2"
+        },
+        {
+          "id": 5837285,
+          "date": "2026-11-28",
+          "home": "Peterborough",
+          "away": "Cambridge",
+          "score": "1 - 2"
+        }
+      ],
+      "unavailable": [
+        "Sam Hughes",
+        "Rio Adebisi",
+        "Ben Woods"
+      ]
+    },
+    "stadium": {
+      "name": "BetWright Stadium",
+      "city": "London",
+      "country": "England",
+      "lat": 51.56014496,
+      "long": -0.012674779,
+      "capacity": 9271,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Stephen Parkinson",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001073012,
+      "leagueId": 108,
+      "leagueName": "League One",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 17,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 3.35,
+          "valueType": "perMatch",
+          "average": 3.77,
+          "total": 57,
+          "averageType": "below",
+          "fillPercentage": 42.45,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 2,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 0,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 2,
+          "valueType": "total"
+        },
+        {
+          "type": "fouls",
+          "value": 25.47,
+          "valueType": "perMatch",
+          "average": 23.18,
+          "total": 433,
+          "averageType": "above",
+          "fillPercentage": 72.15,
+          "averagePercentage": 50
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T19:00",
+      "temp_c": 13.6,
+      "precip_mm": 0.1,
+      "wind_kmh": 20.2,
+      "gust_kmh": 41.8,
+      "humidity_pct": 92
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 28
+    },
+    "planches": [
+      "02_leyton_orient_vs_peterborough_united_01_faits_et_tendances.png",
+      "02_leyton_orient_vs_peterborough_united_02_stats_domicile.png",
+      "02_leyton_orient_vs_peterborough_united_03_stats_exterieur.png",
+      "02_leyton_orient_vs_peterborough_united_04_pression_domicile.png",
+      "02_leyton_orient_vs_peterborough_united_05_pression_exterieur.png"
+    ]
+  },
+  "03_barnsley_vs_wycombe_wanderers": {
+    "index": 3,
+    "match_id": 5837291,
+    "league": "League One",
+    "kickoff_utc": "2026-12-01T19:45:00.000Z",
+    "home": {
+      "id": 8283,
+      "name": "Barnsley",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5837243,
+          "date": "2026-10-31",
+          "home": "Barnsley",
+          "away": "Oxford Utd",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5837265,
+          "date": "2026-11-14",
+          "home": "Wigan",
+          "away": "Barnsley",
+          "score": "2 - 1"
+        },
+        {
+          "id": 5837267,
+          "date": "2026-11-20",
+          "home": "Barnsley",
+          "away": "Sheff Wed",
+          "score": "1 - 2"
+        },
+        {
+          "id": 5837171,
+          "date": "2026-11-24",
+          "home": "Bradford",
+          "away": "Barnsley",
+          "score": "3 - 0"
+        },
+        {
+          "id": 5837279,
+          "date": "2026-11-28",
+          "home": "Wimbledon",
+          "away": "Barnsley",
+          "score": "2 - 0"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 8676,
+      "name": "Wycombe Wanderers",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5837231,
+          "date": "2026-10-24",
+          "home": "Wimbledon",
+          "away": "Wycombe",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5837254,
+          "date": "2026-10-31",
+          "home": "Wycombe",
+          "away": "Burton",
+          "score": "2 - 0"
+        },
+        {
+          "id": 5837276,
+          "date": "2026-11-21",
+          "home": "Oxford Utd",
+          "away": "Wycombe",
+          "score": "4 - 3"
+        },
+        {
+          "id": 5837186,
+          "date": "2026-11-24",
+          "home": "Bromley",
+          "away": "Wycombe",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5837290,
+          "date": "2026-11-28",
+          "home": "Wycombe",
+          "away": "Bradford",
+          "score": "2 - 2"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "Oakwell",
+      "city": "Barnsley, South Yorkshire",
+      "country": "England",
+      "lat": 53.55229358,
+      "long": -1.467644423,
+      "capacity": 23009,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Ben Speedie",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001076679,
+      "leagueId": 48,
+      "leagueName": "Championship",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 17,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 2.88,
+          "valueType": "perMatch",
+          "average": 3.81,
+          "total": 49,
+          "averageType": "below",
+          "fillPercentage": 24.37,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 1,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 0,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 1,
+          "valueType": "total"
+        },
+        {
+          "type": "fouls",
+          "value": 21.71,
+          "valueType": "perMatch",
+          "average": 21.99,
+          "total": 369,
+          "averageType": "average",
+          "fillPercentage": 47.94,
+          "averagePercentage": 50
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T19:00",
+      "temp_c": 14.2,
+      "precip_mm": 0.3,
+      "wind_kmh": 26.3,
+      "gust_kmh": 52.6,
+      "humidity_pct": 87
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 30
+    },
+    "planches": [
+      "03_barnsley_vs_wycombe_wanderers_01_faits_et_tendances.png",
+      "03_barnsley_vs_wycombe_wanderers_02_stats_domicile.png",
+      "03_barnsley_vs_wycombe_wanderers_03_stats_exterieur.png",
+      "03_barnsley_vs_wycombe_wanderers_04_pression_domicile.png",
+      "03_barnsley_vs_wycombe_wanderers_05_pression_exterieur.png"
+    ]
+  },
+  "04_blackpool_vs_luton_town": {
+    "index": 4,
+    "match_id": 5837292,
+    "league": "League One",
+    "kickoff_utc": "2026-12-01T19:45:00.000Z",
+    "home": {
+      "id": 8483,
+      "name": "Blackpool",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5837251,
+          "date": "2026-11-01",
+          "home": "Sheff Wed",
+          "away": "Blackpool",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5837255,
+          "date": "2026-11-14",
+          "home": "Wimbledon",
+          "away": "Blackpool",
+          "score": "1 - 0"
+        },
+        {
+          "id": 5837268,
+          "date": "2026-11-21",
+          "home": "Blackpool",
+          "away": "Wigan",
+          "score": "1 - 2"
+        },
+        {
+          "id": 5837185,
+          "date": "2026-11-24",
+          "home": "Blackpool",
+          "away": "Leicester",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5837287,
+          "date": "2026-11-28",
+          "home": "Stevenage",
+          "away": "Blackpool",
+          "score": "0 - 0"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 8346,
+      "name": "Luton Town",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5837189,
+          "date": "2026-10-27",
+          "home": "Luton",
+          "away": "Doncaster",
+          "score": "3 - 1"
+        },
+        {
+          "id": 5837249,
+          "date": "2026-10-31",
+          "home": "Peterborough",
+          "away": "Luton",
+          "score": "0 - 2"
+        },
+        {
+          "id": 5837174,
+          "date": "2026-11-03",
+          "home": "Huddersfield",
+          "away": "Luton",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5837270,
+          "date": "2026-11-21",
+          "home": "Burton",
+          "away": "Luton",
+          "score": "1 - 2"
+        },
+        {
+          "id": 5837283,
+          "date": "2026-11-28",
+          "home": "Luton",
+          "away": "Oxford Utd",
+          "score": "2 - 2"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "Bloomfield Road",
+      "city": "Blackpool, Lancashire",
+      "country": "England",
+      "lat": 53.804902344,
+      "long": -3.048212528,
+      "capacity": 16500,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Aaron Jackson",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001073125,
+      "leagueId": 117,
+      "leagueName": "National League",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 25,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 3.84,
+          "valueType": "perMatch",
+          "average": 3.94,
+          "total": 96,
+          "averageType": "average",
+          "fillPercentage": 48.37,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 3,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 1,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 12,
+          "valueType": "total"
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T19:00",
+      "temp_c": 12.8,
+      "precip_mm": 0.9,
+      "wind_kmh": 30.2,
+      "gust_kmh": 55.1,
+      "humidity_pct": 93
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 34
+    },
+    "planches": [
+      "04_blackpool_vs_luton_town_01_faits_et_tendances.png",
+      "04_blackpool_vs_luton_town_02_stats_domicile.png",
+      "04_blackpool_vs_luton_town_03_stats_exterieur.png",
+      "04_blackpool_vs_luton_town_04_pression_domicile.png",
+      "04_blackpool_vs_luton_town_05_pression_exterieur.png"
+    ]
+  },
+  "05_bradford_city_vs_milton_keynes_dons": {
+    "index": 5,
+    "match_id": 5837293,
+    "league": "League One",
+    "kickoff_utc": "2026-12-01T19:45:00.000Z",
+    "home": {
+      "id": 8484,
+      "name": "Bradford City",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5837240,
+          "date": "2026-10-24",
+          "home": "Oxford Utd",
+          "away": "Bradford",
+          "score": "0 - 0"
+        },
+        {
+          "id": 5837244,
+          "date": "2026-10-31",
+          "home": "Bradford",
+          "away": "Huddersfield",
+          "score": "0 - 3"
+        },
+        {
+          "id": 5837269,
+          "date": "2026-11-21",
+          "home": "Bradford",
+          "away": "Doncaster",
+          "score": "2 - 2"
+        },
+        {
+          "id": 5837171,
+          "date": "2026-11-24",
+          "home": "Bradford",
+          "away": "Barnsley",
+          "score": "3 - 0"
+        },
+        {
+          "id": 5837290,
+          "date": "2026-11-28",
+          "home": "Wycombe",
+          "away": "Bradford",
+          "score": "2 - 2"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 8645,
+      "name": "Milton Keynes Dons",
+      "rest_h": 79.2,
+      "last5": [
+        {
+          "id": 5837176,
+          "date": "2026-10-27",
+          "home": "MK Dons",
+          "away": "Bromley",
+          "score": "4 - 1"
+        },
+        {
+          "id": 5837247,
+          "date": "2026-10-31",
+          "home": "MK Dons",
+          "away": "Doncaster",
+          "score": "6 - 1"
+        },
+        {
+          "id": 5837260,
+          "date": "2026-11-14",
+          "home": "MK Dons",
+          "away": "Burton",
+          "score": "6 - 2"
+        },
+        {
+          "id": 5837274,
+          "date": "2026-11-21",
+          "home": "Mansfield",
+          "away": "MK Dons",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5837284,
+          "date": "2026-11-28",
+          "home": "MK Dons",
+          "away": "Notts County",
+          "score": "0 - 0"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "Mbanq Valley Parade",
+      "city": "Bradford, West Yorkshire",
+      "country": "England",
+      "lat": 53.804226787,
+      "long": -1.759035587,
+      "capacity": 25136,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Scott Oldham",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001077565,
+      "leagueId": 108,
+      "leagueName": "League One",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 36,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 3.5,
+          "valueType": "perMatch",
+          "average": 3.77,
+          "total": 126,
+          "averageType": "average",
+          "fillPercentage": 45.11,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 1,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 1,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 6,
+          "valueType": "total"
+        },
+        {
+          "type": "fouls",
+          "value": 21.64,
+          "valueType": "perMatch",
+          "average": 23.18,
+          "total": 779,
+          "averageType": "below",
+          "fillPercentage": 35.14,
+          "averagePercentage": 50
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T19:00",
+      "temp_c": 13.9,
+      "precip_mm": 0.2,
+      "wind_kmh": 23.0,
+      "gust_kmh": 47.9,
+      "humidity_pct": 88
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 20
+    },
+    "planches": [
+      "05_bradford_city_vs_milton_keynes_dons_01_faits_et_tendances.png",
+      "05_bradford_city_vs_milton_keynes_dons_02_stats_domicile.png",
+      "05_bradford_city_vs_milton_keynes_dons_03_stats_exterieur.png",
+      "05_bradford_city_vs_milton_keynes_dons_04_pression_domicile.png",
+      "05_bradford_city_vs_milton_keynes_dons_05_pression_exterieur.png"
+    ]
+  },
+  "06_burton_albion_vs_wigan_athletic": {
+    "index": 6,
+    "match_id": 5837294,
+    "league": "League One",
+    "kickoff_utc": "2026-12-01T19:45:00.000Z",
+    "home": {
+      "id": 9792,
+      "name": "Burton Albion",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5837234,
+          "date": "2026-10-24",
+          "home": "Burton",
+          "away": "Leyton Orient",
+          "score": "2 - 1"
+        },
+        {
+          "id": 5837254,
+          "date": "2026-10-31",
+          "home": "Wycombe",
+          "away": "Burton",
+          "score": "2 - 0"
+        },
+        {
+          "id": 5837260,
+          "date": "2026-11-14",
+          "home": "MK Dons",
+          "away": "Burton",
+          "score": "6 - 2"
+        },
+        {
+          "id": 5837270,
+          "date": "2026-11-21",
+          "home": "Burton",
+          "away": "Luton",
+          "score": "1 - 2"
+        },
+        {
+          "id": 5837280,
+          "date": "2026-11-28",
+          "home": "Bromley",
+          "away": "Burton",
+          "score": "0 - 3"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 8528,
+      "name": "Wigan Athletic",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5837253,
+          "date": "2026-10-31",
+          "home": "Wigan",
+          "away": "Bromley",
+          "score": "3 - 2"
+        },
+        {
+          "id": 5837194,
+          "date": "2026-11-03",
+          "home": "Wigan",
+          "away": "Mansfield",
+          "score": "0 - 0"
+        },
+        {
+          "id": 5837265,
+          "date": "2026-11-14",
+          "home": "Wigan",
+          "away": "Barnsley",
+          "score": "2 - 1"
+        },
+        {
+          "id": 5837268,
+          "date": "2026-11-21",
+          "home": "Blackpool",
+          "away": "Wigan",
+          "score": "1 - 2"
+        },
+        {
+          "id": 5837289,
+          "date": "2026-11-28",
+          "home": "Wigan",
+          "away": "Plymouth",
+          "score": "1 - 1"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "Pirelli Stadium",
+      "city": "Burton upon Trent, Staffordshire",
+      "country": "England",
+      "lat": 52.821911043,
+      "long": -1.626877785,
+      "capacity": 6912,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Andrew Humphries",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001080663,
+      "leagueId": 108,
+      "leagueName": "League One",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 23,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 3.91,
+          "valueType": "perMatch",
+          "average": 3.77,
+          "total": 90,
+          "averageType": "average",
+          "fillPercentage": 52.56,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 0,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 2,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 0,
+          "valueType": "total"
+        },
+        {
+          "type": "fouls",
+          "value": 22.48,
+          "valueType": "perMatch",
+          "average": 23.18,
+          "total": 517,
+          "averageType": "average",
+          "fillPercentage": 43.25,
+          "averagePercentage": 50
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T19:00",
+      "temp_c": 14.3,
+      "precip_mm": 0.0,
+      "wind_kmh": 25.2,
+      "gust_kmh": 47.9,
+      "humidity_pct": 88
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 27
+    },
+    "planches": [
+      "06_burton_albion_vs_wigan_athletic_01_faits_et_tendances.png",
+      "06_burton_albion_vs_wigan_athletic_02_stats_domicile.png",
+      "06_burton_albion_vs_wigan_athletic_03_stats_exterieur.png",
+      "06_burton_albion_vs_wigan_athletic_04_pression_domicile.png",
+      "06_burton_albion_vs_wigan_athletic_05_pression_exterieur.png"
+    ]
+  },
+  "07_cambridge_united_vs_leicester_city": {
+    "index": 7,
+    "match_id": 5837295,
+    "league": "League One",
+    "kickoff_utc": "2026-12-01T19:45:00.000Z",
+    "home": {
+      "id": 9834,
+      "name": "Cambridge United",
+      "rest_h": 79.2,
+      "last5": [
+        {
+          "id": 5837235,
+          "date": "2026-10-24",
+          "home": "Cambridge",
+          "away": "Plymouth",
+          "score": "2 - 3"
+        },
+        {
+          "id": 5837193,
+          "date": "2026-10-27",
+          "home": "Sheff Wed",
+          "away": "Cambridge",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5837246,
+          "date": "2026-10-31",
+          "home": "Leyton Orient",
+          "away": "Cambridge",
+          "score": "3 - 0"
+        },
+        {
+          "id": 5837271,
+          "date": "2026-11-21",
+          "home": "Cambridge",
+          "away": "Stockport County",
+          "score": "0 - 3"
+        },
+        {
+          "id": 5837285,
+          "date": "2026-11-28",
+          "home": "Peterborough",
+          "away": "Cambridge",
+          "score": "1 - 2"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 8197,
+      "name": "Leicester City",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5837175,
+          "date": "2026-10-27",
+          "home": "Leicester",
+          "away": "Wigan",
+          "score": "3 - 0"
+        },
+        {
+          "id": 5837245,
+          "date": "2026-10-31",
+          "home": "Leicester",
+          "away": "Stevenage",
+          "score": "2 - 2"
+        },
+        {
+          "id": 5837272,
+          "date": "2026-11-21",
+          "home": "Huddersfield",
+          "away": "Leicester",
+          "score": "0 - 1"
+        },
+        {
+          "id": 5837185,
+          "date": "2026-11-24",
+          "home": "Blackpool",
+          "away": "Leicester",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5837282,
+          "date": "2026-11-28",
+          "home": "Leicester",
+          "away": "Mansfield",
+          "score": "1 - 0"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "Cledara Abbey Stadium",
+      "city": "Cambridge, Cambridgeshire",
+      "country": "England",
+      "lat": 52.212111726,
+      "long": 0.154149905,
+      "capacity": 10847,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Isaac Searle",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001069648,
+      "leagueId": 109,
+      "leagueName": "League Two",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 10,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 3.6,
+          "valueType": "perMatch",
+          "average": 3.95,
+          "total": 36,
+          "averageType": "below",
+          "fillPercentage": 44.06,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 3,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 0,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 0,
+          "valueType": "total"
+        },
+        {
+          "type": "fouls",
+          "value": 20,
+          "valueType": "perMatch",
+          "average": 23.37,
+          "total": 200,
+          "averageType": "below",
+          "fillPercentage": 27.14,
+          "averagePercentage": 50
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T19:00",
+      "temp_c": 13.9,
+      "precip_mm": 0.0,
+      "wind_kmh": 22.0,
+      "gust_kmh": 43.9,
+      "humidity_pct": 90
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 19
+    },
+    "planches": [
+      "07_cambridge_united_vs_leicester_city_01_faits_et_tendances.png",
+      "07_cambridge_united_vs_leicester_city_02_stats_domicile.png",
+      "07_cambridge_united_vs_leicester_city_03_stats_exterieur.png",
+      "07_cambridge_united_vs_leicester_city_04_pression_domicile.png",
+      "07_cambridge_united_vs_leicester_city_05_pression_exterieur.png"
+    ]
+  },
+  "08_huddersfield_town_vs_stevenage": {
+    "index": 8,
+    "match_id": 5837296,
+    "league": "League One",
+    "kickoff_utc": "2026-12-01T19:45:00.000Z",
+    "home": {
+      "id": 9796,
+      "name": "Huddersfield Town",
+      "rest_h": 119.8,
+      "last5": [
+        {
+          "id": 5837237,
+          "date": "2026-10-24",
+          "home": "Huddersfield",
+          "away": "Wigan",
+          "score": "2 - 1"
+        },
+        {
+          "id": 5837244,
+          "date": "2026-10-31",
+          "home": "Bradford",
+          "away": "Huddersfield",
+          "score": "0 - 3"
+        },
+        {
+          "id": 5837174,
+          "date": "2026-11-03",
+          "home": "Huddersfield",
+          "away": "Luton",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5837272,
+          "date": "2026-11-21",
+          "home": "Huddersfield",
+          "away": "Leicester",
+          "score": "0 - 1"
+        },
+        {
+          "id": 5837281,
+          "date": "2026-11-26",
+          "home": "Doncaster",
+          "away": "Huddersfield",
+          "score": "2 - 3"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 10253,
+      "name": "Stevenage",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5837242,
+          "date": "2026-10-24",
+          "home": "Stevenage",
+          "away": "MK Dons",
+          "score": "0 - 1"
+        },
+        {
+          "id": 5837245,
+          "date": "2026-10-31",
+          "home": "Leicester",
+          "away": "Stevenage",
+          "score": "2 - 2"
+        },
+        {
+          "id": 5837275,
+          "date": "2026-11-21",
+          "home": "Notts County",
+          "away": "Stevenage",
+          "score": "0 - 1"
+        },
+        {
+          "id": 5837180,
+          "date": "2026-11-24",
+          "home": "Stevenage",
+          "away": "Sheff Wed",
+          "score": "0 - 0"
+        },
+        {
+          "id": 5837287,
+          "date": "2026-11-28",
+          "home": "Stevenage",
+          "away": "Blackpool",
+          "score": "0 - 0"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "Accu Stadium",
+      "city": "Huddersfield, West Yorkshire",
+      "country": "England",
+      "lat": 53.654240277,
+      "long": -1.768423319,
+      "capacity": 24554,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Oliver Mackey",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001076636,
+      "leagueId": 108,
+      "leagueName": "League One",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 8,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 3.63,
+          "valueType": "perMatch",
+          "average": 3.77,
+          "total": 29,
+          "averageType": "average",
+          "fillPercentage": 47.36,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 2,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 1,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 1,
+          "valueType": "total"
+        },
+        {
+          "type": "fouls",
+          "value": 22.75,
+          "valueType": "perMatch",
+          "average": 23.18,
+          "total": 182,
+          "averageType": "average",
+          "fillPercentage": 45.87,
+          "averagePercentage": 50
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T19:00",
+      "temp_c": 14.5,
+      "precip_mm": 1.2,
+      "wind_kmh": 23.4,
+      "gust_kmh": 48.6,
+      "humidity_pct": 87
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 27
+    },
+    "planches": [
+      "08_huddersfield_town_vs_stevenage_01_faits_et_tendances.png",
+      "08_huddersfield_town_vs_stevenage_02_stats_domicile.png",
+      "08_huddersfield_town_vs_stevenage_03_stats_exterieur.png",
+      "08_huddersfield_town_vs_stevenage_04_pression_domicile.png",
+      "08_huddersfield_town_vs_stevenage_05_pression_exterieur.png"
+    ]
+  },
+  "09_mansfield_town_vs_stockport_county": {
+    "index": 9,
+    "match_id": 5837298,
+    "league": "League One",
+    "kickoff_utc": "2026-12-01T19:45:00.000Z",
+    "home": {
+      "id": 9818,
+      "name": "Mansfield Town",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5837232,
+          "date": "2026-10-24",
+          "home": "Blackpool",
+          "away": "Mansfield",
+          "score": "1 - 4"
+        },
+        {
+          "id": 5837248,
+          "date": "2026-10-31",
+          "home": "Mansfield",
+          "away": "Notts County",
+          "score": "0 - 2"
+        },
+        {
+          "id": 5837194,
+          "date": "2026-11-03",
+          "home": "Wigan",
+          "away": "Mansfield",
+          "score": "0 - 0"
+        },
+        {
+          "id": 5837274,
+          "date": "2026-11-21",
+          "home": "Mansfield",
+          "away": "MK Dons",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5837282,
+          "date": "2026-11-28",
+          "home": "Leicester",
+          "away": "Mansfield",
+          "score": "1 - 0"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 10007,
+      "name": "Stockport County",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5837190,
+          "date": "2026-10-27",
+          "home": "Oxford Utd",
+          "away": "Stockport County",
+          "score": "1 - 0"
+        },
+        {
+          "id": 5837252,
+          "date": "2026-10-31",
+          "home": "Stockport County",
+          "away": "Wimbledon",
+          "score": "2 - 1"
+        },
+        {
+          "id": 5837264,
+          "date": "2026-11-14",
+          "home": "Stockport County",
+          "away": "Reading",
+          "score": "3 - 1"
+        },
+        {
+          "id": 5837271,
+          "date": "2026-11-21",
+          "home": "Cambridge",
+          "away": "Stockport County",
+          "score": "0 - 3"
+        },
+        {
+          "id": 5837288,
+          "date": "2026-11-28",
+          "home": "Stockport County",
+          "away": "Leyton Orient",
+          "score": "1 - 2"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "One Call Stadium",
+      "city": "Mansfield, Nottinghamshire",
+      "country": "England",
+      "lat": 53.138056722,
+      "long": -1.200776696,
+      "capacity": 10022,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Sunny Sukhvir Gill",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001081279,
+      "leagueId": 109,
+      "leagueName": "League Two",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 8,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 3,
+          "valueType": "perMatch",
+          "average": 3.95,
+          "total": 24,
+          "averageType": "below",
+          "fillPercentage": 33.89,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 0,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 0,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 1,
+          "valueType": "total"
+        },
+        {
+          "type": "fouls",
+          "value": 21.75,
+          "valueType": "perMatch",
+          "average": 23.37,
+          "total": 174,
+          "averageType": "below",
+          "fillPercentage": 39.02,
+          "averagePercentage": 50
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T19:00",
+      "temp_c": 13.6,
+      "precip_mm": 0.1,
+      "wind_kmh": 28.8,
+      "gust_kmh": 56.2,
+      "humidity_pct": 92
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 23
+    },
+    "planches": [
+      "09_mansfield_town_vs_stockport_county_01_faits_et_tendances.png",
+      "09_mansfield_town_vs_stockport_county_02_stats_domicile.png",
+      "09_mansfield_town_vs_stockport_county_03_stats_exterieur.png",
+      "09_mansfield_town_vs_stockport_county_04_pression_domicile.png",
+      "09_mansfield_town_vs_stockport_county_05_pression_exterieur.png"
+    ]
+  },
+  "10_notts_county_vs_afc_wimbledon": {
+    "index": 10,
+    "match_id": 5837299,
+    "league": "League One",
+    "kickoff_utc": "2026-12-01T19:45:00.000Z",
+    "home": {
+      "id": 9819,
+      "name": "Notts County",
+      "rest_h": 79.2,
+      "last5": [
+        {
+          "id": 5837227,
+          "date": "2026-10-20",
+          "home": "Notts County",
+          "away": "Sheff Wed",
+          "score": "2 - 0"
+        },
+        {
+          "id": 5837239,
+          "date": "2026-10-24",
+          "home": "Notts County",
+          "away": "Stockport County",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5837248,
+          "date": "2026-10-31",
+          "home": "Mansfield",
+          "away": "Notts County",
+          "score": "0 - 2"
+        },
+        {
+          "id": 5837275,
+          "date": "2026-11-21",
+          "home": "Notts County",
+          "away": "Stevenage",
+          "score": "0 - 1"
+        },
+        {
+          "id": 5837284,
+          "date": "2026-11-28",
+          "home": "MK Dons",
+          "away": "Notts County",
+          "score": "0 - 0"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 158319,
+      "name": "AFC Wimbledon",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5837231,
+          "date": "2026-10-24",
+          "home": "Wimbledon",
+          "away": "Wycombe",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5837252,
+          "date": "2026-10-31",
+          "home": "Stockport County",
+          "away": "Wimbledon",
+          "score": "2 - 1"
+        },
+        {
+          "id": 5837255,
+          "date": "2026-11-14",
+          "home": "Wimbledon",
+          "away": "Blackpool",
+          "score": "1 - 0"
+        },
+        {
+          "id": 5837273,
+          "date": "2026-11-21",
+          "home": "Leyton Orient",
+          "away": "Wimbledon",
+          "score": "4 - 1"
+        },
+        {
+          "id": 5837279,
+          "date": "2026-11-28",
+          "home": "Wimbledon",
+          "away": "Barnsley",
+          "score": "2 - 0"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "Meadow Lane",
+      "city": "Nottingham, Nottinghamshire",
+      "country": "England",
+      "lat": 52.942633203,
+      "long": -1.137188226,
+      "capacity": 19588,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Leigh Doughty",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001074251,
+      "leagueId": 109,
+      "leagueName": "League Two",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 9,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 4.67,
+          "valueType": "perMatch",
+          "average": 3.95,
+          "total": 42,
+          "averageType": "above",
+          "fillPercentage": 62.13,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 0,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 0,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 4,
+          "valueType": "total"
+        },
+        {
+          "type": "fouls",
+          "value": 23.11,
+          "valueType": "perMatch",
+          "average": 23.37,
+          "total": 208,
+          "averageType": "average",
+          "fillPercentage": 48.25,
+          "averagePercentage": 50
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T19:00",
+      "temp_c": 14.3,
+      "precip_mm": 0.1,
+      "wind_kmh": 24.8,
+      "gust_kmh": 50.8,
+      "humidity_pct": 89
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 16
+    },
+    "planches": [
+      "10_notts_county_vs_afc_wimbledon_01_faits_et_tendances.png",
+      "10_notts_county_vs_afc_wimbledon_02_stats_domicile.png",
+      "10_notts_county_vs_afc_wimbledon_03_stats_exterieur.png",
+      "10_notts_county_vs_afc_wimbledon_04_pression_domicile.png",
+      "10_notts_county_vs_afc_wimbledon_05_pression_exterieur.png"
+    ]
+  },
+  "11_oxford_united_vs_sheffield_wednesday": {
+    "index": 11,
+    "match_id": 5837300,
+    "league": "League One",
+    "kickoff_utc": "2026-12-01T19:45:00.000Z",
+    "home": {
+      "id": 8653,
+      "name": "Oxford United",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5837190,
+          "date": "2026-10-27",
+          "home": "Oxford Utd",
+          "away": "Stockport County",
+          "score": "1 - 0"
+        },
+        {
+          "id": 5837243,
+          "date": "2026-10-31",
+          "home": "Barnsley",
+          "away": "Oxford Utd",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5837118,
+          "date": "2026-11-04",
+          "home": "Oxford Utd",
+          "away": "Reading",
+          "score": "2 - 0"
+        },
+        {
+          "id": 5837276,
+          "date": "2026-11-21",
+          "home": "Oxford Utd",
+          "away": "Wycombe",
+          "score": "4 - 3"
+        },
+        {
+          "id": 5837283,
+          "date": "2026-11-28",
+          "home": "Luton",
+          "away": "Oxford Utd",
+          "score": "2 - 2"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 10163,
+      "name": "Sheffield Wednesday",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5837251,
+          "date": "2026-11-01",
+          "home": "Sheff Wed",
+          "away": "Blackpool",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5837262,
+          "date": "2026-11-14",
+          "home": "Sheff Wed",
+          "away": "Plymouth",
+          "score": "3 - 0"
+        },
+        {
+          "id": 5837267,
+          "date": "2026-11-20",
+          "home": "Barnsley",
+          "away": "Sheff Wed",
+          "score": "1 - 2"
+        },
+        {
+          "id": 5837180,
+          "date": "2026-11-24",
+          "home": "Stevenage",
+          "away": "Sheff Wed",
+          "score": "0 - 0"
+        },
+        {
+          "id": 5837286,
+          "date": "2026-11-28",
+          "home": "Sheff Wed",
+          "away": "Reading",
+          "score": "1 - 4"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "The Kassam Stadium",
+      "city": "Oxford, Oxfordshire",
+      "country": "England",
+      "lat": 51.71648711,
+      "long": -1.207939535,
+      "capacity": 12500,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Stephen Martin",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001069492,
+      "leagueId": 108,
+      "leagueName": "League One",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 7,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 3.71,
+          "valueType": "perMatch",
+          "average": 3.77,
+          "total": 26,
+          "averageType": "average",
+          "fillPercentage": 48.97,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 0,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 1,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 0,
+          "valueType": "total"
+        },
+        {
+          "type": "fouls",
+          "value": 25.43,
+          "valueType": "perMatch",
+          "average": 23.18,
+          "total": 178,
+          "averageType": "above",
+          "fillPercentage": 71.74,
+          "averagePercentage": 50
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T19:00",
+      "temp_c": 13.7,
+      "precip_mm": 0.0,
+      "wind_kmh": 26.3,
+      "gust_kmh": 49.0,
+      "humidity_pct": 90
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 34
+    },
+    "planches": [
+      "11_oxford_united_vs_sheffield_wednesday_01_faits_et_tendances.png",
+      "11_oxford_united_vs_sheffield_wednesday_02_stats_domicile.png",
+      "11_oxford_united_vs_sheffield_wednesday_03_stats_exterieur.png",
+      "11_oxford_united_vs_sheffield_wednesday_04_pression_domicile.png",
+      "11_oxford_united_vs_sheffield_wednesday_05_pression_exterieur.png"
+    ]
+  },
+  "12_plymouth_argyle_vs_bromley": {
+    "index": 12,
+    "match_id": 5837301,
+    "league": "League One",
+    "kickoff_utc": "2026-12-01T19:45:00.000Z",
+    "home": {
+      "id": 8401,
+      "name": "Plymouth Argyle",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5837235,
+          "date": "2026-10-24",
+          "home": "Cambridge",
+          "away": "Plymouth",
+          "score": "2 - 3"
+        },
+        {
+          "id": 5837250,
+          "date": "2026-10-31",
+          "home": "Plymouth",
+          "away": "Reading",
+          "score": "0 - 0"
+        },
+        {
+          "id": 5837262,
+          "date": "2026-11-14",
+          "home": "Sheff Wed",
+          "away": "Plymouth",
+          "score": "3 - 0"
+        },
+        {
+          "id": 5837277,
+          "date": "2026-11-21",
+          "home": "Plymouth",
+          "away": "Peterborough",
+          "score": "0 - 2"
+        },
+        {
+          "id": 5837289,
+          "date": "2026-11-28",
+          "home": "Wigan",
+          "away": "Plymouth",
+          "score": "1 - 1"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 45729,
+      "name": "Bromley",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5837176,
+          "date": "2026-10-27",
+          "home": "MK Dons",
+          "away": "Bromley",
+          "score": "4 - 1"
+        },
+        {
+          "id": 5837253,
+          "date": "2026-10-31",
+          "home": "Wigan",
+          "away": "Bromley",
+          "score": "3 - 2"
+        },
+        {
+          "id": 5837278,
+          "date": "2026-11-21",
+          "home": "Reading",
+          "away": "Bromley",
+          "score": "0 - 1"
+        },
+        {
+          "id": 5837186,
+          "date": "2026-11-24",
+          "home": "Bromley",
+          "away": "Wycombe",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5837280,
+          "date": "2026-11-28",
+          "home": "Bromley",
+          "away": "Burton",
+          "score": "0 - 3"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "Home Park",
+      "city": "Plymouth",
+      "country": "England",
+      "lat": 50.388137136,
+      "long": -4.150857925,
+      "capacity": 19500,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Declan Brown",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001069576,
+      "leagueId": 117,
+      "leagueName": "National League",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 20,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 3.95,
+          "valueType": "perMatch",
+          "average": 3.94,
+          "total": 79,
+          "averageType": "average",
+          "fillPercentage": 50.24,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 1,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 1,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 5,
+          "valueType": "total"
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T19:00",
+      "temp_c": 13.9,
+      "precip_mm": 0.0,
+      "wind_kmh": 23.8,
+      "gust_kmh": 48.2,
+      "humidity_pct": 89
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 22
+    },
+    "planches": [
+      "12_plymouth_argyle_vs_bromley_01_faits_et_tendances.png",
+      "12_plymouth_argyle_vs_bromley_02_stats_domicile.png",
+      "12_plymouth_argyle_vs_bromley_03_stats_exterieur.png",
+      "12_plymouth_argyle_vs_bromley_04_pression_domicile.png",
+      "12_plymouth_argyle_vs_bromley_05_pression_exterieur.png"
+    ]
+  },
+  "13_reading_vs_doncaster_rovers": {
+    "index": 13,
+    "match_id": 5837302,
+    "league": "League One",
+    "kickoff_utc": "2026-12-01T20:00:00.000Z",
+    "home": {
+      "id": 9798,
+      "name": "Reading",
+      "rest_h": 77.0,
+      "last5": [
+        {
+          "id": 5837250,
+          "date": "2026-10-31",
+          "home": "Plymouth",
+          "away": "Reading",
+          "score": "0 - 0"
+        },
+        {
+          "id": 5837118,
+          "date": "2026-11-04",
+          "home": "Oxford Utd",
+          "away": "Reading",
+          "score": "2 - 0"
+        },
+        {
+          "id": 5837264,
+          "date": "2026-11-14",
+          "home": "Stockport County",
+          "away": "Reading",
+          "score": "3 - 1"
+        },
+        {
+          "id": 5837278,
+          "date": "2026-11-21",
+          "home": "Reading",
+          "away": "Bromley",
+          "score": "0 - 1"
+        },
+        {
+          "id": 5837286,
+          "date": "2026-11-28",
+          "home": "Sheff Wed",
+          "away": "Reading",
+          "score": "1 - 4"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 9903,
+      "name": "Doncaster Rovers",
+      "rest_h": 120.0,
+      "last5": [
+        {
+          "id": 5837236,
+          "date": "2026-10-24",
+          "home": "Doncaster",
+          "away": "Sheff Wed",
+          "score": "2 - 0"
+        },
+        {
+          "id": 5837189,
+          "date": "2026-10-27",
+          "home": "Luton",
+          "away": "Doncaster",
+          "score": "3 - 1"
+        },
+        {
+          "id": 5837247,
+          "date": "2026-10-31",
+          "home": "MK Dons",
+          "away": "Doncaster",
+          "score": "6 - 1"
+        },
+        {
+          "id": 5837269,
+          "date": "2026-11-21",
+          "home": "Bradford",
+          "away": "Doncaster",
+          "score": "2 - 2"
+        },
+        {
+          "id": 5837281,
+          "date": "2026-11-26",
+          "home": "Doncaster",
+          "away": "Huddersfield",
+          "score": "2 - 3"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "Select Car Leasing Stadium",
+      "city": "Reading, Berkshire",
+      "country": "England",
+      "lat": 51.42237978,
+      "long": -0.982643366,
+      "capacity": 24200,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Lewis Sandoe",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001081120,
+      "leagueId": 117,
+      "leagueName": "National League",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 16,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 3.63,
+          "valueType": "perMatch",
+          "average": 3.94,
+          "total": 58,
+          "averageType": "average",
+          "fillPercentage": 44.71,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 0,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 2,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 3,
+          "valueType": "total"
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T20:00",
+      "temp_c": 13.4,
+      "precip_mm": 0.0,
+      "wind_kmh": 23.0,
+      "gust_kmh": 42.8,
+      "humidity_pct": 92
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 28
+    },
+    "planches": [
+      "13_reading_vs_doncaster_rovers_01_faits_et_tendances.png",
+      "13_reading_vs_doncaster_rovers_02_stats_domicile.png",
+      "13_reading_vs_doncaster_rovers_03_stats_exterieur.png",
+      "13_reading_vs_doncaster_rovers_04_pression_domicile.png",
+      "13_reading_vs_doncaster_rovers_05_pression_exterieur.png"
+    ]
+  },
+  "14_accrington_stanley_vs_crewe_alexandra": {
+    "index": 14,
+    "match_id": 5838063,
+    "league": "League Two",
+    "kickoff_utc": "2026-12-01T19:45:00.000Z",
+    "home": {
+      "id": 8671,
+      "name": "Accrington Stanley",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5838011,
+          "date": "2026-10-24",
+          "home": "Rochdale",
+          "away": "Accrington",
+          "score": "0 - 5"
+        },
+        {
+          "id": 5838015,
+          "date": "2026-10-31",
+          "home": "Accrington",
+          "away": "Northampton",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5838032,
+          "date": "2026-11-14",
+          "home": "Port Vale",
+          "away": "Accrington",
+          "score": "4 - 2"
+        },
+        {
+          "id": 5838039,
+          "date": "2026-11-21",
+          "home": "Accrington",
+          "away": "Salford",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5838055,
+          "date": "2026-11-28",
+          "home": "Fleetwood",
+          "away": "Accrington",
+          "score": "1 - 1"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 9784,
+      "name": "Crewe Alexandra",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5838006,
+          "date": "2026-10-24",
+          "home": "Chesterfield",
+          "away": "Crewe",
+          "score": "5 - 1"
+        },
+        {
+          "id": 5838017,
+          "date": "2026-10-31",
+          "home": "Crewe",
+          "away": "Barnet",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5838029,
+          "date": "2026-11-14",
+          "home": "Crewe",
+          "away": "Newport",
+          "score": "2 - 2"
+        },
+        {
+          "id": 5838044,
+          "date": "2026-11-21",
+          "home": "Gillingham",
+          "away": "Crewe",
+          "score": "3 - 3"
+        },
+        {
+          "id": 5838053,
+          "date": "2026-11-28",
+          "home": "Crewe",
+          "away": "Grimsby",
+          "score": "2 - 3"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "Wham Stadium",
+      "city": "Accrington, Lancashire",
+      "country": "England",
+      "lat": 53.765400812,
+      "long": -2.37106204,
+      "capacity": 5397,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Zac Kennard-Kettle",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001075415,
+      "leagueId": 117,
+      "leagueName": "National League",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 20,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 3.5,
+          "valueType": "perMatch",
+          "average": 3.94,
+          "total": 70,
+          "averageType": "below",
+          "fillPercentage": 42.58,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 0,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 1,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 5,
+          "valueType": "total"
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T19:00",
+      "temp_c": 13.5,
+      "precip_mm": 0.1,
+      "wind_kmh": 23.0,
+      "gust_kmh": 46.4,
+      "humidity_pct": 89
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 23
+    },
+    "planches": [
+      "14_accrington_stanley_vs_crewe_alexandra_01_faits_et_tendances.png",
+      "14_accrington_stanley_vs_crewe_alexandra_02_stats_domicile.png",
+      "14_accrington_stanley_vs_crewe_alexandra_03_stats_exterieur.png",
+      "14_accrington_stanley_vs_crewe_alexandra_04_pression_domicile.png",
+      "14_accrington_stanley_vs_crewe_alexandra_05_pression_exterieur.png"
+    ]
+  },
+  "15_barnet_vs_rotherham_united": {
+    "index": 15,
+    "match_id": 5838064,
+    "league": "League Two",
+    "kickoff_utc": "2026-12-01T19:45:00.000Z",
+    "home": {
+      "id": 8175,
+      "name": "Barnet",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5837956,
+          "date": "2026-10-27",
+          "home": "Barnet",
+          "away": "York City",
+          "score": "3 - 1"
+        },
+        {
+          "id": 5838017,
+          "date": "2026-10-31",
+          "home": "Crewe",
+          "away": "Barnet",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5838040,
+          "date": "2026-11-21",
+          "home": "Barnet",
+          "away": "Port Vale",
+          "score": "2 - 1"
+        },
+        {
+          "id": 5837945,
+          "date": "2026-11-24",
+          "home": "Crawley",
+          "away": "Barnet",
+          "score": "0 - 0"
+        },
+        {
+          "id": 5838057,
+          "date": "2026-11-28",
+          "home": "Rochdale",
+          "away": "Barnet",
+          "score": "2 - 1"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 8119,
+      "name": "Rotherham United",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5838000,
+          "date": "2026-10-20",
+          "home": "Rotherham",
+          "away": "Newport",
+          "score": "2 - 2"
+        },
+        {
+          "id": 5838012,
+          "date": "2026-10-24",
+          "home": "Rotherham",
+          "away": "Shrewsbury",
+          "score": "3 - 3"
+        },
+        {
+          "id": 5838025,
+          "date": "2026-10-31",
+          "home": "Swindon",
+          "away": "Rotherham",
+          "score": "2 - 1"
+        },
+        {
+          "id": 5838045,
+          "date": "2026-11-21",
+          "home": "Grimsby",
+          "away": "Rotherham",
+          "score": "0 - 0"
+        },
+        {
+          "id": 5838058,
+          "date": "2026-11-28",
+          "home": "Rotherham",
+          "away": "Oldham",
+          "score": "5 - 0"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "The Hive Stadium",
+      "city": "London",
+      "country": "England",
+      "lat": 51.602622431,
+      "long": -0.291717052,
+      "capacity": 6418,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "James Durkin",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001081530,
+      "leagueId": 117,
+      "leagueName": "National League",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 20,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 4.4,
+          "valueType": "perMatch",
+          "average": 3.94,
+          "total": 88,
+          "averageType": "above",
+          "fillPercentage": 57.91,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 3,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 2,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 4,
+          "valueType": "total"
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T19:00",
+      "temp_c": 13.2,
+      "precip_mm": 0.1,
+      "wind_kmh": 23.0,
+      "gust_kmh": 45.7,
+      "humidity_pct": 95
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 32
+    },
+    "planches": [
+      "15_barnet_vs_rotherham_united_01_faits_et_tendances.png",
+      "15_barnet_vs_rotherham_united_02_stats_domicile.png",
+      "15_barnet_vs_rotherham_united_03_stats_exterieur.png",
+      "15_barnet_vs_rotherham_united_04_pression_domicile.png",
+      "15_barnet_vs_rotherham_united_05_pression_exterieur.png"
+    ]
+  },
+  "16_cheltenham_town_vs_rochdale": {
+    "index": 16,
+    "match_id": 5838065,
+    "league": "League Two",
+    "kickoff_utc": "2026-12-01T19:45:00.000Z",
+    "home": {
+      "id": 8680,
+      "name": "Cheltenham Town",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5838005,
+          "date": "2026-10-24",
+          "home": "Cheltenham",
+          "away": "Newport",
+          "score": "1 - 0"
+        },
+        {
+          "id": 5838026,
+          "date": "2026-10-31",
+          "home": "Tranmere",
+          "away": "Cheltenham",
+          "score": "3 - 1"
+        },
+        {
+          "id": 5838030,
+          "date": "2026-11-14",
+          "home": "Exeter",
+          "away": "Cheltenham",
+          "score": "1 - 0"
+        },
+        {
+          "id": 5838041,
+          "date": "2026-11-21",
+          "home": "Cheltenham",
+          "away": "Bristol Rovers",
+          "score": "0 - 3"
+        },
+        {
+          "id": 5838060,
+          "date": "2026-11-28",
+          "home": "Shrewsbury",
+          "away": "Cheltenham",
+          "score": "1 - 3"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 8493,
+      "name": "Rochdale",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5838011,
+          "date": "2026-10-24",
+          "home": "Rochdale",
+          "away": "Accrington",
+          "score": "0 - 5"
+        },
+        {
+          "id": 5838022,
+          "date": "2026-10-31",
+          "home": "Port Vale",
+          "away": "Rochdale",
+          "score": "4 - 2"
+        },
+        {
+          "id": 5838033,
+          "date": "2026-11-14",
+          "home": "Rochdale",
+          "away": "York City",
+          "score": "0 - 1"
+        },
+        {
+          "id": 5838047,
+          "date": "2026-11-21",
+          "home": "Northampton",
+          "away": "Rochdale",
+          "score": "3 - 2"
+        },
+        {
+          "id": 5838057,
+          "date": "2026-11-28",
+          "home": "Rochdale",
+          "away": "Barnet",
+          "score": "2 - 1"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "EV Charger Points Stadium",
+      "city": "Cheltenham, Gloucestershire",
+      "country": "England",
+      "lat": 51.906166225,
+      "long": -2.060196698,
+      "capacity": 7066,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Sam Mulhall",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001072932,
+      "leagueId": 9084,
+      "leagueName": "Premier League 2",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 11,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 5.27,
+          "valueType": "perMatch",
+          "average": 4.11,
+          "total": 58,
+          "averageType": "above",
+          "fillPercentage": 64.17,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 2,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 1,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 6,
+          "valueType": "total"
+        },
+        {
+          "type": "fouls",
+          "value": 27,
+          "valueType": "perMatch",
+          "average": 23.92,
+          "total": 297,
+          "averageType": "above",
+          "fillPercentage": 65.55,
+          "averagePercentage": 50
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T19:00",
+      "temp_c": 14.2,
+      "precip_mm": 0.1,
+      "wind_kmh": 27.0,
+      "gust_kmh": 51.5,
+      "humidity_pct": 88
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 25
+    },
+    "planches": [
+      "16_cheltenham_town_vs_rochdale_01_faits_et_tendances.png",
+      "16_cheltenham_town_vs_rochdale_02_stats_domicile.png",
+      "16_cheltenham_town_vs_rochdale_03_stats_exterieur.png",
+      "16_cheltenham_town_vs_rochdale_04_pression_domicile.png",
+      "16_cheltenham_town_vs_rochdale_05_pression_exterieur.png"
+    ]
+  },
+  "17_chesterfield_vs_exeter_city": {
+    "index": 17,
+    "match_id": 5838066,
+    "league": "League Two",
+    "kickoff_utc": "2026-12-01T19:45:00.000Z",
+    "home": {
+      "id": 9786,
+      "name": "Chesterfield",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5838006,
+          "date": "2026-10-24",
+          "home": "Chesterfield",
+          "away": "Crewe",
+          "score": "5 - 1"
+        },
+        {
+          "id": 5838020,
+          "date": "2026-10-30",
+          "home": "Newport",
+          "away": "Chesterfield",
+          "score": "4 - 1"
+        },
+        {
+          "id": 5838027,
+          "date": "2026-11-14",
+          "home": "Bristol Rovers",
+          "away": "Chesterfield",
+          "score": "0 - 2"
+        },
+        {
+          "id": 5838042,
+          "date": "2026-11-21",
+          "home": "Chesterfield",
+          "away": "Shrewsbury",
+          "score": "4 - 1"
+        },
+        {
+          "id": 5838061,
+          "date": "2026-11-28",
+          "home": "Swindon",
+          "away": "Chesterfield",
+          "score": "0 - 2"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 9833,
+      "name": "Exeter City",
+      "rest_h": 79.2,
+      "last5": [
+        {
+          "id": 5838008,
+          "date": "2026-10-24",
+          "home": "Exeter",
+          "away": "Fleetwood",
+          "score": "2 - 1"
+        },
+        {
+          "id": 5838023,
+          "date": "2026-10-31",
+          "home": "Salford",
+          "away": "Exeter",
+          "score": "2 - 1"
+        },
+        {
+          "id": 5838030,
+          "date": "2026-11-14",
+          "home": "Exeter",
+          "away": "Cheltenham",
+          "score": "1 - 0"
+        },
+        {
+          "id": 5838048,
+          "date": "2026-11-21",
+          "home": "Oldham",
+          "away": "Exeter",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5838054,
+          "date": "2026-11-28",
+          "home": "Exeter",
+          "away": "Crawley",
+          "score": "0 - 0"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "SMH Group Stadium",
+      "city": "Chesterfield, Derbyshire",
+      "country": "England",
+      "lat": 53.253590086,
+      "long": -1.426194906,
+      "capacity": 10338,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Simon Mather",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001070872,
+      "leagueId": 108,
+      "leagueName": "League One",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 34,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 4.12,
+          "valueType": "perMatch",
+          "average": 3.77,
+          "total": 140,
+          "averageType": "above",
+          "fillPercentage": 56.25,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 3,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 2,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 15,
+          "valueType": "total"
+        },
+        {
+          "type": "fouls",
+          "value": 22.44,
+          "valueType": "perMatch",
+          "average": 23.18,
+          "total": 763,
+          "averageType": "average",
+          "fillPercentage": 42.89,
+          "averagePercentage": 50
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T19:00",
+      "temp_c": 14.4,
+      "precip_mm": 0.0,
+      "wind_kmh": 23.0,
+      "gust_kmh": 46.8,
+      "humidity_pct": 87
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 19
+    },
+    "planches": [
+      "17_chesterfield_vs_exeter_city_01_faits_et_tendances.png",
+      "17_chesterfield_vs_exeter_city_02_stats_domicile.png",
+      "17_chesterfield_vs_exeter_city_03_stats_exterieur.png",
+      "17_chesterfield_vs_exeter_city_04_pression_domicile.png",
+      "17_chesterfield_vs_exeter_city_05_pression_exterieur.png"
+    ]
+  },
+  "18_crawley_town_vs_port_vale": {
+    "index": 18,
+    "match_id": 5838067,
+    "league": "League Two",
+    "kickoff_utc": "2026-12-01T19:45:00.000Z",
+    "home": {
+      "id": 8647,
+      "name": "Crawley Town",
+      "rest_h": 79.2,
+      "last5": [
+        {
+          "id": 5838007,
+          "date": "2026-10-24",
+          "home": "Crawley",
+          "away": "Tranmere",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5838021,
+          "date": "2026-10-31",
+          "home": "Oldham",
+          "away": "Crawley",
+          "score": "0 - 1"
+        },
+        {
+          "id": 5838043,
+          "date": "2026-11-21",
+          "home": "Crawley",
+          "away": "Fleetwood",
+          "score": "2 - 1"
+        },
+        {
+          "id": 5837945,
+          "date": "2026-11-24",
+          "home": "Crawley",
+          "away": "Barnet",
+          "score": "0 - 0"
+        },
+        {
+          "id": 5838054,
+          "date": "2026-11-28",
+          "home": "Exeter",
+          "away": "Crawley",
+          "score": "0 - 0"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 9799,
+      "name": "Port Vale",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5838022,
+          "date": "2026-10-31",
+          "home": "Port Vale",
+          "away": "Rochdale",
+          "score": "4 - 2"
+        },
+        {
+          "id": 5838032,
+          "date": "2026-11-14",
+          "home": "Port Vale",
+          "away": "Accrington",
+          "score": "4 - 2"
+        },
+        {
+          "id": 5838040,
+          "date": "2026-11-21",
+          "home": "Barnet",
+          "away": "Port Vale",
+          "score": "2 - 1"
+        },
+        {
+          "id": 5837949,
+          "date": "2026-11-24",
+          "home": "Port Vale",
+          "away": "Northampton",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5838056,
+          "date": "2026-11-28",
+          "home": "Port Vale",
+          "away": "Newport",
+          "score": "3 - 2"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "Broadfield Stadium",
+      "city": "Crawley, West Sussex",
+      "country": "England",
+      "lat": 51.099705388,
+      "long": -0.194768608,
+      "capacity": 6134,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Dean Whitestone",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001071352,
+      "leagueId": 108,
+      "leagueName": "League One",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 11,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 2.91,
+          "valueType": "perMatch",
+          "average": 3.77,
+          "total": 32,
+          "averageType": "below",
+          "fillPercentage": 34.45,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 0,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 0,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 1,
+          "valueType": "total"
+        },
+        {
+          "type": "fouls",
+          "value": 22.45,
+          "valueType": "perMatch",
+          "average": 23.18,
+          "total": 247,
+          "averageType": "average",
+          "fillPercentage": 43.02,
+          "averagePercentage": 50
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T19:00",
+      "temp_c": 12.9,
+      "precip_mm": 0.1,
+      "wind_kmh": 23.8,
+      "gust_kmh": 47.2,
+      "humidity_pct": 96
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 32
+    },
+    "planches": [
+      "18_crawley_town_vs_port_vale_01_faits_et_tendances.png",
+      "18_crawley_town_vs_port_vale_02_stats_domicile.png",
+      "18_crawley_town_vs_port_vale_03_stats_exterieur.png",
+      "18_crawley_town_vs_port_vale_04_pression_domicile.png",
+      "18_crawley_town_vs_port_vale_05_pression_exterieur.png"
+    ]
+  },
+  "19_gillingham_vs_swindon_town": {
+    "index": 19,
+    "match_id": 5838068,
+    "league": "League Two",
+    "kickoff_utc": "2026-12-01T19:45:00.000Z",
+    "home": {
+      "id": 10173,
+      "name": "Gillingham",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5838009,
+          "date": "2026-10-24",
+          "home": "Gillingham",
+          "away": "Grimsby",
+          "score": "1 - 4"
+        },
+        {
+          "id": 5838024,
+          "date": "2026-10-31",
+          "home": "Shrewsbury",
+          "away": "Gillingham",
+          "score": "1 - 2"
+        },
+        {
+          "id": 5838028,
+          "date": "2026-11-14",
+          "home": "Colchester",
+          "away": "Gillingham",
+          "score": "2 - 0"
+        },
+        {
+          "id": 5838044,
+          "date": "2026-11-21",
+          "home": "Gillingham",
+          "away": "Crewe",
+          "score": "3 - 3"
+        },
+        {
+          "id": 5838059,
+          "date": "2026-11-28",
+          "home": "Salford",
+          "away": "Gillingham",
+          "score": "1 - 2"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 9795,
+      "name": "Swindon Town",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5838004,
+          "date": "2026-10-24",
+          "home": "Bristol Rovers",
+          "away": "Swindon",
+          "score": "0 - 0"
+        },
+        {
+          "id": 5838025,
+          "date": "2026-10-31",
+          "home": "Swindon",
+          "away": "Rotherham",
+          "score": "2 - 1"
+        },
+        {
+          "id": 5838037,
+          "date": "2026-11-14",
+          "home": "Swindon",
+          "away": "Grimsby",
+          "score": "1 - 4"
+        },
+        {
+          "id": 5838046,
+          "date": "2026-11-21",
+          "home": "Newport",
+          "away": "Swindon",
+          "score": "2 - 0"
+        },
+        {
+          "id": 5838061,
+          "date": "2026-11-28",
+          "home": "Swindon",
+          "away": "Chesterfield",
+          "score": "0 - 2"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "Priestfield Stadium",
+      "city": "Gillingham, Kent",
+      "country": "England",
+      "lat": 51.384236275,
+      "long": 0.560730547,
+      "capacity": 11582,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Scott Jackson",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001081151,
+      "leagueId": 117,
+      "leagueName": "National League",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 14,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 3.86,
+          "valueType": "perMatch",
+          "average": 3.94,
+          "total": 54,
+          "averageType": "average",
+          "fillPercentage": 48.66,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 0,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 0,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 5,
+          "valueType": "total"
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T19:00",
+      "temp_c": 13.2,
+      "precip_mm": 0.0,
+      "wind_kmh": 22.0,
+      "gust_kmh": 42.8,
+      "humidity_pct": 92
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 32
+    },
+    "planches": [
+      "19_gillingham_vs_swindon_town_01_faits_et_tendances.png",
+      "19_gillingham_vs_swindon_town_02_stats_domicile.png",
+      "19_gillingham_vs_swindon_town_03_stats_exterieur.png",
+      "19_gillingham_vs_swindon_town_04_pression_domicile.png",
+      "19_gillingham_vs_swindon_town_05_pression_exterieur.png"
+    ]
+  },
+  "20_grimsby_town_vs_colchester_united": {
+    "index": 20,
+    "match_id": 5838069,
+    "league": "League Two",
+    "kickoff_utc": "2026-12-01T19:45:00.000Z",
+    "home": {
+      "id": 10005,
+      "name": "Grimsby Town",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5838009,
+          "date": "2026-10-24",
+          "home": "Gillingham",
+          "away": "Grimsby",
+          "score": "1 - 4"
+        },
+        {
+          "id": 5838019,
+          "date": "2026-10-31",
+          "home": "Grimsby",
+          "away": "York City",
+          "score": "5 - 2"
+        },
+        {
+          "id": 5838037,
+          "date": "2026-11-14",
+          "home": "Swindon",
+          "away": "Grimsby",
+          "score": "1 - 4"
+        },
+        {
+          "id": 5838045,
+          "date": "2026-11-21",
+          "home": "Grimsby",
+          "away": "Rotherham",
+          "score": "0 - 0"
+        },
+        {
+          "id": 5838053,
+          "date": "2026-11-28",
+          "home": "Crewe",
+          "away": "Grimsby",
+          "score": "2 - 3"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 8416,
+      "name": "Colchester United",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5838010,
+          "date": "2026-10-24",
+          "home": "Northampton",
+          "away": "Colchester",
+          "score": "2 - 0"
+        },
+        {
+          "id": 5838016,
+          "date": "2026-10-31",
+          "home": "Colchester",
+          "away": "Walsall",
+          "score": "1 - 3"
+        },
+        {
+          "id": 5838028,
+          "date": "2026-11-14",
+          "home": "Colchester",
+          "away": "Gillingham",
+          "score": "2 - 0"
+        },
+        {
+          "id": 5838049,
+          "date": "2026-11-21",
+          "home": "Tranmere",
+          "away": "Colchester",
+          "score": "2 - 1"
+        },
+        {
+          "id": 5838052,
+          "date": "2026-11-28",
+          "home": "Colchester",
+          "away": "York City",
+          "score": "2 - 1"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "Blundell Park",
+      "city": "Cleethorpes, North East Lincolns",
+      "country": "England",
+      "lat": 53.570208363,
+      "long": -0.04655242,
+      "capacity": 9546,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Robert Massey-Ellis",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001076224,
+      "leagueId": 117,
+      "leagueName": "National League",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 31,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 3.71,
+          "valueType": "perMatch",
+          "average": 3.94,
+          "total": 115,
+          "averageType": "average",
+          "fillPercentage": 46.15,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 4,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 3,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 9,
+          "valueType": "total"
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T19:00",
+      "temp_c": 14.3,
+      "precip_mm": 0.1,
+      "wind_kmh": 26.3,
+      "gust_kmh": 51.5,
+      "humidity_pct": 88
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 36
+    },
+    "planches": [
+      "20_grimsby_town_vs_colchester_united_01_faits_et_tendances.png",
+      "20_grimsby_town_vs_colchester_united_02_stats_domicile.png",
+      "20_grimsby_town_vs_colchester_united_03_stats_exterieur.png",
+      "20_grimsby_town_vs_colchester_united_04_pression_domicile.png",
+      "20_grimsby_town_vs_colchester_united_05_pression_exterieur.png"
+    ]
+  },
+  "21_newport_county_vs_walsall": {
+    "index": 21,
+    "match_id": 5838070,
+    "league": "League Two",
+    "kickoff_utc": "2026-12-01T19:45:00.000Z",
+    "home": {
+      "id": 10262,
+      "name": "Newport County",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5838005,
+          "date": "2026-10-24",
+          "home": "Cheltenham",
+          "away": "Newport",
+          "score": "1 - 0"
+        },
+        {
+          "id": 5838020,
+          "date": "2026-10-30",
+          "home": "Newport",
+          "away": "Chesterfield",
+          "score": "4 - 1"
+        },
+        {
+          "id": 5838029,
+          "date": "2026-11-14",
+          "home": "Crewe",
+          "away": "Newport",
+          "score": "2 - 2"
+        },
+        {
+          "id": 5838046,
+          "date": "2026-11-21",
+          "home": "Newport",
+          "away": "Swindon",
+          "score": "2 - 0"
+        },
+        {
+          "id": 5838056,
+          "date": "2026-11-28",
+          "home": "Port Vale",
+          "away": "Newport",
+          "score": "3 - 2"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 10006,
+      "name": "Walsall",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5838001,
+          "date": "2026-10-20",
+          "home": "Walsall",
+          "away": "Oldham",
+          "score": "3 - 0"
+        },
+        {
+          "id": 5838013,
+          "date": "2026-10-26",
+          "home": "Walsall",
+          "away": "Salford",
+          "score": "2 - 4"
+        },
+        {
+          "id": 5838016,
+          "date": "2026-10-31",
+          "home": "Colchester",
+          "away": "Walsall",
+          "score": "1 - 3"
+        },
+        {
+          "id": 5838050,
+          "date": "2026-11-21",
+          "home": "York City",
+          "away": "Walsall",
+          "score": "0 - 0"
+        },
+        {
+          "id": 5838062,
+          "date": "2026-11-28",
+          "home": "Walsall",
+          "away": "Northampton",
+          "score": "3 - 0"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "Rodney Parade",
+      "city": "Newport (Casnewydd)",
+      "country": "Wales",
+      "lat": 51.588229657,
+      "long": -2.987908423,
+      "capacity": 11676,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Matthew Russell",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001072924,
+      "leagueId": 109,
+      "leagueName": "League Two",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 13,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 3.46,
+          "valueType": "perMatch",
+          "average": 3.95,
+          "total": 45,
+          "averageType": "below",
+          "fillPercentage": 41.71,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 1,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 0,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 4,
+          "valueType": "total"
+        },
+        {
+          "type": "fouls",
+          "value": 27.85,
+          "valueType": "perMatch",
+          "average": 23.37,
+          "total": 362,
+          "averageType": "above",
+          "fillPercentage": 80.38,
+          "averagePercentage": 50
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T19:00",
+      "temp_c": 13.3,
+      "precip_mm": 0.0,
+      "wind_kmh": 18.7,
+      "gust_kmh": 40.0,
+      "humidity_pct": 92
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 27
+    },
+    "planches": [
+      "21_newport_county_vs_walsall_01_faits_et_tendances.png",
+      "21_newport_county_vs_walsall_02_stats_domicile.png",
+      "21_newport_county_vs_walsall_03_stats_exterieur.png",
+      "21_newport_county_vs_walsall_04_pression_domicile.png",
+      "21_newport_county_vs_walsall_05_pression_exterieur.png"
+    ]
+  },
+  "22_northampton_town_vs_fleetwood_town": {
+    "index": 22,
+    "match_id": 5838071,
+    "league": "League Two",
+    "kickoff_utc": "2026-12-01T19:45:00.000Z",
+    "home": {
+      "id": 8651,
+      "name": "Northampton Town",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5837963,
+          "date": "2026-11-03",
+          "home": "Northampton",
+          "away": "Oldham",
+          "score": "0 - 1"
+        },
+        {
+          "id": 5838035,
+          "date": "2026-11-14",
+          "home": "Salford",
+          "away": "Northampton",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5838047,
+          "date": "2026-11-21",
+          "home": "Northampton",
+          "away": "Rochdale",
+          "score": "3 - 2"
+        },
+        {
+          "id": 5837949,
+          "date": "2026-11-24",
+          "home": "Port Vale",
+          "away": "Northampton",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5838062,
+          "date": "2026-11-28",
+          "home": "Walsall",
+          "away": "Northampton",
+          "score": "3 - 0"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 45723,
+      "name": "Fleetwood Town",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5838008,
+          "date": "2026-10-24",
+          "home": "Exeter",
+          "away": "Fleetwood",
+          "score": "2 - 1"
+        },
+        {
+          "id": 5838018,
+          "date": "2026-10-31",
+          "home": "Fleetwood",
+          "away": "Bristol Rovers",
+          "score": "3 - 1"
+        },
+        {
+          "id": 5838031,
+          "date": "2026-11-14",
+          "home": "Fleetwood",
+          "away": "Tranmere",
+          "score": "1 - 0"
+        },
+        {
+          "id": 5838043,
+          "date": "2026-11-21",
+          "home": "Crawley",
+          "away": "Fleetwood",
+          "score": "2 - 1"
+        },
+        {
+          "id": 5838055,
+          "date": "2026-11-28",
+          "home": "Fleetwood",
+          "away": "Accrington",
+          "score": "1 - 1"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "Sixfields Stadium",
+      "city": "Northampton, East Midlands",
+      "country": "England",
+      "lat": 52.235185356,
+      "long": -0.93356967,
+      "capacity": 8203,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Darren Drysdale",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001071371,
+      "leagueId": 108,
+      "leagueName": "League One",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 29,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 3.72,
+          "valueType": "perMatch",
+          "average": 3.77,
+          "total": 108,
+          "averageType": "average",
+          "fillPercentage": 49.15,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 3,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 2,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 6,
+          "valueType": "total"
+        },
+        {
+          "type": "fouls",
+          "value": 21.86,
+          "valueType": "perMatch",
+          "average": 23.18,
+          "total": 634,
+          "averageType": "below",
+          "fillPercentage": 37.3,
+          "averagePercentage": 50
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T19:00",
+      "temp_c": 13.7,
+      "precip_mm": 0.1,
+      "wind_kmh": 27.4,
+      "gust_kmh": 52.2,
+      "humidity_pct": 91
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 22
+    },
+    "planches": [
+      "22_northampton_town_vs_fleetwood_town_01_faits_et_tendances.png",
+      "22_northampton_town_vs_fleetwood_town_02_stats_domicile.png",
+      "22_northampton_town_vs_fleetwood_town_03_stats_exterieur.png",
+      "22_northampton_town_vs_fleetwood_town_04_pression_domicile.png",
+      "22_northampton_town_vs_fleetwood_town_05_pression_exterieur.png"
+    ]
+  },
+  "23_oldham_athletic_vs_bristol_rovers": {
+    "index": 23,
+    "match_id": 5838072,
+    "league": "League Two",
+    "kickoff_utc": "2026-12-01T19:45:00.000Z",
+    "home": {
+      "id": 9785,
+      "name": "Oldham Athletic",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5838021,
+          "date": "2026-10-31",
+          "home": "Oldham",
+          "away": "Crawley",
+          "score": "0 - 1"
+        },
+        {
+          "id": 5837963,
+          "date": "2026-11-03",
+          "home": "Northampton",
+          "away": "Oldham",
+          "score": "0 - 1"
+        },
+        {
+          "id": 5838036,
+          "date": "2026-11-14",
+          "home": "Shrewsbury",
+          "away": "Oldham",
+          "score": "2 - 1"
+        },
+        {
+          "id": 5838048,
+          "date": "2026-11-21",
+          "home": "Oldham",
+          "away": "Exeter",
+          "score": "1 - 1"
+        },
+        {
+          "id": 5838058,
+          "date": "2026-11-28",
+          "home": "Rotherham",
+          "away": "Oldham",
+          "score": "5 - 0"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 10104,
+      "name": "Bristol Rovers",
+      "rest_h": 79.2,
+      "last5": [
+        {
+          "id": 5838004,
+          "date": "2026-10-24",
+          "home": "Bristol Rovers",
+          "away": "Swindon",
+          "score": "0 - 0"
+        },
+        {
+          "id": 5838018,
+          "date": "2026-10-31",
+          "home": "Fleetwood",
+          "away": "Bristol Rovers",
+          "score": "3 - 1"
+        },
+        {
+          "id": 5838027,
+          "date": "2026-11-14",
+          "home": "Bristol Rovers",
+          "away": "Chesterfield",
+          "score": "0 - 2"
+        },
+        {
+          "id": 5838041,
+          "date": "2026-11-21",
+          "home": "Cheltenham",
+          "away": "Bristol Rovers",
+          "score": "0 - 3"
+        },
+        {
+          "id": 5838051,
+          "date": "2026-11-28",
+          "home": "Bristol Rovers",
+          "away": "Tranmere",
+          "score": "1 - 3"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "Boundary Park",
+      "city": "Oldham, Greater Manchester",
+      "country": "England",
+      "lat": 53.555133049,
+      "long": -2.128485739,
+      "capacity": 13513,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Tom Reeves",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001071448,
+      "leagueId": 48,
+      "leagueName": "Championship",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 15,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 4.13,
+          "valueType": "perMatch",
+          "average": 3.81,
+          "total": 62,
+          "averageType": "above",
+          "fillPercentage": 58.93,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 1,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 0,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 4,
+          "valueType": "total"
+        },
+        {
+          "type": "fouls",
+          "value": 21.13,
+          "valueType": "perMatch",
+          "average": 21.99,
+          "total": 317,
+          "averageType": "below",
+          "fillPercentage": 43.84,
+          "averagePercentage": 50
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T19:00",
+      "temp_c": 13.5,
+      "precip_mm": 0.0,
+      "wind_kmh": 26.3,
+      "gust_kmh": 51.8,
+      "humidity_pct": 89
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 18
+    },
+    "planches": [
+      "23_oldham_athletic_vs_bristol_rovers_01_faits_et_tendances.png",
+      "23_oldham_athletic_vs_bristol_rovers_02_stats_domicile.png",
+      "23_oldham_athletic_vs_bristol_rovers_03_stats_exterieur.png",
+      "23_oldham_athletic_vs_bristol_rovers_04_pression_domicile.png",
+      "23_oldham_athletic_vs_bristol_rovers_05_pression_exterieur.png"
+    ]
+  },
+  "24_york_city_vs_shrewsbury_town": {
+    "index": 24,
+    "match_id": 5838074,
+    "league": "League Two",
+    "kickoff_utc": "2026-12-01T19:45:00.000Z",
+    "home": {
+      "id": 9916,
+      "name": "York City",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5837956,
+          "date": "2026-10-27",
+          "home": "Barnet",
+          "away": "York City",
+          "score": "3 - 1"
+        },
+        {
+          "id": 5838019,
+          "date": "2026-10-31",
+          "home": "Grimsby",
+          "away": "York City",
+          "score": "5 - 2"
+        },
+        {
+          "id": 5838033,
+          "date": "2026-11-14",
+          "home": "Rochdale",
+          "away": "York City",
+          "score": "0 - 1"
+        },
+        {
+          "id": 5838050,
+          "date": "2026-11-21",
+          "home": "York City",
+          "away": "Walsall",
+          "score": "0 - 0"
+        },
+        {
+          "id": 5838052,
+          "date": "2026-11-28",
+          "home": "Colchester",
+          "away": "York City",
+          "score": "2 - 1"
+        }
+      ],
+      "unavailable": []
+    },
+    "away": {
+      "id": 9896,
+      "name": "Shrewsbury Town",
+      "rest_h": 76.8,
+      "last5": [
+        {
+          "id": 5838012,
+          "date": "2026-10-24",
+          "home": "Rotherham",
+          "away": "Shrewsbury",
+          "score": "3 - 3"
+        },
+        {
+          "id": 5838024,
+          "date": "2026-10-31",
+          "home": "Shrewsbury",
+          "away": "Gillingham",
+          "score": "1 - 2"
+        },
+        {
+          "id": 5838036,
+          "date": "2026-11-14",
+          "home": "Shrewsbury",
+          "away": "Oldham",
+          "score": "2 - 1"
+        },
+        {
+          "id": 5838042,
+          "date": "2026-11-21",
+          "home": "Chesterfield",
+          "away": "Shrewsbury",
+          "score": "4 - 1"
+        },
+        {
+          "id": 5838060,
+          "date": "2026-11-28",
+          "home": "Shrewsbury",
+          "away": "Cheltenham",
+          "score": "1 - 3"
+        }
+      ],
+      "unavailable": []
+    },
+    "stadium": {
+      "name": "LNER Community Stadium",
+      "city": "York, North Yorkshire",
+      "country": "England",
+      "lat": 53.98433,
+      "long": -1.052936,
+      "capacity": 8500,
+      "surface": "grass"
+    },
+    "referee": {
+      "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+      "text": "Edward Duckworth",
+      "countryCode": "ENG",
+      "country": "England",
+      "id": 1001071637,
+      "leagueId": 108,
+      "leagueName": "League One",
+      "stats": [
+        {
+          "type": "matches",
+          "value": 31,
+          "valueType": "total"
+        },
+        {
+          "type": "yellowCards",
+          "value": 3.58,
+          "valueType": "perMatch",
+          "average": 3.77,
+          "total": 111,
+          "averageType": "average",
+          "fillPercentage": 46.56,
+          "averagePercentage": 50
+        },
+        {
+          "type": "redCards",
+          "value": 3,
+          "valueType": "total"
+        },
+        {
+          "type": "unknown",
+          "value": 4,
+          "valueType": "total"
+        },
+        {
+          "type": "penalties",
+          "value": 5,
+          "valueType": "total"
+        },
+        {
+          "type": "fouls",
+          "value": 22,
+          "valueType": "perMatch",
+          "average": 23.18,
+          "total": 682,
+          "averageType": "below",
+          "fillPercentage": 38.63,
+          "averagePercentage": 50
+        }
+      ]
+    },
+    "weather": {
+      "time_utc": "2026-12-01T19:00",
+      "temp_c": 14.4,
+      "precip_mm": 0.0,
+      "wind_kmh": 23.8,
+      "gust_kmh": 44.6,
+      "humidity_pct": 86
+    },
+    "sensors_verified": {
+      "xg": true,
+      "xgot": true,
+      "big_chances": true,
+      "corners": true,
+      "shots_count": 24
+    },
+    "planches": [
+      "24_york_city_vs_shrewsbury_town_01_faits_et_tendances.png",
+      "24_york_city_vs_shrewsbury_town_02_stats_domicile.png",
+      "24_york_city_vs_shrewsbury_town_03_stats_exterieur.png",
+      "24_york_city_vs_shrewsbury_town_04_pression_domicile.png",
+      "24_york_city_vs_shrewsbury_town_05_pression_exterieur.png"
+    ]
+  }
+}

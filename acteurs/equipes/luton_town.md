@@ -1,0 +1,14 @@
+# Luton Town — Équipe
+
+- **Contexte actuel** : League One (`2026/2027`), entraîneur `Jack Wilshere`, schéma `4-1-4-1` *(mis à jour le `2026-12-01`)*
+
+## Traits durables observés
+- **Régularité extérieure totale et menace sur penalty** : a marqué dans `9/9` déplacements au `01/12/2026` (`9/9` `1res` mi-temps extérieures avec but), crée `3,0` grosses occasions par match, et inscrit `19,4 %` (`6/31` avant le `01/12`) de ses buts sur penalty. Défense en revanche perméable sur coups de pied arrêtés (`33,3 %` avant le `01/12`).
+- **Mentalité combative et gestion froide en avance dehors (`Piste 19`)** : sait revenir au score quand menée (`2 - 1` à Burton, `2 - 2` contre Oxford) tout en verrouillant complètement ses `2es` mi-temps lorsqu'elle mène `2 - 0` à l'extérieur (`2 - 0` à Peterborough puis `0 - 2` dès la `29e` à Blackpool avec `0 - 0` après la pause et seulement `3` corners).
+
+## Tendances temporaires (à re-vérifier avant chaque match)
+- Série portée à `10` matchs sans défaite toutes compétitions confondues (`8` en League One) au `01/12/2026`, avec un onze très stable (`11/11` reconduit le `01/12`).
+
+## Journal des matchs marquants
+- **`28/11/2026` — Luton Town – Oxford United (`2 - 2`)** : Doublé sur penalty de `Nahki Wells` pour arracher un nul à domicile dans un match ouvert.
+- **`01/12/2026 (Post-match)` — Blackpool `0 - 2` Luton Town (`MT 0-2`)** : Avec son `11/11` intact sous pluie continue (`1,4` mm/h), punit immédiatement la charnière locale privée d'`Oliver Casey` (`Nahki Wells 16e`, `Isaiah Jones 29e`) puis verrouille la `2e` mi-temps (`63,6 %` de ballon, `16` tirs à `7`, `3 - 3` corners, `0 - 0` après la pause).

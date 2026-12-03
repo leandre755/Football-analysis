@@ -1,0 +1,12 @@
+# Carlos Vicens — Entraîneur
+
+- **Contexte actuel** : Olympique Lyonnais · Ligue 1 (`3` matchs dirigés fin novembre `2026`) *(mis à jour le `2026-11-29`)*
+
+## Traits durables observés
+- **Prudence initiale conditionnée à la stabilité du onze (`Piste 7`)** : verrouille ses deux premiers matchs lorsque son axe tient (`0 - 1` à Lille, `0 - 0` contre Lillestrøm), mais perd cette solidité dès qu'il change de schéma (`3-4-3` sans vrai avant-centre) avec une charnière bricolée et `71,8` heures de récupération.
+
+## Tendances temporaires (à re-vérifier avant chaque match)
+- **Frontière de non-activation de la `Piste 7` observée au `3e` match** : concède `3` buts et `4` grosses occasions face à Monaco (`0,35` contre `1,72` but attendu en `2e` mi-temps).
+
+## Journal des matchs marquants
+- **`29/11/2026` — Lyon `1 - 3` Monaco** : aligne un `3-4-3` sans avant-centre de métier avec `Felix Bacher` (`4,9`) dans une charnière inédite ; son équipe s'effondre physiquement après la pause.

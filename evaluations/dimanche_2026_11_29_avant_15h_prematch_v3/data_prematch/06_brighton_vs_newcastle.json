@@ -1,0 +1,3930 @@
+{
+  "schema_version": "prematch_v3.1",
+  "match_num": "06",
+  "match_id": "5795526",
+  "competition": {
+    "name": "Premier League",
+    "fotmob_league_id": 47,
+    "round": "12"
+  },
+  "timing_and_cutoff": {
+    "kickoff_utc": "2026-11-29T14:05:00Z",
+    "collection_utc": "2026-11-29T09:42:32Z",
+    "strict_pre_kickoff_ok": true,
+    "fotmob_started": false,
+    "fotmob_finished": false,
+    "fotmob_cancelled": false,
+    "lineup_status": "pre_h1"
+  },
+  "eligibility": {
+    "min_total_matches": 6,
+    "min_venue_matches": 3,
+    "home_total_in_comp": 11,
+    "home_at_home_in_comp": 5,
+    "away_total_in_comp": 11,
+    "away_at_away_in_comp": 5,
+    "eligible": true,
+    "exclusion_reason": null
+  },
+  "double_blind_audit": {
+    "odds_present": false,
+    "sanitizer_version": "fail_closed_multilingual_v3",
+    "post_audit_passed": true,
+    "rejected_press_items_count": 15
+  },
+  "stadium_and_weather": {
+    "stadium_name": "American Express Stadium",
+    "city": "Falmer, East Sussex",
+    "country": "England",
+    "lat": 50.861579551,
+    "lon": -0.083642006,
+    "altitude_m": 81.0,
+    "capacity": 32176,
+    "surface": "grass",
+    "retractable_roof": null,
+    "away_travel": {
+      "air_km": 468.9,
+      "road_km": 556.5,
+      "road_hours": 6.27,
+      "source": "club-env/OSRM"
+    },
+    "kickoff_weather_utc": {
+      "target_hour_utc": "2026-11-29T14:00:00Z",
+      "interpolation_note": "Kickoff at :05 UTC — bounding hours 14:00Z and 15:00Z provided",
+      "hour_before": {
+        "time_utc": "2026-11-29T14:00Z",
+        "temperature_c": 10.2,
+        "apparent_temperature_c": 7.0,
+        "precipitation_mmh": 0.0,
+        "wind_speed_kmh": 14.0,
+        "wind_gusts_kmh": 26.3,
+        "humidity_pct": 74
+      },
+      "hour_after": {
+        "time_utc": "2026-11-29T15:00Z",
+        "temperature_c": 9.7,
+        "apparent_temperature_c": 7.2,
+        "precipitation_mmh": 0.0,
+        "wind_speed_kmh": 10.4,
+        "wind_gusts_kmh": 20.2,
+        "humidity_pct": 80
+      },
+      "status": "OK",
+      "source": "Open-Meteo forecast timezone=UTC"
+    }
+  },
+  "referee": {
+    "name": "Simon Hooper",
+    "fotmob_id": 1001072137,
+    "country_code": "ENG",
+    "league_name": "Premier League",
+    "matches": 35,
+    "yellow_cards_per_match": 4.26,
+    "league_avg_yellow_cards": 3.87,
+    "yellow_cards_total": 149,
+    "red_cards_direct": 2,
+    "red_cards_second_yellow": 2,
+    "red_cards_total": 4,
+    "penalties_total": 8,
+    "penalties_per_match": 0.23,
+    "fouls_per_match": 21.31,
+    "league_avg_fouls": 21.98,
+    "existing_acteurs_file": null
+  },
+  "home": {
+    "team_id": 10204,
+    "name": "Brighton & Hove Albion",
+    "canonical_press_name": "Brighton & Hove Albion",
+    "coach": {
+      "current_name": "Fabian Hürzeler",
+      "matches_in_comp": 11,
+      "record_in_comp": "7W-1D-3L",
+      "piste_7_new_coach_active": false,
+      "coach_history": [
+        {
+          "season": "2026/2027",
+          "coach_name": "Fabian Hürzeler",
+          "league": "Premier League",
+          "wins": 7,
+          "draws": 1,
+          "losses": 3,
+          "points_per_game": 2,
+          "win_pct": 0.64
+        },
+        {
+          "season": "2025/2026",
+          "coach_name": "Fabian Hürzeler",
+          "league": "Premier League",
+          "wins": 14,
+          "draws": 11,
+          "losses": 13,
+          "points_per_game": 1.39,
+          "win_pct": 0.37
+        },
+        {
+          "season": "2024/2025",
+          "coach_name": "Fabian Hürzeler",
+          "league": "Premier League",
+          "wins": 16,
+          "draws": 13,
+          "losses": 9,
+          "points_per_game": 1.61,
+          "win_pct": 0.42
+        },
+        {
+          "season": "2023/2024",
+          "coach_name": "Roberto De Zerbi",
+          "league": "Premier League",
+          "wins": 12,
+          "draws": 12,
+          "losses": 14,
+          "points_per_game": 1.26,
+          "win_pct": 0.32
+        },
+        {
+          "season": "2022/2023",
+          "coach_name": "Roberto De Zerbi",
+          "league": "Premier League",
+          "wins": 14,
+          "draws": 7,
+          "losses": 11,
+          "points_per_game": 1.53,
+          "win_pct": 0.44
+        }
+      ]
+    },
+    "rest_and_fatigue_piste_5": {
+      "hours_since_last_match_all_comps": 68.3,
+      "last_match_all_comps": {
+        "match_id": "6112421",
+        "competition": "Conference League",
+        "utc_time": "2026-11-26T17:45:00Z",
+        "is_home": true,
+        "opponent": "Universitatea Craiova",
+        "score": "4 - 0"
+      },
+      "under_96h": true,
+      "recent_14d_matches_count": 2,
+      "line_by_line_minutes_last_midweek": {
+        "applicable": true,
+        "defense_midfield_starters_mins": [
+          {
+            "player_id": 107917,
+            "name": "Jason Steele",
+            "line": "gk",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 774448,
+            "name": "Ferdi Kadıoğlu",
+            "line": "def",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 951921,
+            "name": "Michael Svoboda",
+            "line": "def",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 796974,
+            "name": "Pascal Struijk",
+            "line": "def",
+            "minutes_played": 62
+          },
+          {
+            "player_id": 1134871,
+            "name": "Maxim De Cuyper",
+            "line": "def",
+            "minutes_played": 45
+          },
+          {
+            "player_id": 1251334,
+            "name": "Jack Hinshelwood",
+            "line": "mid",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 1586552,
+            "name": "Chema Andrés",
+            "line": "mid",
+            "minutes_played": 45
+          },
+          {
+            "player_id": 167008,
+            "name": "Pascal Groß",
+            "line": "mid",
+            "minutes_played": 72
+          }
+        ],
+        "attack_starters_mins": [
+          {
+            "player_id": 866686,
+            "name": "Matthew O'Riley",
+            "line": "att",
+            "minutes_played": 45
+          },
+          {
+            "player_id": 1561249,
+            "name": "Charalampos Kostoulas",
+            "line": "att",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 1215410,
+            "name": "Ibrahim Osman",
+            "line": "att",
+            "minutes_played": 90
+          }
+        ]
+      }
+    },
+    "season_splits": {
+      "home": {
+        "n": 5,
+        "wdl": "4 - 1 - 0",
+        "win_pct": "80 %",
+        "points_total": 13,
+        "points_per_match": 2.6,
+        "goals": "15 : 1",
+        "avg_gf": 3.0,
+        "avg_ga": 0.2,
+        "btts": "20 %",
+        "cs": "80 %",
+        "fts": "0 %",
+        "h1_goals": "11 : 1",
+        "h1_gf_avg": 2.2,
+        "h1_ga_avg": 0.2,
+        "h1_any": "100 %",
+        "h1_sc_conc": "80 % / 20 %",
+        "h2_goals": "4 : 0",
+        "h2_gf_avg": 0.8,
+        "h2_ga_avg": 0.0,
+        "h2_any": "60 %",
+        "h2_sc_conc": "60 % / 0 %",
+        "gf_dist": {
+          "0": "0 %",
+          "1": "20 %",
+          "2": "20 %",
+          "3": "20 %",
+          "4+": "40 %"
+        },
+        "ga_dist": {
+          "0": "80 %",
+          "1": "20 %",
+          "2": "0 %",
+          "3+": "0 %"
+        },
+        "corners_avg_for_against": [
+          6.4,
+          4.4
+        ],
+        "big_chances_avg_for_against": [
+          3.6,
+          1.6
+        ],
+        "yellows_avg": 3.0,
+        "reds_total": 0,
+        "fouls_avg": 12.4
+      },
+      "away": {
+        "n": 6,
+        "wdl": "3 - 0 - 3",
+        "win_pct": "50 %",
+        "points_total": 9,
+        "points_per_match": 1.5,
+        "goals": "11 : 8",
+        "avg_gf": 1.83,
+        "avg_ga": 1.33,
+        "btts": "17 %",
+        "cs": "50 %",
+        "fts": "33 %",
+        "h1_goals": "3 : 5",
+        "h1_gf_avg": 0.5,
+        "h1_ga_avg": 0.83,
+        "h1_any": "67 %",
+        "h1_sc_conc": "50 % / 33 %",
+        "h2_goals": "8 : 3",
+        "h2_gf_avg": 1.33,
+        "h2_ga_avg": 0.5,
+        "h2_any": "67 %",
+        "h2_sc_conc": "50 % / 33 %",
+        "gf_dist": {
+          "0": "33 %",
+          "1": "17 %",
+          "2": "17 %",
+          "3": "17 %",
+          "4+": "17 %"
+        },
+        "ga_dist": {
+          "0": "50 %",
+          "1": "0 %",
+          "2": "33 %",
+          "3+": "17 %"
+        },
+        "corners_avg_for_against": [
+          3.83,
+          5.17
+        ],
+        "big_chances_avg_for_against": [
+          4.33,
+          2.83
+        ],
+        "yellows_avg": 1.83,
+        "reds_total": 2,
+        "fouls_avg": 13.0
+      },
+      "total": {
+        "n": 11,
+        "wdl": "7 - 1 - 3",
+        "win_pct": "64 %",
+        "points_total": 22,
+        "points_per_match": 2.0,
+        "goals": "26 : 9",
+        "avg_gf": 2.36,
+        "avg_ga": 0.82,
+        "btts": "18 %",
+        "cs": "64 %",
+        "fts": "18 %",
+        "h1_goals": "14 : 6",
+        "h1_gf_avg": 1.27,
+        "h1_ga_avg": 0.55,
+        "h1_any": "82 %",
+        "h1_sc_conc": "64 % / 27 %",
+        "h2_goals": "12 : 3",
+        "h2_gf_avg": 1.09,
+        "h2_ga_avg": 0.27,
+        "h2_any": "64 %",
+        "h2_sc_conc": "55 % / 18 %",
+        "gf_dist": {
+          "0": "18 %",
+          "1": "18 %",
+          "2": "18 %",
+          "3": "18 %",
+          "4+": "27 %"
+        },
+        "ga_dist": {
+          "0": "64 %",
+          "1": "9 %",
+          "2": "18 %",
+          "3+": "9 %"
+        },
+        "corners_avg_for_against": [
+          5.0,
+          4.82
+        ],
+        "big_chances_avg_for_against": [
+          4.0,
+          2.27
+        ],
+        "yellows_avg": 2.36,
+        "reds_total": 2,
+        "fouls_avg": 12.73
+      }
+    },
+    "causal_facts_auto": [
+      {
+        "team": "Brighton & Hove Albion (Dom.)",
+        "num": "5",
+        "fact": "matchs (dom.) de suite en marquant",
+        "why": "Pourquoi : adv. récents : Arsenal, Crystal Palace, Brentford ; 3.6 gr. occ. créées/m vs 1.6 subies/m ; 2 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Brighton & Hove Albion (Dom.)",
+        "num": "5/5",
+        "fact": "matchs (dom.) avec but en 1re mi-temps (11 M : 1 E)",
+        "why": "Pourquoi : adv. récents : Arsenal, Crystal Palace, Brentford ; 3.6 gr. occ. créées/m vs 1.6 subies/m ; 2 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      }
+    ],
+    "venue_halftime_scores_history": [
+      {
+        "match_id": "5795369",
+        "utc_time": "2026-08-23T13:00:00.000Z",
+        "opponent": "Aston Villa",
+        "ht_score": "4 - 0",
+        "ft_score": "4 - 0"
+      },
+      {
+        "match_id": "5795437",
+        "utc_time": "2026-09-05T14:00:00.000Z",
+        "opponent": "Leeds United",
+        "ht_score": "0 - 1",
+        "ft_score": "1 - 1"
+      },
+      {
+        "match_id": "5795457",
+        "utc_time": "2026-09-19T14:00:00.000Z",
+        "opponent": "Arsenal",
+        "ht_score": "2 - 0",
+        "ft_score": "3 - 0"
+      },
+      {
+        "match_id": "5795477",
+        "utc_time": "2026-10-18T13:00:00.000Z",
+        "opponent": "Crystal Palace",
+        "ht_score": "3 - 0",
+        "ft_score": "5 - 0"
+      },
+      {
+        "match_id": "5795506",
+        "utc_time": "2026-11-08T14:00:00.000Z",
+        "opponent": "Brentford",
+        "ht_score": "2 - 0",
+        "ft_score": "2 - 0"
+      }
+    ],
+    "last_5_league_matches": [
+      {
+        "tag": "M-1",
+        "match_id": "5795520",
+        "utc_time": "2026-11-22T14:00:00.000Z",
+        "is_home": false,
+        "opponent": "Hull City",
+        "ht_score": "0 - 0",
+        "ft_score": "0 - 2",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 2.23,
+        "xg_against": 1.83,
+        "xgot_for": 1.46,
+        "xgot_against": 2.37,
+        "big_chances_for": 7,
+        "big_chances_against": 3,
+        "shots_total_for_against": [
+          15,
+          11
+        ],
+        "shots_on_target_for_against": [
+          8,
+          5
+        ],
+        "shots_blocked_for_against": [
+          3,
+          2
+        ],
+        "corners_for_against": [
+          4,
+          3
+        ],
+        "red_cards_for_against": [
+          1,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Bart Verbruggen",
+          "saves": 3,
+          "goals_prevented": 0.37
+        },
+        "minute_events_summary": [
+          "89' Rouge Équipe: Costinha",
+          "90 + 2' But Adv.: Oli McBurnie",
+          "90 + 5' But Adv.: Oli McBurnie"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-2",
+        "match_id": "5795506",
+        "utc_time": "2026-11-08T14:00:00.000Z",
+        "is_home": true,
+        "opponent": "Brentford",
+        "ht_score": "2 - 0",
+        "ft_score": "2 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 2.11,
+        "xg_against": 0.59,
+        "xgot_for": 2.34,
+        "xgot_against": 0.0,
+        "big_chances_for": 2,
+        "big_chances_against": 0,
+        "shots_total_for_against": [
+          20,
+          5
+        ],
+        "shots_on_target_for_against": [
+          6,
+          0
+        ],
+        "shots_blocked_for_against": [
+          5,
+          2
+        ],
+        "corners_for_against": [
+          7,
+          3
+        ],
+        "red_cards_for_against": [
+          0,
+          1
+        ],
+        "penalties_for_against": [
+          1,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Bart Verbruggen",
+          "saves": 0,
+          "goals_prevented": null
+        },
+        "minute_events_summary": [
+          "15' But Équipe: Diego Gómez",
+          "23' Rouge Adv.: Igor Thiago",
+          "42' But Équipe: Pascal Groß (Pen.)"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-3",
+        "match_id": "5795502",
+        "utc_time": "2026-10-31T15:00:00.000Z",
+        "is_home": false,
+        "opponent": "Manchester City",
+        "ht_score": "1 - 0",
+        "ft_score": "1 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 1.0,
+        "xg_against": 1.64,
+        "xgot_for": 0.94,
+        "xgot_against": 1.07,
+        "big_chances_for": 4,
+        "big_chances_against": 5,
+        "shots_total_for_against": [
+          7,
+          21
+        ],
+        "shots_on_target_for_against": [
+          3,
+          6
+        ],
+        "shots_blocked_for_against": [
+          1,
+          8
+        ],
+        "corners_for_against": [
+          2,
+          8
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Bart Verbruggen",
+          "saves": 7,
+          "goals_prevented": 1.07
+        },
+        "minute_events_summary": [
+          "11' But Équipe: Yasin Ayari"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-4",
+        "match_id": "5795492",
+        "utc_time": "2026-10-25T14:00:00.000Z",
+        "is_home": false,
+        "opponent": "Liverpool",
+        "ht_score": "0 - 2",
+        "ft_score": "0 - 2",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 1.32,
+        "xg_against": 1.2,
+        "xgot_for": 0.09,
+        "xgot_against": 1.25,
+        "big_chances_for": 1,
+        "big_chances_against": 1,
+        "shots_total_for_against": [
+          17,
+          13
+        ],
+        "shots_on_target_for_against": [
+          1,
+          4
+        ],
+        "shots_blocked_for_against": [
+          7,
+          3
+        ],
+        "corners_for_against": [
+          2,
+          4
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Bart Verbruggen",
+          "saves": 3,
+          "goals_prevented": 0.25
+        },
+        "minute_events_summary": [
+          "17' But Adv.: Pascal Groß (CSC)",
+          "21' But Adv.: Alexander Isak"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-5",
+        "match_id": "5795477",
+        "utc_time": "2026-10-18T13:00:00.000Z",
+        "is_home": true,
+        "opponent": "Crystal Palace",
+        "ht_score": "3 - 0",
+        "ft_score": "5 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "3-4-2-1",
+        "xg_for": 2.0,
+        "xg_against": 0.77,
+        "xgot_for": 3.03,
+        "xgot_against": 0.05,
+        "big_chances_for": 3,
+        "big_chances_against": 1,
+        "shots_total_for_against": [
+          17,
+          5
+        ],
+        "shots_on_target_for_against": [
+          9,
+          1
+        ],
+        "shots_blocked_for_against": [
+          4,
+          1
+        ],
+        "corners_for_against": [
+          8,
+          5
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Bart Verbruggen",
+          "saves": 1,
+          "goals_prevented": 0.05
+        },
+        "minute_events_summary": [
+          "4' But Équipe: Jaydee Canvot (CSC)",
+          "7' But Équipe: Diego Gómez",
+          "10' But Équipe: Yasin Ayari",
+          "49' But Équipe: Charalampos Kostoulas",
+          "84' But Équipe: Jack Hinshelwood"
+        ],
+        "suspect_flag": true
+      }
+    ],
+    "pressure_summary_last_5_6": {
+      "matches_analyzed": 6,
+      "matches": [
+        {
+          "match_id": "5795474",
+          "venue": "Ext.",
+          "opponent": "Sunderland",
+          "score": "2 - 0",
+          "h1_team_vs_opp": [
+            20.9,
+            30.4
+          ],
+          "h2_team_vs_opp": [
+            22.0,
+            46.4
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 34.8,
+              "opp_pressure": 18.8,
+              "intensity": 41.9
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 15.6,
+              "opp_pressure": 33.7,
+              "intensity": 39.7
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 12.4,
+              "opp_pressure": 38.7,
+              "intensity": 42.0
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 37.0,
+              "opp_pressure": 10.0,
+              "intensity": 39.6
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 12.0,
+              "opp_pressure": 64.9,
+              "intensity": 63.2
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 16.9,
+              "opp_pressure": 64.2,
+              "intensity": 62.7
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": 57
+          }
+        },
+        {
+          "match_id": "5795477",
+          "venue": "Dom.",
+          "opponent": "Crystal Palace",
+          "score": "5 - 0",
+          "h1_team_vs_opp": [
+            46.7,
+            16.9
+          ],
+          "h2_team_vs_opp": [
+            38.7,
+            19.2
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 40.0,
+              "opp_pressure": 24.9,
+              "intensity": 47.9
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 57.3,
+              "opp_pressure": 15.7,
+              "intensity": 56.0
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 42.8,
+              "opp_pressure": 10.1,
+              "intensity": 43.1
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 34.6,
+              "opp_pressure": 6.7,
+              "intensity": 34.8
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 35.5,
+              "opp_pressure": 31.4,
+              "intensity": 51.0
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 45.9,
+              "opp_pressure": 19.4,
+              "intensity": 52.4
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795492",
+          "venue": "Ext.",
+          "opponent": "Liverpool",
+          "score": "0 - 2",
+          "h1_team_vs_opp": [
+            30.9,
+            42.5
+          ],
+          "h2_team_vs_opp": [
+            46.9,
+            26.2
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 16.3,
+              "opp_pressure": 24.0,
+              "intensity": 33.4
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 34.3,
+              "opp_pressure": 63.2,
+              "intensity": 75.2
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 42.2,
+              "opp_pressure": 40.3,
+              "intensity": 61.9
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 46.8,
+              "opp_pressure": 39.2,
+              "intensity": 68.6
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 47.3,
+              "opp_pressure": 22.5,
+              "intensity": 54.7
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 46.7,
+              "opp_pressure": 17.0,
+              "intensity": 49.9
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795502",
+          "venue": "Ext.",
+          "opponent": "Manchester City",
+          "score": "1 - 0",
+          "h1_team_vs_opp": [
+            18.7,
+            42.9
+          ],
+          "h2_team_vs_opp": [
+            17.1,
+            52.9
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 32.0,
+              "opp_pressure": 17.7,
+              "intensity": 39.3
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 11.9,
+              "opp_pressure": 60.9,
+              "intensity": 61.1
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 12.3,
+              "opp_pressure": 50.1,
+              "intensity": 51.5
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 36.5,
+              "opp_pressure": 40.2,
+              "intensity": 60.0
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 0.3,
+              "opp_pressure": 59.9,
+              "intensity": 54.8
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 14.4,
+              "opp_pressure": 58.8,
+              "intensity": 59.3
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795506",
+          "venue": "Dom.",
+          "opponent": "Brentford",
+          "score": "2 - 0",
+          "h1_team_vs_opp": [
+            52.5,
+            9.7
+          ],
+          "h2_team_vs_opp": [
+            68.0,
+            5.7
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 39.4,
+              "opp_pressure": 14.0,
+              "intensity": 44.4
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 37.7,
+              "opp_pressure": 15.0,
+              "intensity": 39.9
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 80.4,
+              "opp_pressure": 0.0,
+              "intensity": 74.0
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 85.0,
+              "opp_pressure": 0.0,
+              "intensity": 79.0
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 52.9,
+              "opp_pressure": 8.4,
+              "intensity": 53.4
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 66.1,
+              "opp_pressure": 8.8,
+              "intensity": 64.8
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": 23
+          }
+        },
+        {
+          "match_id": "5795520",
+          "venue": "Ext.",
+          "opponent": "Hull City",
+          "score": "0 - 2",
+          "h1_team_vs_opp": [
+            46.5,
+            22.3
+          ],
+          "h2_team_vs_opp": [
+            39.9,
+            17.8
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 21.0,
+              "opp_pressure": 15.5,
+              "intensity": 28.8
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 63.6,
+              "opp_pressure": 18.7,
+              "intensity": 66.1
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 54.8,
+              "opp_pressure": 32.8,
+              "intensity": 65.9
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 52.1,
+              "opp_pressure": 11.3,
+              "intensity": 51.1
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 45.4,
+              "opp_pressure": 14.2,
+              "intensity": 48.1
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 22.3,
+              "opp_pressure": 28.0,
+              "intensity": 37.6
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": 89
+          }
+        }
+      ],
+      "piste_19_post_score_behavior": {
+        "after_conceding_first": [
+          "vs Liverpool (0-2, 1er but encaissé 17')",
+          "vs Hull City (0-2, 1er but encaissé 90')"
+        ],
+        "when_leading_by_2_plus": [
+          "vs Sunderland (menant +2 à la 90', final 2-0)",
+          "vs Crystal Palace (menant +2 à la 7', final 5-0)",
+          "vs Brentford (menant +2 à la 42', final 2-0)"
+        ]
+      }
+    },
+    "game_phase_breakdown_season": {
+      "matches_with_shotmap": 11,
+      "attack": {
+        "open_play_and_fastbreak": {
+          "goals": 14,
+          "shots": 137,
+          "xg": 15.12,
+          "xgot": 15.16,
+          "goal_share_pct": 53.8
+        },
+        "set_pieces": {
+          "goals": 7,
+          "shots": 45,
+          "xg": 5.31,
+          "xgot": 5.49,
+          "goal_share_pct": 26.9
+        },
+        "penalties": {
+          "goals": 2,
+          "shots": 2,
+          "xg": 1.58,
+          "xgot": 1.76,
+          "goal_share_pct": 7.7
+        },
+        "own_goals": {
+          "goals": 3,
+          "goal_share_pct": 11.5
+        }
+      },
+      "defense": {
+        "open_play_and_fastbreak": {
+          "goals": 5,
+          "shots": 82,
+          "xg": 9.86,
+          "xgot": 7.61,
+          "goal_share_pct": 55.6
+        },
+        "set_pieces": {
+          "goals": 3,
+          "shots": 43,
+          "xg": 5.85,
+          "xgot": 5.18,
+          "goal_share_pct": 33.3
+        },
+        "penalties": {
+          "goals": 0,
+          "shots": 0,
+          "xg": 0.0,
+          "xgot": 0.0,
+          "goal_share_pct": 0.0
+        },
+        "own_goals": {
+          "goals": 1,
+          "goal_share_pct": 11.1
+        }
+      },
+      "unknown_situations": [],
+      "goals_accounting_check": {
+        "gf_records": 26,
+        "gf_shotmap": 26,
+        "ga_records": 9,
+        "ga_shotmap": 9,
+        "exact_match": true
+      }
+    },
+    "piste_21b_shooting_form": {
+      "window": "last_5_league",
+      "per_match": [
+        {
+          "tag": "M-1",
+          "match_id": "5795520",
+          "opponent": "Hull City",
+          "shots": 15,
+          "on_target": 11,
+          "xg_pre_shot": 2.23,
+          "xgot_post_shot": 1.46,
+          "goals": 0,
+          "shot_quality_delta": -0.78,
+          "conversion_delta": -1.46
+        },
+        {
+          "tag": "M-2",
+          "match_id": "5795506",
+          "opponent": "Brentford",
+          "shots": 20,
+          "on_target": 11,
+          "xg_pre_shot": 2.11,
+          "xgot_post_shot": 2.34,
+          "goals": 2,
+          "shot_quality_delta": 0.24,
+          "conversion_delta": -0.34
+        },
+        {
+          "tag": "M-3",
+          "match_id": "5795502",
+          "opponent": "Manchester City",
+          "shots": 7,
+          "on_target": 4,
+          "xg_pre_shot": 1.09,
+          "xgot_post_shot": 1.53,
+          "goals": 1,
+          "shot_quality_delta": 0.44,
+          "conversion_delta": -0.53
+        },
+        {
+          "tag": "M-4",
+          "match_id": "5795492",
+          "opponent": "Liverpool",
+          "shots": 17,
+          "on_target": 8,
+          "xg_pre_shot": 1.32,
+          "xgot_post_shot": 0.09,
+          "goals": 0,
+          "shot_quality_delta": -1.23,
+          "conversion_delta": -0.09
+        },
+        {
+          "tag": "M-5",
+          "match_id": "5795477",
+          "opponent": "Crystal Palace",
+          "shots": 17,
+          "on_target": 13,
+          "xg_pre_shot": 2.28,
+          "xgot_post_shot": 3.03,
+          "goals": 4,
+          "shot_quality_delta": 0.76,
+          "conversion_delta": 0.97
+        }
+      ],
+      "aggregate": {
+        "shots": 76,
+        "on_target": 47,
+        "xg_pre_shot": 9.03,
+        "xgot_post_shot": 8.46,
+        "goals": 7,
+        "shot_quality_delta": -0.58,
+        "conversion_delta": -1.46
+      },
+      "top_clinical_shooters": [
+        {
+          "player_id": 1354561,
+          "name": "Diego Gómez",
+          "shots": 12,
+          "on_target": 8,
+          "xg": 1.13,
+          "xgot": 1.35,
+          "goals": 2,
+          "delta_xgot_minus_xg": 0.23,
+          "delta_goals_minus_xg": 0.87
+        },
+        {
+          "player_id": 1168311,
+          "name": "Yasin Ayari",
+          "shots": 14,
+          "on_target": 9,
+          "xg": 1.79,
+          "xgot": 2.17,
+          "goals": 2,
+          "delta_xgot_minus_xg": 0.38,
+          "delta_goals_minus_xg": 0.21
+        },
+        {
+          "player_id": 201690,
+          "name": "Lewis Dunk",
+          "shots": 1,
+          "on_target": 1,
+          "xg": 0.02,
+          "xgot": 0.09,
+          "goals": 0,
+          "delta_xgot_minus_xg": 0.08,
+          "delta_goals_minus_xg": -0.02
+        }
+      ],
+      "top_wasteful_shooters": [
+        {
+          "player_id": 1134871,
+          "name": "Maxim De Cuyper",
+          "shots": 7,
+          "on_target": 2,
+          "xg": 0.69,
+          "xgot": 0.58,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.11,
+          "delta_goals_minus_xg": -0.69
+        },
+        {
+          "player_id": 1413996,
+          "name": "Luka Vušković",
+          "shots": 6,
+          "on_target": 1,
+          "xg": 0.53,
+          "xgot": 0.42,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.11,
+          "delta_goals_minus_xg": -0.53
+        },
+        {
+          "player_id": 1561249,
+          "name": "Charalampos Kostoulas",
+          "shots": 12,
+          "on_target": 11,
+          "xg": 1.52,
+          "xgot": 1.54,
+          "goals": 1,
+          "delta_xgot_minus_xg": 0.02,
+          "delta_goals_minus_xg": -0.52
+        }
+      ]
+    },
+    "tactical_and_1v1_duels_last_3": {
+      "formation_frequent": "4-2-3-1",
+      "key_attackers_creators": [
+        {
+          "player_id": 1134871,
+          "name": "Maxim De Cuyper",
+          "position": "att",
+          "mins": 244,
+          "chances_created": 7,
+          "xa": 0.83,
+          "successful_dribbles": 1,
+          "was_fouled": 4,
+          "dispossessed": 3,
+          "dribbled_past": 2,
+          "ground_duels_won": 9,
+          "fouls_committed": 1,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1354561,
+          "name": "Diego Gómez",
+          "position": "att",
+          "mins": 253,
+          "chances_created": 4,
+          "xa": 0.32,
+          "successful_dribbles": 4,
+          "was_fouled": 2,
+          "dispossessed": 4,
+          "dribbled_past": 5,
+          "ground_duels_won": 11,
+          "fouls_committed": 4,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 167008,
+          "name": "Pascal Groß",
+          "position": "mid",
+          "mins": 270,
+          "chances_created": 8,
+          "xa": 1.11,
+          "successful_dribbles": 1,
+          "was_fouled": 0,
+          "dispossessed": 2,
+          "dribbled_past": 2,
+          "ground_duels_won": 4,
+          "fouls_committed": 5,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1168311,
+          "name": "Yasin Ayari",
+          "position": "mid",
+          "mins": 235,
+          "chances_created": 4,
+          "xa": 0.26,
+          "successful_dribbles": 1,
+          "was_fouled": 3,
+          "dispossessed": 0,
+          "dribbled_past": 1,
+          "ground_duels_won": 7,
+          "fouls_committed": 1,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 956925,
+          "name": "Georginio Rutter",
+          "position": "att",
+          "mins": 81,
+          "chances_created": 3,
+          "xa": 0.16,
+          "successful_dribbles": 3,
+          "was_fouled": 0,
+          "dispossessed": 1,
+          "dribbled_past": 0,
+          "ground_duels_won": 6,
+          "fouls_committed": 1,
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      ],
+      "key_defenders_pivots": [
+        {
+          "player_id": 1079456,
+          "name": "Costinha",
+          "position": "def",
+          "mins": 269,
+          "chances_created": 0,
+          "xa": 0.06,
+          "successful_dribbles": 1,
+          "was_fouled": 2,
+          "dispossessed": 3,
+          "dribbled_past": 6,
+          "ground_duels_won": 12,
+          "fouls_committed": 3,
+          "yellow_cards": 2,
+          "red_cards": 1
+        },
+        {
+          "player_id": 1586552,
+          "name": "Chema Andrés",
+          "position": "mid",
+          "mins": 198,
+          "chances_created": 2,
+          "xa": 0.18,
+          "successful_dribbles": 1,
+          "was_fouled": 1,
+          "dispossessed": 0,
+          "dribbled_past": 0,
+          "ground_duels_won": 9,
+          "fouls_committed": 6,
+          "yellow_cards": 3,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1413996,
+          "name": "Luka Vušković",
+          "position": "def",
+          "mins": 270,
+          "chances_created": 0,
+          "xa": 0.05,
+          "successful_dribbles": 0,
+          "was_fouled": 5,
+          "dispossessed": 1,
+          "dribbled_past": 1,
+          "ground_duels_won": 6,
+          "fouls_committed": 6,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 167008,
+          "name": "Pascal Groß",
+          "position": "mid",
+          "mins": 270,
+          "chances_created": 8,
+          "xa": 1.11,
+          "successful_dribbles": 1,
+          "was_fouled": 0,
+          "dispossessed": 2,
+          "dribbled_past": 2,
+          "ground_duels_won": 4,
+          "fouls_committed": 5,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1168311,
+          "name": "Yasin Ayari",
+          "position": "mid",
+          "mins": 235,
+          "chances_created": 4,
+          "xa": 0.26,
+          "successful_dribbles": 1,
+          "was_fouled": 3,
+          "dispossessed": 0,
+          "dribbled_past": 1,
+          "ground_duels_won": 7,
+          "fouls_committed": 1,
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      ],
+      "crosses_and_wing_share": {
+        "avg_crosses_per_match": 22.3,
+        "cross_accuracy_pct": 34.3
+      }
+    },
+    "defensive_anchors_season_audit": {
+      "total_league_matches": 11,
+      "anchors": [
+        {
+          "player_id": 1131987,
+          "name": "Bart Verbruggen",
+          "role": "GK",
+          "starts_in_comp": 11,
+          "mins_in_comp": 990,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1413996,
+          "name": "Luka Vušković",
+          "role": "DEF",
+          "starts_in_comp": 11,
+          "mins_in_comp": 978,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 167008,
+          "name": "Pascal Groß",
+          "role": "MID",
+          "starts_in_comp": 11,
+          "mins_in_comp": 971,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 613715,
+          "name": "Olivier Boscagli",
+          "role": "DEF",
+          "starts_in_comp": 11,
+          "mins_in_comp": 852,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1168311,
+          "name": "Yasin Ayari",
+          "role": "MID",
+          "starts_in_comp": 10,
+          "mins_in_comp": 813,
+          "starts_share_pct": 90.9,
+          "available_today": true
+        },
+        {
+          "player_id": 201690,
+          "name": "Lewis Dunk",
+          "role": "DEF",
+          "starts_in_comp": 9,
+          "mins_in_comp": 809,
+          "starts_share_pct": 81.8,
+          "available_today": true
+        },
+        {
+          "player_id": 774448,
+          "name": "Ferdi Kadıoğlu",
+          "role": "DEF",
+          "starts_in_comp": 7,
+          "mins_in_comp": 520,
+          "starts_share_pct": 63.6,
+          "available_today": true
+        },
+        {
+          "player_id": 1586552,
+          "name": "Chema Andrés",
+          "role": "MID",
+          "starts_in_comp": 7,
+          "mins_in_comp": 517,
+          "starts_share_pct": 63.6,
+          "available_today": true
+        },
+        {
+          "player_id": 1079456,
+          "name": "Costinha",
+          "role": "DEF",
+          "starts_in_comp": 3,
+          "mins_in_comp": 269,
+          "starts_share_pct": 27.3,
+          "available_today": false
+        },
+        {
+          "player_id": 1602352,
+          "name": "Malick Junior Yalcouyé",
+          "role": "MID",
+          "starts_in_comp": 3,
+          "mins_in_comp": 229,
+          "starts_share_pct": 27.3,
+          "available_today": false
+        }
+      ]
+    },
+    "squad_and_availability": {
+      "top_season_producers": [
+        {
+          "player_id": 167008,
+          "name": "Pascal Groß",
+          "role": "mid",
+          "goals": 4,
+          "assists": 4,
+          "rating": 7.44,
+          "starts": 11,
+          "mins": 971,
+          "available_today": true
+        },
+        {
+          "player_id": 1134871,
+          "name": "Maxim De Cuyper",
+          "role": "att",
+          "goals": 2,
+          "assists": 3,
+          "rating": 7.49,
+          "starts": 11,
+          "mins": 917,
+          "available_today": true
+        },
+        {
+          "player_id": 1561249,
+          "name": "Charalampos Kostoulas",
+          "role": "att",
+          "goals": 3,
+          "assists": 2,
+          "rating": 7.05,
+          "starts": 9,
+          "mins": 754,
+          "available_today": true
+        },
+        {
+          "player_id": 1354561,
+          "name": "Diego Gómez",
+          "role": "att",
+          "goals": 2,
+          "assists": 2,
+          "rating": 7.48,
+          "starts": 11,
+          "mins": 957,
+          "available_today": true
+        },
+        {
+          "player_id": 1168311,
+          "name": "Yasin Ayari",
+          "role": "mid",
+          "goals": 3,
+          "assists": 0,
+          "rating": 7.26,
+          "starts": 10,
+          "mins": 813,
+          "available_today": true
+        },
+        {
+          "player_id": 1586552,
+          "name": "Chema Andrés",
+          "role": "mid",
+          "goals": 1,
+          "assists": 1,
+          "rating": 7.01,
+          "starts": 7,
+          "mins": 542,
+          "available_today": true
+        },
+        {
+          "player_id": 1413996,
+          "name": "Luka Vušković",
+          "role": "def",
+          "goals": 1,
+          "assists": 0,
+          "rating": 7.29,
+          "starts": 11,
+          "mins": 978,
+          "available_today": true
+        },
+        {
+          "player_id": 613715,
+          "name": "Olivier Boscagli",
+          "role": "def",
+          "goals": 0,
+          "assists": 1,
+          "rating": 7.14,
+          "starts": 11,
+          "mins": 852,
+          "available_today": true
+        }
+      ],
+      "unavailable_fotmob": [
+        {
+          "player_id": 1079456,
+          "name": "Costinha",
+          "type": "suspension",
+          "expected_return": "Late November 2026",
+          "season_rating": 6.62,
+          "starts_in_comp": 3
+        },
+        {
+          "player_id": 1602352,
+          "name": "Malick Junior Yalcouyé",
+          "type": "injury",
+          "expected_return": "Early January 2027",
+          "season_rating": 7.21,
+          "starts_in_comp": 3
+        },
+        {
+          "player_id": 1068482,
+          "name": "Evan Ferguson",
+          "type": "injury",
+          "expected_return": "Unknown",
+          "season_rating": null,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 862608,
+          "name": "Kaoru Mitoma",
+          "type": "injury",
+          "expected_return": "Early December 2026",
+          "season_rating": null,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 1423616,
+          "name": "Stefanos Tzimas",
+          "type": "injury",
+          "expected_return": "Doubtful",
+          "season_rating": null,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 1782648,
+          "name": "Zadok Yohanna",
+          "type": "injury",
+          "expected_return": "Unknown",
+          "season_rating": 5.96,
+          "starts_in_comp": 0
+        }
+      ],
+      "predicted_or_official_lineup": {
+        "lineup_type": "predicted",
+        "formation": "4-2-3-1",
+        "starters": [
+          {
+            "player_id": 1131987,
+            "name": "Bart Verbruggen",
+            "position_id": 11,
+            "shirt_number": "1"
+          },
+          {
+            "player_id": 774448,
+            "name": "Ferdi Kadıoğlu",
+            "position_id": 32,
+            "shirt_number": "24"
+          },
+          {
+            "player_id": 1413996,
+            "name": "Luka Vušković",
+            "position_id": 34,
+            "shirt_number": "44"
+          },
+          {
+            "player_id": 201690,
+            "name": "Lewis Dunk",
+            "position_id": 36,
+            "shirt_number": "5"
+          },
+          {
+            "player_id": 613715,
+            "name": "Olivier Boscagli",
+            "position_id": 38,
+            "shirt_number": "21"
+          },
+          {
+            "player_id": 1586552,
+            "name": "Chema Andrés",
+            "position_id": 64,
+            "shirt_number": "14"
+          },
+          {
+            "player_id": 167008,
+            "name": "Pascal Groß",
+            "position_id": 66,
+            "shirt_number": "13"
+          },
+          {
+            "player_id": 1354561,
+            "name": "Diego Gómez",
+            "position_id": 83,
+            "shirt_number": "25"
+          },
+          {
+            "player_id": 1168311,
+            "name": "Yasin Ayari",
+            "position_id": 85,
+            "shirt_number": "26"
+          },
+          {
+            "player_id": 1134871,
+            "name": "Maxim De Cuyper",
+            "position_id": 87,
+            "shirt_number": "29"
+          },
+          {
+            "player_id": 956925,
+            "name": "Georginio Rutter",
+            "position_id": 115,
+            "shirt_number": "10"
+          }
+        ],
+        "bench": []
+      },
+      "piste_20_workload_flags": [
+        {
+          "player_id": 167008,
+          "name": "Pascal Groß",
+          "last_3_league_mins": 270,
+          "season_mins": 971
+        },
+        {
+          "player_id": 201690,
+          "name": "Lewis Dunk",
+          "last_3_league_mins": 270,
+          "season_mins": 839
+        },
+        {
+          "player_id": 1131987,
+          "name": "Bart Verbruggen",
+          "last_3_league_mins": 270,
+          "season_mins": 990
+        },
+        {
+          "player_id": 1413996,
+          "name": "Luka Vušković",
+          "last_3_league_mins": 270,
+          "season_mins": 978
+        }
+      ],
+      "piste_21a_disciplinary_risks": [
+        {
+          "player_id": 1079456,
+          "name": "Costinha",
+          "last_3_fouls": 3,
+          "last_3_yellows": 2,
+          "last_3_dribbled_past": 6,
+          "referee_yellows_per_match": 4.26
+        },
+        {
+          "player_id": 1586552,
+          "name": "Chema Andrés",
+          "last_3_fouls": 6,
+          "last_3_yellows": 3,
+          "last_3_dribbled_past": 0,
+          "referee_yellows_per_match": 4.26
+        },
+        {
+          "player_id": 1413996,
+          "name": "Luka Vušković",
+          "last_3_fouls": 6,
+          "last_3_yellows": 1,
+          "last_3_dribbled_past": 1,
+          "referee_yellows_per_match": 4.26
+        },
+        {
+          "player_id": 167008,
+          "name": "Pascal Groß",
+          "last_3_fouls": 5,
+          "last_3_yellows": 1,
+          "last_3_dribbled_past": 2,
+          "referee_yellows_per_match": 4.26
+        }
+      ]
+    },
+    "local_press": {
+      "status": "OK",
+      "city": "Brighton",
+      "articles": [
+        {
+          "media_source": "Shields Gazette",
+          "published_at_raw": "Sun, 29 Nov 2026 01:00:00 GMT",
+          "published_at_utc": "2026-11-29T01:00:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Premier League rules ban key player from featuring in Brighton v Newcastle United",
+          "summary": "Brighton & Hove Albion are without one of their important players their Premier League clash against Newcastle United. The Magpies held Arsenal to a 2-2 draw at St James’ Park last Saturday, meaning ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 315,
+          "text": "Brighton & Hove Albion are without one of their important players their Premier League clash against Newcastle United .\nThe Magpies held Arsenal to a 2-2 draw at St James’ Park last Saturday, meaning Brighton had the opportunity to close the gap on the league leaders to three points when they travelled to newly promoted Hull City the following day.\nDid you know with a Digital Subscription to Shields Gazette, you can get unlimited access to the website including our premium content, as well as benefiting from fewer ads, loyalty rewards and much more.\nHowever, the Seagulls came up short in MKM Stadium, suffering a 2-0 defeat after Oli McBurnie scored twice in stoppage time.\nWe have launched a new NUFC YouTube channel to bring the latest Newcastle United news and analysis. Click this link and subscribe to NUFC Press Box.\nShortly before McBurnie’s late double, Brighton were reduced to 10 men after right-back Joao Costinha was sent off for picking up two yellow cards. His first came in the 63rd minute before he received his second in the 89th minute.\nCostinha came off the bench during Brighton’s UEFA Conference League win at home to Romanian side CS Universitatea Craiova on Thursday but will be forced to sit out against Newcastle this afternoon.\nUnder Premier League rules, any player sent off for two yellow cards must serve a one-match suspension in domestic competition. However, this does not carry over to European competitions, meaning Costinha was available to feature against Craiova.\nCostinha has been an important player for Fabian Hurzeler’s side since joining from Greek giants Olympiacos for £11million in the summer.\nThe Portuguese defender has started Brighton’s last seven games in all competitions but Turkish full-back Ferdi Kadioglu is expected to take his place against the Magpies.\nYour next NUFC read: Matthias Jaissle’s blunt message to Bazoumana Toure & Aladji Bamba after Newcastle United snub.",
+          "url": "https://www.shieldsgazette.com/sport/football/newcastle-united/premier-league-rules-suspension-brighton-newcastle-united-9380045",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "VAVEL",
+          "published_at_raw": "Sun, 29 Nov 2026 00:55:00 GMT",
+          "published_at_utc": "2026-11-29T00:55:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Brighton boss Hurzeler wary of different Newcastle 'energy'",
+          "summary": "Brighton & Hove Albion boss Fabian Hurzeler spoke ahead of Sunday's Premier League fixture with Newcastle United after last week's loss at Hull City.",
+          "quotes": "« We want to attack the box well and we have to be good in our rest defence. “All these things make us strong, and we have to show them at the highest level on Sunday. » | « Sometimes in football you can't explain things. When you look at the performances, they all were good, so that's not a statistic we are looking at, » | « Now we fully focus on Newcastle today because we know that's another big challenge ahead of us. » | « When you look at how many goals we scored in the season so far, how many goals we scored today [on Thursday], we might not have this one striker, but we have plenty of players on the pitch who are able to score goals, » | « We are focusing on the positives, and we are not focusing on one game where we might have missed a few chances. »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 715,
+          "text": "Brighton & Hove Albion boss Fabian Hurzeler spoke ahead of Sunday's Premier League fixture with Newcastle United after last week's loss at Hull City.\nBrighton & Hove Albion boss Fabian Hurzeler knows his team will come up against a Newcastle United side with a ‘real intensity’.\nThe Seagulls will be looking to get back to winning ways in the Premier League after a 2-0 loss at Hull City seven days ago.\nAnd whilst they were triumphant in the UEFA Conference League in midweek, Hurzeler will be hoping his side can claim all three points.\nTalking of Newcastle, Hurzeler said: “Especially in the last two games, we've seen a different style of play.\n“They have been very energetic and tried to press with real intensity. I thought they were particularly impressive in the second half against Arsenal .\n“I think they're getting more and more towards their identity, which is now a little bit similar to the way Eddie Howe played with Newcastle.\n“They are very intense, with a lot of physicality and speed on the pitch.\n“We have to be ready for that challenge, but overall it's about focusing on our principles and our style of play. We know we can be very intense as well.\n“We want to attack the box well and we have to be good in our rest defence.\n“All these things make us strong, and we have to show them at the highest level on Sunday.”\nIt’s been a mixed start for Newcastle under new boss Matthias Jaissle , who travel to Sussex winless in their last four outings – although did battle to a draw with Arsenal last time out.\nBrighton , though, will be hoping to avoid back-to-back league defeats for the first time this season after losing at Hull last weekend .\nThe defeat came despite a dominant display at MKM Arena , with only an inspired performance from keeper Konstantinos Tzolakis denying Albion from the breakthrough.\nA late red card to Costinha then flipped the game in Hull’s favour, with a brace from Ollie McBurnie in stoppage time seeing the hosts claim all three points.\nAlbion still have nine matches to play before the turn of the year, and Hurzeler will be looking to end an unusual record since his arrival.\nUnder the German boss, Brighton are yet to win in December , and whilst they will have to wait a few more days for the chance to put that to right, Hurzeler is confident in his squad ahead of the busy period.\n“Sometimes in football you can't explain things. When you look at the performances, they all were good, so that's not a statistic we are looking at,” he said.\n“We keep focusing on our performance, and then I'm quite convinced that the performances [will] keep at the highest level. If we perform at the highest level, then we're also getting the right output.\n“Now we fully focus on Newcastle today because we know that's another big challenge ahead of us.”\nDespite drawing a blank at Hull last weekend – despite having 15 shots, 8 of which were on target, and an xG of 2.23 – the Albion boss remains confident in his attacking options.\nBrighton remain the Premier League’s top scorers with 26 goals so far – with another 9 in the UEFA Conference League following the 4-0 win over Universitatea Craiova on Thursday.\n“When you look at how many goals we scored in the season so far, how many goals we scored today [on Thursday], we might not have this one striker, but we have plenty of players on the pitch who are able to score goals,” he added.\n“That's what makes us strong, made us strong in the past, and what will make us strong in the future – and also hopefully on Sunday. That's the main focus.\n“We are focusing on the positives, and we are not focusing on one game where we might have missed a few chances.”\nGet Brighton & Hove Albion Football lineups and breaking news in your inbox\nSent straight to your inbox when we publish. One-click unsubscribe anytime. Privacy\nWe’ll email you to confirm. No spam; unsubscribe anytime. Privacy\nFreelance Sports Journalist covering the South-East of England\nThis piece follows VAVEL’s editorial policy . Spotted an",
+          "url": "https://www.vavel.com/en/football/2026/11/29/brighton-hove-albion/1281396-brighton-boss-hurzeler-wary-of-different-newcastle-energy.html",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Soccernet.ng",
+          "published_at_raw": "Sun, 29 Nov 2026 00:16:00 GMT",
+          "published_at_utc": "2026-11-29T00:16:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Brighton vs Newcastle: Preview, h2h as Azeez eyes a first league bow",
+          "summary": "Femi Azeez could make his Premier League debut for Brighton against Newcastle at the Amex, with the Seagulls unbeaten at home and the league's top scorers.",
+          "quotes": "« Our aim and our goals are to perform on a more frequent basis. » | « Brighton have incredible quality at the moment, playing at a high level. »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 625,
+          "text": "Super Eagles winger Femi Azeez could make his Premier League bow for Brighton & Hove Albion against Newcastle United at the Amex on Sunday, three days after a first competitive outing for the club that finally ended a long wait.\nAzeez came on at half-time in Thursday's 4-0 Conference League win over Universitatea Craiova, as we reported in our piece on his Brighton debut and the cross that hit the bar . Sunday is a far bigger stage.\nBrighton arrive as the Premier League's top scorers with 26 goals, unbeaten at home this season and six points behind leaders Arsenal. Newcastle, under Matthias Jaissle, drew 2-2 with Arsenal at St James' Park last weekend.\nBrighton lost at Hull City last weekend, a rare slip in a strong league campaign, before bouncing back in Europe. Ibrahim Osman scored twice and set up another against Craiova as the Seagulls kept their unbeaten run in the Conference League going.\nNewcastle came from a draw with the league leaders, and Jaissle was pleased with their second-half display. He admitted the aim now is consistency.\n“Our aim and our goals are to perform on a more frequent basis.”\nJaissle said that in his pre-match team news update on the club's website , where he also praised the hosts.\n“Brighton have incredible quality at the moment, playing at a high level.”\nHistory at this ground favours the hosts. Newcastle are still looking for their first away win over Brighton since February 2017.\nAzeez has to force his way into a crowded attacking group. Hürzeler has options in wide areas, and Osman's display on Thursday only adds to the competition.\nA place on the bench is the more likely role on Sunday, and that would still be a step: a first Premier League appearance would put the Super Eagles winger on the stage Eric Chelle watches before the March AFCON 2027 qualifiers .\nTino Livramento is on his way back from a two-month layoff, though Jaissle said he would not rush him. If he starts, he meets a Brighton left side where Maxim De Cuyper is expected to keep his place.\nTwenty-six league goals and an unbeaten home record are the profile of a side that makes the Amex a hard place to visit. Newcastle's record here backs that up, with no away win over Brighton in nearly a decade.\nNewcastle are not short of quality, and holding Arsenal shows it. But Jaissle's own words about performing more often suggest a side still searching for the consistency that wins away at the division's top scorers.\nFor Azeez, the shape of the game matters. If Brighton build a lead, a late run-out becomes far more likely, and that is when a fresh winger can make an impression.\nBrighton are without the suspended Costinha, while Matt O'Riley, Malick Yalcouyé, Stefanos Tzimas, Kaoru Mitoma, Evan Ferguson and Zadok Yohanna are ruled out, Roundtable Sports reported. Diego Gomez returns after being rested, and Ferdi Kadioglu is back from injury.\nNewcastle must decide whether Livramento is ready to start after his injury.\nBrighton's goals at home and Newcastle's long wait for a win at this ground point to the hosts, though the visitors have enough to make it close. A Brighton lead would also open the door for Azeez's first Premier League minutes.\nBuddy Balogun is an experienced reporter with an extensive track record covering all things Nigerian soccer, from the Super Eagles to Nigerian players abroad. Favourite Nigerian team = MFM FC; Greatest Super Eagles legend = Jay-Jay Okocha (obviously).\nSoccernet » EPL » Brighton vs Newcastle: Preview, h2h as Azeez eyes a first league bow\nNigeria's #1 source for football news, NPFL coverage, and Super Eagles updates.\n© 2026 Soccernet Media Limited. All rights reserved.",
+          "url": "https://soccernet.ng/2026/11/brighton-vs-newcastle-preview-team-news-h2h.html",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "BBC",
+          "published_at_raw": "Sat, 28 Nov 2026 07:52:00 GMT",
+          "published_at_utc": "2026-11-28T07:52:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Brighton v Newcastle: Key stats and talking points",
+          "summary": "Second-placed Brighton host a Newcastle side winless in 39 Premier League away games against top-two opposition, since beating Arsenal in December 2001 (D5, L34). BBC Sport examines some key themes ...",
+          "quotes": "« This is the Newcastle DNA, »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 365,
+          "text": "Second-placed Brighton host a Newcastle side winless in 39 Premier League away games against top-two opposition, since beating Arsenal in December 2001 (D5, L34). BBC Sport examines some key themes going into Sunday's fixture.\nDominant but defeated at Hull City last weekend, Brighton returned to home comforts on Thursday by outplaying Romanian champions Universitatea Craiova in the Conference League.\nAlbion have banked plenty of credit at Amex Stadium this season, with seven wins and a draw. It's their longest unbeaten start to a season at home since a 10-match run in 2015.\nThe goals have flowed – 27 scored at an average of 3.4 per game – as the attacking players have been given a platform to flourish by the team's rock-solid defence.\nBrighton are vying to keep four top-flight clean sheets in a row at home for the first time in their history. Their tallies of one goal conceded and 37 shots faced at home are the best in the Premier League; five of the eight shots on target they have faced in the division at the Amex were in September's 1-1 draw against Leeds United .\nTheir defensive record at home is also peerless among sides in Europe's top five leagues.\nFollowing an update this week , external about plans for a new stadium, will Newcastle United show they are getting their house in order on the pitch?\nAn uneven season so far was underlined by their performance against Arsenal last weekend. After a weak first-half display, Newcastle bullied and outran the reigning champions after the break. \"This is the Newcastle DNA,\" enthused head coach Matthias Jaissle.\nThe question now is whether they can hit their stride from the start; Newcastle haven't scored a first-half goal in any of their last six league games since taking a 2-0 lead against Hull in September.\nThis wouldn't be their choice of fixture to try to break that unwanted run. Quite apart from Brighton's current excellent home form, Newcastle have never won this Premier League fixture away in nine attempts.\nIt's the most often they have visited a side without ever winning in the competition, and the most Brighton have hosted a team without ever losing.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cv5y1pw0nxrxo",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "BBC",
+          "published_at_raw": "Fri, 27 Nov 2026 08:06:00 GMT",
+          "published_at_utc": "2026-11-27T08:06:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Jaissle on Livramento fitness, playing with 'conviction' and Brighton",
+          "summary": "Newcastle United boss Matthias Jaissle has been speaking to the media before Sunday's Premier League game against Brighton at Amex Stadium (kick-off 14:05 GMT). Here are the key lines from his news ...",
+          "quotes": "« Tino, for example, is on the way back, but we need to see in two days if he is ready for the start or if he needs time. I don't now want to rush something. I want to have him back over a long time, he is such a great player. » | « Our goal is to perform on a more frequent basis like the second half. We go with conviction into the games. We are able to deliver these performances we showed in the second half, over 90 minutes, against strong opponents. » | « clear that pressure is also on them » | « They're professional footballers. They're also getting a good pay cheque, so I expect them to come to the training ground with smiles on their faces and trying to improve. » | « I like your creativity. I can just say that Ivan is a fantastic football player. I will not participate in any rumours. »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 445,
+          "text": "Newcastle United boss Matthias Jaissle has been speaking to the media before Sunday's Premier League game against Brighton at Amex Stadium (kick-off 14:05 GMT).\nHere are the key lines from his news conference:\nJaissle said Newcastle needs to assess whether Tino Livramento is fit to face Brighton after making his return from injury against the Arsenal .\nHe added: \"Tino, for example, is on the way back, but we need to see in two days if he is ready for the start or if he needs time. I don't now want to rush something. I want to have him back over a long time, he is such a great player.\"\nJaissle said open conversations with his team are \"important\" to identify where the Magpies can improve on after a lacklustre first half in the 2-2 draw with Gunners.\nHe added: \"Our goal is to perform on a more frequent basis like the second half. We go with conviction into the games. We are able to deliver these performances we showed in the second half, over 90 minutes, against strong opponents.\"\nJaissle said summer signings Aladji Bamba and Bazoumana Toure, who were left out of the squad last weekend, have a \"lot of potential\" and it is \"clear that pressure is also on them\". He added: \"They're professional footballers. They're also getting a good pay cheque, so I expect them to come to the training ground with smiles on their faces and trying to improve.\"\nWhen asked about Ivan Toney being linked with a move back to the Premier League, the Toon boss said: \"I like your creativity. I can just say that Ivan is a fantastic football player. I will not participate in any rumours.\"\nJaissle said \"good game management\" and being \"smart\" are integral when facing high-flying Brighton. He added: \"We need to be aware about their strengths and weaknesses. That's always our approach. We want to use the momentum from the second half against Arsenal. Brighton have incredible quality at the moment, playing at a high level. They are a top team.\"\nOn facing Fabian Hurzeler: \"We know each other. For a long, long time. I admire that he is doing an amazing job. Not only in the Premier League, but before already. A young manager, but in the end, you talk about the quality he has, and he has shown that with his teams.\"\nHit play above to hear more from Jaissle or listen on BBC Sounds here\nListen to full match commentary between Brighton and Newcastle on BBC Radio 5 Live or on BBC Sounds\nFollow all of Friday's Premier League news conferences and the rest of the day's football news",
+          "url": "https://www.bbc.com/sport/football/articles/cj04wrkzxxedo",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "BBC",
+          "published_at_raw": "Fri, 27 Nov 2026 07:04:00 GMT",
+          "published_at_utc": "2026-11-27T07:04:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "How do Brighton implement Hurzeler's high press?",
+          "summary": "Brighton manage to plug these gaps well by pressing hard, reducing the time opponents have to play passes into midfield, while also encouraging players to make vertical jumps up the pitch, covering ...",
+          "quotes": "« When you want to press high you need the courage and mindset to do it. Our mindset is we press to score, we don't just press to win the ball back. » | « [Punditry] helps you as a coach in that you have to summarise things in a short and easy way so that everyone understands, » | « Football might get more complex but simplicity counts. » | « You want commitment from everyone on the pitch, » | « If just one has doubts, the whole press is gone. »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 406,
+          "text": "A good high press has been the basis for some of the most successful sides in modern football but a well-oiled pressing machine has many moving parts - all requiring close attention.\nWhen an out-of-possession plan is implemented poorly, entire seasons can fall apart.\nWhen a team decides to press, they must first establish their intention. This informs how the players act.\nSpeaking to DAZN Portugal, Brighton manager Fabian Hurzeler was asked about whether a good press relied more on physicality or courage.\n\"When you want to press high you need the courage and mindset to do it. Our mindset is we press to score, we don't just press to win the ball back.\"\nIn coaching, clarity is key - particularly when it comes to creating alignment in the squad and Hurzeler is deliberate in simplifying big ideas when delivering messages to his players, a skill he practised as a radio pundit during the World Cup.\n\"[Punditry] helps you as a coach in that you have to summarise things in a short and easy way so that everyone understands,\" he said. \"Football might get more complex but simplicity counts.\"\nHurzeler's \"pressing to score\" is a phrase that communicates many ideas in a memorable three words: intensity, being proactive, and immediate forward-thinking on winning the ball.\nIt also frames pressing in a way that makes it easy for attackers to buy into, in the form of goals.\n\"You want commitment from everyone on the pitch,\" Hurzeler explained.\n\"If just one has doubts, the whole press is gone.\"\nHurzeler also touched on the need for balance when pressing.\n\"I always say in certain moments you need to have the courage to take risk but you need to have the discipline to control the risk,\" he said.\nFor Brighton, this looks like certain players abandoning man-to-man marking when their respective attacker attempts to drag them into awkward positions.\nInstead, Brighton will protect the centre of the pitch on top of their man-to-man principles which helps them stay compact.\nWhen the defending side aren't compact, spaces exist for the attacking side to target. When players step up to press, these gaps can arise in between the lines.\nBrighton manage to plug these gaps well by pressing hard, reducing the time opponents have to play passes into midfield, while also encouraging players to make vertical jumps up the pitch, covering players left by teammates who have pressed higher up the pitch.",
+          "url": "https://www.bbc.com/sport/football/articles/cmx2rplr0w1qo",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Football Insider",
+          "published_at_raw": "Fri, 27 Nov 2026 00:11:00 GMT",
+          "published_at_utc": "2026-11-27T00:11:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Michael Svoboda emerges as genuine Brighton option, his stats are formidable",
+          "summary": "Michael Svoboda is looking to force his way into the Brighton starting XI after being handed just five Premier League minutes so far. The Seagulls have been soa ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 471,
+          "text": "Correspondent AUTHORITY Sports journalist with experience at GamingINTEL and GRV Media; University of Wolverhampton graduate. FOCUS Data content, opinion, and general news coverage across the Breaking Media network. THE INSIGHT Scott utilises a network of club and industry contacts to deliver verified, broad-spectrum reporting. He provides the data and opinion foundations behind the headlines to ensure fans get the full story as it happens.\nMichael Svoboda is looking to force his way into the Brighton starting XI after being handed just five Premier League minutes so far.\nThe Seagulls have been soaring this season, with Fabian Hurzeler 's side surprising in the opening 11 weeks of the domestic season.\nThey occupy second place as we near a third of the season being completed.\nHurzeler's squad is filled with plenty of quality across the board, and that was never clearer, especially with Svoboda performing excellently.\nThe 28-year-old has been merely a squad player so far this season, but has started all four Conference League games.\nSvoboda is certainly putting himself in the frame for more regular minutes as his stats from the European clash at Amex Stadium on Thursday night are reviewed.\nSvoboda's performance against Universitatea will give Hurzeler plenty to think about over the busy festive Premier League schedule.\nWith plenty of games to come, the German may need to trust the rarely seen defender a lot more than he already has.\nAnd on Thursday, he proved he can repay the manager's faith if he does so.\nAgainst the Romanian side, Svoboda consistently made himself a viable passing option for his teammates, and that was clear with him completing the most passes (86) in the game, as per FotMob .\nThe centre-back also had the second-most touches (108), with only teammate Ferdi Kadioglu slightly ahead (109).\nHe also offered Brighton another route forward; he completed five out of seven long passes attempted.\nWhile only Pascal Gross made more passes into the final third, once again highlighting his excellent work in possession.\nDespite having few minutes this season, the confidence for the Austrian to constantly get on the ball and do well with it can't be understated.\nDefensively, Svoboda was quite dominant in the air, winning five aerial duels, with no player on the pitch winning more.\nThis proves that he can be a genuine option for Hurzeler in other competitions this season.\nFrom now until January, there is less than a game every four to five days for Brighton, which means rotation will be needed.\nThe partnership of Lewis Dunk and Luka Vuskovic has worked wonders so far, but the Seagulls boss will not want to tempt fate by asking them to play each game.\nAnd that should open the door for the likes of Pascal Struijk or Svoboda to get a chance to force their way further up Hurzeler's plans.",
+          "url": "https://www.footballinsider247.com/brighton-hove-albion/michael-svoboda-emerges-as-genuine-brighton-option-his-stats-are-formidable",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        }
+      ]
+    }
+  },
+  "away": {
+    "team_id": 10261,
+    "name": "Newcastle United",
+    "canonical_press_name": "Newcastle United",
+    "coach": {
+      "current_name": "Matthias Jaissle",
+      "matches_in_comp": 11,
+      "record_in_comp": "3W-4D-4L",
+      "piste_7_new_coach_active": false,
+      "coach_history": [
+        {
+          "season": "2026/2027",
+          "coach_name": "Matthias Jaissle",
+          "league": "Premier League",
+          "wins": 3,
+          "draws": 4,
+          "losses": 4,
+          "points_per_game": 1.18,
+          "win_pct": 0.27
+        },
+        {
+          "season": "2025/2026",
+          "coach_name": "Eddie Howe",
+          "league": "Premier League",
+          "wins": 14,
+          "draws": 7,
+          "losses": 17,
+          "points_per_game": 1.29,
+          "win_pct": 0.37
+        },
+        {
+          "season": "2024/2025",
+          "coach_name": "Eddie Howe",
+          "league": "Premier League",
+          "wins": 20,
+          "draws": 6,
+          "losses": 12,
+          "points_per_game": 1.74,
+          "win_pct": 0.53
+        },
+        {
+          "season": "2023/2024",
+          "coach_name": "Eddie Howe",
+          "league": "Premier League",
+          "wins": 18,
+          "draws": 6,
+          "losses": 14,
+          "points_per_game": 1.58,
+          "win_pct": 0.47
+        },
+        {
+          "season": "2022/2023",
+          "coach_name": "Eddie Howe",
+          "league": "Premier League",
+          "wins": 19,
+          "draws": 14,
+          "losses": 5,
+          "points_per_game": 1.87,
+          "win_pct": 0.5
+        }
+      ]
+    },
+    "rest_and_fatigue_piste_5": {
+      "hours_since_last_match_all_comps": 188.6,
+      "last_match_all_comps": {
+        "match_id": "5795523",
+        "competition": "Premier League",
+        "utc_time": "2026-11-21T17:30:00Z",
+        "is_home": true,
+        "opponent": "Arsenal",
+        "score": "2 - 2"
+      },
+      "under_96h": false,
+      "recent_14d_matches_count": 1,
+      "line_by_line_minutes_last_midweek": {
+        "applicable": false,
+        "defense_midfield_starters_mins": [],
+        "attack_starters_mins": []
+      }
+    },
+    "season_splits": {
+      "home": {
+        "n": 6,
+        "wdl": "1 - 3 - 2",
+        "win_pct": "17 %",
+        "points_total": 6,
+        "points_per_match": 1.0,
+        "goals": "8 : 9",
+        "avg_gf": 1.33,
+        "avg_ga": 1.5,
+        "btts": "67 %",
+        "cs": "0 %",
+        "fts": "33 %",
+        "h1_goals": "4 : 4",
+        "h1_gf_avg": 0.67,
+        "h1_ga_avg": 0.67,
+        "h1_any": "83 %",
+        "h1_sc_conc": "50 % / 50 %",
+        "h2_goals": "4 : 5",
+        "h2_gf_avg": 0.67,
+        "h2_ga_avg": 0.83,
+        "h2_any": "83 %",
+        "h2_sc_conc": "50 % / 67 %",
+        "gf_dist": {
+          "0": "33 %",
+          "1": "0 %",
+          "2": "67 %",
+          "3": "0 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "0 %",
+          "1": "50 %",
+          "2": "50 %",
+          "3+": "0 %"
+        },
+        "corners_avg_for_against": [
+          4.0,
+          4.83
+        ],
+        "big_chances_avg_for_against": [
+          1.83,
+          2.83
+        ],
+        "yellows_avg": 3.17,
+        "reds_total": 1,
+        "fouls_avg": 14.33
+      },
+      "away": {
+        "n": 5,
+        "wdl": "2 - 1 - 2",
+        "win_pct": "40 %",
+        "points_total": 7,
+        "points_per_match": 1.4,
+        "goals": "7 : 9",
+        "avg_gf": 1.4,
+        "avg_ga": 1.8,
+        "btts": "60 %",
+        "cs": "40 %",
+        "fts": "0 %",
+        "h1_goals": "0 : 4",
+        "h1_gf_avg": 0.0,
+        "h1_ga_avg": 0.8,
+        "h1_any": "40 %",
+        "h1_sc_conc": "0 % / 40 %",
+        "h2_goals": "7 : 5",
+        "h2_gf_avg": 1.4,
+        "h2_ga_avg": 1.0,
+        "h2_any": "100 %",
+        "h2_sc_conc": "100 % / 60 %",
+        "gf_dist": {
+          "0": "0 %",
+          "1": "60 %",
+          "2": "40 %",
+          "3": "0 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "40 %",
+          "1": "20 %",
+          "2": "0 %",
+          "3+": "40 %"
+        },
+        "corners_avg_for_against": [
+          5.0,
+          5.2
+        ],
+        "big_chances_avg_for_against": [
+          2.2,
+          1.8
+        ],
+        "yellows_avg": 2.0,
+        "reds_total": 0,
+        "fouls_avg": 11.0
+      },
+      "total": {
+        "n": 11,
+        "wdl": "3 - 4 - 4",
+        "win_pct": "27 %",
+        "points_total": 13,
+        "points_per_match": 1.18,
+        "goals": "15 : 18",
+        "avg_gf": 1.36,
+        "avg_ga": 1.64,
+        "btts": "64 %",
+        "cs": "18 %",
+        "fts": "18 %",
+        "h1_goals": "4 : 8",
+        "h1_gf_avg": 0.36,
+        "h1_ga_avg": 0.73,
+        "h1_any": "64 %",
+        "h1_sc_conc": "27 % / 45 %",
+        "h2_goals": "11 : 10",
+        "h2_gf_avg": 1.0,
+        "h2_ga_avg": 0.91,
+        "h2_any": "91 %",
+        "h2_sc_conc": "73 % / 64 %",
+        "gf_dist": {
+          "0": "18 %",
+          "1": "27 %",
+          "2": "55 %",
+          "3": "0 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "18 %",
+          "1": "36 %",
+          "2": "27 %",
+          "3+": "18 %"
+        },
+        "corners_avg_for_against": [
+          4.45,
+          5.0
+        ],
+        "big_chances_avg_for_against": [
+          2.0,
+          2.36
+        ],
+        "yellows_avg": 2.64,
+        "reds_total": 1,
+        "fouls_avg": 12.82
+      }
+    },
+    "causal_facts_auto": [
+      {
+        "team": "Newcastle United",
+        "num": "3",
+        "fact": "matchs de suite en encaissant un but",
+        "why": "Pourquoi : adv. récents : Everton, Fulham, Arsenal ; 2.7 gr. occ. créées/m vs 2.7 subies/m ; 1 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Newcastle United",
+        "num": "3",
+        "fact": "matchs consécutifs sans victoire",
+        "why": "Pourquoi : adv. récents : Everton, Fulham, Arsenal ; 2.7 gr. occ. créées/m vs 2.7 subies/m ; 1 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Newcastle United",
+        "num": "6",
+        "fact": "matchs de suite sans marquer en 1re mi-temps",
+        "why": "Pourquoi : adv. récents : Everton, Fulham, Arsenal ; 2.2 gr. occ. créées/m vs 2.5 subies/m ; 1 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Newcastle United (Ext.)",
+        "num": "5",
+        "fact": "matchs (ext.) de suite en marquant",
+        "why": "Pourquoi : adv. récents : Coventry City, Crystal Palace, Fulham ; 2.2 gr. occ. créées/m vs 1.8 subies/m ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Newcastle United (Ext.)",
+        "num": "7/7",
+        "fact": "buts marqués (ext.) en 2e mi-temps (0 en 1re MT)",
+        "why": "Pourquoi : montée de pression après la pause et impact du banc ; attention aux 4 but(s) encaissé(s) en 1re MT."
+      },
+      {
+        "team": "Newcastle United",
+        "num": "6/9",
+        "fact": "derniers buts encaissés concédés en 2e mi-temps (3 en 1re MT)",
+        "why": "Pourquoi : adv. récents : Everton, Fulham, Arsenal ; 2.2 gr. occ. créées/m vs 2.5 subies/m ; 1 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Newcastle United",
+        "num": "2.8",
+        "fact": "cartons jaunes/m sur 6 matchs (1 rouge(s), 13.3 fautes/m)",
+        "why": "Pourquoi : duels en retard ; à croiser avec l'arbitre désigné (Piste 8)."
+      }
+    ],
+    "venue_halftime_scores_history": [
+      {
+        "match_id": "5795434",
+        "utc_time": "2026-08-29T16:30:00.000Z",
+        "opponent": "Tottenham Hotspur",
+        "ht_score": "0 - 0",
+        "ft_score": "2 - 0"
+      },
+      {
+        "match_id": "5795450",
+        "utc_time": "2026-09-14T19:00:00.000Z",
+        "opponent": "Leeds United",
+        "ht_score": "0 - 3",
+        "ft_score": "1 - 4"
+      },
+      {
+        "match_id": "5795468",
+        "utc_time": "2026-10-12T19:00:00.000Z",
+        "opponent": "Coventry City",
+        "ht_score": "0 - 1",
+        "ft_score": "1 - 4"
+      },
+      {
+        "match_id": "5795489",
+        "utc_time": "2026-10-25T14:00:00.000Z",
+        "opponent": "Crystal Palace",
+        "ht_score": "0 - 0",
+        "ft_score": "2 - 0"
+      },
+      {
+        "match_id": "5795509",
+        "utc_time": "2026-11-07T15:00:00.000Z",
+        "opponent": "Fulham",
+        "ht_score": "0 - 0",
+        "ft_score": "1 - 1"
+      }
+    ],
+    "last_5_league_matches": [
+      {
+        "tag": "M-1",
+        "match_id": "5795523",
+        "utc_time": "2026-11-21T17:30:00.000Z",
+        "is_home": true,
+        "opponent": "Arsenal",
+        "ht_score": "0 - 1",
+        "ft_score": "2 - 2",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 1.71,
+        "xg_against": 1.49,
+        "xgot_for": 1.29,
+        "xgot_against": 1.42,
+        "big_chances_for": 3,
+        "big_chances_against": 4,
+        "shots_total_for_against": [
+          12,
+          13
+        ],
+        "shots_on_target_for_against": [
+          3,
+          4
+        ],
+        "shots_blocked_for_against": [
+          4,
+          1
+        ],
+        "corners_for_against": [
+          6,
+          3
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Lukás Hornícek",
+          "saves": 2,
+          "goals_prevented": -0.58
+        },
+        "minute_events_summary": [
+          "33' But Adv.: Eberechi Eze",
+          "49' But Équipe: Harvey Barnes",
+          "62' But Équipe: Malick Thiaw",
+          "78' But Adv.: Noni Madueke"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-2",
+        "match_id": "5795509",
+        "utc_time": "2026-11-07T15:00:00.000Z",
+        "is_home": false,
+        "opponent": "Fulham",
+        "ht_score": "0 - 0",
+        "ft_score": "1 - 1",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 1.14,
+        "xg_against": 0.7,
+        "xgot_for": 1.45,
+        "xgot_against": 1.24,
+        "big_chances_for": 3,
+        "big_chances_against": 0,
+        "shots_total_for_against": [
+          9,
+          11
+        ],
+        "shots_on_target_for_against": [
+          5,
+          5
+        ],
+        "shots_blocked_for_against": [
+          1,
+          1
+        ],
+        "corners_for_against": [
+          3,
+          3
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Lukás Hornícek",
+          "saves": 5,
+          "goals_prevented": 0.24
+        },
+        "minute_events_summary": [
+          "80' But Équipe: Jacob Murphy",
+          "83' But Adv.: Rodrigo Muniz"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-3",
+        "match_id": "5795503",
+        "utc_time": "2026-11-02T20:00:00.000Z",
+        "is_home": true,
+        "opponent": "Everton",
+        "ht_score": "0 - 0",
+        "ft_score": "0 - 1",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 1.29,
+        "xg_against": 2.34,
+        "xgot_for": 0.2,
+        "xgot_against": 2.38,
+        "big_chances_for": 2,
+        "big_chances_against": 4,
+        "shots_total_for_against": [
+          17,
+          16
+        ],
+        "shots_on_target_for_against": [
+          2,
+          5
+        ],
+        "shots_blocked_for_against": [
+          6,
+          1
+        ],
+        "corners_for_against": [
+          4,
+          5
+        ],
+        "red_cards_for_against": [
+          1,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Lukás Hornícek",
+          "saves": 4,
+          "goals_prevented": 1.38
+        },
+        "minute_events_summary": [
+          "49' But Adv.: Thierno Barry",
+          "90 + 8' Rouge Équipe: Jacob Ramsey"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-4",
+        "match_id": "5795489",
+        "utc_time": "2026-10-25T14:00:00.000Z",
+        "is_home": false,
+        "opponent": "Crystal Palace",
+        "ht_score": "0 - 0",
+        "ft_score": "2 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "3-4-2-1",
+        "xg_for": 0.95,
+        "xg_against": 1.59,
+        "xgot_for": 1.27,
+        "xgot_against": 0.86,
+        "big_chances_for": 2,
+        "big_chances_against": 2,
+        "shots_total_for_against": [
+          10,
+          17
+        ],
+        "shots_on_target_for_against": [
+          2,
+          4
+        ],
+        "shots_blocked_for_against": [
+          4,
+          5
+        ],
+        "corners_for_against": [
+          4,
+          7
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Lukás Hornícek",
+          "saves": 4,
+          "goals_prevented": 0.86
+        },
+        "minute_events_summary": [
+          "47' But Équipe: William Osula",
+          "58' But Équipe: Harvey Barnes"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-5",
+        "match_id": "5795482",
+        "utc_time": "2026-10-17T16:30:00.000Z",
+        "is_home": true,
+        "opponent": "Aston Villa",
+        "ht_score": "0 - 1",
+        "ft_score": "0 - 1",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 0.99,
+        "xg_against": 1.57,
+        "xgot_for": 0.25,
+        "xgot_against": 1.05,
+        "big_chances_for": 0,
+        "big_chances_against": 3,
+        "shots_total_for_against": [
+          16,
+          15
+        ],
+        "shots_on_target_for_against": [
+          1,
+          3
+        ],
+        "shots_blocked_for_against": [
+          9,
+          8
+        ],
+        "corners_for_against": [
+          4,
+          5
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Lukás Hornícek",
+          "saves": 2,
+          "goals_prevented": 0.05
+        },
+        "minute_events_summary": [
+          "36' But Adv.: Johan Manzambi"
+        ],
+        "suspect_flag": false
+      }
+    ],
+    "pressure_summary_last_5_6": {
+      "matches_analyzed": 6,
+      "matches": [
+        {
+          "match_id": "5795468",
+          "venue": "Ext.",
+          "opponent": "Coventry City",
+          "score": "1 - 4",
+          "h1_team_vs_opp": [
+            46.1,
+            9.9
+          ],
+          "h2_team_vs_opp": [
+            49.8,
+            26.1
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 22.8,
+              "opp_pressure": 17.7,
+              "intensity": 34.4
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 50.4,
+              "opp_pressure": 5.6,
+              "intensity": 47.5
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 65.2,
+              "opp_pressure": 6.4,
+              "intensity": 60.3
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 48.7,
+              "opp_pressure": 26.1,
+              "intensity": 56.9
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 52.5,
+              "opp_pressure": 9.6,
+              "intensity": 53.7
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 48.2,
+              "opp_pressure": 42.6,
+              "intensity": 71.7
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795482",
+          "venue": "Dom.",
+          "opponent": "Aston Villa",
+          "score": "0 - 1",
+          "h1_team_vs_opp": [
+            35.8,
+            30.1
+          ],
+          "h2_team_vs_opp": [
+            41.7,
+            26.5
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 27.7,
+              "opp_pressure": 23.3,
+              "intensity": 40.2
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 43.9,
+              "opp_pressure": 21.4,
+              "intensity": 52.9
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 35.9,
+              "opp_pressure": 45.8,
+              "intensity": 61.8
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 29.2,
+              "opp_pressure": 20.9,
+              "intensity": 40.7
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 52.2,
+              "opp_pressure": 21.2,
+              "intensity": 55.9
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 43.6,
+              "opp_pressure": 37.3,
+              "intensity": 58.3
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795489",
+          "venue": "Ext.",
+          "opponent": "Crystal Palace",
+          "score": "2 - 0",
+          "h1_team_vs_opp": [
+            26.9,
+            22.7
+          ],
+          "h2_team_vs_opp": [
+            30.8,
+            29.2
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 24.4,
+              "opp_pressure": 43.1,
+              "intensity": 52.4
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 32.0,
+              "opp_pressure": 18.8,
+              "intensity": 42.6
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 24.2,
+              "opp_pressure": 6.3,
+              "intensity": 25.8
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 56.2,
+              "opp_pressure": 6.9,
+              "intensity": 53.9
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 34.7,
+              "opp_pressure": 45.1,
+              "intensity": 63.7
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 1.5,
+              "opp_pressure": 35.7,
+              "intensity": 31.9
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795503",
+          "venue": "Dom.",
+          "opponent": "Everton",
+          "score": "0 - 1",
+          "h1_team_vs_opp": [
+            25.4,
+            32.6
+          ],
+          "h2_team_vs_opp": [
+            36.4,
+            39.8
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 6.9,
+              "opp_pressure": 22.0,
+              "intensity": 23.4
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 28.2,
+              "opp_pressure": 40.3,
+              "intensity": 56.8
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 41.2,
+              "opp_pressure": 35.5,
+              "intensity": 58.2
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 10.7,
+              "opp_pressure": 65.6,
+              "intensity": 62.9
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 57.0,
+              "opp_pressure": 39.5,
+              "intensity": 65.9
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 41.5,
+              "opp_pressure": 14.3,
+              "intensity": 43.4
+            }
+          ],
+          "red_cards": {
+            "home_min": 90,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795509",
+          "venue": "Ext.",
+          "opponent": "Fulham",
+          "score": "1 - 1",
+          "h1_team_vs_opp": [
+            15.6,
+            31.5
+          ],
+          "h2_team_vs_opp": [
+            31.1,
+            29.5
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 4.6,
+              "opp_pressure": 27.5,
+              "intensity": 27.2
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 28.9,
+              "opp_pressure": 43.7,
+              "intensity": 58.6
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 13.5,
+              "opp_pressure": 23.3,
+              "intensity": 30.9
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 27.0,
+              "opp_pressure": 25.1,
+              "intensity": 41.7
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 33.5,
+              "opp_pressure": 7.6,
+              "intensity": 33.9
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 32.9,
+              "opp_pressure": 55.8,
+              "intensity": 64.6
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795523",
+          "venue": "Dom.",
+          "opponent": "Arsenal",
+          "score": "2 - 2",
+          "h1_team_vs_opp": [
+            10.6,
+            42.1
+          ],
+          "h2_team_vs_opp": [
+            36.9,
+            22.5
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 15.4,
+              "opp_pressure": 20.8,
+              "intensity": 28.0
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 8.5,
+              "opp_pressure": 40.7,
+              "intensity": 41.3
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 7.9,
+              "opp_pressure": 64.7,
+              "intensity": 60.8
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 45.1,
+              "opp_pressure": 23.3,
+              "intensity": 53.0
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 49.9,
+              "opp_pressure": 3.9,
+              "intensity": 47.7
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 15.6,
+              "opp_pressure": 40.3,
+              "intensity": 44.4
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        }
+      ],
+      "piste_19_post_score_behavior": {
+        "after_conceding_first": [
+          "vs Coventry City (1-4, 1er but encaissé 6')",
+          "vs Aston Villa (0-1, 1er but encaissé 36')",
+          "vs Everton (0-1, 1er but encaissé 49')",
+          "vs Arsenal (2-2, 1er but encaissé 33')"
+        ],
+        "when_leading_by_2_plus": [
+          "vs Crystal Palace (menant +2 à la 58', final 2-0)"
+        ]
+      }
+    },
+    "game_phase_breakdown_season": {
+      "matches_with_shotmap": 11,
+      "attack": {
+        "open_play_and_fastbreak": {
+          "goals": 12,
+          "shots": 102,
+          "xg": 9.64,
+          "xgot": 8.05,
+          "goal_share_pct": 80.0
+        },
+        "set_pieces": {
+          "goals": 3,
+          "shots": 31,
+          "xg": 2.8,
+          "xgot": 2.71,
+          "goal_share_pct": 20.0
+        },
+        "penalties": {
+          "goals": 0,
+          "shots": 1,
+          "xg": 0.79,
+          "xgot": 0.92,
+          "goal_share_pct": 0.0
+        },
+        "own_goals": {
+          "goals": 0,
+          "goal_share_pct": 0.0
+        }
+      },
+      "defense": {
+        "open_play_and_fastbreak": {
+          "goals": 11,
+          "shots": 119,
+          "xg": 11.29,
+          "xgot": 12.08,
+          "goal_share_pct": 61.1
+        },
+        "set_pieces": {
+          "goals": 3,
+          "shots": 57,
+          "xg": 5.7,
+          "xgot": 5.97,
+          "goal_share_pct": 16.7
+        },
+        "penalties": {
+          "goals": 2,
+          "shots": 2,
+          "xg": 1.58,
+          "xgot": 1.74,
+          "goal_share_pct": 11.1
+        },
+        "own_goals": {
+          "goals": 2,
+          "goal_share_pct": 11.1
+        }
+      },
+      "unknown_situations": [],
+      "goals_accounting_check": {
+        "gf_records": 15,
+        "gf_shotmap": 15,
+        "ga_records": 18,
+        "ga_shotmap": 18,
+        "exact_match": true
+      }
+    },
+    "piste_21b_shooting_form": {
+      "window": "last_5_league",
+      "per_match": [
+        {
+          "tag": "M-1",
+          "match_id": "5795523",
+          "opponent": "Arsenal",
+          "shots": 12,
+          "on_target": 7,
+          "xg_pre_shot": 1.71,
+          "xgot_post_shot": 1.29,
+          "goals": 2,
+          "shot_quality_delta": -0.42,
+          "conversion_delta": 0.71
+        },
+        {
+          "tag": "M-2",
+          "match_id": "5795509",
+          "opponent": "Fulham",
+          "shots": 9,
+          "on_target": 6,
+          "xg_pre_shot": 1.14,
+          "xgot_post_shot": 1.45,
+          "goals": 1,
+          "shot_quality_delta": 0.31,
+          "conversion_delta": -0.45
+        },
+        {
+          "tag": "M-3",
+          "match_id": "5795503",
+          "opponent": "Everton",
+          "shots": 17,
+          "on_target": 8,
+          "xg_pre_shot": 1.29,
+          "xgot_post_shot": 0.2,
+          "goals": 0,
+          "shot_quality_delta": -1.09,
+          "conversion_delta": -0.2
+        },
+        {
+          "tag": "M-4",
+          "match_id": "5795489",
+          "opponent": "Crystal Palace",
+          "shots": 10,
+          "on_target": 6,
+          "xg_pre_shot": 0.95,
+          "xgot_post_shot": 1.27,
+          "goals": 2,
+          "shot_quality_delta": 0.32,
+          "conversion_delta": 0.73
+        },
+        {
+          "tag": "M-5",
+          "match_id": "5795482",
+          "opponent": "Aston Villa",
+          "shots": 16,
+          "on_target": 10,
+          "xg_pre_shot": 0.99,
+          "xgot_post_shot": 0.25,
+          "goals": 0,
+          "shot_quality_delta": -0.74,
+          "conversion_delta": -0.25
+        }
+      ],
+      "aggregate": {
+        "shots": 64,
+        "on_target": 37,
+        "xg_pre_shot": 6.08,
+        "xgot_post_shot": 4.45,
+        "goals": 5,
+        "shot_quality_delta": -1.62,
+        "conversion_delta": 0.55
+      },
+      "top_clinical_shooters": [
+        {
+          "player_id": 521148,
+          "name": "Jacob Murphy",
+          "shots": 3,
+          "on_target": 2,
+          "xg": 0.05,
+          "xgot": 0.06,
+          "goals": 1,
+          "delta_xgot_minus_xg": 0.01,
+          "delta_goals_minus_xg": 0.95
+        },
+        {
+          "player_id": 1137407,
+          "name": "Malick Thiaw",
+          "shots": 1,
+          "on_target": 1,
+          "xg": 0.28,
+          "xgot": 0.96,
+          "goals": 1,
+          "delta_xgot_minus_xg": 0.68,
+          "delta_goals_minus_xg": 0.72
+        },
+        {
+          "player_id": 760359,
+          "name": "Harvey Barnes",
+          "shots": 14,
+          "on_target": 12,
+          "xg": 1.53,
+          "xgot": 1.18,
+          "goals": 2,
+          "delta_xgot_minus_xg": -0.34,
+          "delta_goals_minus_xg": 0.47
+        }
+      ],
+      "top_wasteful_shooters": [
+        {
+          "player_id": 860975,
+          "name": "Joseph Willock",
+          "shots": 8,
+          "on_target": 4,
+          "xg": 1.06,
+          "xgot": 0.42,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.64,
+          "delta_goals_minus_xg": -1.06
+        },
+        {
+          "player_id": 666857,
+          "name": "Yoane Wissa",
+          "shots": 10,
+          "on_target": 5,
+          "xg": 0.91,
+          "xgot": 0.2,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.71,
+          "delta_goals_minus_xg": -0.91
+        },
+        {
+          "player_id": 188058,
+          "name": "Daniel Burn",
+          "shots": 3,
+          "on_target": 1,
+          "xg": 0.27,
+          "xgot": 0.0,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.27,
+          "delta_goals_minus_xg": -0.27
+        }
+      ]
+    },
+    "tactical_and_1v1_duels_last_3": {
+      "formation_frequent": "4-2-3-1",
+      "key_attackers_creators": [
+        {
+          "player_id": 1258092,
+          "name": "William Osula",
+          "position": "att",
+          "mins": 265,
+          "chances_created": 6,
+          "xa": 0.2,
+          "successful_dribbles": 1,
+          "was_fouled": 3,
+          "dispossessed": 4,
+          "dribbled_past": 3,
+          "ground_duels_won": 4,
+          "fouls_committed": 5,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 860975,
+          "name": "Joseph Willock",
+          "position": "mid",
+          "mins": 176,
+          "chances_created": 4,
+          "xa": 0.03,
+          "successful_dribbles": 2,
+          "was_fouled": 1,
+          "dispossessed": 0,
+          "dribbled_past": 3,
+          "ground_duels_won": 7,
+          "fouls_committed": 5,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 521148,
+          "name": "Jacob Murphy",
+          "position": "att",
+          "mins": 149,
+          "chances_created": 4,
+          "xa": 0.24,
+          "successful_dribbles": 1,
+          "was_fouled": 1,
+          "dispossessed": 1,
+          "dribbled_past": 0,
+          "ground_duels_won": 4,
+          "fouls_committed": 1,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 760359,
+          "name": "Harvey Barnes",
+          "position": "att",
+          "mins": 270,
+          "chances_created": 2,
+          "xa": 0.19,
+          "successful_dribbles": 1,
+          "was_fouled": 1,
+          "dispossessed": 4,
+          "dribbled_past": 3,
+          "ground_duels_won": 4,
+          "fouls_committed": 3,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1643770,
+          "name": "Sean Steur",
+          "position": "mid",
+          "mins": 145,
+          "chances_created": 2,
+          "xa": 0.06,
+          "successful_dribbles": 0,
+          "was_fouled": 0,
+          "dispossessed": 0,
+          "dribbled_past": 3,
+          "ground_duels_won": 3,
+          "fouls_committed": 3,
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      ],
+      "key_defenders_pivots": [
+        {
+          "player_id": 1197655,
+          "name": "Lewis Hall",
+          "position": "def",
+          "mins": 269,
+          "chances_created": 2,
+          "xa": 0.09,
+          "successful_dribbles": 3,
+          "was_fouled": 7,
+          "dispossessed": 2,
+          "dribbled_past": 4,
+          "ground_duels_won": 16,
+          "fouls_committed": 3,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 860975,
+          "name": "Joseph Willock",
+          "position": "mid",
+          "mins": 176,
+          "chances_created": 4,
+          "xa": 0.03,
+          "successful_dribbles": 2,
+          "was_fouled": 1,
+          "dispossessed": 0,
+          "dribbled_past": 3,
+          "ground_duels_won": 7,
+          "fouls_committed": 5,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 188058,
+          "name": "Daniel Burn",
+          "position": "def",
+          "mins": 270,
+          "chances_created": 1,
+          "xa": 0.01,
+          "successful_dribbles": 0,
+          "was_fouled": 2,
+          "dispossessed": 0,
+          "dribbled_past": 1,
+          "ground_duels_won": 6,
+          "fouls_committed": 5,
+          "yellow_cards": 2,
+          "red_cards": 0
+        },
+        {
+          "player_id": 958010,
+          "name": "Amar Dedić",
+          "position": "def",
+          "mins": 222,
+          "chances_created": 3,
+          "xa": 0.19,
+          "successful_dribbles": 0,
+          "was_fouled": 0,
+          "dispossessed": 1,
+          "dribbled_past": 1,
+          "ground_duels_won": 5,
+          "fouls_committed": 3,
+          "yellow_cards": 2,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1137407,
+          "name": "Malick Thiaw",
+          "position": "def",
+          "mins": 175,
+          "chances_created": 0,
+          "xa": 0.0,
+          "successful_dribbles": 1,
+          "was_fouled": 4,
+          "dispossessed": 1,
+          "dribbled_past": 0,
+          "ground_duels_won": 7,
+          "fouls_committed": 2,
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      ],
+      "crosses_and_wing_share": {
+        "avg_crosses_per_match": 16.3,
+        "cross_accuracy_pct": 24.5
+      }
+    },
+    "defensive_anchors_season_audit": {
+      "total_league_matches": 11,
+      "anchors": [
+        {
+          "player_id": 1186978,
+          "name": "Lukás Hornícek",
+          "role": "GK",
+          "starts_in_comp": 11,
+          "mins_in_comp": 990,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1197655,
+          "name": "Lewis Hall",
+          "role": "DEF",
+          "starts_in_comp": 11,
+          "mins_in_comp": 988,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1137407,
+          "name": "Malick Thiaw",
+          "role": "DEF",
+          "starts_in_comp": 9,
+          "mins_in_comp": 805,
+          "starts_share_pct": 81.8,
+          "available_today": true
+        },
+        {
+          "player_id": 958010,
+          "name": "Amar Dedić",
+          "role": "DEF",
+          "starts_in_comp": 8,
+          "mins_in_comp": 639,
+          "starts_share_pct": 72.7,
+          "available_today": true
+        },
+        {
+          "player_id": 1296763,
+          "name": "Lewis Miley",
+          "role": "MID",
+          "starts_in_comp": 8,
+          "mins_in_comp": 638,
+          "starts_share_pct": 72.7,
+          "available_today": true
+        },
+        {
+          "player_id": 1280132,
+          "name": "Nico González",
+          "role": "MID",
+          "starts_in_comp": 8,
+          "mins_in_comp": 562,
+          "starts_share_pct": 72.7,
+          "available_today": true
+        },
+        {
+          "player_id": 860975,
+          "name": "Joseph Willock",
+          "role": "MID",
+          "starts_in_comp": 8,
+          "mins_in_comp": 560,
+          "starts_share_pct": 72.7,
+          "available_today": true
+        },
+        {
+          "player_id": 956682,
+          "name": "Sven Botman",
+          "role": "DEF",
+          "starts_in_comp": 7,
+          "mins_in_comp": 630,
+          "starts_share_pct": 63.6,
+          "available_today": true
+        },
+        {
+          "player_id": 535936,
+          "name": "Joelinton",
+          "role": "MID",
+          "starts_in_comp": 3,
+          "mins_in_comp": 249,
+          "starts_share_pct": 27.3,
+          "available_today": false
+        }
+      ]
+    },
+    "squad_and_availability": {
+      "top_season_producers": [
+        {
+          "player_id": 760359,
+          "name": "Harvey Barnes",
+          "role": "att",
+          "goals": 3,
+          "assists": 2,
+          "rating": 7.16,
+          "starts": 11,
+          "mins": 976,
+          "available_today": true
+        },
+        {
+          "player_id": 860975,
+          "name": "Joseph Willock",
+          "role": "mid",
+          "goals": 2,
+          "assists": 1,
+          "rating": 6.85,
+          "starts": 8,
+          "mins": 655,
+          "available_today": true
+        },
+        {
+          "player_id": 1258092,
+          "name": "William Osula",
+          "role": "att",
+          "goals": 1,
+          "assists": 2,
+          "rating": 6.63,
+          "starts": 5,
+          "mins": 444,
+          "available_today": true
+        },
+        {
+          "player_id": 1197655,
+          "name": "Lewis Hall",
+          "role": "def",
+          "goals": 1,
+          "assists": 1,
+          "rating": 7.16,
+          "starts": 11,
+          "mins": 988,
+          "available_today": true
+        },
+        {
+          "player_id": 666857,
+          "name": "Yoane Wissa",
+          "role": "att",
+          "goals": 1,
+          "assists": 1,
+          "rating": 6.64,
+          "starts": 8,
+          "mins": 716,
+          "available_today": true
+        },
+        {
+          "player_id": 958010,
+          "name": "Amar Dedić",
+          "role": "def",
+          "goals": 0,
+          "assists": 2,
+          "rating": 6.79,
+          "starts": 8,
+          "mins": 670,
+          "available_today": true
+        },
+        {
+          "player_id": 521148,
+          "name": "Jacob Murphy",
+          "role": "att",
+          "goals": 1,
+          "assists": 1,
+          "rating": 6.88,
+          "starts": 6,
+          "mins": 480,
+          "available_today": true
+        },
+        {
+          "player_id": 1137407,
+          "name": "Malick Thiaw",
+          "role": "def",
+          "goals": 1,
+          "assists": 0,
+          "rating": 6.68,
+          "starts": 9,
+          "mins": 806,
+          "available_today": true
+        }
+      ],
+      "unavailable_fotmob": [
+        {
+          "player_id": 1438570,
+          "name": "Ewen Jaouen",
+          "type": "injury",
+          "expected_return": "Early December 2026",
+          "season_rating": null,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 535936,
+          "name": "Joelinton",
+          "type": "injury",
+          "expected_return": "Mid December 2026",
+          "season_rating": 6.61,
+          "starts_in_comp": 3
+        }
+      ],
+      "predicted_or_official_lineup": {
+        "lineup_type": "predicted",
+        "formation": "4-2-3-1",
+        "starters": [
+          {
+            "player_id": 1186978,
+            "name": "Lukás Hornícek",
+            "position_id": 11,
+            "shirt_number": "21"
+          },
+          {
+            "player_id": 958010,
+            "name": "Amar Dedić",
+            "position_id": 32,
+            "shirt_number": "37"
+          },
+          {
+            "player_id": 1137407,
+            "name": "Malick Thiaw",
+            "position_id": 34,
+            "shirt_number": "12"
+          },
+          {
+            "player_id": 188058,
+            "name": "Daniel Burn",
+            "position_id": 36,
+            "shirt_number": "33"
+          },
+          {
+            "player_id": 1197655,
+            "name": "Lewis Hall",
+            "position_id": 38,
+            "shirt_number": "3"
+          },
+          {
+            "player_id": 1021929,
+            "name": "Jacob Ramsey",
+            "position_id": 64,
+            "shirt_number": "41"
+          },
+          {
+            "player_id": 1296763,
+            "name": "Lewis Miley",
+            "position_id": 66,
+            "shirt_number": "67"
+          },
+          {
+            "player_id": 1050166,
+            "name": "Anthony Elanga",
+            "position_id": 83,
+            "shirt_number": "19"
+          },
+          {
+            "player_id": 860975,
+            "name": "Joseph Willock",
+            "position_id": 85,
+            "shirt_number": "28"
+          },
+          {
+            "player_id": 760359,
+            "name": "Harvey Barnes",
+            "position_id": 87,
+            "shirt_number": "11"
+          },
+          {
+            "player_id": 1258092,
+            "name": "William Osula",
+            "position_id": 115,
+            "shirt_number": "10"
+          }
+        ],
+        "bench": []
+      },
+      "piste_20_workload_flags": [
+        {
+          "player_id": 188058,
+          "name": "Daniel Burn",
+          "last_3_league_mins": 270,
+          "season_mins": 362
+        },
+        {
+          "player_id": 760359,
+          "name": "Harvey Barnes",
+          "last_3_league_mins": 270,
+          "season_mins": 976
+        },
+        {
+          "player_id": 1186978,
+          "name": "Lukás Hornícek",
+          "last_3_league_mins": 270,
+          "season_mins": 990
+        },
+        {
+          "player_id": 1197655,
+          "name": "Lewis Hall",
+          "last_3_league_mins": 269,
+          "season_mins": 988
+        },
+        {
+          "player_id": 1258092,
+          "name": "William Osula",
+          "last_3_league_mins": 265,
+          "season_mins": 444
+        }
+      ],
+      "piste_21a_disciplinary_risks": [
+        {
+          "player_id": 1197655,
+          "name": "Lewis Hall",
+          "last_3_fouls": 3,
+          "last_3_yellows": 0,
+          "last_3_dribbled_past": 4,
+          "referee_yellows_per_match": 4.26
+        },
+        {
+          "player_id": 860975,
+          "name": "Joseph Willock",
+          "last_3_fouls": 5,
+          "last_3_yellows": 0,
+          "last_3_dribbled_past": 3,
+          "referee_yellows_per_match": 4.26
+        },
+        {
+          "player_id": 188058,
+          "name": "Daniel Burn",
+          "last_3_fouls": 5,
+          "last_3_yellows": 2,
+          "last_3_dribbled_past": 1,
+          "referee_yellows_per_match": 4.26
+        },
+        {
+          "player_id": 958010,
+          "name": "Amar Dedić",
+          "last_3_fouls": 3,
+          "last_3_yellows": 2,
+          "last_3_dribbled_past": 1,
+          "referee_yellows_per_match": 4.26
+        }
+      ]
+    },
+    "local_press": {
+      "status": "OK",
+      "city": "Newcastle",
+      "articles": [
+        {
+          "media_source": "Shields Gazette",
+          "published_at_raw": "Sun, 29 Nov 2026 01:00:00 GMT",
+          "published_at_utc": "2026-11-29T01:00:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Premier League rules ban key player from featuring in Brighton v Newcastle United",
+          "summary": "Brighton & Hove Albion are without one of their important players their Premier League clash against Newcastle United. The Magpies held Arsenal to a 2-2 draw at St James’ Park last Saturday, meaning ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 315,
+          "text": "Brighton & Hove Albion are without one of their important players their Premier League clash against Newcastle United .\nThe Magpies held Arsenal to a 2-2 draw at St James’ Park last Saturday, meaning Brighton had the opportunity to close the gap on the league leaders to three points when they travelled to newly promoted Hull City the following day.\nDid you know with a Digital Subscription to Shields Gazette, you can get unlimited access to the website including our premium content, as well as benefiting from fewer ads, loyalty rewards and much more.\nHowever, the Seagulls came up short in MKM Stadium, suffering a 2-0 defeat after Oli McBurnie scored twice in stoppage time.\nWe have launched a new NUFC YouTube channel to bring the latest Newcastle United news and analysis. Click this link and subscribe to NUFC Press Box.\nShortly before McBurnie’s late double, Brighton were reduced to 10 men after right-back Joao Costinha was sent off for picking up two yellow cards. His first came in the 63rd minute before he received his second in the 89th minute.\nCostinha came off the bench during Brighton’s UEFA Conference League win at home to Romanian side CS Universitatea Craiova on Thursday but will be forced to sit out against Newcastle this afternoon.\nUnder Premier League rules, any player sent off for two yellow cards must serve a one-match suspension in domestic competition. However, this does not carry over to European competitions, meaning Costinha was available to feature against Craiova.\nCostinha has been an important player for Fabian Hurzeler’s side since joining from Greek giants Olympiacos for £11million in the summer.\nThe Portuguese defender has started Brighton’s last seven games in all competitions but Turkish full-back Ferdi Kadioglu is expected to take his place against the Magpies.\nYour next NUFC read: Matthias Jaissle’s blunt message to Bazoumana Toure & Aladji Bamba after Newcastle United snub.",
+          "url": "https://www.shieldsgazette.com/sport/football/newcastle-united/premier-league-rules-suspension-brighton-newcastle-united-9380045",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "The Mag",
+          "published_at_raw": "Sun, 29 Nov 2026 00:18:00 GMT",
+          "published_at_utc": "2026-11-29T00:18:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "An extremely long day becomes mission impossible for Newcastle United fans",
+          "summary": "Once Saturday becomes Sunday on the rail network, an extremely long day becomes mission impossible. There is no way to travel from Tyneside to the Amex by train today in time to see the match. As for ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 699,
+          "text": "The independent voice of Newcastle United since 1988\nGet your daily update and weekly newsletter by signing up today!\nThe next time some clever clogs questions the commitment of away supporters, consider the journey that the travelling Newcastle United fans face for this weekend’s fixture.\nBrighton and Hove Albion’s European campaign dictated that they couldn’t play Newcastle United at 3pm on Saturday. The Seagulls’ Conference League match at the Amex ended at about 10pm on Thursday. With a minimum gap of 48 hours required between games, a switch to Sunday or Monday was nailed on.\nIf the game had gone ahead at the “traditional time” (which is now a comparative rarity) a pre-dawn departure from Tyneside and a late, late return would have been the order of the day for those catching a train or three. A long day . . . but at least it was possible; with a little luck.\nThe normally swift trip to Kings Cross would have been disrupted by a rail replacement service between Peterborough and Bedford. That adds an hour or more, there and back.\nOnce Saturday becomes Sunday on the rail network, an extremely long day becomes mission impossible. There is no way to travel from Tyneside to the Amex by train today in time to see the match. As for getting back after the final whistle, forget it.\nNot only are those essential engineering works closing part of the east coast main line all weekend, the London-Brighton service also poops the party.\nRail services from the capital will go no further south than Three Bridges, a few miles beyond Gatwick. Switch to a bus but don’t expect a hassle-free leg to Brighton. You will reach the outskirts of the city by the sea, then have to board a second bus for the final couple of miles to the railway station.\nAnyone familiar with the glacial-like movement of road traffic in the city centre will understand the reason for this “shuttle bus” service, especially with only 25 shopping days to Christmas (that’s every day, in case you hadn’t noticed).\nThus, a London-Brighton train that normally takes less than 90 minutes morphs into a train-bus-bus odyssey that stretches to three hours-plus.\nThere are alternatives, of course . . . You can change to a Lewes service at Three Bridges. Not a train, obviously, though you might enjoy the scenic bus trip across the South Downs. Again, the journey takes more than twice as long as normal . . . a mere two hours-plus.\nLewes is actually a reasonable option, because the Amex Community Stadium was built in Falmer, on the eastern outskirts of the City of Brighton and Hove.\nFalmer is nearer to Lewes, a historic East Sussex town that houses Harvey’s brewery, than it is to the middle of Brighton. Which makes the last leg to the match quicker from Lewes than from Brighton. Though to be fair, anyone attempting the marathon from Tyneside will probably not care by this stage.\nIf you have a hatred of rail replacement bus services (who doesn’t?) a third route is available. From London, board a Littlehampton train, then a Brighton train, then make the shortish hop to Falmer station. Imagine St James’ Park being sited in Wallsend and you get the picture.\nNeedless to say, the ticket allocation for away fans has been snapped up, even though the journey by road of 700 miles is the joint-longest round trip of our Premier League season. Bournemouth is the other, in case you wondered.\nFor everyone in the Toon Army travelling to the Amex from the north east, I salute you!\nThe Premier League pays lip service to away fans with its £30 maximum charge for a ticket. To sell the product around the world, atmosphere is essential.\nBecause Uefa has been busy empire building, season by season, more domestic matches are moved from the 3pm Saturday kick-off. A day at the game becomes a long weekend if you rely on public transport. The £30 sop is small beer compared with the travel costs. Cheap rail fares are often sold out by the time fixtures are moved.\nDoes the Premier League care? Pull the other one, it’s",
+          "url": "https://www.themag.co.uk/2026/11/newcastle-united-fans-rail-travel-brighton/",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Soccernet.ng",
+          "published_at_raw": "Sun, 29 Nov 2026 00:16:00 GMT",
+          "published_at_utc": "2026-11-29T00:16:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Brighton vs Newcastle: Preview, h2h as Azeez eyes a first league bow",
+          "summary": "Femi Azeez could make his Premier League debut for Brighton against Newcastle at the Amex, with the Seagulls unbeaten at home and the league's top scorers.",
+          "quotes": "« Our aim and our goals are to perform on a more frequent basis. » | « Brighton have incredible quality at the moment, playing at a high level. »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 625,
+          "text": "Super Eagles winger Femi Azeez could make his Premier League bow for Brighton & Hove Albion against Newcastle United at the Amex on Sunday, three days after a first competitive outing for the club that finally ended a long wait.\nAzeez came on at half-time in Thursday's 4-0 Conference League win over Universitatea Craiova, as we reported in our piece on his Brighton debut and the cross that hit the bar . Sunday is a far bigger stage.\nBrighton arrive as the Premier League's top scorers with 26 goals, unbeaten at home this season and six points behind leaders Arsenal. Newcastle, under Matthias Jaissle, drew 2-2 with Arsenal at St James' Park last weekend.\nBrighton lost at Hull City last weekend, a rare slip in a strong league campaign, before bouncing back in Europe. Ibrahim Osman scored twice and set up another against Craiova as the Seagulls kept their unbeaten run in the Conference League going.\nNewcastle came from a draw with the league leaders, and Jaissle was pleased with their second-half display. He admitted the aim now is consistency.\n“Our aim and our goals are to perform on a more frequent basis.”\nJaissle said that in his pre-match team news update on the club's website , where he also praised the hosts.\n“Brighton have incredible quality at the moment, playing at a high level.”\nHistory at this ground favours the hosts. Newcastle are still looking for their first away win over Brighton since February 2017.\nAzeez has to force his way into a crowded attacking group. Hürzeler has options in wide areas, and Osman's display on Thursday only adds to the competition.\nA place on the bench is the more likely role on Sunday, and that would still be a step: a first Premier League appearance would put the Super Eagles winger on the stage Eric Chelle watches before the March AFCON 2027 qualifiers .\nTino Livramento is on his way back from a two-month layoff, though Jaissle said he would not rush him. If he starts, he meets a Brighton left side where Maxim De Cuyper is expected to keep his place.\nTwenty-six league goals and an unbeaten home record are the profile of a side that makes the Amex a hard place to visit. Newcastle's record here backs that up, with no away win over Brighton in nearly a decade.\nNewcastle are not short of quality, and holding Arsenal shows it. But Jaissle's own words about performing more often suggest a side still searching for the consistency that wins away at the division's top scorers.\nFor Azeez, the shape of the game matters. If Brighton build a lead, a late run-out becomes far more likely, and that is when a fresh winger can make an impression.\nBrighton are without the suspended Costinha, while Matt O'Riley, Malick Yalcouyé, Stefanos Tzimas, Kaoru Mitoma, Evan Ferguson and Zadok Yohanna are ruled out, Roundtable Sports reported. Diego Gomez returns after being rested, and Ferdi Kadioglu is back from injury.\nNewcastle must decide whether Livramento is ready to start after his injury.\nBrighton's goals at home and Newcastle's long wait for a win at this ground point to the hosts, though the visitors have enough to make it close. A Brighton lead would also open the door for Azeez's first Premier League minutes.\nBuddy Balogun is an experienced reporter with an extensive track record covering all things Nigerian soccer, from the Super Eagles to Nigerian players abroad. Favourite Nigerian team = MFM FC; Greatest Super Eagles legend = Jay-Jay Okocha (obviously).\nSoccernet » EPL » Brighton vs Newcastle: Preview, h2h as Azeez eyes a first league bow\nNigeria's #1 source for football news, NPFL coverage, and Super Eagles updates.\n© 2026 Soccernet Media Limited. All rights reserved.",
+          "url": "https://soccernet.ng/2026/11/brighton-vs-newcastle-preview-team-news-h2h.html",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Football Insider",
+          "published_at_raw": "Sun, 29 Nov 2026 00:00:00 GMT",
+          "published_at_utc": "2026-11-29T00:00:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Stefan Borson reveals Newcastle United's chances of agreeing £2bn takeover",
+          "summary": "Newcastle United's owners would be very fortunate if investors were to agree with their £2billion valuation of the club. That is according to former Manchester ...",
+          "quotes": "« Newcastle are a big, big club, right? That's not to say that there won't be interest in taking a slice of Newcastle and also partnering with PIF and Saudi Arabia, » | « You have to go some way to get to £2bn of valuation. I think it's really unlikely. That would be right at the top end of valuations. » | « And this is a club that is always going to find it very difficult to get Champions League. They obviously have done it twice in the last five years, but it's really hard to achieve it, » | « There's a lot of competition and therefore you just can't write it into your business plan as being something that is kind of nailed down. »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 416,
+          "text": "Newcastle United's owners would be very fortunate if investors were to agree with their £2billion valuation of the club.\nThat is according to former Manchester City financial adviser Stefan Borson, who exclusively told Football Insider that, while interest will be there, they don't want to price people out.\nPIF, Saudi Arabia's Public Investment Fund, are open to selling 25 per cent of shares at St James' Park, with further funds needed for stadium redevelopment.\nIt has not been confirmed yet if the Magpies are staying or going from their current stadium, but at brand-new ground could cost upwards of £1.5bn.\nPIF have slapped a £2bn valuation on the club, meaning that anyone looking to purchase a 25 per cent stake would have to spend £500million.\nThe valuation has raised a lot of eyebrows across the Premier League, with some suggesting that Newcastle' owners need to temper their expectations.\nSpeaking exclusively to Football Insider , Borson has warned Newcastle's owners over their mega valuation, suggesting it could scare off investors.\n\"Newcastle are a big, big club, right? That's not to say that there won't be interest in taking a slice of Newcastle and also partnering with PIF and Saudi Arabia,\" he said.\n\"Now there will be American investors who will like the opportunity to build that relationship with PIF and will take the opportunity to go alongside them here.\n\"But that doesn't mean it's immune from a valuation perspective. If you look at the revenues, the revenues are probably going come in, let's say generously at £350m.\n\"They've got no European football, so it's pretty ambitious, but let's call it £350m, and they've got a very sizeable wage bill.\n\"You have to go some way to get to £2bn of valuation. I think it's really unlikely. That would be right at the top end of valuations.\"\nBorson has outlined why £2bn is far to much, with one of the reasons being Newcastle's lack of Champions League football.\n\"And this is a club that is always going to find it very difficult to get Champions League. They obviously have done it twice in the last five years, but it's really hard to achieve it,\" he said.\n\"There's a lot of competition and therefore you just can't write it into your business plan as being something that is kind of nailed down.\"\nAnd right now, the signs are not there that the Magpies will be playing Europe next season either. But there's a long way to go this term.",
+          "url": "https://www.footballinsider247.com/newcastle-united/stefan-borson-reveals-newcastle-uniteds-chances-of-agreeing-2bn-takeover",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Chronicle Live",
+          "published_at_raw": "Sat, 28 Nov 2026 23:45:00 GMT",
+          "published_at_utc": "2026-11-28T23:45:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Newcastle United line-ups vs Brighton with Tino Livramento decision and Will Osula backed",
+          "summary": "Matthias Jaissle is considering more changes to his Newcastle line-up after a strong second half against Arsenal ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 690,
+          "text": "After holding the league leaders last week, Newcastle turn their attentions to second-place Brighton & Hove Albion this afternoon, buoyed by that second-half performance against Arsenal.\nMatthias Jaissle has the same squad available to him today as faced the Gunners, with the added bonus that Nico Gonzalez is over the illness which kept him on the bench last weekend.\nTino Livramento has had another full week of training under his belt after his eye-catching 45 minutes against Arsenal and could push Amar Dedic for a starting place, while Jacob Ramsey and Anthony Elanga did their claims no harm at all with their second-half showings.\nJaissle's biggest dilemma could come in central midfield, with Gonzalez and Ramsey challenging Lewis Miley and Sean Steur for a starting place. Here's what our team of NUFC writers would do today - with your chance to pick your side below.\nNewcastle United ended the clash with Arsenal strongly last Saturday night but will the team that finished the game start at Brighton?\nIt probably should but there is still much to ponder for Matthias Jaissle this weekend, such as whether to go for Jacob Ramsey or Joe Willock. The ex-Arsenal man weighed in with an assist against his old club but Ramsey brought the second half midfield energy didn't he?\nI still think there is a place for Sean Steur in the starting XI but I'd continue with the same right-hand side that finished on Saturday night. That means Amar Dedic and Jacob Murphy drop down to the bench but for me William Osula is the best option in attack give Yoane Wissa's continued struggles.\nDespite Fabian Schar pushing Malick Thiaw hard for a centre-back spot alongside Dan Burn, the Germany international edges into the team for me.\nMy NUFC XI: Hornicek, Livramento, Thiaw, Burn, Hall, Steur, Miley, Barnes, Ramsey, Elanga, Osula\nMatthias Jaissle's triple substitution against Arsenal at half-time changed the game and two of those players, particularly, had a huge impact. Tino Livramento and Jacob Ramsey were both excellent and should both start at Brighton, on the proviso Livramento is fit enough to start.\nI would still like to see Ramsey in the number 10 role but because him and Miley looked so good together at the base of midfield I think it is worth a go starting them together against the Seagulls.\nJacob Murphy struggled against Arsenal but in a game where Newcastle are going to be under the cosh away from home I still feel the 31-year-old has a better chance of coming up with a game-changing moment - whether it be a goal or an assist, than Anthony Elanga will on the right-hand side.\nMy NUFC XI: Hornicek; Livramento, Thiaw, Burn, Hall; Miley, Ramsey; Murphy, Willock, Barnes; Osula\nI want to start Tino Livramento. I think he will be critical to Newcastle United's drive for a top-half finish. But the more I think about it, the more I will just hold him back a little while longer. Given his injury record I think don't use him until you are sure he can play close to 90 minutes.\nOther than that, the team picks itself. Miley and Ramsey were excellent in the second half against Arsenal and deserve to start - but we need to see a performance from the off. Both have to step up now. And in attack, it's a toss up between Murphy or Elanga and I've just gone for the former's better tactical understanding away from home.\nMy NUFC XI: Hornicek; Dedic, Thiaw, Burn, Hall; Miley, Ramsey; Murphy, Willock, Barnes; Osula\nIt says everything about Newcastle's form that we keep chopping and changing the starting XI each week, but today's selection has to reflect that second half against Arsenal.\nTino Livramento may not have 90 minutes in him yet, but showed beyond doubt that he's ready to reclaim his place at right-back, while Anthony Elanga's running caused the Gunners issues, so he comes in for Jacob Murphy.\nThe midfield selection is the big dilemma. Lewis Miley was excellent and must keep his place, but who plays alongside him is a difficult call. Sean Steur didn't do much",
+          "url": "https://www.chroniclelive.co.uk/sport/football/football-news/newcastle-united-line-up-brighton-34962257",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "GOAL",
+          "published_at_raw": "Sat, 28 Nov 2026 12:25:00 GMT",
+          "published_at_utc": "2026-11-28T12:25:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Brighton & Hove Albion vs Newcastle United Premier League game preview: Team news and injury latest",
+          "summary": "Brighton are without Stefanos Tzimas, Evan Ferguson, Kaoru Mitoma, Jaouen Hadjam, Malick Junior Yalcouye and Zadok Yohanna through injury, while Costinha is suspended. The projected XI is Bart ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 498,
+          "text": "Everything you need to know about Premier League match between Brighton & Hove Albion and Newcastle United, including probable starting XIs and the latest injury news.\nBrighton are without Stefanos Tzimas, Evan Ferguson, Kaoru Mitoma, Jaouen Hadjam, Malick Junior Yalcouye and Zadok Yohanna through injury, while Costinha is suspended. The projected XI is Bart Verbruggen, Olivier Boscagli, Luka Vuskovic, Ferdi Kadioglu, Lewis Dunk, Maxim De Cuyper, Pascal Gross, Chema Andres, Diego Gomez, Yasin Ayari and Georginio Rutter.\nNewcastle have two injury absentees in Ewen Jaouen and Joelinton, and no suspensions are listed. Their projected XI is Lukas Hornicek, Lewis Hall, Daniel Burn, Malick Thiaw, Amar Dedic, Jacob Ramsey, Anthony Elanga, Lewis Miley, Joseph Willock, Harvey Barnes and William Osula.\nBrighton & Hove Albion host Newcastle United in the Premier League on Sunday at the American Express Community Stadium. The home side sit second in the table, while Newcastle are down in 13th.\nFabian Hurzeler's team arrive in good spirits after a midweek Conference League win. A heavily rotated Brighton side beat Universitatea Craiova 4-0, with Ibrahim Osman scoring twice and adding an assist.\nThat result answered a 2-0 defeat at Hull City last weekend, which ended a run of Premier League wins over Manchester City and Brentford. Hurzeler has also spoken about competition for places on the wing, with Yankuba Minteh back from injury and pushing for a start.\nNewcastle come to the south coast without a win in their last four league games. They drew 2-2 with Arsenal last time out, but goalkeeper Lukas Hornicek was left to reflect on a shot from Noni Madueke that clipped the top of his glove for the equaliser.\nHornicek has faced scrutiny after errors against Coventry, Everton and Arsenal, and Matthias Jaissle will want a more secure display at the back.\nBrighton have won three of the last five meetings between these sides, but Newcastle took the most recent one 3-1 in May. Here is how to watch the game, with TV channel details below.\nBrighton have won four of their last five games and lost one, with no draws. Their most recent match was a 4-0 Conference League win over Universitatea Craiova, and the only defeat was 2-0 at Hull City in the Premier League. They have scored eight goals and conceded two, keeping four clean sheets, including a 2-0 home win over Brentford.\nNewcastle have won one, drawn two and lost two. They drew 2-2 with Arsenal in their latest game and lost 3-1 to Everton in the Carabao Cup. Across the five matches they have scored six goals and conceded seven, and their only win was 2-0 at Crystal Palace.\nThe most recent meeting was a 3-1 Newcastle win at home in the Premier League on 2 May 2026. Across the last five meetings Brighton have won three and Newcastle one, with one draw. Brighton have scored seven goals in those games and Newcastle six.\nIn the Premier League table, Brighton are second and Newcastle are 13th.",
+          "url": "https://www.goal.com/en-gb/news/brighton--hove-albion-v-newcastle-united-preview-team-news-injury-latest/blt6e83e1084b1bedfa",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Shields Gazette",
+          "published_at_raw": "Sat, 28 Nov 2026 03:00:00 GMT",
+          "published_at_utc": "2026-11-28T03:00:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Newcastle United owners make £30m investment amid Premier League warning",
+          "summary": "Newcastle United ’s owners invested around £30million in improving St James’ Park over the summer, chief operating officer Brad Miller has revealed.",
+          "quotes": "« weren’t going to let us turn the floodlights on this season if we hadn't changed them » | « worst and oldest pitch » | « newest with the best specifications » | « Whilst we're blessed to have some fantastic artists who want to come and play at St James' Park, it is a challenge for them, and we need to correct that if we really want to compete at the highest level. » | « They continue to invest in this club and, sometimes, it's easy to talk about them externally, but actually, in the background, they are continuing to fund the club and invest in things like this year on year. It really should be remembered. »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 673,
+          "text": "Newcastle United ’s owners invested around £30million in improving St James’ Park over the summer, chief operating officer Brad Miller has revealed.\nThe Magpies installed 500 additional seats, new screens, a new PA system and upgraded their hospitality offerings. More significantly, however, they replaced both the floodlight system and the playing surface.\nDid you know with a Digital Subscription to Shields Gazette, you can get unlimited access to the website including our premium content, as well as benefiting from fewer ads, loyalty rewards and much more.\nAccording to chief financial officer Simon Capper, the Premier League “weren’t going to let us turn the floodlights on this season if we hadn't changed them” due to their age, while Miller has claimed the club have gone from having the “worst and oldest pitch” in the Premier League to the “newest with the best specifications”.\nWe have launched a new NUFC YouTube channel to bring the latest Newcastle United news and analysis. Click this link and subscribe to NUFC Press Box.\nExplaining the improvements, Miller said: “We've done screens, we've replaced the floodlights – we had the oldest set of floodlights in the Premier League. We've replaced them. We've had a full pitch rebuild. We had the worst and oldest pitch in the Premier League; we've now got the newest, with the best specifications.\n“Some of the technology – if any of you are golf fans, the technology that you see on the greens at Augusta – we've got exactly the same technology in the pitch, under the pitch at St James’. We can take over 1,000 gallons of water off the pitch in a minute, which really helps with the weather, but also ice, frost, etc.\n“Elsewhere, you mentioned hospitality. We've also looked at some of the other fan areas. We are just in the throes of completing some extra toilets and much-needed women's toilets in the East Stand. It's been a real challenge trying to find where to put them. The East Stand was built in 1972, if memory serves. It's a very old building, and it's a bit of a challenge to change.”\nThe Gazette has launched a WhatsApp NUFC channel to bring the latest news, analysis and team & injury updates directly to your phone. Simply click this link to join our NUFC WhatsApp channel.\nDespite the improvements, Miller admits there is “loads more” to be done, which forms part of the club’s ongoing debate over whether to expand St James’ Park beyond its current capacity of 52,719 or build a new stadium nearby.\nMiller continued: “Is there any more needed? The very short answer is yes, there's loads more needed. I mean, that's partly why we are thinking about how we invest in the stadium, whether that's staying or going new.\n“Part of that is made up of – David's absolutely right – how do we get more capacity into SJP? How do we make more revenue? How do we make ourselves more relevant, not just on a matchday but for other events?\nSubscribe to our Newcastle United newsletter for all the news straight to your inbox\n“We can look at our competitors, not just within England but across Europe, and how they're opening up their facilities to conferencing, meetings, events and concerts, etc.\n“Whilst we're blessed to have some fantastic artists who want to come and play at St James' Park, it is a challenge for them, and we need to correct that if we really want to compete at the highest level.”\nCapper then added: “I have to give a lot of credit to our shareholders and our board for backing us and making a lot of these decisions.\n“They continue to invest in this club and, sometimes, it's easy to talk about them externally, but actually, in the background, they are continuing to fund the club and invest in things like this year on year. It really should be remembered.”\nYour next NUFC read: Ross Wilson refuses to hide his true feelings on Newcastle United’s season so far.",
+          "url": "https://www.shieldsgazette.com/sport/football/newcastle-united/newcastle-united-news-st-james-park-improvements-premier-league-9376760",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "The Mag",
+          "published_at_raw": "Fri, 27 Nov 2026 03:57:00 GMT",
+          "published_at_utc": "2026-11-27T03:57:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "After moving from the Foxes exciting midfield prospect Christian Boothe signs Newcastle United professional contract",
+          "summary": "Friday news, after moving from the Foxes exciting midfield prospect Christian Boothe signs Newcastle United professional contract.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 653,
+          "text": "The independent voice of Newcastle United since 1988\nGet your daily update and weekly newsletter by signing up today!\nIn late August, Christian Boothe was persuaded to move from Leicester City to Newcastle United.\nThe exciting teenage midfielder swapping the Foxes for the Magpies.\nNow it has been revealed he has signed his first professional contract with Newcastle United on the day of his 17th birthday).\n(ED: Players generally cannot sign a professional contract until their 17th birthday. Under The FA’s Rule C11, players must be 18 or over to enter a playing contract unless they are 17 and not in full-time education.)\nA club statement on 28 August 2026 revealed that the young Leicester City starlet was one of three that Newcastle Unuted had persuaded to swap clubs as NUFC look to recruit the best young talent possible for the future: ‘Newcastle United can announce that promising youngsters Kyran Thompson , Christian Boothe and Kyle Healy-Matthews have joined the club’s Academy. Thompson joins the club from Arsenal, with Boothe and Healy-Matthews arriving from Leicester City and West Ham United respectively.’\nHaving signed his Newcastle United pro contract, a now 17-year-old Christian Boothe reacting: “It is a surreal moment for me and my family, I’m so grateful to sign it with such a big club like Newcastle. I can’t wait to see what the future holds for me. I wanted to sign because there were better opportunities for different pathways into the first-team. I’m loving my time here. The name, Newcastle United, speaks for itself. Who wouldn’t want to join Newcastle? It’s a lovely club with so many good footballers that have played here. I’m also so lucky that I knew a few of the boys before I joined; Jayden (Kouossu), Muawiya (Ghanem) and Kyle (Healy-Matthews) as well because my brother played at West Ham. To have those friendships already definitely helped me to settle in.”\nThe exciting teenage midfield talent looking to take inspiration from Lewis Miley and Elliot Anderson: “You’ve seen the likes of Lewis and Elliot play for Newcastle’s first-team after coming through the Academy. I try to study their game and learn what I do differently to them and vice-versa, to try and follow in their footsteps. I’m really enjoying it at Newcastle so far and I think I’ve been performing well for the Under-18s. This season, I want to try and break into the Under-21s squad as well as train with the first-team. If I do get my shot with the first-team, it’s about making sure I express myself.”\nAcademy Director Steve Harper (pictured at the top of this article): “Christian has settled into life at Newcastle United really well since arriving last summer and we’re delighted to see him sign his first professional contract with the club. Joining a new environment always brings challenges, but he has adapted quickly, embraced the standards we expect and shown a strong commitment to developing his game. He’s worked hard to build relationships with his teammates and coaches, and that positive attitude has helped him make a strong start to his time here. This contract is recognition of the progress Christian has made so far, and we’re looking forward to continuing to support him as he develops and works towards achieving his potential.”\nIf you would like to feature on The Mag, submit your article to contribute@themag.co.uk\nLeaked Sky Sports Brighton v Newcastle United commentary team news reveals that…\nWhy were thousands of Sunderland fans banned from their latest European match?\nNow at least 7 Brighton players set to miss Newcastle United match after latest blow\nAfter moving from the Foxes exciting midfield prospect Christian Boothe signs Newcastle United professional contract\nNow made public club with option to trigger contract extensions for two Newcastle United players\nAfter tempted away from West Ham, highly rated teenager signs professional contract with Newcastle United\nAfter making history with Brazil watch this wondergoal from exciting",
+          "url": "https://www.themag.co.uk/2026/11/after-moving-from-the-foxes-exciting-midfield-prospect-christian-boothe-signs-newcastle-united-professional-contract/",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        }
+      ]
+    }
+  },
+  "score_distribution_compass": {
+    "inputs_used": {
+      "home_venue_rates": {
+        "name": "Brighton & Hove Albion",
+        "h1_gf": 2.2,
+        "h1_ga": 0.2,
+        "h2_gf": 0.8,
+        "h2_ga": 0.0,
+        "h1_xg_for": 1.06,
+        "h1_xg_against": 0.558,
+        "h2_xg_for": 1.22,
+        "h2_xg_against": 0.594,
+        "h1_xgot_for": 1.264,
+        "h1_xgot_against": 0.364,
+        "h2_xgot_for": 1.078,
+        "h2_xgot_against": 0.246
+      },
+      "away_venue_rates": {
+        "name": "Newcastle United",
+        "h1_gf": 0.0,
+        "h1_ga": 0.8,
+        "h2_gf": 1.4,
+        "h2_ga": 1.0,
+        "h1_xg_for": 0.494,
+        "h1_xg_against": 0.872,
+        "h2_xg_for": 0.61,
+        "h2_xg_against": 0.502,
+        "h1_xgot_for": 0.208,
+        "h1_xgot_against": 1.002,
+        "h2_xgot_for": 0.788,
+        "h2_xgot_against": 0.706
+      }
+    },
+    "baseline_neutral": {
+      "home_name": "Brighton & Hove Albion",
+      "away_name": "Newcastle United",
+      "scenario_label": "Neutre (données pures)",
+      "exp_h1": [
+        1.5,
+        0.11
+      ],
+      "exp_h2": [
+        0.9,
+        0.71
+      ],
+      "exp_ft": [
+        2.4,
+        0.82
+      ],
+      "home_h1_probs": {
+        "0": 0.25847948239120566,
+        "1": 0.31650548864229305,
+        "2": 0.22284570118692057,
+        "3+": 0.2021693277795807
+      },
+      "away_h1_probs": {
+        "0": 0.8966386323546651,
+        "1": 0.0970292666591376,
+        "2": 0.006037482652425437,
+        "3+": 0.0002946183337718791
+      },
+      "home_ft_probs": {
+        "0": 0.11111866075305045,
+        "1": 0.2241753796006882,
+        "2": 0.24386610559810654,
+        "3+": 0.4208398540481549
+      },
+      "away_ft_probs": {
+        "0": 0.45667579317720086,
+        "1": 0.34245083927171593,
+        "2": 0.14290123234939944,
+        "3+": 0.05797213520168384
+      },
+      "h1_top_scores": [
+        [
+          "1 - 0",
+          0.28379104846897063
+        ],
+        [
+          "0 - 0",
+          0.2317626895829924
+        ],
+        [
+          "2 - 0",
+          0.19981206473835683
+        ],
+        [
+          "3 - 0",
+          0.1060227282285157
+        ],
+        [
+          "4 - 0",
+          0.04706110895857583
+        ],
+        [
+          "1 - 1",
+          0.0307102954565537
+        ]
+      ],
+      "ft_top_scores": [
+        [
+          "2 - 0",
+          0.11136774720305032
+        ],
+        [
+          "1 - 0",
+          0.10237546928994437
+        ],
+        [
+          "3 - 0",
+          0.0866746429881179
+        ],
+        [
+          "2 - 1",
+          0.08351215253199647
+        ],
+        [
+          "1 - 1",
+          0.07676904688831117
+        ],
+        [
+          "3 - 1",
+          0.06499535267318206
+        ]
+      ],
+      "h1_1x2": [
+        0.7073595468531934,
+        0.26385247991805294,
+        0.02878797322875361
+      ],
+      "ft_1x2": [
+        0.7052151822146652,
+        0.1721720291048844,
+        0.12261278868045056
+      ],
+      "h1_over_1_5": 0.45936618732518486,
+      "h1_home_2_plus": 0.4250150289665013,
+      "h1_away_2_plus": 0.006332100986197316,
+      "h1_zero_zero": 0.2317626895829924,
+      "ft_btts": 0.48295074860593634,
+      "ft_over_2_5": 0.6048108618902496,
+      "markdown": "### Boussole de distribution — Brighton & Hove Albion vs Newcastle United (Neutre (données pures))\n- **1re mi-temps** : attendu `1.50 - 0.11` · `0 - 0` `23 %` · `2+` buts match `46 %` · `Brighton & Hove Albion 2+` `43 %` · `Newcastle United 2+` `1 %`\n  - Scores MT les plus probables : `1 - 0` (28 %), `0 - 0` (23 %), `2 - 0` (20 %), `3 - 0` (11 %), `4 - 0` (5 %)\n- **Match complet** : attendu `2.40 - 0.82` · Issue (`1 / N / 2`) : `71 %` / `17 %` / `12 %` · Les deux marquent `48 %` · `3+` buts `60 %`\n  - Scores finaux les plus probables : `2 - 0` (11 %), `1 - 0` (10 %), `3 - 0` (9 %), `2 - 1` (8 %), `1 - 1` (8 %)"
+    },
+    "baseline_blended_xg_xgot": {
+      "summary": {
+        "home_name": "Brighton & Hove Albion",
+        "away_name": "Newcastle United",
+        "scenario_label": "Neutre (données pures)",
+        "exp_h1": [
+          1.27,
+          0.27
+        ],
+        "exp_h2": [
+          0.89,
+          0.63
+        ],
+        "exp_ft": [
+          2.15,
+          0.9
+        ],
+        "home_h1_probs": {
+          "0": 0.31365405981316324,
+          "1": 0.3338023978515163,
+          "2": 0.20426588294355846,
+          "3+": 0.14827765939176202
+        },
+        "away_h1_probs": {
+          "0": 0.7711528590747357,
+          "1": 0.19654292633306544,
+          "2": 0.028803297331089935,
+          "3+": 0.0035009172611088824
+        },
+        "home_ft_probs": {
+          "0": 0.1364285940953577,
+          "1": 0.25196267597362865,
+          "2": 0.25052409097133116,
+          "3+": 0.36108463895968257
+        },
+        "away_ft_probs": {
+          "0": 0.4208383217378871,
+          "1": 0.3508998412306466,
+          "2": 0.15892150251321913,
+          "3+": 0.06934033451824723
+        },
+        "h1_top_scores": [
+          [
+            "1 - 0",
+            0.2574126734691992
+          ],
+          [
+            "0 - 0",
+            0.24187522498531902
+          ],
+          [
+            "2 - 0",
+            0.15752021964335042
+          ],
+          [
+            "3 - 0",
+            0.07264353087589505
+          ],
+          [
+            "1 - 1",
+            0.06560650009073117
+          ],
+          [
+            "0 - 1",
+            0.06164648677192545
+          ]
+        ],
+        "ft_top_scores": [
+          [
+            "1 - 0",
+            0.10603554969732892
+          ],
+          [
+            "2 - 0",
+            0.10543013799928475
+          ],
+          [
+            "1 - 1",
+            0.08841366299519514
+          ],
+          [
+            "2 - 1",
+            0.08790886374629217
+          ],
+          [
+            "3 - 0",
+            0.07488188463869891
+          ],
+          [
+            "3 - 1",
+            0.062437378141472294
+          ]
+        ],
+        "h1_1x2": [
+          0.6030158240513696,
+          0.313675910063151,
+          0.0833082658854796
+        ],
+        "ft_1x2": [
+          0.6461483002392358,
+          0.19641430132410898,
+          0.15743739843665544
+        ],
+        "h1_over_1_5": 0.4390656147735563,
+        "h1_home_2_plus": 0.3525435423353205,
+        "h1_away_2_plus": 0.032304214592198816,
+        "h1_zero_zero": 0.24187522498531902,
+        "ft_btts": 0.5001474647429051,
+        "ft_over_2_5": 0.5731520595652598
+      },
+      "markdown": "### Boussole de distribution — Brighton & Hove Albion vs Newcastle United (Neutre (données pures))\n- **1re mi-temps** : attendu `1.27 - 0.27` · `0 - 0` `24 %` · `2+` buts match `44 %` · `Brighton & Hove Albion 2+` `35 %` · `Newcastle United 2+` `3 %`\n  - Scores MT les plus probables : `1 - 0` (26 %), `0 - 0` (24 %), `2 - 0` (16 %), `3 - 0` (7 %), `1 - 1` (7 %)\n- **Match complet** : attendu `2.15 - 0.90` · Issue (`1 / N / 2`) : `65 %` / `20 %` / `16 %` · Les deux marquent `50 %` · `3+` buts `57 %`\n  - Scores finaux les plus probables : `1 - 0` (11 %), `2 - 0` (11 %), `1 - 1` (9 %), `2 - 1` (9 %), `3 - 0` (7 %)"
+    }
+  },
+  "visual_artifacts": {
+    "01_faits_et_tendances": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/06_brighton_vs_newcastle_01_faits_et_tendances.png",
+    "02_stats_domicile": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/06_brighton_vs_newcastle_02_stats_domicile.png",
+    "03_stats_exterieur": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/06_brighton_vs_newcastle_03_stats_exterieur.png",
+    "pression_dom": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/06_brighton_vs_newcastle_pression_dom_10204.png",
+    "pression_ext": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/06_brighton_vs_newcastle_pression_ext_10261.png"
+  }
+}

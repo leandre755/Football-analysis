@@ -1,0 +1,4137 @@
+{
+  "01_fakel_vs_spartak_moscow": {
+    "slug": "01_fakel_vs_spartak_moscow",
+    "match_id": 5847241,
+    "home": "Fakel",
+    "away": "Spartak Moscow",
+    "finished": true,
+    "score_ht": "0 - 0",
+    "score_final": "0 - 0",
+    "goals": [],
+    "red_cards": [],
+    "yellow_cards": [
+      3,
+      5
+    ],
+    "missed_pens": [],
+    "stats_all": {
+      "possession": [
+        38,
+        62
+      ],
+      "xg": [
+        "0.99",
+        "0.56"
+      ],
+      "xgot": [
+        "0.09",
+        "0.10"
+      ],
+      "shots": [
+        12,
+        8
+      ],
+      "shots_on_target": [
+        3,
+        1
+      ],
+      "big_chances": [
+        0,
+        0
+      ],
+      "corners": [
+        4,
+        2
+      ],
+      "fouls": [
+        14,
+        17
+      ],
+      "shots_in_box": [
+        8,
+        5
+      ]
+    },
+    "stats_1h": {
+      "possession": [
+        39,
+        61
+      ],
+      "xg": [
+        "0.69",
+        "0.39"
+      ],
+      "xgot": [
+        "0.03",
+        "0.10"
+      ],
+      "shots": [
+        6,
+        5
+      ],
+      "shots_on_target": [
+        1,
+        1
+      ],
+      "big_chances": [
+        0,
+        0
+      ],
+      "corners": [
+        1,
+        1
+      ],
+      "fouls": [
+        8,
+        8
+      ],
+      "shots_in_box": [
+        4,
+        4
+      ]
+    },
+    "stats_2h": {
+      "possession": [
+        36,
+        64
+      ],
+      "xg": [
+        "0.30",
+        "0.17"
+      ],
+      "xgot": [
+        "0.06",
+        "0.00"
+      ],
+      "shots": [
+        6,
+        3
+      ],
+      "shots_on_target": [
+        2,
+        0
+      ],
+      "big_chances": [
+        0,
+        0
+      ],
+      "corners": [
+        3,
+        1
+      ],
+      "fouls": [
+        6,
+        9
+      ],
+      "shots_in_box": [
+        4,
+        1
+      ]
+    },
+    "lineups": {
+      "homeTeam": {
+        "formation": "5-3-2",
+        "gk": {
+          "name": "Daniil Frolkin",
+          "rating": 7
+        },
+        "starters": [
+          {
+            "name": "Daniil Frolkin",
+            "rating": 7
+          },
+          {
+            "name": "Albert Gabaraev",
+            "rating": 8.1
+          },
+          {
+            "name": "Clayton",
+            "rating": 7.6
+          },
+          {
+            "name": "Yuriy Zhuravlev",
+            "rating": 7.4
+          },
+          {
+            "name": "Anton Kovalev",
+            "rating": 7.3
+          },
+          {
+            "name": "Hodaifa El Mhassani",
+            "rating": 6.9
+          },
+          {
+            "name": "Aleksei Sutormin",
+            "rating": 6.5
+          },
+          {
+            "name": "Ravil Netfullin",
+            "rating": 7.5
+          },
+          {
+            "name": "Vyacheslav Yakimov",
+            "rating": 6.7
+          },
+          {
+            "name": "Belajdi Pusi",
+            "rating": 6.3
+          },
+          {
+            "name": "Nikolay Giorgobiani",
+            "rating": 6.5
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Abdulla Bagamaev",
+            "min": 58,
+            "rating": 6.7
+          },
+          {
+            "name": "Maksim Turishchev",
+            "min": 58,
+            "rating": 5.8
+          },
+          {
+            "name": "Darko Todorović",
+            "min": 70,
+            "rating": 6.3
+          },
+          {
+            "name": "Butta Magomedov",
+            "min": 70,
+            "rating": 6.4
+          },
+          {
+            "name": "Igor Yurganov",
+            "min": 88,
+            "rating": null
+          }
+        ]
+      },
+      "awayTeam": {
+        "formation": "4-2-3-1",
+        "gk": {
+          "name": "Ilya Pomazun",
+          "rating": 7.1
+        },
+        "starters": [
+          {
+            "name": "Ilya Pomazun",
+            "rating": 7.1
+          },
+          {
+            "name": "Roman Zobnin",
+            "rating": 7.6
+          },
+          {
+            "name": "Christopher Wooh",
+            "rating": 7.6
+          },
+          {
+            "name": "Srdjan Babić",
+            "rating": 6.7
+          },
+          {
+            "name": "Víctor Parada",
+            "rating": 7.5
+          },
+          {
+            "name": "Ruslan Litvinov",
+            "rating": 7.9
+          },
+          {
+            "name": "Nail Umyarov",
+            "rating": 6.8
+          },
+          {
+            "name": "Pablo Solari",
+            "rating": 7.3
+          },
+          {
+            "name": "Gedson Fernandes",
+            "rating": 6.7
+          },
+          {
+            "name": "Marquinhos",
+            "rating": 6.4
+          },
+          {
+            "name": "Manfred Ugalde",
+            "rating": 6.7
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Danil Prutsev",
+            "min": 41,
+            "rating": 6.9
+          },
+          {
+            "name": "Danil Denisov",
+            "min": 46,
+            "rating": 6.5
+          },
+          {
+            "name": "Vladislav Saus",
+            "min": 73,
+            "rating": 6.7
+          },
+          {
+            "name": "Mirlind Daku",
+            "min": 74,
+            "rating": 5.9
+          },
+          {
+            "name": "Christopher Martins",
+            "min": 83,
+            "rating": null
+          }
+        ]
+      }
+    }
+  },
+  "02_lecce_vs_atalanta": {
+    "slug": "02_lecce_vs_atalanta",
+    "match_id": 5749765,
+    "home": "Lecce",
+    "away": "Atalanta",
+    "finished": true,
+    "score_ht": "1 - 2",
+    "score_final": "1 - 2",
+    "goals": [
+      {
+        "min": 5,
+        "min_str": "5'",
+        "is_home": false,
+        "player": "Eljif Elmas",
+        "assist": "assist by Nicola Zalewski",
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          0,
+          1
+        ]
+      },
+      {
+        "min": 6,
+        "min_str": "6'",
+        "is_home": false,
+        "player": "Nikola Krstović",
+        "assist": "assist by Nicola Zalewski",
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          0,
+          2
+        ]
+      },
+      {
+        "min": 9,
+        "min_str": "9'",
+        "is_home": true,
+        "player": "Medon Berisha",
+        "assist": null,
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          1,
+          2
+        ]
+      }
+    ],
+    "red_cards": [],
+    "yellow_cards": [
+      3,
+      1
+    ],
+    "missed_pens": [
+      {
+        "min": 78,
+        "player": "Franck Kessié",
+        "event": "Miss"
+      }
+    ],
+    "stats_all": {
+      "possession": [
+        41,
+        59
+      ],
+      "xg": [
+        "1.62",
+        "1.81"
+      ],
+      "xgot": [
+        "1.66",
+        "1.59"
+      ],
+      "shots": [
+        20,
+        8
+      ],
+      "shots_on_target": [
+        8,
+        4
+      ],
+      "big_chances": [
+        1,
+        4
+      ],
+      "corners": [
+        10,
+        2
+      ],
+      "fouls": [
+        13,
+        10
+      ],
+      "shots_in_box": [
+        17,
+        6
+      ]
+    },
+    "stats_1h": {
+      "possession": [
+        34,
+        66
+      ],
+      "xg": [
+        "0.51",
+        "0.79"
+      ],
+      "xgot": [
+        "0.74",
+        "1.54"
+      ],
+      "shots": [
+        6,
+        4
+      ],
+      "shots_on_target": [
+        3,
+        3
+      ],
+      "big_chances": [
+        0,
+        3
+      ],
+      "corners": [
+        6,
+        1
+      ],
+      "fouls": [
+        5,
+        2
+      ],
+      "shots_in_box": [
+        5,
+        3
+      ]
+    },
+    "stats_2h": {
+      "possession": [
+        49,
+        51
+      ],
+      "xg": [
+        "1.11",
+        "1.02"
+      ],
+      "xgot": [
+        "0.92",
+        "0.05"
+      ],
+      "shots": [
+        14,
+        4
+      ],
+      "shots_on_target": [
+        5,
+        1
+      ],
+      "big_chances": [
+        1,
+        1
+      ],
+      "corners": [
+        4,
+        1
+      ],
+      "fouls": [
+        8,
+        8
+      ],
+      "shots_in_box": [
+        12,
+        3
+      ]
+    },
+    "lineups": {
+      "homeTeam": {
+        "formation": "4-4-2",
+        "gk": {
+          "name": "Wladimiro Falcone",
+          "rating": 6
+        },
+        "starters": [
+          {
+            "name": "Wladimiro Falcone",
+            "rating": 6
+          },
+          {
+            "name": "Danilo Veiga",
+            "rating": 7.1
+          },
+          {
+            "name": "Kialonda Gaspar",
+            "rating": 7
+          },
+          {
+            "name": "Jamil Siebert",
+            "rating": 6.1
+          },
+          {
+            "name": "Antonino Gallo",
+            "rating": 7.5
+          },
+          {
+            "name": "Medon Berisha",
+            "rating": 7.9
+          },
+          {
+            "name": "Lassana Coulibaly",
+            "rating": 7.5
+          },
+          {
+            "name": "Oumar Ngom",
+            "rating": 6
+          },
+          {
+            "name": "Amar Fatah",
+            "rating": 6.2
+          },
+          {
+            "name": "Joël Monteiro",
+            "rating": 5.9
+          },
+          {
+            "name": "Willem Geubbels",
+            "rating": 6.5
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Konan N’Dri",
+            "min": 32,
+            "rating": 5.9
+          },
+          {
+            "name": "Omri Gandelman",
+            "min": 63,
+            "rating": 6.2
+          },
+          {
+            "name": "Youssef Maleh",
+            "min": 63,
+            "rating": 7
+          },
+          {
+            "name": "Nikola Štulić",
+            "min": 71,
+            "rating": 5.8
+          }
+        ]
+      },
+      "awayTeam": {
+        "formation": "4-2-3-1",
+        "gk": {
+          "name": "Marco Sportiello",
+          "rating": 8.3
+        },
+        "starters": [
+          {
+            "name": "Marco Sportiello",
+            "rating": 8.3
+          },
+          {
+            "name": "Raoul Bellanova",
+            "rating": 7
+          },
+          {
+            "name": "Thomas Kristensen",
+            "rating": 7.8
+          },
+          {
+            "name": "Giorgio Scalvini",
+            "rating": 7.6
+          },
+          {
+            "name": "Davide Zappacosta",
+            "rating": 7.4
+          },
+          {
+            "name": "Franck Kessié",
+            "rating": 6.8
+          },
+          {
+            "name": "Mario Pašalić",
+            "rating": 7.5
+          },
+          {
+            "name": "Eljif Elmas",
+            "rating": 7.5
+          },
+          {
+            "name": "Charles De Ketelaere",
+            "rating": 6.8
+          },
+          {
+            "name": "Nicola Zalewski",
+            "rating": 9
+          },
+          {
+            "name": "Nikola Krstović",
+            "rating": 7.9
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Sead Kolašinac",
+            "min": 60,
+            "rating": 6.3
+          },
+          {
+            "name": "Jonathan Rowe",
+            "min": 60,
+            "rating": 6.6
+          },
+          {
+            "name": "Gianluca Gaetano",
+            "min": 82,
+            "rating": null
+          },
+          {
+            "name": "Éderson",
+            "min": 90,
+            "rating": null
+          }
+        ]
+      }
+    }
+  },
+  "03_ob_vs_nordsjaelland": {
+    "slug": "03_ob_vs_nordsjaelland",
+    "match_id": 5739554,
+    "home": "OB",
+    "away": "Nordsjælland",
+    "finished": true,
+    "score_ht": "1 - 1",
+    "score_final": "2 - 1",
+    "goals": [
+      {
+        "min": 7,
+        "min_str": "7'",
+        "is_home": true,
+        "player": "Noah Markmann",
+        "assist": null,
+        "own_goal": true,
+        "pen": null,
+        "new_score": [
+          1,
+          0
+        ]
+      },
+      {
+        "min": 36,
+        "min_str": "36'",
+        "is_home": false,
+        "player": "Ibrahim Adel",
+        "assist": null,
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          1,
+          1
+        ]
+      },
+      {
+        "min": 52,
+        "min_str": "52'",
+        "is_home": true,
+        "player": "Topi Keskinen",
+        "assist": "assist by Julius Askou",
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          2,
+          1
+        ]
+      }
+    ],
+    "red_cards": [
+      {
+        "min": 90,
+        "min_str": "90+7'",
+        "is_home": true,
+        "player": "Ismahila Ouédraogo",
+        "card": "YellowRed"
+      }
+    ],
+    "yellow_cards": [
+      5,
+      1
+    ],
+    "missed_pens": [],
+    "stats_all": {
+      "possession": [
+        40,
+        60
+      ],
+      "xg": [
+        "1.49",
+        "1.11"
+      ],
+      "xgot": [
+        "0.31",
+        "1.09"
+      ],
+      "shots": [
+        9,
+        14
+      ],
+      "shots_on_target": [
+        1,
+        6
+      ],
+      "big_chances": [
+        1,
+        3
+      ],
+      "corners": [
+        5,
+        7
+      ],
+      "fouls": [
+        21,
+        8
+      ],
+      "shots_in_box": [
+        5,
+        8
+      ]
+    },
+    "stats_1h": {
+      "possession": [
+        46,
+        54
+      ],
+      "xg": [
+        "0.04",
+        "0.40"
+      ],
+      "xgot": [
+        "0.00",
+        "1.03"
+      ],
+      "shots": [
+        1,
+        8
+      ],
+      "shots_on_target": [
+        0,
+        5
+      ],
+      "big_chances": [
+        0,
+        1
+      ],
+      "corners": [
+        4,
+        5
+      ],
+      "fouls": [
+        7,
+        3
+      ],
+      "shots_in_box": [
+        0,
+        3
+      ]
+    },
+    "stats_2h": {
+      "possession": [
+        36,
+        64
+      ],
+      "xg": [
+        "1.45",
+        "0.71"
+      ],
+      "xgot": [
+        "0.31",
+        "0.06"
+      ],
+      "shots": [
+        8,
+        6
+      ],
+      "shots_on_target": [
+        1,
+        1
+      ],
+      "big_chances": [
+        1,
+        2
+      ],
+      "corners": [
+        1,
+        2
+      ],
+      "fouls": [
+        14,
+        5
+      ],
+      "shots_in_box": [
+        5,
+        5
+      ]
+    },
+    "lineups": {
+      "homeTeam": {
+        "formation": "4-3-3",
+        "gk": {
+          "name": "Viljar Myhra",
+          "rating": 7.8
+        },
+        "starters": [
+          {
+            "name": "Viljar Myhra",
+            "rating": 7.8
+          },
+          {
+            "name": "Magnus Andersen",
+            "rating": 7.2
+          },
+          {
+            "name": "Marcus McCoy",
+            "rating": 6.7
+          },
+          {
+            "name": "Julius Askou",
+            "rating": 8.3
+          },
+          {
+            "name": "Mikkel Rakneberg",
+            "rating": 6
+          },
+          {
+            "name": "Fredrik Ulvestad",
+            "rating": 7.7
+          },
+          {
+            "name": "Ismahila Ouédraogo",
+            "rating": 6.6
+          },
+          {
+            "name": "Rasmus Falk",
+            "rating": 6.8
+          },
+          {
+            "name": "Jann-Fiete Arp",
+            "rating": 7.4
+          },
+          {
+            "name": "Noah Ganaus",
+            "rating": 6.4
+          },
+          {
+            "name": "Topi Keskinen",
+            "rating": 7.6
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Adam Sørensen",
+            "min": 41,
+            "rating": 6.4
+          },
+          {
+            "name": "Alexander Ahl Holmström",
+            "min": 68,
+            "rating": 6
+          },
+          {
+            "name": "Christian Gammelgaard",
+            "min": 68,
+            "rating": 6
+          },
+          {
+            "name": "James Gomez",
+            "min": 79,
+            "rating": 6.3
+          },
+          {
+            "name": "Nikolaj Juul-Sandberg",
+            "min": 79,
+            "rating": 5.8
+          }
+        ]
+      },
+      "awayTeam": {
+        "formation": "3-4-3",
+        "gk": {
+          "name": "Andreas Hansen",
+          "rating": 5.8
+        },
+        "starters": [
+          {
+            "name": "Andreas Hansen",
+            "rating": 5.8
+          },
+          {
+            "name": "Markus Walker",
+            "rating": 6.8
+          },
+          {
+            "name": "Victor Nelsson",
+            "rating": 6.5
+          },
+          {
+            "name": "Noah Markmann",
+            "rating": 5.4
+          },
+          {
+            "name": "Peter Ankersen",
+            "rating": 6.2
+          },
+          {
+            "name": "Justin Janssen",
+            "rating": 7.5
+          },
+          {
+            "name": "Mark Brink",
+            "rating": 6
+          },
+          {
+            "name": "Runar Robinsønn Norheim",
+            "rating": 7.2
+          },
+          {
+            "name": "Hjalte Boe Rasmussen",
+            "rating": 6.7
+          },
+          {
+            "name": "Alexander Lind",
+            "rating": 7.1
+          },
+          {
+            "name": "Ibrahim Adel",
+            "rating": 8
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Tobias Salquist",
+            "min": 56,
+            "rating": 6.3
+          },
+          {
+            "name": "Juho Lähteenmäki",
+            "min": 56,
+            "rating": 5.9
+          },
+          {
+            "name": "Nicklas Røjkjær",
+            "min": 66,
+            "rating": 6.5
+          },
+          {
+            "name": "Prince Junior",
+            "min": 66,
+            "rating": 6.1
+          },
+          {
+            "name": "Malte Heyde",
+            "min": 80,
+            "rating": 6.4
+          }
+        ]
+      }
+    }
+  },
+  "04_cagliari_vs_milan": {
+    "slug": "04_cagliari_vs_milan",
+    "match_id": 5749761,
+    "home": "Cagliari",
+    "away": "Milan",
+    "finished": true,
+    "score_ht": "0 - 1",
+    "score_final": "0 - 1",
+    "goals": [
+      {
+        "min": 8,
+        "min_str": "8'",
+        "is_home": false,
+        "player": "Adrien Rabiot",
+        "assist": null,
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          0,
+          1
+        ]
+      }
+    ],
+    "red_cards": [],
+    "yellow_cards": [
+      2,
+      1
+    ],
+    "missed_pens": [],
+    "stats_all": {
+      "possession": [
+        52,
+        48
+      ],
+      "xg": [
+        "0.55",
+        "1.18"
+      ],
+      "xgot": [
+        "0.12",
+        "0.56"
+      ],
+      "shots": [
+        13,
+        14
+      ],
+      "shots_on_target": [
+        3,
+        4
+      ],
+      "big_chances": [
+        1,
+        3
+      ],
+      "corners": [
+        2,
+        7
+      ],
+      "fouls": [
+        9,
+        11
+      ],
+      "shots_in_box": [
+        8,
+        8
+      ]
+    },
+    "stats_1h": {
+      "possession": [
+        53,
+        47
+      ],
+      "xg": [
+        "0.20",
+        "0.61"
+      ],
+      "xgot": [
+        "0.01",
+        "0.17"
+      ],
+      "shots": [
+        6,
+        6
+      ],
+      "shots_on_target": [
+        1,
+        2
+      ],
+      "big_chances": [
+        0,
+        2
+      ],
+      "corners": [
+        0,
+        4
+      ],
+      "fouls": [
+        5,
+        5
+      ],
+      "shots_in_box": [
+        4,
+        4
+      ]
+    },
+    "stats_2h": {
+      "possession": [
+        52,
+        48
+      ],
+      "xg": [
+        "0.35",
+        "0.57"
+      ],
+      "xgot": [
+        "0.11",
+        "0.39"
+      ],
+      "shots": [
+        7,
+        8
+      ],
+      "shots_on_target": [
+        2,
+        2
+      ],
+      "big_chances": [
+        1,
+        1
+      ],
+      "corners": [
+        2,
+        3
+      ],
+      "fouls": [
+        4,
+        6
+      ],
+      "shots_in_box": [
+        4,
+        4
+      ]
+    },
+    "lineups": {
+      "homeTeam": {
+        "formation": "4-3-2-1",
+        "gk": {
+          "name": "Elia Caprile",
+          "rating": 5.9
+        },
+        "starters": [
+          {
+            "name": "Elia Caprile",
+            "rating": 5.9
+          },
+          {
+            "name": "Zé Pedro",
+            "rating": 7
+          },
+          {
+            "name": "Raphael Kofler",
+            "rating": 6
+          },
+          {
+            "name": "Juan Rodríguez",
+            "rating": 7.4
+          },
+          {
+            "name": "Adam Obert",
+            "rating": 7.5
+          },
+          {
+            "name": "Alessandro Romano",
+            "rating": 6.2
+          },
+          {
+            "name": "Harry Winks",
+            "rating": 6.7
+          },
+          {
+            "name": "Michel Ndary Adopo",
+            "rating": 7.3
+          },
+          {
+            "name": "Alieu Fadera",
+            "rating": 6.3
+          },
+          {
+            "name": "Daniel Maldini",
+            "rating": 6.6
+          },
+          {
+            "name": "Paul Mendy",
+            "rating": 6.2
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Alessandro Deiola",
+            "min": 37,
+            "rating": 6.4
+          },
+          {
+            "name": "Nicola Grandu",
+            "min": 59,
+            "rating": 6.3
+          },
+          {
+            "name": "Yael Trepy",
+            "min": 59,
+            "rating": 5.9
+          },
+          {
+            "name": "M'Bala Nzola",
+            "min": 74,
+            "rating": 6.5
+          },
+          {
+            "name": "Jacopo Fazzini",
+            "min": 75,
+            "rating": 6.4
+          }
+        ]
+      },
+      "awayTeam": {
+        "formation": "3-4-2-1",
+        "gk": {
+          "name": "Mike Maignan",
+          "rating": 7.3
+        },
+        "starters": [
+          {
+            "name": "Mike Maignan",
+            "rating": 7.3
+          },
+          {
+            "name": "Mario Gila",
+            "rating": 7.9
+          },
+          {
+            "name": "Koni De Winter",
+            "rating": 7
+          },
+          {
+            "name": "Sankhoun Diawara",
+            "rating": 6.9
+          },
+          {
+            "name": "Omari Hutchinson",
+            "rating": 6.2
+          },
+          {
+            "name": "Yunus Musah",
+            "rating": 7.1
+          },
+          {
+            "name": "Ardon Jashari",
+            "rating": 7.9
+          },
+          {
+            "name": "Diego Moreira",
+            "rating": 8.7
+          },
+          {
+            "name": "Adrien Rabiot",
+            "rating": 8.3
+          },
+          {
+            "name": "Christian Pulisic",
+            "rating": 7
+          },
+          {
+            "name": "Gonçalo Ramos",
+            "rating": 7.3
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Fikayo Tomori",
+            "min": 59,
+            "rating": 6.3
+          },
+          {
+            "name": "Alphadjo Cissè",
+            "min": 72,
+            "rating": 6.8
+          },
+          {
+            "name": "Filippo Terracciano",
+            "min": 90,
+            "rating": null
+          },
+          {
+            "name": "Pervis Estupiñán",
+            "min": 90,
+            "rating": null
+          },
+          {
+            "name": "Christian Comotto",
+            "min": 90,
+            "rating": null
+          }
+        ]
+      }
+    }
+  },
+  "05_espanyol_vs_getafe": {
+    "slug": "05_espanyol_vs_getafe",
+    "match_id": 5868145,
+    "home": "Espanyol",
+    "away": "Getafe",
+    "finished": true,
+    "score_ht": "0 - 0",
+    "score_final": "0 - 0",
+    "goals": [],
+    "red_cards": [],
+    "yellow_cards": [
+      2,
+      3
+    ],
+    "missed_pens": [],
+    "stats_all": {
+      "possession": [
+        70,
+        30
+      ],
+      "xg": [
+        "1.39",
+        "0.43"
+      ],
+      "xgot": [
+        "0.54",
+        "0.21"
+      ],
+      "shots": [
+        12,
+        11
+      ],
+      "shots_on_target": [
+        3,
+        3
+      ],
+      "big_chances": [
+        5,
+        0
+      ],
+      "corners": [
+        4,
+        3
+      ],
+      "fouls": [
+        12,
+        20
+      ],
+      "shots_in_box": [
+        10,
+        5
+      ]
+    },
+    "stats_1h": {
+      "possession": [
+        66,
+        34
+      ],
+      "xg": [
+        "0.30",
+        "0.13"
+      ],
+      "xgot": [
+        "0.00",
+        "0.02"
+      ],
+      "shots": [
+        4,
+        5
+      ],
+      "shots_on_target": [
+        0,
+        1
+      ],
+      "big_chances": [
+        0,
+        0
+      ],
+      "corners": [
+        1,
+        0
+      ],
+      "fouls": [
+        6,
+        15
+      ],
+      "shots_in_box": [
+        3,
+        1
+      ]
+    },
+    "stats_2h": {
+      "possession": [
+        74,
+        26
+      ],
+      "xg": [
+        "1.09",
+        "0.30"
+      ],
+      "xgot": [
+        "0.54",
+        "0.19"
+      ],
+      "shots": [
+        8,
+        6
+      ],
+      "shots_on_target": [
+        3,
+        2
+      ],
+      "big_chances": [
+        5,
+        0
+      ],
+      "corners": [
+        3,
+        3
+      ],
+      "fouls": [
+        6,
+        5
+      ],
+      "shots_in_box": [
+        7,
+        4
+      ]
+    },
+    "lineups": {
+      "homeTeam": {
+        "formation": "5-3-2",
+        "gk": {
+          "name": "Ángel Fortuño",
+          "rating": 7.7
+        },
+        "starters": [
+          {
+            "name": "Ángel Fortuño",
+            "rating": 7.7
+          },
+          {
+            "name": "Omar El Hilali",
+            "rating": 7.3
+          },
+          {
+            "name": "Leandro Cabrera",
+            "rating": 7.4
+          },
+          {
+            "name": "Quilindschy Hartman",
+            "rating": 7
+          },
+          {
+            "name": "Alejandro Santiago",
+            "rating": 6.5
+          },
+          {
+            "name": "Bryan Zaragoza",
+            "rating": 6.1
+          },
+          {
+            "name": "Rafel Bauzà",
+            "rating": 7
+          },
+          {
+            "name": "Pol Lozano",
+            "rating": 7
+          },
+          {
+            "name": "Roger Hinojo",
+            "rating": 7
+          },
+          {
+            "name": "Roberto Fernández",
+            "rating": 6.8
+          },
+          {
+            "name": "Javi Puado",
+            "rating": 6
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Javi Hernández",
+            "min": 62,
+            "rating": 5.9
+          },
+          {
+            "name": "Tyrhys Dolan",
+            "min": 63,
+            "rating": 6.7
+          },
+          {
+            "name": "Edu Expósito",
+            "min": 74,
+            "rating": 7.2
+          },
+          {
+            "name": "Jofre Carreras",
+            "min": 74,
+            "rating": 6
+          },
+          {
+            "name": "Marcos Fernández",
+            "min": 83,
+            "rating": null
+          }
+        ]
+      },
+      "awayTeam": {
+        "formation": "5-3-2",
+        "gk": {
+          "name": "David Soria",
+          "rating": 7.9
+        },
+        "starters": [
+          {
+            "name": "David Soria",
+            "rating": 7.9
+          },
+          {
+            "name": "Sebastián Boselli",
+            "rating": 7.5
+          },
+          {
+            "name": "Nemanja Gudelj",
+            "rating": 6.9
+          },
+          {
+            "name": "Zaid Abner Romero",
+            "rating": 7.1
+          },
+          {
+            "name": "Andrés García",
+            "rating": 7.4
+          },
+          {
+            "name": "Johan Mojica",
+            "rating": 7.1
+          },
+          {
+            "name": "Ramón Terrats",
+            "rating": 7.2
+          },
+          {
+            "name": "Mario Martín",
+            "rating": 6.1
+          },
+          {
+            "name": "Orel Mangala",
+            "rating": 7.4
+          },
+          {
+            "name": "Enes Ünal",
+            "rating": 7
+          },
+          {
+            "name": "Martín Satriano",
+            "rating": 6.6
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Iván Azón",
+            "min": 70,
+            "rating": 6.3
+          },
+          {
+            "name": "Francho Serrano",
+            "min": 71,
+            "rating": 6
+          }
+        ]
+      }
+    }
+  },
+  "06_goztepe_vs_trabzonspor": {
+    "slug": "06_goztepe_vs_trabzonspor",
+    "match_id": 5904816,
+    "home": "Göztepe",
+    "away": "Trabzonspor",
+    "finished": true,
+    "score_ht": "0 - 0",
+    "score_final": "0 - 1",
+    "goals": [
+      {
+        "min": 47,
+        "min_str": "47'",
+        "is_home": false,
+        "player": "Ernest Muçi",
+        "assist": "assist by Mohamed Salah",
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          0,
+          1
+        ]
+      }
+    ],
+    "red_cards": [],
+    "yellow_cards": [
+      2,
+      1
+    ],
+    "missed_pens": [],
+    "stats_all": {
+      "possession": [
+        51,
+        49
+      ],
+      "xg": [
+        "1.33",
+        "0.79"
+      ],
+      "xgot": [
+        "0.96",
+        "1.21"
+      ],
+      "shots": [
+        17,
+        12
+      ],
+      "shots_on_target": [
+        7,
+        6
+      ],
+      "big_chances": [
+        1,
+        1
+      ],
+      "corners": [
+        10,
+        5
+      ],
+      "fouls": [
+        18,
+        8
+      ],
+      "shots_in_box": [
+        13,
+        9
+      ]
+    },
+    "stats_1h": {
+      "possession": [
+        39,
+        61
+      ],
+      "xg": [
+        "0.44",
+        "0.45"
+      ],
+      "xgot": [
+        "0.23",
+        "0.55"
+      ],
+      "shots": [
+        8,
+        6
+      ],
+      "shots_on_target": [
+        4,
+        3
+      ],
+      "big_chances": [
+        1,
+        1
+      ],
+      "corners": [
+        6,
+        4
+      ],
+      "fouls": [
+        10,
+        1
+      ],
+      "shots_in_box": [
+        4,
+        4
+      ]
+    },
+    "stats_2h": {
+      "possession": [
+        61,
+        39
+      ],
+      "xg": [
+        "0.89",
+        "0.35"
+      ],
+      "xgot": [
+        "0.73",
+        "0.65"
+      ],
+      "shots": [
+        9,
+        6
+      ],
+      "shots_on_target": [
+        3,
+        3
+      ],
+      "big_chances": [
+        0,
+        0
+      ],
+      "corners": [
+        4,
+        1
+      ],
+      "fouls": [
+        8,
+        7
+      ],
+      "shots_in_box": [
+        9,
+        5
+      ]
+    },
+    "lineups": {
+      "homeTeam": {
+        "formation": "3-4-1-2",
+        "gk": {
+          "name": "Arda Özçimen",
+          "rating": 7.2
+        },
+        "starters": [
+          {
+            "name": "Arda Özçimen",
+            "rating": 7.2
+          },
+          {
+            "name": "Taha Altıkardeş",
+            "rating": 6.6
+          },
+          {
+            "name": "Noah Sonko Sundberg",
+            "rating": 6.1
+          },
+          {
+            "name": "Malcom Bokélé",
+            "rating": 7.3
+          },
+          {
+            "name": "Arda Kurtulan",
+            "rating": 6.3
+          },
+          {
+            "name": "Rhaldney",
+            "rating": 7.7
+          },
+          {
+            "name": "Novatus Miroshi",
+            "rating": 5.8
+          },
+          {
+            "name": "Richard Akonnor",
+            "rating": 7.4
+          },
+          {
+            "name": "Tino Anjorin",
+            "rating": 7.4
+          },
+          {
+            "name": "Janderson",
+            "rating": 6
+          },
+          {
+            "name": "Juan",
+            "rating": 7.4
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Alex Matos",
+            "min": 19,
+            "rating": 6.3
+          },
+          {
+            "name": "André",
+            "min": 64,
+            "rating": 5.8
+          },
+          {
+            "name": "Alexis Antunes",
+            "min": 76,
+            "rating": 6.4
+          },
+          {
+            "name": "Sinclair Armstrong",
+            "min": 77,
+            "rating": 6.1
+          }
+        ]
+      },
+      "awayTeam": {
+        "formation": "4-3-3",
+        "gk": {
+          "name": "André Onana",
+          "rating": 8.8
+        },
+        "starters": [
+          {
+            "name": "André Onana",
+            "rating": 8.8
+          },
+          {
+            "name": "Wagner Pina",
+            "rating": 7.5
+          },
+          {
+            "name": "Chibuike Nwaiwu",
+            "rating": 7.9
+          },
+          {
+            "name": "Stefan Savić",
+            "rating": 8
+          },
+          {
+            "name": "Sidny Cabral",
+            "rating": 7.3
+          },
+          {
+            "name": "Ozan Tufan",
+            "rating": 6.7
+          },
+          {
+            "name": "Fabinho",
+            "rating": 7.1
+          },
+          {
+            "name": "Ernest Muçi",
+            "rating": 8.1
+          },
+          {
+            "name": "Mohamed Salah",
+            "rating": 8.1
+          },
+          {
+            "name": "Paul Onuachu",
+            "rating": 7.2
+          },
+          {
+            "name": "Noah Saviolo",
+            "rating": 7
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Melih Kabasakal",
+            "min": 73,
+            "rating": 6.4
+          },
+          {
+            "name": "Mustafa Eskihellaç",
+            "min": 80,
+            "rating": 6.3
+          },
+          {
+            "name": "Samet Akaydin",
+            "min": 87,
+            "rating": null
+          }
+        ]
+      }
+    }
+  },
+  "07_besiktas_vs_galatasaray": {
+    "slug": "07_besiktas_vs_galatasaray",
+    "match_id": 5904819,
+    "home": "Beşiktaş",
+    "away": "Galatasaray",
+    "finished": true,
+    "score_ht": "1 - 1",
+    "score_final": "1 - 1",
+    "goals": [
+      {
+        "min": 17,
+        "min_str": "17'",
+        "is_home": false,
+        "player": "Barış Alper Yılmaz",
+        "assist": null,
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          0,
+          1
+        ]
+      },
+      {
+        "min": 31,
+        "min_str": "31'",
+        "is_home": true,
+        "player": "Dušan Vlahović",
+        "assist": "assist by Orkun Kökçü",
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          1,
+          1
+        ]
+      }
+    ],
+    "red_cards": [],
+    "yellow_cards": [
+      2,
+      3
+    ],
+    "missed_pens": [],
+    "stats_all": {
+      "possession": [
+        51,
+        49
+      ],
+      "xg": [
+        "1.18",
+        "0.96"
+      ],
+      "xgot": [
+        "1.38",
+        "0.62"
+      ],
+      "shots": [
+        12,
+        11
+      ],
+      "shots_on_target": [
+        5,
+        3
+      ],
+      "big_chances": [
+        3,
+        2
+      ],
+      "corners": [
+        3,
+        1
+      ],
+      "fouls": [
+        18,
+        17
+      ],
+      "shots_in_box": [
+        10,
+        6
+      ]
+    },
+    "stats_1h": {
+      "possession": [
+        46,
+        54
+      ],
+      "xg": [
+        "0.68",
+        "0.82"
+      ],
+      "xgot": [
+        "0.46",
+        "0.35"
+      ],
+      "shots": [
+        6,
+        7
+      ],
+      "shots_on_target": [
+        3,
+        2
+      ],
+      "big_chances": [
+        1,
+        2
+      ],
+      "corners": [
+        1,
+        1
+      ],
+      "fouls": [
+        11,
+        8
+      ],
+      "shots_in_box": [
+        6,
+        4
+      ]
+    },
+    "stats_2h": {
+      "possession": [
+        57,
+        43
+      ],
+      "xg": [
+        "0.50",
+        "0.13"
+      ],
+      "xgot": [
+        "0.92",
+        "0.27"
+      ],
+      "shots": [
+        6,
+        4
+      ],
+      "shots_on_target": [
+        2,
+        1
+      ],
+      "big_chances": [
+        2,
+        0
+      ],
+      "corners": [
+        2,
+        0
+      ],
+      "fouls": [
+        7,
+        9
+      ],
+      "shots_in_box": [
+        4,
+        2
+      ]
+    },
+    "lineups": {
+      "homeTeam": {
+        "formation": "4-1-4-1",
+        "gk": {
+          "name": "Alexander Nübel",
+          "rating": 6.7
+        },
+        "starters": [
+          {
+            "name": "Alexander Nübel",
+            "rating": 6.7
+          },
+          {
+            "name": "Amir Murillo",
+            "rating": 6.8
+          },
+          {
+            "name": "Emmanuel Agbadou",
+            "rating": 7
+          },
+          {
+            "name": "Emirhan Topçu",
+            "rating": 7.4
+          },
+          {
+            "name": "Rıdvan Yılmaz",
+            "rating": 6.5
+          },
+          {
+            "name": "Salih Özcan",
+            "rating": 7.1
+          },
+          {
+            "name": "Ernest Poku",
+            "rating": 6.4
+          },
+          {
+            "name": "Wilfred Ndidi",
+            "rating": 5.5
+          },
+          {
+            "name": "Orkun Kökçü",
+            "rating": 7.5
+          },
+          {
+            "name": "Leandro Trossard",
+            "rating": 6.7
+          },
+          {
+            "name": "Dušan Vlahović",
+            "rating": 7.6
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Junior Olaïtan",
+            "min": 46,
+            "rating": 7.1
+          },
+          {
+            "name": "Václav Černý",
+            "min": 67,
+            "rating": 6.3
+          },
+          {
+            "name": "Kassoum Ouattara",
+            "min": 68,
+            "rating": 6.5
+          },
+          {
+            "name": "İlhan Fakılı",
+            "min": 90,
+            "rating": null
+          }
+        ]
+      },
+      "awayTeam": {
+        "formation": "4-2-3-1",
+        "gk": {
+          "name": "Uğurcan Çakır",
+          "rating": 7.5
+        },
+        "starters": [
+          {
+            "name": "Uğurcan Çakır",
+            "rating": 7.5
+          },
+          {
+            "name": "Wilfried Singo",
+            "rating": 7.5
+          },
+          {
+            "name": "Davinson Sánchez",
+            "rating": 7.3
+          },
+          {
+            "name": "Abdülkerim Bardakci",
+            "rating": 6.3
+          },
+          {
+            "name": "Ismail Jakobs",
+            "rating": 6.5
+          },
+          {
+            "name": "Lucas Torreira",
+            "rating": 7.1
+          },
+          {
+            "name": "Mario Lemina",
+            "rating": 5.6
+          },
+          {
+            "name": "Yunus Akgün",
+            "rating": 7.3
+          },
+          {
+            "name": "Aleksey Batrakov",
+            "rating": 7
+          },
+          {
+            "name": "Eren Elmalı",
+            "rating": 6.5
+          },
+          {
+            "name": "Barış Alper Yılmaz",
+            "rating": 7.9
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Lesley Ugochukwu",
+            "min": 58,
+            "rating": 6.6
+          },
+          {
+            "name": "Deniz Gül",
+            "min": 58,
+            "rating": 5.9
+          },
+          {
+            "name": "Gabriel Sara",
+            "min": 68,
+            "rating": 6.3
+          },
+          {
+            "name": "Renato Nhaga",
+            "min": 80,
+            "rating": 6.3
+          },
+          {
+            "name": "Leroy Sané",
+            "min": 80,
+            "rating": 6.1
+          }
+        ]
+      }
+    }
+  },
+  "08_korona_kielce_vs_cracovia": {
+    "slug": "08_korona_kielce_vs_cracovia",
+    "match_id": 5804051,
+    "home": "Korona Kielce",
+    "away": "Cracovia",
+    "finished": true,
+    "score_ht": "0 - 1",
+    "score_final": "0 - 1",
+    "goals": [
+      {
+        "min": 24,
+        "min_str": "24'",
+        "is_home": false,
+        "player": "Dominik Piła",
+        "assist": "assist by Lasse Nordås",
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          0,
+          1
+        ]
+      }
+    ],
+    "red_cards": [],
+    "yellow_cards": [
+      1,
+      1
+    ],
+    "missed_pens": [
+      {
+        "min": 53,
+        "player": "Nono",
+        "event": "Post"
+      }
+    ],
+    "stats_all": {
+      "possession": [
+        62,
+        38
+      ],
+      "xg": [
+        "1.68",
+        "0.70"
+      ],
+      "xgot": [
+        "0.25",
+        "0.81"
+      ],
+      "shots": [
+        14,
+        9
+      ],
+      "shots_on_target": [
+        2,
+        3
+      ],
+      "big_chances": [
+        2,
+        1
+      ],
+      "corners": [
+        11,
+        1
+      ],
+      "fouls": [
+        10,
+        20
+      ],
+      "shots_in_box": [
+        7,
+        5
+      ]
+    },
+    "stats_1h": {
+      "possession": [
+        62,
+        38
+      ],
+      "xg": [
+        "0.38",
+        "0.34"
+      ],
+      "xgot": [
+        "0.20",
+        "0.36"
+      ],
+      "shots": [
+        4,
+        2
+      ],
+      "shots_on_target": [
+        1,
+        1
+      ],
+      "big_chances": [
+        1,
+        1
+      ],
+      "corners": [
+        8,
+        0
+      ],
+      "fouls": [
+        4,
+        7
+      ],
+      "shots_in_box": [
+        3,
+        2
+      ]
+    },
+    "stats_2h": {
+      "possession": [
+        62,
+        38
+      ],
+      "xg": [
+        "1.30",
+        "0.36"
+      ],
+      "xgot": [
+        "0.06",
+        "0.45"
+      ],
+      "shots": [
+        10,
+        7
+      ],
+      "shots_on_target": [
+        1,
+        2
+      ],
+      "big_chances": [
+        1,
+        0
+      ],
+      "corners": [
+        3,
+        1
+      ],
+      "fouls": [
+        6,
+        13
+      ],
+      "shots_in_box": [
+        4,
+        3
+      ]
+    },
+    "lineups": {
+      "homeTeam": {
+        "formation": "4-5-1",
+        "gk": {
+          "name": "Xavier Dziekoński",
+          "rating": 6.2
+        },
+        "starters": [
+          {
+            "name": "Xavier Dziekoński",
+            "rating": 6.2
+          },
+          {
+            "name": "Norbert Barczak",
+            "rating": 7.6
+          },
+          {
+            "name": "Slobodan Rubežić",
+            "rating": 6.7
+          },
+          {
+            "name": "Ariel Mosór",
+            "rating": 7.7
+          },
+          {
+            "name": "Marcel Pięczek",
+            "rating": 6.5
+          },
+          {
+            "name": "Camilo Mena",
+            "rating": 6.7
+          },
+          {
+            "name": "Patrik Hellebrand",
+            "rating": 7.4
+          },
+          {
+            "name": "Nono",
+            "rating": 5.9
+          },
+          {
+            "name": "Martin Remacle",
+            "rating": 7.3
+          },
+          {
+            "name": "Dawid Błanik",
+            "rating": 6.6
+          },
+          {
+            "name": "Daniel Bąk",
+            "rating": 6.5
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Mariusz Stępiński",
+            "min": 62,
+            "rating": 5.9
+          },
+          {
+            "name": "Stjepan Davidović",
+            "min": 62,
+            "rating": 5.7
+          },
+          {
+            "name": "Kamil Jakubczyk",
+            "min": 75,
+            "rating": 6.2
+          },
+          {
+            "name": "Morgan Faßbender",
+            "min": 75,
+            "rating": 5.8
+          },
+          {
+            "name": "Konstantinos Soteriou",
+            "min": 87,
+            "rating": null
+          }
+        ]
+      },
+      "awayTeam": {
+        "formation": "4-4-2",
+        "gk": {
+          "name": "Sebastian Madejski",
+          "rating": 7.5
+        },
+        "starters": [
+          {
+            "name": "Sebastian Madejski",
+            "rating": 7.5
+          },
+          {
+            "name": "Otar Kakabadze",
+            "rating": 8.2
+          },
+          {
+            "name": "Brahim Traoré",
+            "rating": 7.2
+          },
+          {
+            "name": "Mauro Perković",
+            "rating": 7.3
+          },
+          {
+            "name": "Vincent Burlet",
+            "rating": 8
+          },
+          {
+            "name": "Dominik Piła",
+            "rating": 7.5
+          },
+          {
+            "name": "Beno Selan",
+            "rating": 6.8
+          },
+          {
+            "name": "Karol Knap",
+            "rating": 7.1
+          },
+          {
+            "name": "Mohamed Berte",
+            "rating": 6.3
+          },
+          {
+            "name": "Ajdin Hasić",
+            "rating": 7.6
+          },
+          {
+            "name": "Lasse Nordås",
+            "rating": 7.7
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Martin Minchev",
+            "min": 46,
+            "rating": 6.8
+          },
+          {
+            "name": "Sayfallah Ltaief",
+            "min": 68,
+            "rating": 6.1
+          },
+          {
+            "name": "Amir Al-Ammari",
+            "min": 79,
+            "rating": 6.3
+          },
+          {
+            "name": "Mateusz Praszelik",
+            "min": 90,
+            "rating": null
+          }
+        ]
+      }
+    }
+  },
+  "09_lillestrom_vs_hamkam": {
+    "slug": "09_lillestrom_vs_hamkam",
+    "match_id": 5105064,
+    "home": "Lillestrøm",
+    "away": "Hamarkameratene",
+    "finished": true,
+    "score_ht": "1 - 0",
+    "score_final": "2 - 0",
+    "goals": [
+      {
+        "min": 18,
+        "min_str": "18'",
+        "is_home": true,
+        "player": "Thomas Lehne Olsen",
+        "assist": "assist by Gustav Nordh",
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          1,
+          0
+        ]
+      },
+      {
+        "min": 63,
+        "min_str": "63'",
+        "is_home": true,
+        "player": "Stian Kristiansen",
+        "assist": "assist by Filip Ottosson",
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          2,
+          0
+        ]
+      }
+    ],
+    "red_cards": [],
+    "yellow_cards": [
+      1,
+      1
+    ],
+    "missed_pens": [],
+    "stats_all": {
+      "possession": [
+        50,
+        50
+      ],
+      "xg": [
+        "1.11",
+        "1.89"
+      ],
+      "xgot": [
+        "1.22",
+        "0.63"
+      ],
+      "shots": [
+        11,
+        18
+      ],
+      "shots_on_target": [
+        3,
+        2
+      ],
+      "big_chances": [
+        3,
+        1
+      ],
+      "corners": [
+        7,
+        1
+      ],
+      "fouls": [
+        18,
+        12
+      ],
+      "shots_in_box": [
+        7,
+        10
+      ]
+    },
+    "stats_1h": {
+      "possession": [
+        62,
+        38
+      ],
+      "xg": [
+        "0.37",
+        "1.25"
+      ],
+      "xgot": [
+        "0.46",
+        "0.63"
+      ],
+      "shots": [
+        6,
+        8
+      ],
+      "shots_on_target": [
+        1,
+        2
+      ],
+      "big_chances": [
+        1,
+        1
+      ],
+      "corners": [
+        6,
+        0
+      ],
+      "fouls": [
+        6,
+        8
+      ],
+      "shots_in_box": [
+        3,
+        5
+      ]
+    },
+    "stats_2h": {
+      "possession": [
+        38,
+        62
+      ],
+      "xg": [
+        "0.74",
+        "0.64"
+      ],
+      "xgot": [
+        "0.76",
+        "0.00"
+      ],
+      "shots": [
+        5,
+        10
+      ],
+      "shots_on_target": [
+        2,
+        0
+      ],
+      "big_chances": [
+        2,
+        0
+      ],
+      "corners": [
+        1,
+        1
+      ],
+      "fouls": [
+        12,
+        4
+      ],
+      "shots_in_box": [
+        4,
+        5
+      ]
+    },
+    "lineups": {
+      "homeTeam": {
+        "formation": "4-1-4-1",
+        "gk": {
+          "name": "Pontus Dahlberg",
+          "rating": 7.9
+        },
+        "starters": [
+          {
+            "name": "Pontus Dahlberg",
+            "rating": 7.9
+          },
+          {
+            "name": "Sturla Ottesen",
+            "rating": 6.7
+          },
+          {
+            "name": "Sander Moen Foss",
+            "rating": 7.3
+          },
+          {
+            "name": "Stian Kristiansen",
+            "rating": 8.5
+          },
+          {
+            "name": "Frederik Elkær",
+            "rating": 7.1
+          },
+          {
+            "name": "Filip Ottosson",
+            "rating": 8.2
+          },
+          {
+            "name": "Gustav Nordh",
+            "rating": 7.5
+          },
+          {
+            "name": "Henrik Melland",
+            "rating": 6.3
+          },
+          {
+            "name": "Gustav Kjølstad Nyheim",
+            "rating": 7.2
+          },
+          {
+            "name": "Vá",
+            "rating": 6.9
+          },
+          {
+            "name": "Thomas Lehne Olsen",
+            "rating": 8.1
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Lars Mogstad Ranger",
+            "min": 46,
+            "rating": 6.6
+          },
+          {
+            "name": "Eric Kitolano",
+            "min": 60,
+            "rating": 6.4
+          },
+          {
+            "name": "Camil Jebara",
+            "min": 60,
+            "rating": 6.1
+          },
+          {
+            "name": "Kevin Martin Krygård",
+            "min": 82,
+            "rating": null
+          },
+          {
+            "name": "Ruben Gabrielsen",
+            "min": 88,
+            "rating": null
+          }
+        ]
+      },
+      "awayTeam": {
+        "formation": "5-3-2",
+        "gk": {
+          "name": "Marcus Sandberg",
+          "rating": 5.4
+        },
+        "starters": [
+          {
+            "name": "Marcus Sandberg",
+            "rating": 5.4
+          },
+          {
+            "name": "Martin Gjone",
+            "rating": 6.8
+          },
+          {
+            "name": "Fredrik Sjølstad",
+            "rating": 6.3
+          },
+          {
+            "name": "João Barros",
+            "rating": 7.1
+          },
+          {
+            "name": "Snorre Nilsen",
+            "rating": 6.5
+          },
+          {
+            "name": "Aleksander Andresen",
+            "rating": 6.6
+          },
+          {
+            "name": "Patrick Metcalfe",
+            "rating": 5.9
+          },
+          {
+            "name": "Luc Mares",
+            "rating": 6.6
+          },
+          {
+            "name": "Aksel Baran Potur",
+            "rating": 7.8
+          },
+          {
+            "name": "David Benjamin",
+            "rating": 6.2
+          },
+          {
+            "name": "Henrik Udahl",
+            "rating": 6.2
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Halvor Rødølen Opsahl",
+            "min": 19,
+            "rating": 6.3
+          },
+          {
+            "name": "Loris Mettler",
+            "min": 19,
+            "rating": 6.5
+          },
+          {
+            "name": "Blerton Isufi",
+            "min": 65,
+            "rating": 6.9
+          },
+          {
+            "name": "Anders Trondsen",
+            "min": 86,
+            "rating": null
+          },
+          {
+            "name": "Duarte Moreira",
+            "min": 86,
+            "rating": null
+          }
+        ]
+      }
+    }
+  },
+  "10_catanzaro_vs_avellino": {
+    "slug": "10_catanzaro_vs_avellino",
+    "match_id": 5967172,
+    "home": "Catanzaro",
+    "away": "Avellino",
+    "finished": true,
+    "score_ht": "2 - 0",
+    "score_final": "2 - 1",
+    "goals": [
+      {
+        "min": 30,
+        "min_str": "30'",
+        "is_home": true,
+        "player": "Matias Antonini",
+        "assist": "assist by Jacopo Petriccione",
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          1,
+          0
+        ]
+      },
+      {
+        "min": 38,
+        "min_str": "38'",
+        "is_home": true,
+        "player": "Matias Antonini",
+        "assist": "assist by Jacopo Petriccione",
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          2,
+          0
+        ]
+      },
+      {
+        "min": 59,
+        "min_str": "59'",
+        "is_home": false,
+        "player": "Walid Cheddira",
+        "assist": null,
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          2,
+          1
+        ]
+      }
+    ],
+    "red_cards": [
+      {
+        "min": 58,
+        "min_str": "58'",
+        "is_home": true,
+        "player": "Ruggero Frosinini",
+        "card": "Red"
+      }
+    ],
+    "yellow_cards": [
+      1,
+      4
+    ],
+    "missed_pens": [],
+    "stats_all": {
+      "possession": [
+        32,
+        68
+      ],
+      "xg": [
+        "0.34",
+        "1.92"
+      ],
+      "xgot": [
+        "0.98",
+        "2.67"
+      ],
+      "shots": [
+        7,
+        18
+      ],
+      "shots_on_target": [
+        3,
+        6
+      ],
+      "big_chances": [
+        2,
+        2
+      ],
+      "corners": [
+        3,
+        4
+      ],
+      "fouls": [
+        14,
+        18
+      ],
+      "shots_in_box": [
+        2,
+        11
+      ]
+    },
+    "stats_1h": {
+      "possession": [
+        38,
+        62
+      ],
+      "xg": [
+        "0.28",
+        "0.09"
+      ],
+      "xgot": [
+        "0.90",
+        "0.07"
+      ],
+      "shots": [
+        5,
+        3
+      ],
+      "shots_on_target": [
+        2,
+        1
+      ],
+      "big_chances": [
+        2,
+        0
+      ],
+      "corners": [
+        3,
+        1
+      ],
+      "fouls": [
+        5,
+        8
+      ],
+      "shots_in_box": [
+        2,
+        3
+      ]
+    },
+    "stats_2h": {
+      "possession": [
+        25,
+        75
+      ],
+      "xg": [
+        "0.06",
+        "1.83"
+      ],
+      "xgot": [
+        "0.08",
+        "2.60"
+      ],
+      "shots": [
+        2,
+        15
+      ],
+      "shots_on_target": [
+        1,
+        5
+      ],
+      "big_chances": [
+        0,
+        2
+      ],
+      "corners": [
+        0,
+        3
+      ],
+      "fouls": [
+        9,
+        10
+      ],
+      "shots_in_box": [
+        0,
+        8
+      ]
+    },
+    "lineups": {
+      "homeTeam": {
+        "formation": "3-5-2",
+        "gk": {
+          "name": "Mirko Pigliacelli",
+          "rating": 8.5
+        },
+        "starters": [
+          {
+            "name": "Mirko Pigliacelli",
+            "rating": 8.5
+          },
+          {
+            "name": "Ruggero Frosinini",
+            "rating": 5.6
+          },
+          {
+            "name": "Matias Antonini",
+            "rating": 9.1
+          },
+          {
+            "name": "Marco Imperiale",
+            "rating": 7.2
+          },
+          {
+            "name": "Antonio Candela",
+            "rating": 6.9
+          },
+          {
+            "name": "Franky Tchaouna",
+            "rating": 6.6
+          },
+          {
+            "name": "Jacopo Petriccione",
+            "rating": 8.8
+          },
+          {
+            "name": "Samuel Giovane",
+            "rating": 6.9
+          },
+          {
+            "name": "Mehdi Dorval",
+            "rating": 6.6
+          },
+          {
+            "name": "Emanuele Pecorino",
+            "rating": 7.1
+          },
+          {
+            "name": "N'Dri Koffi",
+            "rating": 6.5
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Marco Ruggero",
+            "min": 62,
+            "rating": 6.4
+          },
+          {
+            "name": "Nicola Mosti",
+            "min": 62,
+            "rating": 6.5
+          },
+          {
+            "name": "Gabriele Alesi",
+            "min": 75,
+            "rating": 6.1
+          },
+          {
+            "name": "Franck Tchaouna",
+            "min": 89,
+            "rating": null
+          },
+          {
+            "name": "Federico Di Francesco",
+            "min": 89,
+            "rating": null
+          }
+        ]
+      },
+      "awayTeam": {
+        "formation": "3-5-2",
+        "gk": {
+          "name": "Tommaso Martinelli",
+          "rating": 5.3
+        },
+        "starters": [
+          {
+            "name": "Tommaso Martinelli",
+            "rating": 5.3
+          },
+          {
+            "name": "Armando Izzo",
+            "rating": 6.7
+          },
+          {
+            "name": "Michael Venturi",
+            "rating": 6.5
+          },
+          {
+            "name": "Patrick Enrici",
+            "rating": 5.9
+          },
+          {
+            "name": "Emanuele Adamo",
+            "rating": 6.9
+          },
+          {
+            "name": "Martin Palumbo",
+            "rating": 6.6
+          },
+          {
+            "name": "Luca Palmiero",
+            "rating": 6.5
+          },
+          {
+            "name": "Michele Besaggio",
+            "rating": 6.6
+          },
+          {
+            "name": "Brando Moruzzi",
+            "rating": 5.9
+          },
+          {
+            "name": "Walid Cheddira",
+            "rating": 7.9
+          },
+          {
+            "name": "Raffaele Russo",
+            "rating": 6.7
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Filippo Missori",
+            "min": 63,
+            "rating": 6.3
+          },
+          {
+            "name": "Sebastiano Di Paolo",
+            "min": 63,
+            "rating": 6.3
+          },
+          {
+            "name": "Marco Sala",
+            "min": 74,
+            "rating": 6.5
+          },
+          {
+            "name": "Tommaso Biasci",
+            "min": 74,
+            "rating": 6
+          },
+          {
+            "name": "Luca Pandolfi",
+            "min": 83,
+            "rating": null
+          }
+        ]
+      }
+    }
+  },
+  "11_real_oviedo_vs_celta_fortuna": {
+    "slug": "11_real_oviedo_vs_celta_fortuna",
+    "match_id": 5868567,
+    "home": "Real Oviedo",
+    "away": "Celta Fortuna",
+    "finished": true,
+    "score_ht": "1 - 0",
+    "score_final": "2 - 2",
+    "goals": [
+      {
+        "min": 22,
+        "min_str": "22'",
+        "is_home": true,
+        "player": "Alexandru Ișfan",
+        "assist": "assist by Jacobo González",
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          1,
+          0
+        ]
+      },
+      {
+        "min": 67,
+        "min_str": "67'",
+        "is_home": true,
+        "player": "Alexandru Ișfan",
+        "assist": "assist by Samu Rodríguez",
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          2,
+          0
+        ]
+      },
+      {
+        "min": 75,
+        "min_str": "75'",
+        "is_home": false,
+        "player": "Álvaro Marín",
+        "assist": null,
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          2,
+          1
+        ]
+      },
+      {
+        "min": 89,
+        "min_str": "89'",
+        "is_home": false,
+        "player": "Alexis Olmedo",
+        "assist": "assist by Vladimir Silva",
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          2,
+          2
+        ]
+      }
+    ],
+    "red_cards": [],
+    "yellow_cards": [
+      3,
+      2
+    ],
+    "missed_pens": [
+      {
+        "min": 43,
+        "player": "Álvaro Marín",
+        "event": "AttemptSaved"
+      }
+    ],
+    "stats_all": {
+      "possession": [
+        50,
+        50
+      ],
+      "xg": [
+        "1.84",
+        "2.66"
+      ],
+      "xgot": [
+        "2.28",
+        "3.85"
+      ],
+      "shots": [
+        9,
+        19
+      ],
+      "shots_on_target": [
+        5,
+        10
+      ],
+      "big_chances": [
+        5,
+        4
+      ],
+      "corners": [
+        2,
+        9
+      ],
+      "fouls": [
+        15,
+        10
+      ],
+      "shots_in_box": [
+        7,
+        10
+      ]
+    },
+    "stats_1h": {
+      "possession": [
+        56,
+        44
+      ],
+      "xg": [
+        "0.37",
+        "1.20"
+      ],
+      "xgot": [
+        "0.87",
+        "1.77"
+      ],
+      "shots": [
+        2,
+        8
+      ],
+      "shots_on_target": [
+        1,
+        3
+      ],
+      "big_chances": [
+        1,
+        1
+      ],
+      "corners": [
+        1,
+        5
+      ],
+      "fouls": [
+        7,
+        5
+      ],
+      "shots_in_box": [
+        1,
+        3
+      ]
+    },
+    "stats_2h": {
+      "possession": [
+        43,
+        57
+      ],
+      "xg": [
+        "1.46",
+        "1.46"
+      ],
+      "xgot": [
+        "1.41",
+        "2.08"
+      ],
+      "shots": [
+        7,
+        11
+      ],
+      "shots_on_target": [
+        4,
+        7
+      ],
+      "big_chances": [
+        4,
+        3
+      ],
+      "corners": [
+        1,
+        4
+      ],
+      "fouls": [
+        8,
+        5
+      ],
+      "shots_in_box": [
+        6,
+        7
+      ]
+    },
+    "lineups": {
+      "homeTeam": {
+        "formation": "4-2-3-1",
+        "gk": {
+          "name": "Aarón Escandell",
+          "rating": 9
+        },
+        "starters": [
+          {
+            "name": "Aarón Escandell",
+            "rating": 9
+          },
+          {
+            "name": "Nacho Vidal",
+            "rating": 7
+          },
+          {
+            "name": "David Costas",
+            "rating": 7.2
+          },
+          {
+            "name": "Carlos Domínguez",
+            "rating": 7.5
+          },
+          {
+            "name": "Samu Rodríguez",
+            "rating": 8.4
+          },
+          {
+            "name": "Dani Villahermosa",
+            "rating": 6.9
+          },
+          {
+            "name": "Enzo Perez",
+            "rating": 7.5
+          },
+          {
+            "name": "Ilyas Chaira",
+            "rating": 6.5
+          },
+          {
+            "name": "Mikel Goti",
+            "rating": 6.5
+          },
+          {
+            "name": "Jacobo González",
+            "rating": 7.3
+          },
+          {
+            "name": "Alexandru Ișfan",
+            "rating": 8.9
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Youness Lachhab",
+            "min": 68,
+            "rating": 5.5
+          },
+          {
+            "name": "Alberto Reina",
+            "min": 82,
+            "rating": null
+          },
+          {
+            "name": "Estanis Pedrola",
+            "min": 82,
+            "rating": null
+          },
+          {
+            "name": "Carlos Fernández",
+            "min": 90,
+            "rating": null
+          }
+        ]
+      },
+      "awayTeam": {
+        "formation": "3-4-3",
+        "gk": {
+          "name": "Coke Carrillo",
+          "rating": 6.6
+        },
+        "starters": [
+          {
+            "name": "Coke Carrillo",
+            "rating": 6.6
+          },
+          {
+            "name": "Anxo Rodríguez",
+            "rating": 7.8
+          },
+          {
+            "name": "Kike Ribes",
+            "rating": 7
+          },
+          {
+            "name": "Joel López",
+            "rating": 7.5
+          },
+          {
+            "name": "Germain Milla",
+            "rating": 6.2
+          },
+          {
+            "name": "Adrià Capdevila",
+            "rating": 6.5
+          },
+          {
+            "name": "Pablo Meixús",
+            "rating": 6.3
+          },
+          {
+            "name": "Jan Oliveras",
+            "rating": 7.2
+          },
+          {
+            "name": "Aldrine Kibet",
+            "rating": 7.7
+          },
+          {
+            "name": "Álvaro Marín",
+            "rating": 7
+          },
+          {
+            "name": "Óscar Marcos",
+            "rating": 7.3
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Vladimir Silva",
+            "min": 46,
+            "rating": 7.8
+          },
+          {
+            "name": "Hugo Cuenca",
+            "min": 58,
+            "rating": 6.8
+          },
+          {
+            "name": "Alexis Olmedo",
+            "min": 79,
+            "rating": 7.3
+          },
+          {
+            "name": "Ángel Davila",
+            "min": 88,
+            "rating": null
+          },
+          {
+            "name": "Jorge Pérez-Lafuente",
+            "min": 88,
+            "rating": null
+          }
+        ]
+      }
+    }
+  },
+  "12_benfica_vs_famalicao": {
+    "slug": "12_benfica_vs_famalicao",
+    "match_id": 5887688,
+    "home": "Benfica",
+    "away": "Famalicão",
+    "finished": true,
+    "score_ht": "1 - 0",
+    "score_final": "4 - 0",
+    "goals": [
+      {
+        "min": 7,
+        "min_str": "7'",
+        "is_home": true,
+        "player": "Claudio Echeverri",
+        "assist": "assist by Andreas Schjelderup",
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          1,
+          0
+        ]
+      },
+      {
+        "min": 71,
+        "min_str": "71'",
+        "is_home": true,
+        "player": "Vangelis Pavlidis",
+        "assist": "assist by Fredrik Aursnes",
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          2,
+          0
+        ]
+      },
+      {
+        "min": 75,
+        "min_str": "75'",
+        "is_home": true,
+        "player": "Vangelis Pavlidis",
+        "assist": null,
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          3,
+          0
+        ]
+      },
+      {
+        "min": 78,
+        "min_str": "78'",
+        "is_home": true,
+        "player": "Rafa Silva",
+        "assist": "assist by Vangelis Pavlidis",
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          4,
+          0
+        ]
+      }
+    ],
+    "red_cards": [],
+    "yellow_cards": [
+      0,
+      2
+    ],
+    "missed_pens": [],
+    "stats_all": {
+      "possession": [
+        60,
+        40
+      ],
+      "xg": [
+        "3.91",
+        "0.85"
+      ],
+      "xgot": [
+        "4.34",
+        "0.06"
+      ],
+      "shots": [
+        24,
+        6
+      ],
+      "shots_on_target": [
+        8,
+        1
+      ],
+      "big_chances": [
+        6,
+        1
+      ],
+      "corners": [
+        9,
+        3
+      ],
+      "fouls": [
+        9,
+        12
+      ],
+      "shots_in_box": [
+        20,
+        3
+      ]
+    },
+    "stats_1h": {
+      "possession": [
+        64,
+        36
+      ],
+      "xg": [
+        "1.37",
+        "0.05"
+      ],
+      "xgot": [
+        "0.99",
+        "0.06"
+      ],
+      "shots": [
+        10,
+        2
+      ],
+      "shots_on_target": [
+        1,
+        1
+      ],
+      "big_chances": [
+        1,
+        0
+      ],
+      "corners": [
+        6,
+        0
+      ],
+      "fouls": [
+        6,
+        7
+      ],
+      "shots_in_box": [
+        9,
+        0
+      ]
+    },
+    "stats_2h": {
+      "possession": [
+        57,
+        43
+      ],
+      "xg": [
+        "2.54",
+        "0.80"
+      ],
+      "xgot": [
+        "3.34",
+        "0.00"
+      ],
+      "shots": [
+        14,
+        4
+      ],
+      "shots_on_target": [
+        7,
+        0
+      ],
+      "big_chances": [
+        5,
+        1
+      ],
+      "corners": [
+        3,
+        3
+      ],
+      "fouls": [
+        3,
+        5
+      ],
+      "shots_in_box": [
+        11,
+        3
+      ]
+    },
+    "lineups": {
+      "homeTeam": {
+        "formation": "4-2-3-1",
+        "gk": {
+          "name": "Anatoliy Trubin",
+          "rating": 7
+        },
+        "starters": [
+          {
+            "name": "Anatoliy Trubin",
+            "rating": 7
+          },
+          {
+            "name": "Alexander Bah",
+            "rating": 8
+          },
+          {
+            "name": "Tomás Araújo",
+            "rating": 8
+          },
+          {
+            "name": "Clément Lenglet",
+            "rating": 8.4
+          },
+          {
+            "name": "Samuel Dahl",
+            "rating": 7.3
+          },
+          {
+            "name": "Georgiy Sudakov",
+            "rating": 8.2
+          },
+          {
+            "name": "João Palhinha",
+            "rating": 8.1
+          },
+          {
+            "name": "Andreas Schjelderup",
+            "rating": 8.2
+          },
+          {
+            "name": "Claudio Echeverri",
+            "rating": 8
+          },
+          {
+            "name": "Gianluca Prestianni",
+            "rating": 7.3
+          },
+          {
+            "name": "Vangelis Pavlidis",
+            "rating": 9.3
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Fredrik Aursnes",
+            "min": 64,
+            "rating": 7.6
+          },
+          {
+            "name": "Jakub Kamiński",
+            "min": 76,
+            "rating": 6.7
+          },
+          {
+            "name": "Rafa Silva",
+            "min": 76,
+            "rating": 7.3
+          },
+          {
+            "name": "Jhon Durán",
+            "min": 82,
+            "rating": null
+          }
+        ]
+      },
+      "awayTeam": {
+        "formation": "4-2-3-1",
+        "gk": {
+          "name": "Lazar Carević",
+          "rating": 6.4
+        },
+        "starters": [
+          {
+            "name": "Lazar Carević",
+            "rating": 6.4
+          },
+          {
+            "name": "Rodrigo Pinheiro",
+            "rating": 5.3
+          },
+          {
+            "name": "Víctor Rofino",
+            "rating": 6.3
+          },
+          {
+            "name": "Finn van Breemen",
+            "rating": 5.8
+          },
+          {
+            "name": "Pedro Bondo",
+            "rating": 5.5
+          },
+          {
+            "name": "Tommie van de Looi",
+            "rating": 6.3
+          },
+          {
+            "name": "Mathias De Amorim",
+            "rating": 5
+          },
+          {
+            "name": "Roméo Beney",
+            "rating": 6.5
+          },
+          {
+            "name": "Pedro Santos",
+            "rating": 6.2
+          },
+          {
+            "name": "Sorriso",
+            "rating": 6.4
+          },
+          {
+            "name": "Georgios Koutsias",
+            "rating": 6.2
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Paulo Moreira",
+            "min": 66,
+            "rating": 6.1
+          },
+          {
+            "name": "Gil Dias",
+            "min": 67,
+            "rating": 6.2
+          },
+          {
+            "name": "Óscar Aranda",
+            "min": 67,
+            "rating": 6.1
+          },
+          {
+            "name": "Patricio Salas",
+            "min": 77,
+            "rating": 6.4
+          },
+          {
+            "name": "Tamás Szucs",
+            "min": 86,
+            "rating": null
+          }
+        ]
+      }
+    }
+  },
+  "13_casa_pia_vs_braga": {
+    "slug": "13_casa_pia_vs_braga",
+    "match_id": 5887683,
+    "home": "Casa Pia AC",
+    "away": "Braga",
+    "finished": true,
+    "score_ht": "1 - 0",
+    "score_final": "1 - 1",
+    "goals": [
+      {
+        "min": 41,
+        "min_str": "41'",
+        "is_home": true,
+        "player": "Mohamed El Boukammiri",
+        "assist": null,
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          1,
+          0
+        ]
+      },
+      {
+        "min": 90,
+        "min_str": "90+4'",
+        "is_home": false,
+        "player": "Gustaf Lagerbielke",
+        "assist": "assist by Flinto Costa",
+        "own_goal": null,
+        "pen": null,
+        "new_score": [
+          1,
+          1
+        ]
+      }
+    ],
+    "red_cards": [
+      {
+        "min": 61,
+        "min_str": "61'",
+        "is_home": true,
+        "player": "Khaly",
+        "card": "YellowRed"
+      },
+      {
+        "min": 69,
+        "min_str": "69'",
+        "is_home": false,
+        "player": "Diogo Travassos",
+        "card": "YellowRed"
+      }
+    ],
+    "yellow_cards": [
+      2,
+      1
+    ],
+    "missed_pens": [
+      {
+        "min": 52,
+        "player": "Ricardo Horta",
+        "event": "AttemptSaved"
+      }
+    ],
+    "stats_all": {
+      "possession": [
+        38,
+        62
+      ],
+      "xg": [
+        "0.74",
+        "2.41"
+      ],
+      "xgot": [
+        "0.40",
+        "1.39"
+      ],
+      "shots": [
+        10,
+        22
+      ],
+      "shots_on_target": [
+        4,
+        4
+      ],
+      "big_chances": [
+        2,
+        4
+      ],
+      "corners": [
+        2,
+        12
+      ],
+      "fouls": [
+        9,
+        14
+      ],
+      "shots_in_box": [
+        6,
+        16
+      ]
+    },
+    "stats_1h": {
+      "possession": [
+        44,
+        56
+      ],
+      "xg": [
+        "0.46",
+        "0.35"
+      ],
+      "xgot": [
+        "0.40",
+        "0.02"
+      ],
+      "shots": [
+        7,
+        7
+      ],
+      "shots_on_target": [
+        4,
+        1
+      ],
+      "big_chances": [
+        1,
+        1
+      ],
+      "corners": [
+        1,
+        4
+      ],
+      "fouls": [
+        4,
+        7
+      ],
+      "shots_in_box": [
+        3,
+        3
+      ]
+    },
+    "stats_2h": {
+      "possession": [
+        32,
+        68
+      ],
+      "xg": [
+        "0.28",
+        "2.05"
+      ],
+      "xgot": [
+        "0.00",
+        "1.37"
+      ],
+      "shots": [
+        3,
+        15
+      ],
+      "shots_on_target": [
+        0,
+        3
+      ],
+      "big_chances": [
+        1,
+        3
+      ],
+      "corners": [
+        1,
+        8
+      ],
+      "fouls": [
+        5,
+        7
+      ],
+      "shots_in_box": [
+        3,
+        13
+      ]
+    },
+    "lineups": {
+      "homeTeam": {
+        "formation": "4-3-3",
+        "gk": {
+          "name": "Patrick Sequeira",
+          "rating": 8.3
+        },
+        "starters": [
+          {
+            "name": "Patrick Sequeira",
+            "rating": 8.3
+          },
+          {
+            "name": "André Geraldes",
+            "rating": 7
+          },
+          {
+            "name": "David Sousa",
+            "rating": 6.9
+          },
+          {
+            "name": "Khaly",
+            "rating": 6.2
+          },
+          {
+            "name": "Pedro Silva Rosas",
+            "rating": 6.5
+          },
+          {
+            "name": "João Rego",
+            "rating": 7.7
+          },
+          {
+            "name": "Seba Pérez",
+            "rating": 6.3
+          },
+          {
+            "name": "Selvi Clua",
+            "rating": 7.2
+          },
+          {
+            "name": "Jérémy Livolant",
+            "rating": 6.9
+          },
+          {
+            "name": "Henrique Araújo",
+            "rating": 6.3
+          },
+          {
+            "name": "Mohamed El Boukammiri",
+            "rating": 8.1
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "João Goulart",
+            "min": 62,
+            "rating": 6.1
+          },
+          {
+            "name": "Lawrence Ofori",
+            "min": 76,
+            "rating": 5.9
+          },
+          {
+            "name": "Evans Maurin",
+            "min": 85,
+            "rating": null
+          },
+          {
+            "name": "Gabi Pereira",
+            "min": 85,
+            "rating": null
+          }
+        ]
+      },
+      "awayTeam": {
+        "formation": "4-2-3-1",
+        "gk": {
+          "name": "Bernardo Fontes",
+          "rating": 6.4
+        },
+        "starters": [
+          {
+            "name": "Bernardo Fontes",
+            "rating": 6.4
+          },
+          {
+            "name": "Víctor Gómez",
+            "rating": 7.8
+          },
+          {
+            "name": "Adrian Barišić",
+            "rating": 7.4
+          },
+          {
+            "name": "Gustaf Lagerbielke",
+            "rating": 8.4
+          },
+          {
+            "name": "Diogo Travassos",
+            "rating": 5.9
+          },
+          {
+            "name": "Jean-Baptiste Gorby",
+            "rating": 6.7
+          },
+          {
+            "name": "João Moutinho",
+            "rating": 7
+          },
+          {
+            "name": "Pau Víctor",
+            "rating": 7.4
+          },
+          {
+            "name": "Ricardo Horta",
+            "rating": 6.9
+          },
+          {
+            "name": "Gabri Martínez",
+            "rating": 6.8
+          },
+          {
+            "name": "Fran Navarro",
+            "rating": 6.7
+          }
+        ],
+        "subs_in": [
+          {
+            "name": "Demir Tıknaz",
+            "min": 60,
+            "rating": 7.2
+          },
+          {
+            "name": "Mario Dorgeles",
+            "min": 60,
+            "rating": 6.2
+          },
+          {
+            "name": "Jovan Milošević",
+            "min": 60,
+            "rating": 6.4
+          },
+          {
+            "name": "Flinto Costa",
+            "min": 73,
+            "rating": 7.2
+          },
+          {
+            "name": "Jonas Wind",
+            "min": 73,
+            "rating": 6.5
+          }
+        ]
+      }
+    }
+  }
+}

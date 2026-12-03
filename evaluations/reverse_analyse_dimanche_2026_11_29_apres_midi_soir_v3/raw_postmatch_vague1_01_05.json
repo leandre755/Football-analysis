@@ -1,0 +1,3873 @@
+{
+  "01_hearts_vs_celtic": {
+    "match_id": 5793984,
+    "comp": "Premiership",
+    "finished": true,
+    "score": "3 - 1",
+    "halfs": {
+      "firstHalfStarted": "29.11.2026 16:00:12",
+      "firstHalfEnded": "29.11.2026 16:46:18",
+      "secondHalfStarted": "29.11.2026 17:01:33",
+      "secondHalfEnded": "29.11.2026 17:52:21",
+      "firstExtraHalfStarted": "",
+      "secondExtraHalfStarted": "",
+      "gameEnded": "29.11.2026 17:52:21"
+    },
+    "evs": [
+      {
+        "t": 24,
+        "overload": null,
+        "type": "Card",
+        "home": true,
+        "name": "Jamie McCart",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 40,
+        "overload": null,
+        "type": "Card",
+        "home": false,
+        "name": "Callum McGregor",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 57,
+        "overload": null,
+        "type": "Goal",
+        "home": false,
+        "name": "Camilo Durán",
+        "assist": "assist by Hyun-Jun Yang",
+        "own": null,
+        "card": null,
+        "score": [
+          0,
+          1
+        ],
+        "swap": null
+      },
+      {
+        "t": 58,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Ageu",
+          "Christian Dahle Borchgrevink"
+        ]
+      },
+      {
+        "t": 58,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Rogers Mato",
+          "Leart Kabashi"
+        ]
+      },
+      {
+        "t": 59,
+        "overload": null,
+        "type": "Goal",
+        "home": true,
+        "name": "Pierre Landry Kaboré",
+        "assist": "assist by Jordi Altena",
+        "own": null,
+        "card": null,
+        "score": [
+          1,
+          1
+        ],
+        "swap": null
+      },
+      {
+        "t": 60,
+        "overload": 0,
+        "type": "Substitution",
+        "home": false,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Oliver Sørensen",
+          "James Forrest"
+        ]
+      },
+      {
+        "t": 60,
+        "overload": 0,
+        "type": "Substitution",
+        "home": false,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Jota",
+          "Luke McCowan"
+        ]
+      },
+      {
+        "t": 66,
+        "overload": null,
+        "type": "Card",
+        "home": false,
+        "name": "Colby Donovan",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 67,
+        "overload": null,
+        "type": "Goal",
+        "home": true,
+        "name": "Cláudio Braga",
+        "assist": "assist by Joshua McPake",
+        "own": null,
+        "card": null,
+        "score": [
+          2,
+          1
+        ],
+        "swap": null
+      },
+      {
+        "t": 72,
+        "overload": 0,
+        "type": "Substitution",
+        "home": false,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Anthony Ralston",
+          "Hyun-Jun Yang"
+        ]
+      },
+      {
+        "t": 72,
+        "overload": 0,
+        "type": "Substitution",
+        "home": false,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Callum Osmand",
+          "Colby Donovan"
+        ]
+      },
+      {
+        "t": 72,
+        "overload": null,
+        "type": "Card",
+        "home": true,
+        "name": "Ageu",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 75,
+        "overload": null,
+        "type": "Goal",
+        "home": true,
+        "name": "Joshua McPake",
+        "assist": "assist by Cláudio Braga",
+        "own": null,
+        "card": null,
+        "score": [
+          3,
+          1
+        ],
+        "swap": null
+      },
+      {
+        "t": 80,
+        "overload": 0,
+        "type": "Substitution",
+        "home": false,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Sebastian Tounekti",
+          "Callum Osmand"
+        ]
+      },
+      {
+        "t": 82,
+        "overload": null,
+        "type": "Card",
+        "home": false,
+        "name": "Oliver Sørensen",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 88,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Sabri Guendouz",
+          "Joshua McPake"
+        ]
+      },
+      {
+        "t": 89,
+        "overload": null,
+        "type": "Card",
+        "home": false,
+        "name": "Liam Scales",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 90,
+        "overload": 2,
+        "type": "Card",
+        "home": false,
+        "name": "Camilo Durán",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 90,
+        "overload": 2,
+        "type": "Card",
+        "home": true,
+        "name": "Stuart Findlay",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 90,
+        "overload": 3,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "James Wilson",
+          "Pierre Landry Kaboré"
+        ]
+      },
+      {
+        "t": 90,
+        "overload": 3,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "JJ Williams",
+          "Sabah Kerjota"
+        ]
+      }
+    ],
+    "stats": {
+      "All": {
+        "BallPossesion": [
+          45,
+          55
+        ],
+        "expected_goals": [
+          "1.13",
+          "0.82"
+        ],
+        "total_shots": [
+          12,
+          11
+        ],
+        "ShotsOnTarget": [
+          4,
+          3
+        ],
+        "big_chance": [
+          2,
+          1
+        ],
+        "big_chance_missed_title": [
+          0,
+          0
+        ],
+        "corners": [
+          3,
+          4
+        ],
+        "blocked_shots": [
+          3,
+          4
+        ],
+        "expected_goals_open_play": [
+          "0.94",
+          "0.54"
+        ],
+        "expected_goals_set_play": [
+          "0.19",
+          "0.28"
+        ],
+        "accurate_crosses": [
+          "2 (17%)",
+          "2 (10%)"
+        ],
+        "keeper_saves": [
+          2,
+          1
+        ],
+        "fouls": [
+          13,
+          21
+        ]
+      },
+      "FirstHalf": {
+        "BallPossesion": [
+          51,
+          49
+        ],
+        "expected_goals": [
+          "0.26",
+          "0.33"
+        ],
+        "total_shots": [
+          6,
+          4
+        ],
+        "ShotsOnTarget": [
+          1,
+          1
+        ],
+        "big_chance": [
+          0,
+          0
+        ],
+        "big_chance_missed_title": [
+          0,
+          0
+        ],
+        "corners": [
+          2,
+          1
+        ],
+        "blocked_shots": [
+          1,
+          1
+        ],
+        "expected_goals_open_play": [
+          "0.09",
+          "0.26"
+        ],
+        "expected_goals_set_play": [
+          "0.17",
+          "0.06"
+        ],
+        "accurate_crosses": [
+          "2 (29%)",
+          "0 (0%)"
+        ],
+        "keeper_saves": [
+          1,
+          1
+        ],
+        "fouls": [
+          6,
+          12
+        ]
+      },
+      "SecondHalf": {
+        "BallPossesion": [
+          38,
+          62
+        ],
+        "expected_goals": [
+          "0.87",
+          "0.49"
+        ],
+        "total_shots": [
+          6,
+          7
+        ],
+        "ShotsOnTarget": [
+          3,
+          2
+        ],
+        "big_chance": [
+          2,
+          1
+        ],
+        "big_chance_missed_title": [
+          0,
+          0
+        ],
+        "corners": [
+          1,
+          3
+        ],
+        "blocked_shots": [
+          2,
+          3
+        ],
+        "expected_goals_open_play": [
+          "0.85",
+          "0.27"
+        ],
+        "expected_goals_set_play": [
+          "0.03",
+          "0.22"
+        ],
+        "accurate_crosses": [
+          "0 (0%)",
+          "2 (12%)"
+        ],
+        "keeper_saves": [
+          1,
+          0
+        ],
+        "fouls": [
+          7,
+          9
+        ]
+      }
+    },
+    "shots": [
+      {
+        "m": 15,
+        "add": null,
+        "tid": 9925,
+        "p": "Camilo Durán",
+        "ev": "AttemptSaved",
+        "own": false,
+        "xg": 0.176,
+        "xgot": 0.0,
+        "sit": "RegularPlay"
+      },
+      {
+        "m": 57,
+        "add": null,
+        "tid": 9925,
+        "p": "Camilo Durán",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.127,
+        "xgot": 0.343,
+        "sit": "RegularPlay"
+      },
+      {
+        "m": 59,
+        "add": null,
+        "tid": 9860,
+        "p": "Pierre Landry Kaboré",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.534,
+        "xgot": 0.983,
+        "sit": "RegularPlay"
+      },
+      {
+        "m": 67,
+        "add": null,
+        "tid": 9860,
+        "p": "Cláudio Braga",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.211,
+        "xgot": 0.278,
+        "sit": "FastBreak"
+      },
+      {
+        "m": 75,
+        "add": null,
+        "tid": 9860,
+        "p": "Joshua McPake",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.021,
+        "xgot": 0.624,
+        "sit": "RegularPlay"
+      }
+    ],
+    "lineup": {
+      "homeTeam": {
+        "name": "Heart of Midlothian",
+        "formation": "4-2-3-1",
+        "coach": "Wouter Vrancken",
+        "starters": [
+          [
+            "Beau Reus",
+            6.9,
+            11
+          ],
+          [
+            "Jordi Altena",
+            7.7,
+            32
+          ],
+          [
+            "Jamie McCart",
+            7.1,
+            34
+          ],
+          [
+            "Stuart Findlay",
+            6.7,
+            36
+          ],
+          [
+            "Christian Dahle Borchgrevink",
+            6.6,
+            38
+          ],
+          [
+            "Leart Kabashi",
+            6.9,
+            64
+          ],
+          [
+            "Laurent Mendy",
+            7.5,
+            66
+          ],
+          [
+            "Sabah Kerjota",
+            8.3,
+            83
+          ],
+          [
+            "Cláudio Braga",
+            8.8,
+            85
+          ],
+          [
+            "Joshua McPake",
+            8.8,
+            87
+          ],
+          [
+            "Pierre Landry Kaboré",
+            7.8,
+            115
+          ]
+        ],
+        "subs_used": [
+          [
+            "Ageu",
+            6.4,
+            [
+              58
+            ]
+          ],
+          [
+            "Rogers Mato",
+            6.4,
+            [
+              58
+            ]
+          ],
+          [
+            "Sabri Guendouz",
+            null,
+            [
+              88
+            ]
+          ],
+          [
+            "James Wilson",
+            null,
+            [
+              90
+            ]
+          ],
+          [
+            "JJ Williams",
+            null,
+            [
+              90
+            ]
+          ]
+        ],
+        "subs_unused": [
+          "Ryan Fulton",
+          "Matthew Gillies",
+          "Yan Dhanda",
+          "Aron Benjaminsen"
+        ],
+        "unavailable": [
+          "Malachi Fagan-Walcott",
+          "Stephen Kingsley",
+          "Tómas Magnússon",
+          "Calvin Miller",
+          "Oisin McEntee",
+          "Harry Milne",
+          "Tom Renaud",
+          "Craig Halkett"
+        ]
+      },
+      "awayTeam": {
+        "name": "Celtic",
+        "formation": "4-3-3",
+        "coach": "Martin O'Neill",
+        "starters": [
+          [
+            "Sam Johnstone",
+            5.3,
+            11
+          ],
+          [
+            "Colby Donovan",
+            5.8,
+            32
+          ],
+          [
+            "Cameron Carter-Vickers",
+            7,
+            34
+          ],
+          [
+            "Liam Scales",
+            6.5,
+            36
+          ],
+          [
+            "Kieran Tierney",
+            6.1,
+            38
+          ],
+          [
+            "Luke McCowan",
+            5.4,
+            73
+          ],
+          [
+            "Callum McGregor",
+            6.1,
+            75
+          ],
+          [
+            "Alex Oxlade-Chamberlain",
+            6.2,
+            77
+          ],
+          [
+            "James Forrest",
+            6.2,
+            103
+          ],
+          [
+            "Camilo Durán",
+            8,
+            105
+          ],
+          [
+            "Hyun-Jun Yang",
+            7.1,
+            107
+          ]
+        ],
+        "subs_used": [
+          [
+            "Oliver Sørensen",
+            5.8,
+            [
+              60
+            ]
+          ],
+          [
+            "Jota",
+            5.8,
+            [
+              60
+            ]
+          ],
+          [
+            "Anthony Ralston",
+            6.8,
+            [
+              72
+            ]
+          ],
+          [
+            "Callum Osmand",
+            null,
+            [
+              72,
+              80
+            ]
+          ],
+          [
+            "Sebastian Tounekti",
+            6.3,
+            [
+              80
+            ]
+          ]
+        ],
+        "subs_unused": [
+          "Viljami Sinisalo",
+          "Auston Trusty",
+          "Joël van den Berg",
+          "Shumaira Mheuka"
+        ],
+        "unavailable": [
+          "Mika Baur",
+          "Alistair Johnston"
+        ]
+      }
+    }
+  },
+  "02_deportivo_la_coruna_vs_barcelona": {
+    "match_id": 5868143,
+    "comp": "LaLiga",
+    "finished": true,
+    "score": "1 - 5",
+    "halfs": {
+      "firstHalfStarted": "29.11.2026 16:16:45",
+      "firstHalfEnded": "29.11.2026 17:05:49",
+      "secondHalfStarted": "29.11.2026 17:22:47",
+      "secondHalfEnded": "29.11.2026 18:11:35",
+      "firstExtraHalfStarted": "",
+      "secondExtraHalfStarted": "",
+      "gameEnded": "29.11.2026 18:11:35"
+    },
+    "evs": [
+      {
+        "t": 2,
+        "overload": null,
+        "type": "Goal",
+        "home": false,
+        "name": "Lamine Yamal",
+        "assist": "assist by Pedri",
+        "own": null,
+        "card": null,
+        "score": [
+          0,
+          1
+        ],
+        "swap": null
+      },
+      {
+        "t": 5,
+        "overload": null,
+        "type": "Card",
+        "home": false,
+        "name": "João Cancelo",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 8,
+        "overload": null,
+        "type": "Card",
+        "home": true,
+        "name": "Antonio Hidalgo",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 9,
+        "overload": null,
+        "type": "Goal",
+        "home": true,
+        "name": "Pierre-Emerick Aubameyang",
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": [
+          1,
+          1
+        ],
+        "swap": null
+      },
+      {
+        "t": 20,
+        "overload": null,
+        "type": "Goal",
+        "home": false,
+        "name": "Dani Olmo",
+        "assist": "assist by Anthony Gordon",
+        "own": null,
+        "card": null,
+        "score": [
+          1,
+          2
+        ],
+        "swap": null
+      },
+      {
+        "t": 23,
+        "overload": null,
+        "type": "Card",
+        "home": true,
+        "name": "Giacomo Quagliata",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 50,
+        "overload": null,
+        "type": "Goal",
+        "home": false,
+        "name": "Raphinha",
+        "assist": "assist by Lamine Yamal",
+        "own": null,
+        "card": null,
+        "score": [
+          1,
+          3
+        ],
+        "swap": null
+      },
+      {
+        "t": 56,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Adama Traoré",
+          "Giacomo Quagliata"
+        ]
+      },
+      {
+        "t": 56,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Mario Soriano",
+          "Yeremay Hernández"
+        ]
+      },
+      {
+        "t": 57,
+        "overload": 0,
+        "type": "Substitution",
+        "home": false,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Gavi",
+          "João Cancelo"
+        ]
+      },
+      {
+        "t": 57,
+        "overload": 0,
+        "type": "Substitution",
+        "home": false,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Rodri",
+          "Dani Olmo"
+        ]
+      },
+      {
+        "t": 65,
+        "overload": 0,
+        "type": "Substitution",
+        "home": false,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Andreas Christensen",
+          "Frenkie de Jong"
+        ]
+      },
+      {
+        "t": 65,
+        "overload": 0,
+        "type": "Substitution",
+        "home": false,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Jules Koundé",
+          "Eric García"
+        ]
+      },
+      {
+        "t": 70,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Luismi Cruz",
+          "Marc Casadó"
+        ]
+      },
+      {
+        "t": 71,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Diego Villares",
+          "Lorenzo Amatucci"
+        ]
+      },
+      {
+        "t": 81,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Zakaria Eddahchouri",
+          "Bil Nsongo"
+        ]
+      },
+      {
+        "t": 83,
+        "overload": null,
+        "type": "Goal",
+        "home": false,
+        "name": "Raphinha",
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": [
+          1,
+          4
+        ],
+        "swap": null
+      },
+      {
+        "t": 84,
+        "overload": 0,
+        "type": "Substitution",
+        "home": false,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Karim Adeyemi",
+          "Anthony Gordon"
+        ]
+      },
+      {
+        "t": 90,
+        "overload": 1,
+        "type": "Goal",
+        "home": false,
+        "name": "Raphinha",
+        "assist": "assist by Lamine Yamal",
+        "own": null,
+        "card": null,
+        "score": [
+          1,
+          5
+        ],
+        "swap": null
+      },
+      {
+        "t": 90,
+        "overload": 4,
+        "type": "Card",
+        "home": false,
+        "name": "Lamine Yamal",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      }
+    ],
+    "stats": {
+      "All": {
+        "BallPossesion": [
+          26,
+          74
+        ],
+        "expected_goals": [
+          "1.32",
+          "2.95"
+        ],
+        "total_shots": [
+          7,
+          23
+        ],
+        "ShotsOnTarget": [
+          5,
+          12
+        ],
+        "big_chance": [
+          3,
+          7
+        ],
+        "big_chance_missed_title": [
+          2,
+          3
+        ],
+        "corners": [
+          4,
+          8
+        ],
+        "blocked_shots": [
+          0,
+          4
+        ],
+        "expected_goals_open_play": [
+          "1.22",
+          "2.26"
+        ],
+        "expected_goals_set_play": [
+          "0.10",
+          "0.70"
+        ],
+        "accurate_crosses": [
+          "5 (38%)",
+          "7 (50%)"
+        ],
+        "keeper_saves": [
+          7,
+          4
+        ],
+        "fouls": [
+          15,
+          8
+        ]
+      },
+      "FirstHalf": {
+        "BallPossesion": [
+          28,
+          72
+        ],
+        "expected_goals": [
+          "1.15",
+          "1.22"
+        ],
+        "total_shots": [
+          4,
+          13
+        ],
+        "ShotsOnTarget": [
+          3,
+          6
+        ],
+        "big_chance": [
+          3,
+          3
+        ],
+        "big_chance_missed_title": [
+          2,
+          2
+        ],
+        "corners": [
+          1,
+          7
+        ],
+        "blocked_shots": [
+          0,
+          2
+        ],
+        "expected_goals_open_play": [
+          "1.12",
+          "0.56"
+        ],
+        "expected_goals_set_play": [
+          "0.03",
+          "0.66"
+        ],
+        "accurate_crosses": [
+          "3 (43%)",
+          "6 (46%)"
+        ],
+        "keeper_saves": [
+          4,
+          2
+        ],
+        "fouls": [
+          7,
+          5
+        ]
+      },
+      "SecondHalf": {
+        "BallPossesion": [
+          25,
+          75
+        ],
+        "expected_goals": [
+          "0.17",
+          "1.73"
+        ],
+        "total_shots": [
+          3,
+          10
+        ],
+        "ShotsOnTarget": [
+          2,
+          6
+        ],
+        "big_chance": [
+          0,
+          4
+        ],
+        "big_chance_missed_title": [
+          0,
+          1
+        ],
+        "corners": [
+          3,
+          1
+        ],
+        "blocked_shots": [
+          0,
+          2
+        ],
+        "expected_goals_open_play": [
+          "0.10",
+          "1.69"
+        ],
+        "expected_goals_set_play": [
+          "0.07",
+          "0.03"
+        ],
+        "accurate_crosses": [
+          "2 (33%)",
+          "1 (100%)"
+        ],
+        "keeper_saves": [
+          3,
+          2
+        ],
+        "fouls": [
+          8,
+          3
+        ]
+      }
+    },
+    "shots": [
+      {
+        "m": 2,
+        "add": null,
+        "tid": 8634,
+        "p": "Lamine Yamal",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.017,
+        "xgot": 0.154,
+        "sit": "RegularPlay"
+      },
+      {
+        "m": 4,
+        "add": null,
+        "tid": 9783,
+        "p": "Yeremay Hernández",
+        "ev": "AttemptSaved",
+        "own": false,
+        "xg": 0.389,
+        "xgot": 0.182,
+        "sit": "FastBreak"
+      },
+      {
+        "m": 9,
+        "add": null,
+        "tid": 8634,
+        "p": "Lamine Yamal",
+        "ev": "AttemptSaved",
+        "own": false,
+        "xg": 0.034,
+        "xgot": 0.272,
+        "sit": "FastBreak"
+      },
+      {
+        "m": 9,
+        "add": null,
+        "tid": 9783,
+        "p": "Pierre-Emerick Aubameyang",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.557,
+        "xgot": 0.297,
+        "sit": "RegularPlay"
+      },
+      {
+        "m": 14,
+        "add": null,
+        "tid": 9783,
+        "p": "Bil Nsongo",
+        "ev": "AttemptSaved",
+        "own": false,
+        "xg": 0.173,
+        "xgot": 0.342,
+        "sit": "RegularPlay"
+      },
+      {
+        "m": 20,
+        "add": null,
+        "tid": 8634,
+        "p": "Dani Olmo",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.107,
+        "xgot": 0.16,
+        "sit": "RegularPlay"
+      },
+      {
+        "m": 28,
+        "add": null,
+        "tid": 8634,
+        "p": "Lamine Yamal",
+        "ev": "AttemptSaved",
+        "own": false,
+        "xg": 0.112,
+        "xgot": 0.773,
+        "sit": "RegularPlay"
+      },
+      {
+        "m": 45,
+        "add": 3,
+        "tid": 8634,
+        "p": "Eric García",
+        "ev": "Miss",
+        "own": false,
+        "xg": 0.325,
+        "xgot": 0.0,
+        "sit": "SetPiece"
+      },
+      {
+        "m": 50,
+        "add": null,
+        "tid": 8634,
+        "p": "Raphinha",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.251,
+        "xgot": 0.675,
+        "sit": "RegularPlay"
+      },
+      {
+        "m": 83,
+        "add": null,
+        "tid": 8634,
+        "p": "Raphinha",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.255,
+        "xgot": 0.791,
+        "sit": "RegularPlay"
+      },
+      {
+        "m": 86,
+        "add": null,
+        "tid": 9783,
+        "p": "Zakaria Eddahchouri",
+        "ev": "AttemptSaved",
+        "own": false,
+        "xg": 0.099,
+        "xgot": 0.407,
+        "sit": "FastBreak"
+      },
+      {
+        "m": 87,
+        "add": null,
+        "tid": 9783,
+        "p": "Zakaria Eddahchouri",
+        "ev": "AttemptSaved",
+        "own": false,
+        "xg": 0.053,
+        "xgot": 0.29,
+        "sit": "FromCorner"
+      },
+      {
+        "m": 90,
+        "add": 1,
+        "tid": 8634,
+        "p": "Raphinha",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.804,
+        "xgot": 0.978,
+        "sit": "RegularPlay"
+      }
+    ],
+    "lineup": {
+      "homeTeam": {
+        "name": "Deportivo A Coruña",
+        "formation": "3-5-2",
+        "coach": "Antonio Hidalgo",
+        "starters": [
+          [
+            "Leo Román",
+            6.3,
+            11
+          ],
+          [
+            "Adrià Altimira",
+            4.3,
+            33
+          ],
+          [
+            "Miguel Loureiro",
+            4.5,
+            35
+          ],
+          [
+            "José Giménez",
+            4.4,
+            37
+          ],
+          [
+            "David Mella",
+            6,
+            71
+          ],
+          [
+            "Lorenzo Amatucci",
+            6.2,
+            73
+          ],
+          [
+            "Marc Casadó",
+            6.1,
+            75
+          ],
+          [
+            "Yeremay Hernández",
+            6.1,
+            77
+          ],
+          [
+            "Giacomo Quagliata",
+            5.4,
+            79
+          ],
+          [
+            "Bil Nsongo",
+            6.6,
+            104
+          ],
+          [
+            "Pierre-Emerick Aubameyang",
+            7.4,
+            106
+          ]
+        ],
+        "subs_used": [
+          [
+            "Mario Soriano",
+            6.2,
+            [
+              56
+            ]
+          ],
+          [
+            "Adama Traoré",
+            6.3,
+            [
+              56
+            ]
+          ],
+          [
+            "Luismi Cruz",
+            6.4,
+            [
+              70
+            ]
+          ],
+          [
+            "Diego Villares",
+            6,
+            [
+              71
+            ]
+          ],
+          [
+            "Zakaria Eddahchouri",
+            null,
+            [
+              81
+            ]
+          ]
+        ],
+        "subs_unused": [
+          "Álvaro Fernández",
+          "Angeliño",
+          "Arnau Comas",
+          "Lucas Noubi",
+          "Ximo Navarro",
+          "Riki Rodríguez",
+          "Jonathan Asp"
+        ],
+        "unavailable": [
+          "Bright Ede"
+        ]
+      },
+      "awayTeam": {
+        "name": "Barcelona",
+        "formation": "4-2-3-1",
+        "coach": "Hans-Dieter Flick",
+        "starters": [
+          [
+            "Joan García",
+            8,
+            11
+          ],
+          [
+            "Eric García",
+            7.2,
+            32
+          ],
+          [
+            "Pau Cubarsí",
+            6.2,
+            34
+          ],
+          [
+            "Gerard Martín",
+            7.6,
+            36
+          ],
+          [
+            "João Cancelo",
+            6.8,
+            38
+          ],
+          [
+            "Frenkie de Jong",
+            7.2,
+            64
+          ],
+          [
+            "Pedri",
+            8.8,
+            66
+          ],
+          [
+            "Lamine Yamal",
+            9.5,
+            83
+          ],
+          [
+            "Dani Olmo",
+            7.7,
+            85
+          ],
+          [
+            "Anthony Gordon",
+            8.2,
+            87
+          ],
+          [
+            "Raphinha",
+            9.8,
+            115
+          ]
+        ],
+        "subs_used": [
+          [
+            "Gavi",
+            6.8,
+            [
+              57
+            ]
+          ],
+          [
+            "Rodri",
+            6.9,
+            [
+              57
+            ]
+          ],
+          [
+            "Andreas Christensen",
+            6.5,
+            [
+              65
+            ]
+          ],
+          [
+            "Jules Koundé",
+            6.7,
+            [
+              65
+            ]
+          ],
+          [
+            "Karim Adeyemi",
+            null,
+            [
+              84
+            ]
+          ]
+        ],
+        "subs_unused": [
+          "Dominik Livaković",
+          "Wojciech Szczęsny",
+          "Álex Campos",
+          "Brian Fariñas",
+          "Orian Goren",
+          "Gabriel Jesus"
+        ],
+        "unavailable": [
+          "Jordi Pesquer",
+          "Marc Bernal",
+          "Hamza Abdelkarim",
+          "Alejandro Balde",
+          "Xavi Espart",
+          "Fermín López",
+          "Roony Bardghji"
+        ]
+      }
+    }
+  },
+  "03_toulouse_vs_rennes": {
+    "match_id": 5803008,
+    "comp": "Ligue 1",
+    "finished": true,
+    "score": "3 - 2",
+    "halfs": {
+      "firstHalfStarted": "29.11.2026 17:15:17",
+      "firstHalfEnded": "29.11.2026 18:04:26",
+      "secondHalfStarted": "29.11.2026 18:20:48",
+      "secondHalfEnded": "29.11.2026 19:17:48",
+      "firstExtraHalfStarted": "",
+      "secondExtraHalfStarted": "",
+      "gameEnded": "29.11.2026 19:17:48"
+    },
+    "evs": [
+      {
+        "t": 2,
+        "overload": null,
+        "type": "Goal",
+        "home": true,
+        "name": "Sion Oppong",
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": [
+          1,
+          0
+        ],
+        "swap": null
+      },
+      {
+        "t": 20,
+        "overload": null,
+        "type": "Card",
+        "home": false,
+        "name": "Mahamadou Nagida",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 21,
+        "overload": null,
+        "type": "Goal",
+        "home": true,
+        "name": "Casper Tengstedt",
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": [
+          2,
+          0
+        ],
+        "swap": null
+      },
+      {
+        "t": 36,
+        "overload": null,
+        "type": "Card",
+        "home": false,
+        "name": "Quentin Merlin",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 46,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Seny Koumbassa",
+          "Rasmus Nicolaisen"
+        ]
+      },
+      {
+        "t": 56,
+        "overload": null,
+        "type": "Card",
+        "home": false,
+        "name": "Henrick Do Marcolino",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 57,
+        "overload": null,
+        "type": "Card",
+        "home": true,
+        "name": "Aron Dønnum",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 63,
+        "overload": null,
+        "type": "Goal",
+        "home": true,
+        "name": "Thomas Jørgensen",
+        "assist": "assist by Casper Tengstedt",
+        "own": null,
+        "card": null,
+        "score": [
+          3,
+          0
+        ],
+        "swap": null
+      },
+      {
+        "t": 66,
+        "overload": 0,
+        "type": "Substitution",
+        "home": false,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Arnaud Nordin",
+          "Mousa Al Tamari"
+        ]
+      },
+      {
+        "t": 66,
+        "overload": 0,
+        "type": "Substitution",
+        "home": false,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Elías Legendre",
+          "Boulaye Dia"
+        ]
+      },
+      {
+        "t": 71,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Alexis Vossah",
+          "Ismaïl Diallo"
+        ]
+      },
+      {
+        "t": 71,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Santiago Hidalgo",
+          "Jacen Russell-Rowe"
+        ]
+      },
+      {
+        "t": 75,
+        "overload": 0,
+        "type": "Substitution",
+        "home": false,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Bryan Reynolds",
+          "Quentin Merlin"
+        ]
+      },
+      {
+        "t": 76,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Ilyas Azizi",
+          "Sion Oppong"
+        ]
+      },
+      {
+        "t": 89,
+        "overload": 0,
+        "type": "Substitution",
+        "home": false,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Eliezer Mayenda",
+          "Henrick Do Marcolino"
+        ]
+      },
+      {
+        "t": 89,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Aron Dønnum",
+          "Casper Tengstedt"
+        ]
+      },
+      {
+        "t": 90,
+        "overload": 5,
+        "type": "Goal",
+        "home": false,
+        "name": "Estéban Lepaul",
+        "assist": "assist by Valentin Rongier",
+        "own": null,
+        "card": null,
+        "score": [
+          3,
+          1
+        ],
+        "swap": null
+      },
+      {
+        "t": 90,
+        "overload": 12,
+        "type": "Goal",
+        "home": false,
+        "name": "Estéban Lepaul",
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": [
+          3,
+          2
+        ],
+        "swap": null
+      }
+    ],
+    "stats": {
+      "All": {
+        "BallPossesion": [
+          38,
+          62
+        ],
+        "expected_goals": [
+          "2.41",
+          "1.73"
+        ],
+        "total_shots": [
+          9,
+          22
+        ],
+        "ShotsOnTarget": [
+          4,
+          7
+        ],
+        "big_chance": [
+          5,
+          1
+        ],
+        "big_chance_missed_title": [
+          2,
+          0
+        ],
+        "corners": [
+          2,
+          10
+        ],
+        "blocked_shots": [
+          2,
+          11
+        ],
+        "expected_goals_open_play": [
+          "0.71",
+          "0.69"
+        ],
+        "expected_goals_set_play": [
+          "0.91",
+          "0.26"
+        ],
+        "accurate_crosses": [
+          "3 (75%)",
+          "6 (24%)"
+        ],
+        "keeper_saves": [
+          5,
+          1
+        ],
+        "fouls": [
+          12,
+          11
+        ]
+      },
+      "FirstHalf": {
+        "BallPossesion": [
+          38,
+          62
+        ],
+        "expected_goals": [
+          "1.96",
+          "0.15"
+        ],
+        "total_shots": [
+          7,
+          4
+        ],
+        "ShotsOnTarget": [
+          3,
+          0
+        ],
+        "big_chance": [
+          4,
+          0
+        ],
+        "big_chance_missed_title": [
+          2,
+          0
+        ],
+        "corners": [
+          2,
+          2
+        ],
+        "blocked_shots": [
+          2,
+          3
+        ],
+        "expected_goals_open_play": [
+          "0.26",
+          "0.12"
+        ],
+        "expected_goals_set_play": [
+          "0.91",
+          "0.02"
+        ],
+        "accurate_crosses": [
+          "3 (100%)",
+          "0 (0%)"
+        ],
+        "keeper_saves": [
+          0,
+          1
+        ],
+        "fouls": [
+          5,
+          6
+        ]
+      },
+      "SecondHalf": {
+        "BallPossesion": [
+          39,
+          61
+        ],
+        "expected_goals": [
+          "0.45",
+          "1.58"
+        ],
+        "total_shots": [
+          2,
+          18
+        ],
+        "ShotsOnTarget": [
+          1,
+          7
+        ],
+        "big_chance": [
+          1,
+          1
+        ],
+        "big_chance_missed_title": [
+          0,
+          0
+        ],
+        "corners": [
+          0,
+          8
+        ],
+        "blocked_shots": [
+          0,
+          8
+        ],
+        "expected_goals_open_play": [
+          "0.45",
+          "0.56"
+        ],
+        "expected_goals_set_play": [
+          "0.00",
+          "0.23"
+        ],
+        "accurate_crosses": [
+          "0 (0%)",
+          "6 (33%)"
+        ],
+        "keeper_saves": [
+          5,
+          0
+        ],
+        "fouls": [
+          7,
+          5
+        ]
+      }
+    },
+    "shots": [
+      {
+        "m": 2,
+        "add": null,
+        "tid": 9941,
+        "p": "Sion Oppong",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.782,
+        "xgot": 0.823,
+        "sit": "FromCorner"
+      },
+      {
+        "m": 21,
+        "add": null,
+        "tid": 9941,
+        "p": "Casper Tengstedt",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.788,
+        "xgot": 0.766,
+        "sit": "Penalty"
+      },
+      {
+        "m": 63,
+        "add": null,
+        "tid": 9941,
+        "p": "Thomas Jørgensen",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.39,
+        "xgot": 0.46,
+        "sit": "FastBreak"
+      },
+      {
+        "m": 68,
+        "add": null,
+        "tid": 9851,
+        "p": "Arnaud Nordin",
+        "ev": "AttemptSaved",
+        "own": false,
+        "xg": 0.103,
+        "xgot": 0.464,
+        "sit": "RegularPlay"
+      },
+      {
+        "m": 90,
+        "add": 5,
+        "tid": 9851,
+        "p": "Estéban Lepaul",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.03,
+        "xgot": 0.136,
+        "sit": "RegularPlay"
+      },
+      {
+        "m": 90,
+        "add": 12,
+        "tid": 9851,
+        "p": "Estéban Lepaul",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.788,
+        "xgot": 0.716,
+        "sit": "Penalty"
+      }
+    ],
+    "lineup": {
+      "homeTeam": {
+        "name": "Toulouse",
+        "formation": "4-4-2",
+        "coach": "Jens Berthel Askou",
+        "starters": [
+          [
+            "Guillaume Restes",
+            7.1,
+            11
+          ],
+          [
+            "Ismaïl Diallo",
+            7,
+            32
+          ],
+          [
+            "Mark McKenzie",
+            7.4,
+            34
+          ],
+          [
+            "Rasmus Nicolaisen",
+            6.5,
+            36
+          ],
+          [
+            "Christ Tapé",
+            7.5,
+            38
+          ],
+          [
+            "Thomas Jørgensen",
+            8.1,
+            72
+          ],
+          [
+            "Niko Sigur",
+            7.1,
+            74
+          ],
+          [
+            "Cristian Cásseres",
+            8.2,
+            76
+          ],
+          [
+            "Sion Oppong",
+            8.2,
+            78
+          ],
+          [
+            "Jacen Russell-Rowe",
+            6.7,
+            104
+          ],
+          [
+            "Casper Tengstedt",
+            8.6,
+            106
+          ]
+        ],
+        "subs_used": [
+          [
+            "Seny Koumbassa",
+            6.5,
+            [
+              46
+            ]
+          ],
+          [
+            "Alexis Vossah",
+            6.1,
+            [
+              71
+            ]
+          ],
+          [
+            "Santiago Hidalgo",
+            5.9,
+            [
+              71
+            ]
+          ],
+          [
+            "Ilyas Azizi",
+            6.5,
+            [
+              76
+            ]
+          ],
+          [
+            "Aron Dønnum",
+            null,
+            [
+              89
+            ]
+          ]
+        ],
+        "subs_unused": [
+          "Mathys Niflore",
+          "Mathis Amougou",
+          "Niklas Schmidt",
+          "Julián Vignolo"
+        ],
+        "unavailable": [
+          "Rafik Messali"
+        ]
+      },
+      "awayTeam": {
+        "name": "Rennes",
+        "formation": "4-2-3-1",
+        "coach": "Sébastien Tambouret",
+        "starters": [
+          [
+            "Kilian Belazzoug",
+            5.7,
+            11
+          ],
+          [
+            "Mahamadou Nagida",
+            6.2,
+            32
+          ],
+          [
+            "Abdelhamid Aït Boudlal",
+            7.6,
+            34
+          ],
+          [
+            "Anthony Rouault",
+            6.6,
+            36
+          ],
+          [
+            "Quentin Merlin",
+            6.4,
+            38
+          ],
+          [
+            "Valentin Rongier",
+            7.7,
+            64
+          ],
+          [
+            "Henrick Do Marcolino",
+            6.1,
+            66
+          ],
+          [
+            "Boulaye Dia",
+            6.3,
+            83
+          ],
+          [
+            "Sebastian Szymański",
+            7.9,
+            85
+          ],
+          [
+            "Mousa Al Tamari",
+            6.3,
+            87
+          ],
+          [
+            "Estéban Lepaul",
+            8.7,
+            115
+          ]
+        ],
+        "subs_used": [
+          [
+            "Elías Legendre",
+            6.6,
+            [
+              66
+            ]
+          ],
+          [
+            "Arnaud Nordin",
+            6.7,
+            [
+              66
+            ]
+          ],
+          [
+            "Bryan Reynolds",
+            6.4,
+            [
+              75
+            ]
+          ],
+          [
+            "Eliezer Mayenda",
+            null,
+            [
+              89
+            ]
+          ]
+        ],
+        "subs_unused": [
+          "Nicolas Lemaître",
+          "Gonçalo Oliveira",
+          "Przemysław Frankowski",
+          "Ludovic Blas",
+          "Issa Soumaré"
+        ],
+        "unavailable": [
+          "Adrien Thomasson",
+          "Djaoui Cissé",
+          "Brice Samba",
+          "Mahdi Camara"
+        ]
+      }
+    }
+  },
+  "04_arsenal_vs_manchester_city": {
+    "match_id": 5795525,
+    "comp": "Premier League",
+    "finished": true,
+    "score": "2 - 2",
+    "halfs": {
+      "firstHalfStarted": "29.11.2026 17:30:28",
+      "firstHalfEnded": "29.11.2026 18:18:47",
+      "secondHalfStarted": "29.11.2026 18:34:42",
+      "secondHalfEnded": "29.11.2026 19:27:34",
+      "firstExtraHalfStarted": "",
+      "secondExtraHalfStarted": "",
+      "gameEnded": "29.11.2026 19:27:34"
+    },
+    "evs": [
+      {
+        "t": 12,
+        "overload": null,
+        "type": "Card",
+        "home": true,
+        "name": "Riccardo Calafiori",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 13,
+        "overload": null,
+        "type": "Card",
+        "home": true,
+        "name": "Mikel Merino",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 14,
+        "overload": null,
+        "type": "Card",
+        "home": true,
+        "name": "Mikel Arteta",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 23,
+        "overload": null,
+        "type": "Card",
+        "home": false,
+        "name": "Enzo Fernández",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 34,
+        "overload": null,
+        "type": "Goal",
+        "home": false,
+        "name": "Erling Haaland",
+        "assist": "assist by Joško Gvardiol",
+        "own": null,
+        "card": null,
+        "score": [
+          0,
+          1
+        ],
+        "swap": null
+      },
+      {
+        "t": 39,
+        "overload": null,
+        "type": "Card",
+        "home": false,
+        "name": "Iliman Ndiaye",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 40,
+        "overload": null,
+        "type": "Goal",
+        "home": true,
+        "name": "Kai Havertz",
+        "assist": "assist by Mikel Merino",
+        "own": null,
+        "card": null,
+        "score": [
+          1,
+          1
+        ],
+        "swap": null
+      },
+      {
+        "t": 45,
+        "overload": 2,
+        "type": "Card",
+        "home": true,
+        "name": "Bruno Guimarães",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 46,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Piero Hincapié",
+          "Riccardo Calafiori"
+        ]
+      },
+      {
+        "t": 48,
+        "overload": null,
+        "type": "Goal",
+        "home": false,
+        "name": "Enzo Fernández",
+        "assist": "assist by Ayyoub Bouaddi",
+        "own": null,
+        "card": null,
+        "score": [
+          1,
+          2
+        ],
+        "swap": null
+      },
+      {
+        "t": 58,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Myles Lewis-Skelly",
+          "Mikel Merino"
+        ]
+      },
+      {
+        "t": 58,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Eberechi Eze",
+          "Christos Tzolis"
+        ]
+      },
+      {
+        "t": 58,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Viktor Gyökeres",
+          "Martin Ødegaard"
+        ]
+      },
+      {
+        "t": 67,
+        "overload": 0,
+        "type": "Substitution",
+        "home": false,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Nico O'Reilly",
+          "Enzo Fernández"
+        ]
+      },
+      {
+        "t": 67,
+        "overload": 0,
+        "type": "Substitution",
+        "home": false,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Phil Foden",
+          "Jérémy Doku"
+        ]
+      },
+      {
+        "t": 77,
+        "overload": 0,
+        "type": "Substitution",
+        "home": false,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Mateo Kovačić",
+          "Iliman Ndiaye"
+        ]
+      },
+      {
+        "t": 80,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Max Dowman",
+          "Noni Madueke"
+        ]
+      },
+      {
+        "t": 83,
+        "overload": null,
+        "type": "Goal",
+        "home": true,
+        "name": "Jurriën Timber",
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": [
+          2,
+          2
+        ],
+        "swap": null
+      },
+      {
+        "t": 89,
+        "overload": null,
+        "type": "Card",
+        "home": false,
+        "name": "Gianluigi Donnarumma",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 90,
+        "overload": null,
+        "type": "Card",
+        "home": true,
+        "name": "Jurriën Timber",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 90,
+        "overload": 6,
+        "type": "Card",
+        "home": false,
+        "name": "Marc Guéhi",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      }
+    ],
+    "stats": {
+      "All": {
+        "BallPossesion": [
+          56,
+          44
+        ],
+        "expected_goals": [
+          "1.92",
+          "1.10"
+        ],
+        "total_shots": [
+          13,
+          15
+        ],
+        "ShotsOnTarget": [
+          5,
+          5
+        ],
+        "big_chance": [
+          6,
+          1
+        ],
+        "big_chance_missed_title": [
+          4,
+          0
+        ],
+        "corners": [
+          6,
+          3
+        ],
+        "blocked_shots": [
+          3,
+          6
+        ],
+        "expected_goals_open_play": [
+          "1.77",
+          "0.87"
+        ],
+        "expected_goals_set_play": [
+          "0.16",
+          "0.23"
+        ],
+        "accurate_crosses": [
+          "4 (27%)",
+          "5 (42%)"
+        ],
+        "keeper_saves": [
+          4,
+          4
+        ],
+        "fouls": [
+          18,
+          14
+        ]
+      },
+      "FirstHalf": {
+        "BallPossesion": [
+          46,
+          54
+        ],
+        "expected_goals": [
+          "0.77",
+          "0.53"
+        ],
+        "total_shots": [
+          5,
+          7
+        ],
+        "ShotsOnTarget": [
+          3,
+          3
+        ],
+        "big_chance": [
+          2,
+          0
+        ],
+        "big_chance_missed_title": [
+          1,
+          0
+        ],
+        "corners": [
+          1,
+          2
+        ],
+        "blocked_shots": [
+          0,
+          2
+        ],
+        "expected_goals_open_play": [
+          "0.74",
+          "0.47"
+        ],
+        "expected_goals_set_play": [
+          "0.02",
+          "0.06"
+        ],
+        "accurate_crosses": [
+          "2 (67%)",
+          "4 (57%)"
+        ],
+        "keeper_saves": [
+          2,
+          2
+        ],
+        "fouls": [
+          10,
+          9
+        ]
+      },
+      "SecondHalf": {
+        "BallPossesion": [
+          63,
+          37
+        ],
+        "expected_goals": [
+          "1.16",
+          "0.57"
+        ],
+        "total_shots": [
+          8,
+          8
+        ],
+        "ShotsOnTarget": [
+          2,
+          2
+        ],
+        "big_chance": [
+          4,
+          1
+        ],
+        "big_chance_missed_title": [
+          3,
+          0
+        ],
+        "corners": [
+          5,
+          1
+        ],
+        "blocked_shots": [
+          3,
+          4
+        ],
+        "expected_goals_open_play": [
+          "1.02",
+          "0.39"
+        ],
+        "expected_goals_set_play": [
+          "0.13",
+          "0.18"
+        ],
+        "accurate_crosses": [
+          "2 (17%)",
+          "1 (20%)"
+        ],
+        "keeper_saves": [
+          2,
+          2
+        ],
+        "fouls": [
+          8,
+          5
+        ]
+      }
+    },
+    "shots": [
+      {
+        "m": 15,
+        "add": null,
+        "tid": 9825,
+        "p": "Jurriën Timber",
+        "ev": "AttemptSaved",
+        "own": false,
+        "xg": 0.178,
+        "xgot": 0.198,
+        "sit": "RegularPlay"
+      },
+      {
+        "m": 34,
+        "add": null,
+        "tid": 8456,
+        "p": "Erling Haaland",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.298,
+        "xgot": 0.461,
+        "sit": "RegularPlay"
+      },
+      {
+        "m": 40,
+        "add": null,
+        "tid": 9825,
+        "p": "Kai Havertz",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.423,
+        "xgot": 0.714,
+        "sit": "RegularPlay"
+      },
+      {
+        "m": 48,
+        "add": null,
+        "tid": 8456,
+        "p": "Enzo Fernández",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.18,
+        "xgot": 0.675,
+        "sit": "FastBreak"
+      },
+      {
+        "m": 63,
+        "add": null,
+        "tid": 9825,
+        "p": "Viktor Gyökeres",
+        "ev": "Post",
+        "own": false,
+        "xg": 0.303,
+        "xgot": 0.0,
+        "sit": "RegularPlay"
+      },
+      {
+        "m": 63,
+        "add": null,
+        "tid": 9825,
+        "p": "Jurriën Timber",
+        "ev": "Miss",
+        "own": false,
+        "xg": 0.262,
+        "xgot": 0.0,
+        "sit": "RegularPlay"
+      },
+      {
+        "m": 69,
+        "add": null,
+        "tid": 9825,
+        "p": "Viktor Gyökeres",
+        "ev": "Miss",
+        "own": false,
+        "xg": 0.441,
+        "xgot": 0.0,
+        "sit": "RegularPlay"
+      },
+      {
+        "m": 83,
+        "add": null,
+        "tid": 9825,
+        "p": "Jurriën Timber",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.117,
+        "xgot": 0.917,
+        "sit": "FromCorner"
+      }
+    ],
+    "lineup": {
+      "homeTeam": {
+        "name": "Arsenal",
+        "formation": "4-2-3-1",
+        "coach": "Mikel Arteta",
+        "starters": [
+          [
+            "David Raya",
+            6.3,
+            11
+          ],
+          [
+            "Jurriën Timber",
+            7.9,
+            32
+          ],
+          [
+            "Ezri Konsa",
+            6.5,
+            34
+          ],
+          [
+            "Gabriel",
+            6,
+            36
+          ],
+          [
+            "Riccardo Calafiori",
+            6.4,
+            38
+          ],
+          [
+            "Mikel Merino",
+            7.1,
+            64
+          ],
+          [
+            "Bruno Guimarães",
+            7.5,
+            66
+          ],
+          [
+            "Noni Madueke",
+            6.1,
+            83
+          ],
+          [
+            "Martin Ødegaard",
+            7.2,
+            85
+          ],
+          [
+            "Christos Tzolis",
+            6.8,
+            87
+          ],
+          [
+            "Kai Havertz",
+            7.3,
+            115
+          ]
+        ],
+        "subs_used": [
+          [
+            "Piero Hincapié",
+            6.3,
+            [
+              46
+            ]
+          ],
+          [
+            "Eberechi Eze",
+            6.5,
+            [
+              58
+            ]
+          ],
+          [
+            "Myles Lewis-Skelly",
+            6.8,
+            [
+              58
+            ]
+          ],
+          [
+            "Viktor Gyökeres",
+            6.8,
+            [
+              58
+            ]
+          ],
+          [
+            "Max Dowman",
+            5.8,
+            [
+              80
+            ]
+          ]
+        ],
+        "subs_unused": [
+          "Kepa Arrizabalaga",
+          "Ben White",
+          "Cristhian Mosquera",
+          "William Saliba"
+        ],
+        "unavailable": [
+          "Declan Rice",
+          "Martín Zubimendi",
+          "Bukayo Saka"
+        ]
+      },
+      "awayTeam": {
+        "name": "Manchester City",
+        "formation": "4-2-3-1",
+        "coach": "Enzo Maresca",
+        "starters": [
+          [
+            "Gianluigi Donnarumma",
+            5.7,
+            11
+          ],
+          [
+            "Matheus Nunes",
+            6.5,
+            32
+          ],
+          [
+            "Abdukodir Khusanov",
+            7,
+            34
+          ],
+          [
+            "Marc Guéhi",
+            6.8,
+            36
+          ],
+          [
+            "Joško Gvardiol",
+            7.6,
+            38
+          ],
+          [
+            "Ayyoub Bouaddi",
+            7.6,
+            64
+          ],
+          [
+            "Elliot Anderson",
+            6.9,
+            66
+          ],
+          [
+            "Iliman Ndiaye",
+            7.8,
+            83
+          ],
+          [
+            "Enzo Fernández",
+            7.7,
+            85
+          ],
+          [
+            "Jérémy Doku",
+            6.7,
+            87
+          ],
+          [
+            "Erling Haaland",
+            8.1,
+            115
+          ]
+        ],
+        "subs_used": [
+          [
+            "Nico O'Reilly",
+            6.1,
+            [
+              67
+            ]
+          ],
+          [
+            "Phil Foden",
+            6.6,
+            [
+              67
+            ]
+          ],
+          [
+            "Mateo Kovačić",
+            6.2,
+            [
+              77
+            ]
+          ]
+        ],
+        "subs_unused": [
+          "Gerónimo Rulli",
+          "Rico Lewis",
+          "Rúben Dias",
+          "Vitor Reis",
+          "Floyd Samba",
+          "Allan"
+        ],
+        "unavailable": [
+          "Antoine Semenyo"
+        ]
+      }
+    }
+  },
+  "05_hoffenheim_vs_augsburg": {
+    "match_id": 5881237,
+    "comp": "Bundesliga",
+    "finished": true,
+    "score": "0 - 4",
+    "halfs": {
+      "firstHalfStarted": "29.11.2026 17:30:07",
+      "firstHalfEnded": "29.11.2026 18:24:17",
+      "secondHalfStarted": "29.11.2026 18:41:54",
+      "secondHalfEnded": "29.11.2026 19:27:57",
+      "firstExtraHalfStarted": "",
+      "secondExtraHalfStarted": "",
+      "gameEnded": "29.11.2026 19:27:57"
+    },
+    "evs": [
+      {
+        "t": 12,
+        "overload": null,
+        "type": "Goal",
+        "home": false,
+        "name": "Yannik Keitel",
+        "assist": "assist by Fabian Rieder",
+        "own": null,
+        "card": null,
+        "score": [
+          0,
+          1
+        ],
+        "swap": null
+      },
+      {
+        "t": 18,
+        "overload": null,
+        "type": "Card",
+        "home": false,
+        "name": "Juma Bah",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 20,
+        "overload": null,
+        "type": "Card",
+        "home": true,
+        "name": "Mats Rots",
+        "assist": null,
+        "own": null,
+        "card": "Red",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 23,
+        "overload": null,
+        "type": "Goal",
+        "home": false,
+        "name": "Fabian Rieder",
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": [
+          0,
+          2
+        ],
+        "swap": null
+      },
+      {
+        "t": 34,
+        "overload": null,
+        "type": "Goal",
+        "home": false,
+        "name": "Marius Wolf",
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": [
+          0,
+          3
+        ],
+        "swap": null
+      },
+      {
+        "t": 45,
+        "overload": 7,
+        "type": "Goal",
+        "home": false,
+        "name": "Juma Bah",
+        "assist": "assist by Alexis Claude-Maurice",
+        "own": null,
+        "card": null,
+        "score": [
+          0,
+          4
+        ],
+        "swap": null
+      },
+      {
+        "t": 46,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Bernardo",
+          "Bambasé Conté"
+        ]
+      },
+      {
+        "t": 46,
+        "overload": 0,
+        "type": "Substitution",
+        "home": false,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Tim Schnitzer",
+          "Juma Bah"
+        ]
+      },
+      {
+        "t": 56,
+        "overload": null,
+        "type": "Card",
+        "home": false,
+        "name": "Hennes Behrens",
+        "assist": null,
+        "own": null,
+        "card": "Yellow",
+        "score": null,
+        "swap": null
+      },
+      {
+        "t": 57,
+        "overload": 0,
+        "type": "Substitution",
+        "home": false,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Rodrigo Ribeiro",
+          "Michael Gregoritsch"
+        ]
+      },
+      {
+        "t": 57,
+        "overload": 0,
+        "type": "Substitution",
+        "home": false,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Arijon Ibrahimović",
+          "Alexis Claude-Maurice"
+        ]
+      },
+      {
+        "t": 61,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Fisnik Asllani",
+          "Patrick Wimmer"
+        ]
+      },
+      {
+        "t": 61,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Adam Hložek",
+          "Tim Lemperle"
+        ]
+      },
+      {
+        "t": 71,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Max Moerstedt",
+          "Andrej Kramarić"
+        ]
+      },
+      {
+        "t": 75,
+        "overload": 0,
+        "type": "Substitution",
+        "home": false,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Loris Husic",
+          "Hennes Behrens"
+        ]
+      },
+      {
+        "t": 83,
+        "overload": 0,
+        "type": "Substitution",
+        "home": true,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Cajetan Lenz",
+          "Leon Avdullahu"
+        ]
+      },
+      {
+        "t": 84,
+        "overload": 0,
+        "type": "Substitution",
+        "home": false,
+        "name": null,
+        "assist": null,
+        "own": null,
+        "card": null,
+        "score": null,
+        "swap": [
+          "Seol Young-Woo",
+          "Calvin Brackelmann"
+        ]
+      }
+    ],
+    "stats": {
+      "All": {
+        "BallPossesion": [
+          47,
+          53
+        ],
+        "expected_goals": [
+          "1.22",
+          "2.00"
+        ],
+        "total_shots": [
+          13,
+          19
+        ],
+        "ShotsOnTarget": [
+          4,
+          8
+        ],
+        "big_chance": [
+          2,
+          3
+        ],
+        "big_chance_missed_title": [
+          2,
+          1
+        ],
+        "corners": [
+          8,
+          7
+        ],
+        "blocked_shots": [
+          4,
+          5
+        ],
+        "expected_goals_open_play": [
+          "0.54",
+          "1.50"
+        ],
+        "expected_goals_set_play": [
+          "0.67",
+          "0.50"
+        ],
+        "accurate_crosses": [
+          "5 (25%)",
+          "4 (25%)"
+        ],
+        "keeper_saves": [
+          3,
+          4
+        ],
+        "fouls": [
+          10,
+          12
+        ]
+      },
+      "FirstHalf": {
+        "BallPossesion": [
+          58,
+          42
+        ],
+        "expected_goals": [
+          "0.80",
+          "0.83"
+        ],
+        "total_shots": [
+          7,
+          8
+        ],
+        "ShotsOnTarget": [
+          3,
+          6
+        ],
+        "big_chance": [
+          2,
+          2
+        ],
+        "big_chance_missed_title": [
+          2,
+          0
+        ],
+        "corners": [
+          4,
+          4
+        ],
+        "blocked_shots": [
+          2,
+          0
+        ],
+        "expected_goals_open_play": [
+          "0.38",
+          "0.33"
+        ],
+        "expected_goals_set_play": [
+          "0.43",
+          "0.50"
+        ],
+        "accurate_crosses": [
+          "2 (20%)",
+          "3 (33%)"
+        ],
+        "keeper_saves": [
+          2,
+          3
+        ],
+        "fouls": [
+          5,
+          3
+        ]
+      },
+      "SecondHalf": {
+        "BallPossesion": [
+          36,
+          64
+        ],
+        "expected_goals": [
+          "0.41",
+          "1.17"
+        ],
+        "total_shots": [
+          6,
+          11
+        ],
+        "ShotsOnTarget": [
+          1,
+          2
+        ],
+        "big_chance": [
+          0,
+          1
+        ],
+        "big_chance_missed_title": [
+          0,
+          1
+        ],
+        "corners": [
+          4,
+          3
+        ],
+        "blocked_shots": [
+          2,
+          5
+        ],
+        "expected_goals_open_play": [
+          "0.16",
+          "1.17"
+        ],
+        "expected_goals_set_play": [
+          "0.25",
+          "0.00"
+        ],
+        "accurate_crosses": [
+          "3 (30%)",
+          "1 (14%)"
+        ],
+        "keeper_saves": [
+          1,
+          1
+        ],
+        "fouls": [
+          5,
+          9
+        ]
+      }
+    },
+    "shots": [
+      {
+        "m": 5,
+        "add": null,
+        "tid": 8226,
+        "p": "Bambasé Conté",
+        "ev": "Miss",
+        "own": false,
+        "xg": 0.383,
+        "xgot": 0.0,
+        "sit": "FromCorner"
+      },
+      {
+        "m": 8,
+        "add": null,
+        "tid": 8226,
+        "p": "Andrej Kramarić",
+        "ev": "AttemptSaved",
+        "own": false,
+        "xg": 0.078,
+        "xgot": 0.365,
+        "sit": "FastBreak"
+      },
+      {
+        "m": 12,
+        "add": null,
+        "tid": 8406,
+        "p": "Yannik Keitel",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.028,
+        "xgot": 0.059,
+        "sit": "FromCorner"
+      },
+      {
+        "m": 23,
+        "add": null,
+        "tid": 8406,
+        "p": "Fabian Rieder",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.052,
+        "xgot": 0.075,
+        "sit": "FreeKick"
+      },
+      {
+        "m": 34,
+        "add": null,
+        "tid": 8406,
+        "p": "Marius Wolf",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.165,
+        "xgot": 0.42,
+        "sit": "RegularPlay"
+      },
+      {
+        "m": 37,
+        "add": null,
+        "tid": 8226,
+        "p": "Andrej Kramarić",
+        "ev": "AttemptSaved",
+        "own": false,
+        "xg": 0.151,
+        "xgot": 0.0,
+        "sit": "RegularPlay"
+      },
+      {
+        "m": 45,
+        "add": 7,
+        "tid": 8406,
+        "p": "Juma Bah",
+        "ev": "Goal",
+        "own": false,
+        "xg": 0.354,
+        "xgot": 0.177,
+        "sit": "SetPiece"
+      },
+      {
+        "m": 59,
+        "add": null,
+        "tid": 8406,
+        "p": "Anton Kade",
+        "ev": "Miss",
+        "own": false,
+        "xg": 0.159,
+        "xgot": 0.0,
+        "sit": "RegularPlay"
+      },
+      {
+        "m": 63,
+        "add": null,
+        "tid": 8406,
+        "p": "Robin Fellhauer",
+        "ev": "AttemptSaved",
+        "own": false,
+        "xg": 0.107,
+        "xgot": 0.289,
+        "sit": "RegularPlay"
+      },
+      {
+        "m": 74,
+        "add": null,
+        "tid": 8406,
+        "p": "Anton Kade",
+        "ev": "AttemptSaved",
+        "own": false,
+        "xg": 0.428,
+        "xgot": 0.0,
+        "sit": "FastBreak"
+      }
+    ],
+    "lineup": {
+      "homeTeam": {
+        "name": "Hoffenheim",
+        "formation": "3-4-2-1",
+        "coach": "Christian Ilzer",
+        "starters": [
+          [
+            "Oliver Baumann",
+            4.4,
+            11
+          ],
+          [
+            "Vladimír Coufal",
+            6.4,
+            33
+          ],
+          [
+            "Koki Machida",
+            5.8,
+            35
+          ],
+          [
+            "Mats Rots",
+            4.8,
+            37
+          ],
+          [
+            "Adam Daghim",
+            6.4,
+            62
+          ],
+          [
+            "Leon Avdullahu",
+            6.6,
+            64
+          ],
+          [
+            "Alexander Prass",
+            7.5,
+            66
+          ],
+          [
+            "Patrick Wimmer",
+            6.8,
+            68
+          ],
+          [
+            "Andrej Kramarić",
+            6.3,
+            84
+          ],
+          [
+            "Bambasé Conté",
+            6.2,
+            86
+          ],
+          [
+            "Tim Lemperle",
+            6.2,
+            105
+          ]
+        ],
+        "subs_used": [
+          [
+            "Bernardo",
+            7.1,
+            [
+              46
+            ]
+          ],
+          [
+            "Fisnik Asllani",
+            6.1,
+            [
+              61
+            ]
+          ],
+          [
+            "Adam Hložek",
+            6.3,
+            [
+              61
+            ]
+          ],
+          [
+            "Max Moerstedt",
+            6.1,
+            [
+              71
+            ]
+          ],
+          [
+            "Cajetan Lenz",
+            null,
+            [
+              83
+            ]
+          ]
+        ],
+        "subs_unused": [
+          "Luca Philipp",
+          "Natnael Abraha",
+          "Valentin Lässig",
+          "Klaus Gjasula"
+        ],
+        "unavailable": [
+          "Ozan Kabak",
+          "Wouter Burger",
+          "Robin Hranác",
+          "Valentin Gendrey",
+          "Nathan De Cat",
+          "Albian Hajdari"
+        ]
+      },
+      "awayTeam": {
+        "name": "Augsburg",
+        "formation": "3-4-2-1",
+        "coach": "Frank Fröhling",
+        "starters": [
+          [
+            "Finn Dahmen",
+            8.1,
+            11
+          ],
+          [
+            "Juma Bah",
+            7.8,
+            33
+          ],
+          [
+            "Yannik Keitel",
+            8.3,
+            35
+          ],
+          [
+            "Calvin Brackelmann",
+            7.6,
+            37
+          ],
+          [
+            "Marius Wolf",
+            8.7,
+            62
+          ],
+          [
+            "Robin Fellhauer",
+            6.8,
+            64
+          ],
+          [
+            "Fabian Rieder",
+            9.1,
+            66
+          ],
+          [
+            "Hennes Behrens",
+            7.4,
+            68
+          ],
+          [
+            "Anton Kade",
+            7.7,
+            84
+          ],
+          [
+            "Alexis Claude-Maurice",
+            8.4,
+            86
+          ],
+          [
+            "Michael Gregoritsch",
+            6.6,
+            105
+          ]
+        ],
+        "subs_used": [
+          [
+            "Tim Schnitzer",
+            6.9,
+            [
+              46
+            ]
+          ],
+          [
+            "Arijon Ibrahimović",
+            6.9,
+            [
+              57
+            ]
+          ],
+          [
+            "Rodrigo Ribeiro",
+            7.1,
+            [
+              57
+            ]
+          ],
+          [
+            "Loris Husic",
+            6.2,
+            [
+              75
+            ]
+          ],
+          [
+            "Seol Young-Woo",
+            null,
+            [
+              84
+            ]
+          ]
+        ],
+        "subs_unused": [
+          "Nediljko Labrović",
+          "Mert Kömür",
+          "Sima Suso",
+          "Uchenna Ogundu"
+        ],
+        "unavailable": [
+          "Manuel Baum",
+          "Jeffrey Gouweleeuw",
+          "Han-Noah Massengo",
+          "Chrislain Matsima",
+          "Steve Mounié",
+          "Noahkai Banks",
+          "Faik Sakar"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,3874 @@
+{
+  "schema_version": "prematch_v3.1",
+  "match_num": "03",
+  "match_id": "5868150",
+  "competition": {
+    "name": "LaLiga",
+    "fotmob_league_id": 87,
+    "round": "14"
+  },
+  "timing_and_cutoff": {
+    "kickoff_utc": "2026-11-29T13:00:00Z",
+    "collection_utc": "2026-11-29T09:41:24Z",
+    "strict_pre_kickoff_ok": true,
+    "fotmob_started": false,
+    "fotmob_finished": false,
+    "fotmob_cancelled": false,
+    "lineup_status": "pre_h1"
+  },
+  "eligibility": {
+    "min_total_matches": 6,
+    "min_venue_matches": 3,
+    "home_total_in_comp": 13,
+    "home_at_home_in_comp": 7,
+    "away_total_in_comp": 13,
+    "away_at_away_in_comp": 6,
+    "eligible": true,
+    "exclusion_reason": null
+  },
+  "double_blind_audit": {
+    "odds_present": false,
+    "sanitizer_version": "fail_closed_multilingual_v3",
+    "post_audit_passed": true,
+    "rejected_press_items_count": 15
+  },
+  "stadium_and_weather": {
+    "stadium_name": "Estadio de Mestalla",
+    "city": "Valencia",
+    "country": "Spain",
+    "lat": 39.474601503,
+    "lon": -0.358257294,
+    "altitude_m": 20.0,
+    "capacity": 49430,
+    "surface": "grass",
+    "retractable_roof": null,
+    "away_travel": {
+      "air_km": 384.6,
+      "road_km": 482.1,
+      "road_hours": 5.29,
+      "source": "club-env/OSRM"
+    },
+    "kickoff_weather_utc": {
+      "target_hour_utc": "2026-11-29T13:00:00Z",
+      "interpolation_note": "Exact hour match",
+      "hour_before": {
+        "time_utc": "2026-11-29T13:00Z",
+        "temperature_c": 16.5,
+        "apparent_temperature_c": 15.6,
+        "precipitation_mmh": 0.0,
+        "wind_speed_kmh": 3.7,
+        "wind_gusts_kmh": 14.4,
+        "humidity_pct": 59
+      },
+      "hour_after": {
+        "time_utc": "2026-11-29T14:00Z",
+        "temperature_c": 16.8,
+        "apparent_temperature_c": 16.0,
+        "precipitation_mmh": 0.0,
+        "wind_speed_kmh": 1.6,
+        "wind_gusts_kmh": 9.4,
+        "humidity_pct": 57
+      },
+      "status": "OK",
+      "source": "Open-Meteo forecast timezone=UTC"
+    }
+  },
+  "referee": {
+    "name": "Javier Alberola Rojas",
+    "fotmob_id": 1001069368,
+    "country_code": "ESP",
+    "league_name": "LaLiga",
+    "matches": 40,
+    "yellow_cards_per_match": 4.05,
+    "league_avg_yellow_cards": 4.45,
+    "yellow_cards_total": 162,
+    "red_cards_direct": 10,
+    "red_cards_second_yellow": 2,
+    "red_cards_total": 12,
+    "penalties_total": 19,
+    "penalties_per_match": 0.47,
+    "fouls_per_match": 27.82,
+    "league_avg_fouls": 24.95,
+    "existing_acteurs_file": null
+  },
+  "home": {
+    "team_id": 10267,
+    "name": "Valencia",
+    "canonical_press_name": "Valencia CF",
+    "coach": {
+      "current_name": "Javier Aguirre",
+      "matches_in_comp": 6,
+      "record_in_comp": "2W-2D-2L",
+      "piste_7_new_coach_active": false,
+      "coach_history": [
+        {
+          "season": "2026/2027",
+          "coach_name": "Javier Aguirre",
+          "league": "LaLiga",
+          "wins": 2,
+          "draws": 2,
+          "losses": 2,
+          "points_per_game": 1.33,
+          "win_pct": 0.33
+        },
+        {
+          "season": "2026/2027",
+          "coach_name": "Carlos Corberán",
+          "league": "LaLiga",
+          "wins": 0,
+          "draws": 1,
+          "losses": 4,
+          "points_per_game": 0.2,
+          "win_pct": 0
+        },
+        {
+          "season": "2025/2026",
+          "coach_name": "Carlos Corberán",
+          "league": "LaLiga",
+          "wins": 13,
+          "draws": 10,
+          "losses": 15,
+          "points_per_game": 1.29,
+          "win_pct": 0.34
+        },
+        {
+          "season": "2024/2025",
+          "coach_name": "Carlos Corberán",
+          "league": "LaLiga",
+          "wins": 9,
+          "draws": 7,
+          "losses": 5,
+          "points_per_game": 1.62,
+          "win_pct": 0.43
+        },
+        {
+          "season": "2024/2025",
+          "coach_name": "Rubén Baraja",
+          "league": "LaLiga",
+          "wins": 2,
+          "draws": 6,
+          "losses": 9,
+          "points_per_game": 0.71,
+          "win_pct": 0.12
+        }
+      ]
+    },
+    "rest_and_fatigue_piste_5": {
+      "hours_since_last_match_all_comps": 189.8,
+      "last_match_all_comps": {
+        "match_id": "5868138",
+        "competition": "LaLiga",
+        "utc_time": "2026-11-21T15:15:00Z",
+        "is_home": false,
+        "opponent": "Rayo Vallecano",
+        "score": "0 - 1"
+      },
+      "under_96h": false,
+      "recent_14d_matches_count": 1,
+      "line_by_line_minutes_last_midweek": {
+        "applicable": false,
+        "defense_midfield_starters_mins": [],
+        "attack_starters_mins": []
+      }
+    },
+    "season_splits": {
+      "home": {
+        "n": 7,
+        "wdl": "0 - 2 - 5",
+        "win_pct": "0 %",
+        "points_total": 2,
+        "points_per_match": 0.29,
+        "goals": "3 : 14",
+        "avg_gf": 0.43,
+        "avg_ga": 2.0,
+        "btts": "29 %",
+        "cs": "29 %",
+        "fts": "71 %",
+        "h1_goals": "1 : 5",
+        "h1_gf_avg": 0.14,
+        "h1_ga_avg": 0.71,
+        "h1_any": "57 %",
+        "h1_sc_conc": "14 % / 43 %",
+        "h2_goals": "2 : 9",
+        "h2_gf_avg": 0.29,
+        "h2_ga_avg": 1.29,
+        "h2_any": "71 %",
+        "h2_sc_conc": "14 % / 71 %",
+        "gf_dist": {
+          "0": "71 %",
+          "1": "14 %",
+          "2": "14 %",
+          "3": "0 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "29 %",
+          "1": "14 %",
+          "2": "14 %",
+          "3+": "43 %"
+        },
+        "corners_avg_for_against": [
+          3.86,
+          4.71
+        ],
+        "big_chances_avg_for_against": [
+          1.86,
+          3.14
+        ],
+        "yellows_avg": 2.43,
+        "reds_total": 2,
+        "fouls_avg": 14.43
+      },
+      "away": {
+        "n": 6,
+        "wdl": "3 - 1 - 2",
+        "win_pct": "50 %",
+        "points_total": 10,
+        "points_per_match": 1.67,
+        "goals": "6 : 6",
+        "avg_gf": 1.0,
+        "avg_ga": 1.0,
+        "btts": "33 %",
+        "cs": "50 %",
+        "fts": "17 %",
+        "h1_goals": "3 : 3",
+        "h1_gf_avg": 0.5,
+        "h1_ga_avg": 0.5,
+        "h1_any": "50 %",
+        "h1_sc_conc": "50 % / 33 %",
+        "h2_goals": "3 : 3",
+        "h2_gf_avg": 0.5,
+        "h2_ga_avg": 0.5,
+        "h2_any": "83 %",
+        "h2_sc_conc": "50 % / 50 %",
+        "gf_dist": {
+          "0": "17 %",
+          "1": "67 %",
+          "2": "17 %",
+          "3": "0 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "50 %",
+          "1": "17 %",
+          "2": "17 %",
+          "3+": "17 %"
+        },
+        "corners_avg_for_against": [
+          4.0,
+          5.83
+        ],
+        "big_chances_avg_for_against": [
+          1.5,
+          1.33
+        ],
+        "yellows_avg": 2.17,
+        "reds_total": 0,
+        "fouls_avg": 12.17
+      },
+      "total": {
+        "n": 13,
+        "wdl": "3 - 3 - 7",
+        "win_pct": "23 %",
+        "points_total": 12,
+        "points_per_match": 0.92,
+        "goals": "9 : 20",
+        "avg_gf": 0.69,
+        "avg_ga": 1.54,
+        "btts": "31 %",
+        "cs": "38 %",
+        "fts": "46 %",
+        "h1_goals": "4 : 8",
+        "h1_gf_avg": 0.31,
+        "h1_ga_avg": 0.62,
+        "h1_any": "54 %",
+        "h1_sc_conc": "31 % / 38 %",
+        "h2_goals": "5 : 12",
+        "h2_gf_avg": 0.38,
+        "h2_ga_avg": 0.92,
+        "h2_any": "77 %",
+        "h2_sc_conc": "31 % / 62 %",
+        "gf_dist": {
+          "0": "46 %",
+          "1": "38 %",
+          "2": "15 %",
+          "3": "0 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "38 %",
+          "1": "15 %",
+          "2": "15 %",
+          "3+": "31 %"
+        },
+        "corners_avg_for_against": [
+          3.92,
+          5.23
+        ],
+        "big_chances_avg_for_against": [
+          1.69,
+          2.31
+        ],
+        "yellows_avg": 2.31,
+        "reds_total": 2,
+        "fouls_avg": 13.38
+      }
+    },
+    "causal_facts_auto": [
+      {
+        "team": "Valencia (Dom.)",
+        "num": "7",
+        "fact": "matchs (dom.) de suite sans victoire",
+        "why": "Pourquoi : adv. récents : Athletic Club, Villarreal, Real Madrid ; 1.9 gr. occ. créées/m vs 3.1 subies/m ; 4 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Valencia",
+        "num": "3.3",
+        "fact": "corners obtenus/m sur 6 matchs (7.0 concédés/m)",
+        "why": "Pourquoi : attaque par les ailes ou bloc bas subissant des centres (Piste 15)."
+      },
+      {
+        "team": "Valencia",
+        "num": "2.7",
+        "fact": "cartons jaunes/m sur 6 matchs (2 rouge(s), 16.7 fautes/m)",
+        "why": "Pourquoi : duels en retard ; à croiser avec l'arbitre désigné (Piste 8)."
+      }
+    ],
+    "venue_halftime_scores_history": [
+      {
+        "match_id": "5868030",
+        "utc_time": "2026-08-22T17:30:00.000Z",
+        "opponent": "Celta Vigo",
+        "ht_score": "0 - 0",
+        "ft_score": "0 - 0"
+      },
+      {
+        "match_id": "5868020",
+        "utc_time": "2026-08-25T19:00:00.000Z",
+        "opponent": "Real Betis",
+        "ht_score": "0 - 0",
+        "ft_score": "0 - 1"
+      },
+      {
+        "match_id": "5868049",
+        "utc_time": "2026-09-06T14:15:00.000Z",
+        "opponent": "Barcelona",
+        "ht_score": "0 - 2",
+        "ft_score": "0 - 5"
+      },
+      {
+        "match_id": "5868079",
+        "utc_time": "2026-09-20T19:00:00.000Z",
+        "opponent": "Real Sociedad",
+        "ht_score": "0 - 1",
+        "ft_score": "2 - 3"
+      },
+      {
+        "match_id": "5868099",
+        "utc_time": "2026-10-17T19:00:00.000Z",
+        "opponent": "Athletic Club",
+        "ht_score": "0 - 0",
+        "ft_score": "0 - 0"
+      },
+      {
+        "match_id": "5868110",
+        "utc_time": "2026-10-24T16:30:00.000Z",
+        "opponent": "Villarreal",
+        "ht_score": "1 - 0",
+        "ft_score": "1 - 2"
+      },
+      {
+        "match_id": "5868129",
+        "utc_time": "2026-11-07T20:00:00.000Z",
+        "opponent": "Real Madrid",
+        "ht_score": "0 - 2",
+        "ft_score": "0 - 3"
+      }
+    ],
+    "last_5_league_matches": [
+      {
+        "tag": "M-1",
+        "match_id": "5868138",
+        "utc_time": "2026-11-21T15:15:00.000Z",
+        "is_home": false,
+        "opponent": "Rayo Vallecano",
+        "ht_score": "1 - 0",
+        "ft_score": "1 - 0",
+        "formation_team": "4-4-2",
+        "formation_opp": "4-4-2",
+        "xg_for": 0.66,
+        "xg_against": 0.74,
+        "xgot_for": 1.29,
+        "xgot_against": 0.41,
+        "big_chances_for": 0,
+        "big_chances_against": 1,
+        "shots_total_for_against": [
+          11,
+          21
+        ],
+        "shots_on_target_for_against": [
+          2,
+          5
+        ],
+        "shots_blocked_for_against": [
+          4,
+          8
+        ],
+        "corners_for_against": [
+          5,
+          8
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Stole Dimitrievski",
+          "saves": 5,
+          "goals_prevented": 0.41
+        },
+        "minute_events_summary": [
+          "41' But Équipe: José Copete"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-2",
+        "match_id": "5868129",
+        "utc_time": "2026-11-07T20:00:00.000Z",
+        "is_home": true,
+        "opponent": "Real Madrid",
+        "ht_score": "0 - 2",
+        "ft_score": "0 - 3",
+        "formation_team": "5-3-2",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 0.18,
+        "xg_against": 2.34,
+        "xgot_for": 0.54,
+        "xgot_against": 3.69,
+        "big_chances_for": 0,
+        "big_chances_against": 6,
+        "shots_total_for_against": [
+          4,
+          19
+        ],
+        "shots_on_target_for_against": [
+          2,
+          11
+        ],
+        "shots_blocked_for_against": [
+          2,
+          5
+        ],
+        "corners_for_against": [
+          2,
+          5
+        ],
+        "red_cards_for_against": [
+          1,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Stole Dimitrievski",
+          "saves": 8,
+          "goals_prevented": 0.69
+        },
+        "minute_events_summary": [
+          "28' But Adv.: Federico Valverde",
+          "36' But Adv.: Arda Güler",
+          "75' But Adv.: Kylian Mbappé",
+          "79' Rouge Équipe: José Gayà"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-3",
+        "match_id": "5868114",
+        "utc_time": "2026-11-01T17:30:00.000Z",
+        "is_home": false,
+        "opponent": "Elche",
+        "ht_score": "0 - 0",
+        "ft_score": "1 - 0",
+        "formation_team": "4-4-2",
+        "formation_opp": "4-3-3",
+        "xg_for": 0.79,
+        "xg_against": 1.26,
+        "xgot_for": 1.35,
+        "xgot_against": 0.67,
+        "big_chances_for": 2,
+        "big_chances_against": 1,
+        "shots_total_for_against": [
+          5,
+          16
+        ],
+        "shots_on_target_for_against": [
+          3,
+          3
+        ],
+        "shots_blocked_for_against": [
+          0,
+          3
+        ],
+        "corners_for_against": [
+          2,
+          6
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Stole Dimitrievski",
+          "saves": 3,
+          "goals_prevented": 0.67
+        },
+        "minute_events_summary": [
+          "69' But Équipe: Umar Sadiq"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-4",
+        "match_id": "5868110",
+        "utc_time": "2026-10-24T16:30:00.000Z",
+        "is_home": true,
+        "opponent": "Villarreal",
+        "ht_score": "1 - 0",
+        "ft_score": "1 - 2",
+        "formation_team": "4-4-2",
+        "formation_opp": "4-4-2",
+        "xg_for": 1.13,
+        "xg_against": 1.5,
+        "xgot_for": 1.28,
+        "xgot_against": 0.69,
+        "big_chances_for": 1,
+        "big_chances_against": 1,
+        "shots_total_for_against": [
+          9,
+          19
+        ],
+        "shots_on_target_for_against": [
+          5,
+          3
+        ],
+        "shots_blocked_for_against": [
+          1,
+          4
+        ],
+        "corners_for_against": [
+          6,
+          9
+        ],
+        "red_cards_for_against": [
+          1,
+          1
+        ],
+        "penalties_for_against": [
+          1,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Stole Dimitrievski",
+          "saves": 1,
+          "goals_prevented": -1.31
+        },
+        "minute_events_summary": [
+          "38' But Équipe: Pepelu (Pen.)",
+          "69' But Adv.: Alex Freeman",
+          "79' Rouge Adv.: Pape Gueye",
+          "89' Rouge Équipe: Harvey Elliott",
+          "90 + 6' But Adv.: Georges Mikautadze"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-5",
+        "match_id": "5868099",
+        "utc_time": "2026-10-17T19:00:00.000Z",
+        "is_home": true,
+        "opponent": "Athletic Club",
+        "ht_score": "0 - 0",
+        "ft_score": "0 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 1.41,
+        "xg_against": 0.59,
+        "xgot_for": 0.55,
+        "xgot_against": 0.1,
+        "big_chances_for": 5,
+        "big_chances_against": 0,
+        "shots_total_for_against": [
+          16,
+          9
+        ],
+        "shots_on_target_for_against": [
+          3,
+          2
+        ],
+        "shots_blocked_for_against": [
+          1,
+          0
+        ],
+        "corners_for_against": [
+          2,
+          6
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Stole Dimitrievski",
+          "saves": 1,
+          "goals_prevented": 0.1
+        },
+        "minute_events_summary": [],
+        "suspect_flag": false
+      }
+    ],
+    "pressure_summary_last_5_6": {
+      "matches_analyzed": 6,
+      "matches": [
+        {
+          "match_id": "5868087",
+          "venue": "Ext.",
+          "opponent": "Racing Santander",
+          "score": "2 - 2",
+          "h1_team_vs_opp": [
+            13.2,
+            49.0
+          ],
+          "h2_team_vs_opp": [
+            25.9,
+            41.9
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 22.2,
+              "opp_pressure": 25.1,
+              "intensity": 39.6
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 8.8,
+              "opp_pressure": 54.9,
+              "intensity": 52.6
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 8.6,
+              "opp_pressure": 67.2,
+              "intensity": 65.0
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 26.5,
+              "opp_pressure": 50.7,
+              "intensity": 62.4
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 35.8,
+              "opp_pressure": 11.0,
+              "intensity": 37.9
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 15.3,
+              "opp_pressure": 64.0,
+              "intensity": 64.7
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5868099",
+          "venue": "Dom.",
+          "opponent": "Athletic Club",
+          "score": "0 - 0",
+          "h1_team_vs_opp": [
+            22.0,
+            38.0
+          ],
+          "h2_team_vs_opp": [
+            33.2,
+            26.3
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 32.3,
+              "opp_pressure": 14.7,
+              "intensity": 39.4
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 10.4,
+              "opp_pressure": 46.9,
+              "intensity": 45.9
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 23.5,
+              "opp_pressure": 52.6,
+              "intensity": 59.9
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 28.4,
+              "opp_pressure": 26.1,
+              "intensity": 41.8
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 40.5,
+              "opp_pressure": 23.7,
+              "intensity": 51.9
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 30.8,
+              "opp_pressure": 29.2,
+              "intensity": 47.2
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5868110",
+          "venue": "Dom.",
+          "opponent": "Villarreal",
+          "score": "1 - 2",
+          "h1_team_vs_opp": [
+            6.6,
+            35.2
+          ],
+          "h2_team_vs_opp": [
+            27.2,
+            42.1
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 0.0,
+              "opp_pressure": 30.6,
+              "intensity": 26.3
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 2.9,
+              "opp_pressure": 50.1,
+              "intensity": 46.0
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 16.9,
+              "opp_pressure": 24.8,
+              "intensity": 35.6
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 38.8,
+              "opp_pressure": 54.5,
+              "intensity": 70.6
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 10.3,
+              "opp_pressure": 59.5,
+              "intensity": 57.3
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 32.6,
+              "opp_pressure": 12.4,
+              "intensity": 37.8
+            }
+          ],
+          "red_cards": {
+            "home_min": 89,
+            "away_min": 79
+          }
+        },
+        {
+          "match_id": "5868114",
+          "venue": "Ext.",
+          "opponent": "Elche",
+          "score": "1 - 0",
+          "h1_team_vs_opp": [
+            5.0,
+            33.2
+          ],
+          "h2_team_vs_opp": [
+            24.3,
+            38.7
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 0.6,
+              "opp_pressure": 23.1,
+              "intensity": 20.2
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 2.0,
+              "opp_pressure": 26.2,
+              "intensity": 23.8
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 12.5,
+              "opp_pressure": 50.2,
+              "intensity": 53.5
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 22.7,
+              "opp_pressure": 37.9,
+              "intensity": 46.6
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 48.5,
+              "opp_pressure": 24.8,
+              "intensity": 58.9
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 1.6,
+              "opp_pressure": 53.6,
+              "intensity": 48.8
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5868129",
+          "venue": "Dom.",
+          "opponent": "Real Madrid",
+          "score": "0 - 3",
+          "h1_team_vs_opp": [
+            8.3,
+            51.2
+          ],
+          "h2_team_vs_opp": [
+            11.2,
+            59.0
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 0.5,
+              "opp_pressure": 47.7,
+              "intensity": 43.2
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 14.8,
+              "opp_pressure": 37.3,
+              "intensity": 43.7
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 9.6,
+              "opp_pressure": 68.5,
+              "intensity": 64.7
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 0.6,
+              "opp_pressure": 57.0,
+              "intensity": 51.5
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 9.5,
+              "opp_pressure": 65.9,
+              "intensity": 62.3
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 23.5,
+              "opp_pressure": 54.1,
+              "intensity": 59.3
+            }
+          ],
+          "red_cards": {
+            "home_min": 79,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5868138",
+          "venue": "Ext.",
+          "opponent": "Rayo Vallecano",
+          "score": "1 - 0",
+          "h1_team_vs_opp": [
+            29.6,
+            39.5
+          ],
+          "h2_team_vs_opp": [
+            21.1,
+            39.5
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 34.9,
+              "opp_pressure": 39.4,
+              "intensity": 55.0
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 24.6,
+              "opp_pressure": 37.2,
+              "intensity": 47.6
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 29.2,
+              "opp_pressure": 41.9,
+              "intensity": 59.6
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 32.6,
+              "opp_pressure": 33.9,
+              "intensity": 54.0
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 13.3,
+              "opp_pressure": 33.5,
+              "intensity": 38.7
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 17.4,
+              "opp_pressure": 51.1,
+              "intensity": 57.3
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        }
+      ],
+      "piste_19_post_score_behavior": {
+        "after_conceding_first": [
+          "vs Real Madrid (0-3, 1er but encaissé 28')"
+        ],
+        "when_leading_by_2_plus": [
+          "Aucune avance de +2 buts sur la fenêtre"
+        ]
+      }
+    },
+    "game_phase_breakdown_season": {
+      "matches_with_shotmap": 13,
+      "attack": {
+        "open_play_and_fastbreak": {
+          "goals": 6,
+          "shots": 91,
+          "xg": 9.82,
+          "xgot": 8.68,
+          "goal_share_pct": 66.7
+        },
+        "set_pieces": {
+          "goals": 1,
+          "shots": 37,
+          "xg": 1.86,
+          "xgot": 1.96,
+          "goal_share_pct": 11.1
+        },
+        "penalties": {
+          "goals": 1,
+          "shots": 1,
+          "xg": 0.79,
+          "xgot": 0.94,
+          "goal_share_pct": 11.1
+        },
+        "own_goals": {
+          "goals": 1,
+          "goal_share_pct": 11.1
+        }
+      },
+      "defense": {
+        "open_play_and_fastbreak": {
+          "goals": 13,
+          "shots": 156,
+          "xg": 14.18,
+          "xgot": 13.51,
+          "goal_share_pct": 65.0
+        },
+        "set_pieces": {
+          "goals": 4,
+          "shots": 54,
+          "xg": 4.32,
+          "xgot": 3.72,
+          "goal_share_pct": 20.0
+        },
+        "penalties": {
+          "goals": 1,
+          "shots": 1,
+          "xg": 0.79,
+          "xgot": 0.8,
+          "goal_share_pct": 5.0
+        },
+        "own_goals": {
+          "goals": 2,
+          "goal_share_pct": 10.0
+        }
+      },
+      "unknown_situations": [],
+      "goals_accounting_check": {
+        "gf_records": 9,
+        "gf_shotmap": 9,
+        "ga_records": 20,
+        "ga_shotmap": 20,
+        "exact_match": true
+      }
+    },
+    "piste_21b_shooting_form": {
+      "window": "last_5_league",
+      "per_match": [
+        {
+          "tag": "M-1",
+          "match_id": "5868138",
+          "opponent": "Rayo Vallecano",
+          "shots": 11,
+          "on_target": 6,
+          "xg_pre_shot": 0.66,
+          "xgot_post_shot": 1.29,
+          "goals": 1,
+          "shot_quality_delta": 0.63,
+          "conversion_delta": -0.29
+        },
+        {
+          "tag": "M-2",
+          "match_id": "5868129",
+          "opponent": "Real Madrid",
+          "shots": 4,
+          "on_target": 4,
+          "xg_pre_shot": 0.18,
+          "xgot_post_shot": 0.54,
+          "goals": 0,
+          "shot_quality_delta": 0.36,
+          "conversion_delta": -0.54
+        },
+        {
+          "tag": "M-3",
+          "match_id": "5868114",
+          "opponent": "Elche",
+          "shots": 5,
+          "on_target": 3,
+          "xg_pre_shot": 0.79,
+          "xgot_post_shot": 1.35,
+          "goals": 1,
+          "shot_quality_delta": 0.56,
+          "conversion_delta": -0.35
+        },
+        {
+          "tag": "M-4",
+          "match_id": "5868110",
+          "opponent": "Villarreal",
+          "shots": 9,
+          "on_target": 6,
+          "xg_pre_shot": 1.13,
+          "xgot_post_shot": 1.28,
+          "goals": 1,
+          "shot_quality_delta": 0.15,
+          "conversion_delta": -0.28
+        },
+        {
+          "tag": "M-5",
+          "match_id": "5868099",
+          "opponent": "Athletic Club",
+          "shots": 16,
+          "on_target": 4,
+          "xg_pre_shot": 1.41,
+          "xgot_post_shot": 0.55,
+          "goals": 0,
+          "shot_quality_delta": -0.86,
+          "conversion_delta": -0.55
+        }
+      ],
+      "aggregate": {
+        "shots": 45,
+        "on_target": 23,
+        "xg_pre_shot": 4.17,
+        "xgot_post_shot": 5.0,
+        "goals": 3,
+        "shot_quality_delta": 0.83,
+        "conversion_delta": -2.0
+      },
+      "top_clinical_shooters": [
+        {
+          "player_id": 896402,
+          "name": "José Copete",
+          "shots": 2,
+          "on_target": 1,
+          "xg": 0.14,
+          "xgot": 0.76,
+          "goals": 1,
+          "delta_xgot_minus_xg": 0.62,
+          "delta_goals_minus_xg": 0.86
+        },
+        {
+          "player_id": 590494,
+          "name": "Umar Sadiq",
+          "shots": 5,
+          "on_target": 4,
+          "xg": 0.77,
+          "xgot": 1.35,
+          "goals": 1,
+          "delta_xgot_minus_xg": 0.57,
+          "delta_goals_minus_xg": 0.23
+        },
+        {
+          "player_id": 673689,
+          "name": "Pepelu",
+          "shots": 3,
+          "on_target": 3,
+          "xg": 0.9,
+          "xgot": 0.94,
+          "goals": 1,
+          "delta_xgot_minus_xg": 0.04,
+          "delta_goals_minus_xg": 0.1
+        }
+      ],
+      "top_wasteful_shooters": [
+        {
+          "player_id": 1284429,
+          "name": "Javier Guerra",
+          "shots": 4,
+          "on_target": 2,
+          "xg": 0.36,
+          "xgot": 0.5,
+          "goals": 0,
+          "delta_xgot_minus_xg": 0.14,
+          "delta_goals_minus_xg": -0.36
+        },
+        {
+          "player_id": 704151,
+          "name": "Arnaut Danjuma",
+          "shots": 4,
+          "on_target": 3,
+          "xg": 0.3,
+          "xgot": 0.3,
+          "goals": 0,
+          "delta_xgot_minus_xg": 0.0,
+          "delta_goals_minus_xg": -0.3
+        },
+        {
+          "player_id": 391058,
+          "name": "José Gayà",
+          "shots": 4,
+          "on_target": 3,
+          "xg": 0.28,
+          "xgot": 0.16,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.12,
+          "delta_goals_minus_xg": -0.28
+        }
+      ]
+    },
+    "tactical_and_1v1_duels_last_3": {
+      "formation_frequent": "4-4-2",
+      "key_attackers_creators": [
+        {
+          "player_id": 1284429,
+          "name": "Javier Guerra",
+          "position": "mid",
+          "mins": 253,
+          "chances_created": 9,
+          "xa": 0.8,
+          "successful_dribbles": 4,
+          "was_fouled": 3,
+          "dispossessed": 3,
+          "dribbled_past": 3,
+          "ground_duels_won": 11,
+          "fouls_committed": 9,
+          "yellow_cards": 2,
+          "red_cards": 0
+        },
+        {
+          "player_id": 784246,
+          "name": "Dani Raba",
+          "position": "mid",
+          "mins": 81,
+          "chances_created": 2,
+          "xa": 0.17,
+          "successful_dribbles": 1,
+          "was_fouled": 4,
+          "dispossessed": 1,
+          "dribbled_past": 2,
+          "ground_duels_won": 5,
+          "fouls_committed": 3,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 586768,
+          "name": "Guido Rodríguez",
+          "position": "mid",
+          "mins": 236,
+          "chances_created": 0,
+          "xa": 0.02,
+          "successful_dribbles": 1,
+          "was_fouled": 5,
+          "dispossessed": 0,
+          "dribbled_past": 0,
+          "ground_duels_won": 12,
+          "fouls_committed": 5,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 704151,
+          "name": "Arnaut Danjuma",
+          "position": "att",
+          "mins": 178,
+          "chances_created": 1,
+          "xa": 0.15,
+          "successful_dribbles": 2,
+          "was_fouled": 1,
+          "dispossessed": 1,
+          "dribbled_past": 0,
+          "ground_duels_won": 3,
+          "fouls_committed": 2,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 590494,
+          "name": "Umar Sadiq",
+          "position": "att",
+          "mins": 171,
+          "chances_created": 0,
+          "xa": 0.01,
+          "successful_dribbles": 3,
+          "was_fouled": 1,
+          "dispossessed": 7,
+          "dribbled_past": 1,
+          "ground_duels_won": 6,
+          "fouls_committed": 9,
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      ],
+      "key_defenders_pivots": [
+        {
+          "player_id": 1284429,
+          "name": "Javier Guerra",
+          "position": "mid",
+          "mins": 253,
+          "chances_created": 9,
+          "xa": 0.8,
+          "successful_dribbles": 4,
+          "was_fouled": 3,
+          "dispossessed": 3,
+          "dribbled_past": 3,
+          "ground_duels_won": 11,
+          "fouls_committed": 9,
+          "yellow_cards": 2,
+          "red_cards": 0
+        },
+        {
+          "player_id": 673356,
+          "name": "Pablo Maffeo",
+          "position": "def",
+          "mins": 214,
+          "chances_created": 0,
+          "xa": 0.0,
+          "successful_dribbles": 1,
+          "was_fouled": 6,
+          "dispossessed": 1,
+          "dribbled_past": 3,
+          "ground_duels_won": 10,
+          "fouls_committed": 7,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 586768,
+          "name": "Guido Rodríguez",
+          "position": "mid",
+          "mins": 236,
+          "chances_created": 0,
+          "xa": 0.02,
+          "successful_dribbles": 1,
+          "was_fouled": 5,
+          "dispossessed": 0,
+          "dribbled_past": 0,
+          "ground_duels_won": 12,
+          "fouls_committed": 5,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1311985,
+          "name": "César Tárrega",
+          "position": "def",
+          "mins": 270,
+          "chances_created": 2,
+          "xa": 0.03,
+          "successful_dribbles": 0,
+          "was_fouled": 0,
+          "dispossessed": 0,
+          "dribbled_past": 0,
+          "ground_duels_won": 9,
+          "fouls_committed": 4,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 673689,
+          "name": "Pepelu",
+          "position": "mid",
+          "mins": 270,
+          "chances_created": 0,
+          "xa": 0.16,
+          "successful_dribbles": 0,
+          "was_fouled": 0,
+          "dispossessed": 0,
+          "dribbled_past": 2,
+          "ground_duels_won": 6,
+          "fouls_committed": 2,
+          "yellow_cards": 1,
+          "red_cards": 0
+        }
+      ],
+      "crosses_and_wing_share": {
+        "avg_crosses_per_match": 7.7,
+        "cross_accuracy_pct": 26.1
+      }
+    },
+    "defensive_anchors_season_audit": {
+      "total_league_matches": 13,
+      "anchors": [
+        {
+          "player_id": 254241,
+          "name": "Stole Dimitrievski",
+          "role": "GK",
+          "starts_in_comp": 13,
+          "mins_in_comp": 1170,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 673689,
+          "name": "Pepelu",
+          "role": "MID",
+          "starts_in_comp": 13,
+          "mins_in_comp": 1108,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1284429,
+          "name": "Javier Guerra",
+          "role": "MID",
+          "starts_in_comp": 13,
+          "mins_in_comp": 1063,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 586768,
+          "name": "Guido Rodríguez",
+          "role": "MID",
+          "starts_in_comp": 10,
+          "mins_in_comp": 819,
+          "starts_share_pct": 76.9,
+          "available_today": true
+        },
+        {
+          "player_id": 673356,
+          "name": "Pablo Maffeo",
+          "role": "DEF",
+          "starts_in_comp": 10,
+          "mins_in_comp": 748,
+          "starts_share_pct": 76.9,
+          "available_today": true
+        },
+        {
+          "player_id": 391058,
+          "name": "José Gayà",
+          "role": "DEF",
+          "starts_in_comp": 9,
+          "mins_in_comp": 758,
+          "starts_share_pct": 69.2,
+          "available_today": true
+        },
+        {
+          "player_id": 1311985,
+          "name": "César Tárrega",
+          "role": "DEF",
+          "starts_in_comp": 9,
+          "mins_in_comp": 744,
+          "starts_share_pct": 69.2,
+          "available_today": true
+        },
+        {
+          "player_id": 800615,
+          "name": "Filip Ugrinic",
+          "role": "MID",
+          "starts_in_comp": 7,
+          "mins_in_comp": 532,
+          "starts_share_pct": 53.8,
+          "available_today": true
+        },
+        {
+          "player_id": 969711,
+          "name": "Justin De Haas",
+          "role": "DEF",
+          "starts_in_comp": 7,
+          "mins_in_comp": 503,
+          "starts_share_pct": 53.8,
+          "available_today": true
+        },
+        {
+          "player_id": 1220187,
+          "name": "Jesús Vázquez",
+          "role": "DEF",
+          "starts_in_comp": 4,
+          "mins_in_comp": 324,
+          "starts_share_pct": 30.8,
+          "available_today": false
+        }
+      ]
+    },
+    "squad_and_availability": {
+      "top_season_producers": [
+        {
+          "player_id": 1284429,
+          "name": "Javier Guerra",
+          "role": "mid",
+          "goals": 0,
+          "assists": 3,
+          "rating": 6.75,
+          "starts": 13,
+          "mins": 1063,
+          "available_today": true
+        },
+        {
+          "player_id": 673689,
+          "name": "Pepelu",
+          "role": "mid",
+          "goals": 1,
+          "assists": 0,
+          "rating": 6.83,
+          "starts": 13,
+          "mins": 1108,
+          "available_today": true
+        },
+        {
+          "player_id": 704151,
+          "name": "Arnaut Danjuma",
+          "role": "att",
+          "goals": 0,
+          "assists": 1,
+          "rating": 6.56,
+          "starts": 10,
+          "mins": 929,
+          "available_today": true
+        },
+        {
+          "player_id": 969711,
+          "name": "Justin De Haas",
+          "role": "def",
+          "goals": 0,
+          "assists": 1,
+          "rating": 6.68,
+          "starts": 7,
+          "mins": 503,
+          "available_today": true
+        },
+        {
+          "player_id": 638070,
+          "name": "Luis Rioja",
+          "role": "mid",
+          "goals": 1,
+          "assists": 0,
+          "rating": 6.72,
+          "starts": 4,
+          "mins": 455,
+          "available_today": true
+        },
+        {
+          "player_id": 254241,
+          "name": "Stole Dimitrievski",
+          "role": "gk",
+          "goals": 0,
+          "assists": 0,
+          "rating": 7.04,
+          "starts": 13,
+          "mins": 1170,
+          "available_today": true
+        },
+        {
+          "player_id": 586768,
+          "name": "Guido Rodríguez",
+          "role": "mid",
+          "goals": 0,
+          "assists": 0,
+          "rating": 7.1,
+          "starts": 10,
+          "mins": 819,
+          "available_today": true
+        },
+        {
+          "player_id": 673356,
+          "name": "Pablo Maffeo",
+          "role": "def",
+          "goals": 0,
+          "assists": 0,
+          "rating": 6.74,
+          "starts": 10,
+          "mins": 797,
+          "available_today": true
+        }
+      ],
+      "unavailable_fotmob": [
+        {
+          "player_id": 1220187,
+          "name": "Jesús Vázquez",
+          "type": "injury",
+          "expected_return": "About 1-2 weeks",
+          "season_rating": 6.44,
+          "starts_in_comp": 4
+        },
+        {
+          "player_id": 261609,
+          "name": "Dimitri Foulquier",
+          "type": "injury",
+          "expected_return": "Back in training",
+          "season_rating": null,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 1284434,
+          "name": "Diego López",
+          "type": "injury",
+          "expected_return": "Mid February 2027",
+          "season_rating": null,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 673937,
+          "name": "Sergi Canós",
+          "type": "injury",
+          "expected_return": "Back in training",
+          "season_rating": null,
+          "starts_in_comp": 0
+        }
+      ],
+      "predicted_or_official_lineup": {
+        "lineup_type": "predicted",
+        "formation": "4-2-3-1",
+        "starters": [
+          {
+            "player_id": 254241,
+            "name": "Stole Dimitrievski",
+            "position_id": 11,
+            "shirt_number": "1"
+          },
+          {
+            "player_id": 1194892,
+            "name": "Arnau Martínez",
+            "position_id": 32,
+            "shirt_number": "22"
+          },
+          {
+            "player_id": 1311985,
+            "name": "César Tárrega",
+            "position_id": 34,
+            "shirt_number": "5"
+          },
+          {
+            "player_id": 896402,
+            "name": "José Copete",
+            "position_id": 36,
+            "shirt_number": "3"
+          },
+          {
+            "player_id": 391058,
+            "name": "José Gayà",
+            "position_id": 38,
+            "shirt_number": "14"
+          },
+          {
+            "player_id": 673689,
+            "name": "Pepelu",
+            "position_id": 64,
+            "shirt_number": "18"
+          },
+          {
+            "player_id": 1905203,
+            "name": "Aaron Mayol",
+            "position_id": 66,
+            "shirt_number": "33"
+          },
+          {
+            "player_id": 638070,
+            "name": "Luis Rioja",
+            "position_id": 83,
+            "shirt_number": "11"
+          },
+          {
+            "player_id": 1284429,
+            "name": "Javier Guerra",
+            "position_id": 85,
+            "shirt_number": "8"
+          },
+          {
+            "player_id": 704151,
+            "name": "Arnaut Danjuma",
+            "position_id": 87,
+            "shirt_number": "7"
+          },
+          {
+            "player_id": 590494,
+            "name": "Umar Sadiq",
+            "position_id": 115,
+            "shirt_number": "6"
+          }
+        ],
+        "bench": []
+      },
+      "piste_20_workload_flags": [
+        {
+          "player_id": 254241,
+          "name": "Stole Dimitrievski",
+          "last_3_league_mins": 270,
+          "season_mins": 1170
+        },
+        {
+          "player_id": 673689,
+          "name": "Pepelu",
+          "last_3_league_mins": 270,
+          "season_mins": 1108
+        },
+        {
+          "player_id": 1311985,
+          "name": "César Tárrega",
+          "last_3_league_mins": 270,
+          "season_mins": 780
+        }
+      ],
+      "piste_21a_disciplinary_risks": [
+        {
+          "player_id": 1284429,
+          "name": "Javier Guerra",
+          "last_3_fouls": 9,
+          "last_3_yellows": 2,
+          "last_3_dribbled_past": 3,
+          "referee_yellows_per_match": 4.05
+        },
+        {
+          "player_id": 673356,
+          "name": "Pablo Maffeo",
+          "last_3_fouls": 7,
+          "last_3_yellows": 1,
+          "last_3_dribbled_past": 3,
+          "referee_yellows_per_match": 4.05
+        },
+        {
+          "player_id": 586768,
+          "name": "Guido Rodríguez",
+          "last_3_fouls": 5,
+          "last_3_yellows": 1,
+          "last_3_dribbled_past": 0,
+          "referee_yellows_per_match": 4.05
+        },
+        {
+          "player_id": 1311985,
+          "name": "César Tárrega",
+          "last_3_fouls": 4,
+          "last_3_yellows": 0,
+          "last_3_dribbled_past": 0,
+          "referee_yellows_per_match": 4.05
+        }
+      ]
+    },
+    "local_press": {
+      "status": "OK",
+      "city": "Valencia",
+      "articles": [
+        {
+          "media_source": "Levante-EMV",
+          "published_at_raw": "Sat, 28 Nov 2026 22:03:00 GMT",
+          "published_at_utc": "2026-11-28T22:03:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Braulio Vázquez se reencuentra con Jagoba y su exequipo Osasuna en un partido vital en Mestalla",
+          "summary": "Será un encuentro especial para el actual director deportivo del Valencia, que dejó el club 'rojillo' en septiembre, así como para Javier Aguirre, que jugó y dirigió en El Sadar ...",
+          "quotes": "« Han sido muchos años con él. Es especial y le deseo suerte a partir de mañana (por hoy). Hace dos semanas hablé con él y este lunes también. Ya sabéis de nuestra relación cuando estaba aquí. Creo que fue una época gloriosa, esos seis años » | « el vínculo emocional » | « Tengo un gran respeto y un gran cariño por esa institución; jugué ahí y dirigí ahí » | « es una ciudad y un equipo que me marcó mucho, pero sin duda ninguna, tengo unas ganas enormes de ganar mañana (por hoy) »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 352,
+          "text": "Presentación de Braulio Vázquez, en septiembre, en una foto de archivo. / Rafa Jarque\nEl Valencia CF-Osasuna de hoy también será un partido emocionante y muy especial para Braulio Vázquez , el director deportivo del Valencia, fichado hace pocos meses desde Osasuna, que se mide a su exequipo, donde dirige Jagoba Arrasate, experimentado entrenador y viejo amigo suyo. En la previa del encuentro, que se disputa a las 14 horas, Arrasate se refería a esta circunstancia y tenía palabras de elogio para Braulio: «Han sido muchos años con él. Es especial y le deseo suerte a partir de mañana (por hoy). Hace dos semanas hablé con él y este lunes también. Ya sabéis de nuestra relación cuando estaba aquí. Creo que fue una época gloriosa, esos seis años». No en vano, Braulio y Jagoba, con Luis Sabalza como presidente , llevaron a los navarros a jugar la final de Copa de la temporada 2022-2023, la Supercopa y lo clasificaron para Europa, en un período brillante de la historia de Osasuna.\nEl hoy director deportivo blanquinegro se despidió entre lágrimas del club navarro, el pasado 16 de septiembre , cuando se incorporó al Valencia CF, y entonces ya dijo que Pamplona «es mi casa» y que seguro que volverá en algún momento de su carrera a trabajar en la capital de Navarra. Entonces, Osasuna y su presidente entendieron que Braulio viniera al Valencia por «el vínculo emocional» que le une con la entidad de Mestalla y con la misión de tratar de reflotar deportivamente al club, en el que ya trabajó y en el que juega su hijo Jesús.\nEn cuanto a Javier Aguirre , y su pasado ‘rojillo’, como jugador y técnico en El Sadar, también tuvo palabras de reconocimiento . Aunque eso no será óbice para que desee vencer con todas sus fuerzas a Osasuna. «Tengo un gran respeto y un gran cariño por esa institución; jugué ahí y dirigí ahí». Además, «es una ciudad y un equipo que me marcó mucho, pero sin duda ninguna, tengo unas ganas enormes de ganar mañana (por hoy)» a los navarricos, expresó el mexicano.",
+          "url": "https://www.levante-emv.com/deportes/2026/11/29/braulio-vazquez-reencuentra-jagoba-exequipo-136970523.html",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Levante-EMV",
+          "published_at_raw": "Sat, 28 Nov 2026 22:01:00 GMT",
+          "published_at_utc": "2026-11-28T22:01:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "El Valencia CF busca la primera victoria de la temporada en Mestalla ante Osasuna",
+          "summary": "El técnico Javier Aguirre podrá contar con Guido, que arrastraba una sobrecarga, y recupera a Gayà para el lateral izquierdo tras cumplir su sanción ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 699,
+          "text": "Javier Aguirre analizó la previa del Valencia-Osasuna en su rueda de prensa de ayer. / Eduardo Ripoll\nEl Valencia CF recibe hoy a mediodía (14 horas-Dazn LaLiga) a Osasuna en un partido que se antoja determinante para que los valencianistas salgan de las plazas de descenso. Suena hasta extraño decirlo y escribirlo, hablando de un histórico del fútbol español y europeo, pero el primer objetivo del equipo de Javier Aguirre es ganar en casa, Mestalla, ese feudo inquebrantable durante gran parte de los siglos XX y XXI, que lamentablemente en esta campaña aún no ha visto ganar a los suyos. Tras los pinchazos de Levante, Elche y Málaga, que están en la misma 'liga' que los blanquinegros, y a la espera de lo que haga mañana el Getafe, si el Valencia suma los tres puntos frente a Osasuna, escalaría de forma importante en la clasificación y se instalaría en esa zona más tranquila de la clase media-baja del campeonato.\nPara lograr la primera victoria en Mestalla, después de 13 jornadas disputadas, el entrenador mexicano apunta a alinear un once muy similar al que ganó en el difícil campo de Vallecas. La portería es para Dimitrievski, de oficio carcebero fiable y sin artificios , que suma puntos para su equipo sin estridencias ni excesos. Teniendo en cuenta que vuelve José Luis Gayà tras cumplir su sanción por tarjetas y que Guido Rodríguez está en condiciones de jugar, pese a la sobrecarga que le obligó a retirarse del entrenamiento del viernes, todo apunta a que la defensa estará formada por Maffeo (como lateral derecho y de retorno a su posición natural), Tárrega y Copete (ambos asentados en el centro de la defensa en detrimento de un irregular De Haas), y Gayà, en el lateral izquierdo. Se caería Arnau Martínez respecto a Vallecas.\nEn el centro del campo, l a sala de máquinas sería para Pepelu y Guido, con Javi Guerra por delante con libertad para sembrar el terror en el área contraria. En las bandas, la izquierda es para el gladiador Luis Rioja ; a la derecha, Dani Raba, quien está aprovechando las oportunidades que le ha brindado El Vasco con buen fútbol y asistencias; y arriba, Umar Sadiq, el destartalado delantero centro nigeriano, que es capaz de sacar petróleo de la bañera de un hostal, a base de entrega. El joven Otorbi, otra vez en dinámica de grupo, y Danjuma , renqueante y afectado por el fallecimiento de su padre, estarán a disposición del técnico y podrían tener minutos en la segunda parte, o en el tramo final, para explotar su velocidad al contragolpe y poner patas para arriba el choque, si fuera menester.\nDelante, llega un Osasuna con apenas tres puntos más que el Valencia (15 frente a 12) , dirigido por un viejo conocido de LaLiga, Jagoba Arrasate, y en cuyo once absolutamente reconocible hay un buen puñado de clásicos de la competición doméstica como los valencianos Torró y Rubén García, el rocoso Moncayola , los talentosos Moi Gómez y Aimar Oroz , y ese 'killer' silencioso y discreto, Ante Budimir, que crea peligro constante en el área contraria y transforma el agua en vino (en oro, en forma de goles), a la menor oportunidad. A favor de los intereses locales juega el hecho de que los navarros llegan con bajas sensibles, sobre todo en defensa, como Alejandro Catena , sancionado; y Aitor Fernández, Abel Bretones y Rockson Yeboah . Osasuna no gana fuera de casa desde agosto, cuando se impuso al Celta. Una de las novedades casi segura será el regreso de Aimar, y, en defensa, Jorge Herrando por Catena.\nTambién habrá que seguir de cerca a Rosier y Budimir , que han arracando bien la temporada. Por ende, el delantero croata está a un solo gol de alcanzar los cien tantos con Osasuna en todas las competiciones.\nEn la rueda de prensa previa al partido, Javier Aguirre lo dejó bien claro. El objetivo es ganar, ganar y volver a ganar como diría Luis Aragonés . \"\"El objetivo -señaló Aguirre- es ganar en casa; que es lo que nos está fallando, entre otras muchas cosas. Lo que nos faltan son puntos, puntos... y ganar en casa. Lo",
+          "url": "https://www.levante-emv.com/deportes/2026/11/29/valencia-cf-busca-primera-victoria-136961321.html",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Plaza Deportiva",
+          "published_at_raw": "Sat, 28 Nov 2026 22:00:00 GMT",
+          "published_at_utc": "2026-11-28T22:00:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "El Valencia CF busca alejar los fantasmas ante Osasuna",
+          "summary": "VALÈNCIA. El Valencia CF busca tres puntos ante Osasuna para estrenar el casillero de victorias de la temporada en Mestalla y alejar los fantasmas del ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 643,
+          "text": "VALÈNCIA. El Valencia CF busca tres puntos ante Osasuna para estrenar el casillero de victorias de la temporada en Mestalla y alejar los fantasmas del descenso con lo que supondría la tercera victoria en los últimos cuatro partidos de LaLiga.\nCon un aterrizaje más liviano de lo esperado, Aguirre empieza a dejar su marca en el Valencia CF, con las dos últimas victorias fuera de casa por resultado similar, 0-1, y con un intento de sumar puntos comenzando por cerrar la portería, taponando una sangría de goles que hizo un inicio de temporada complicado para sumar victorias.\nPara seguir con la línea ascendente los de Aguirre deberán sumar en Mestalla, estadio donde todavía no conocen la victoria pese a los siete partidos disputados esta temporada ya en el feudo de la avenida de Suecia, algo insólito teniendo en cuenta que la fortaleza de las últimas temporadas era sumar puntos en casa.\nPara la primera victoria como local Aguirre recupera a Danjuma, que se ausentó ante el Rayo Vallecano por el fallecimiento de su padre, y a David Otorbi, que entró ya en la convocatoria en Vallecas pero sin estar al cien por cien, además de a José Luís Gayà, que regresa tras su expulsión ante el Real Madrid.\nAsí, Aguirre podrá ordenar otra vez el equipo, cayendo las dudas en Maffeo o Arnau de laterales derechos y con un once que será muy parecido al que sacó el mexicano en Vallecas.\nLa victoria podría hacer que el Valencia CF alcanzara a los 'rojillos' en la clasificación y subirse a ese tren de los 15 puntos, en el que están también Villarreal, Deportivo de La Coruña y Espanyol, alcanzando la mitad de la tabla clasificatoria.\nTras salir esta semana después de tres meses en los puestos de descenso, tres puntos ante Osasuna daría al Valencia CF otra visión de la clasificación, mirando la próxima salida a Getafe como una oportunidad de dejar el descenso a más de dos partidos de distancia y poder respirar.\nOsasuna tiene el reto de romper su mala racha a domicilio y dar continuidad al triunfo ante el Málaga (1-0) y romper una dinámica que se ha convertido en una de las grandes asignaturas pendientes de la temporada. Los de Jagoba Arrasate buscan trasladar esas buenas sensaciones a domicilio. Osasuna no gana fuera de casa desde el pasado mes de agosto, cuando se impuso al Celta, y Mestalla será un escenario exigente para intentar cambiar la dinámica. Una de las novedades será el regreso de Aimar Oroz al once titular. Su calidad y capacidad para conectar líneas pueden resultar fundamentales para dar un salto en el juego ofensivo rojillo. En defensa, Jorge Herrando apunta al once tras la sanción de Catena. También habrá que seguir de cerca a Rosier y Budimir, dos de los nombres propios del equipo en este tramo de campeonato. Especialmente al delantero croata, que está a un solo gol de alcanzar los cien tantos con Osasuna en todas las competiciones. Alineaciones probables: Valencia: Dimitrievski; Maffeo, Tárrega, Copete, Gayà; Raba, Pepelu, Guido Rodríguez, Rioja o Danjuma; Javi Guerra y Umar Sadiq. Osasuna: Sergio Herrera; Rosier, Boyomo, Herrando, Rico; Moi Gómez, Moncayola, Aimar; Rubén García, Budimir y Dubasin. Árbitro: Javier Alberola (Comité castellanomanchego). Estadio: Mestalla. Hora: 14:00.\nRecibe toda la actualidad de Plaza Deportiva en tu correo\nRecibe en tu correo la actualidad que te interesa\nDe conformidad con el RGPD y la LOPDGDD, Ediciones Plaza, S.L. tratará los datos facilitados con la finalidad de remitirle noticias de actualidad de acuerdo con su perfil y preferencias sobre eventos, promociones, sorteos, concursos, cursos y otras comunicaciones comerciales.\nAquí encontrarán información financiera relevante sobre nuestro negocio.\nNos esforzamos por mantener la transparencia y la integridad en todas nuestras operaciones y valores.\nIntroduce la dirección de correo electrónico con la que accedes habitualmente y te enviaremos una nueva clave de acceso.",
+          "url": "https://plazadeportiva.valenciaplaza.com/plazadeportiva/valenciacf/el-valencia-cf-busca-alejar-los-fantasmas-ante-osasuna",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Superdeporte",
+          "published_at_raw": "Sat, 28 Nov 2026 14:03:00 GMT",
+          "published_at_utc": "2026-11-28T14:03:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "El Valencia CF, ante su oportunidad de oro y la obligación de convencer a su pueblo, Mestalla",
+          "summary": "Las derrotas de Elche, Málaga y Levante suponen un estímulo añadido para el equipo de Javier Aguirre, que busca ante Osasuna (14:00 horas) su primera victoria en Mestalla y distanciarse del descenso ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 622,
+          "text": "El Valencia CF y Osasuna se enfrentan este domingo en Mestalla (14:00 horas), en un duelo marcado por la necesidad de sumar puntos para alejarse de la zona roja y en el que los valencianistas lucharán por conseguir su primera victoria como local, mientras que el conjunto navarro quiere ampliar su ventaja con el descenso.\nLas derrotas de tres rivales directos en la zona baja de la clasificación, el Levante UD ante el Racing de Santander (1-3), el Málaga ante el Athletic Club (3-4) y el Elche ante el Atlético de Madrid (2-3) , suponen un estímulo añadido para el conjunto de Javier Aguirre, que tiene una magnífica oportunidad para dar un salto en la lucha por la permanencia. Una victoria permitiría a los valencianistas alcanzar los 15 puntos y cerrar la jornada con tres de ventaja segura sobre los puestos de descenso, cuyo límite marcará con 12 bien el Getafe o bien el Levante, en función del resultado de los azulones en su visita al Espanyol en Barcelona.\nEl equipo de Aguirre todavía no sabe lo que es ganar en Mestalla. En los siete encuentros disputados ante su afición, ha sumado dos empates y cinco derrotas, un balance que debe mejorar para afrontar con más posibilidades la lucha por una salvación que marca el propio Valencia con doce puntos, empatado con el Getafe, que está en descenso.\nPara el técnico mexicano, es una nueva ocasión para cambiar su trayectoria como local tras la victoria por 0-1 ante el Rayo Vallecano en Madrid, en la que el equipo mostró una gran solidez defensiva que deberá mantener. El aspecto que deberá mejorar será el ofensivo, ya que el equipo solo ha marcado nueve goles en 13 jornadas .\nSon baja Jesús Vázquez, Sergi Canós, sin ficha, y el lesionado de larga duración Diego López, mientras que recupera a José Luis Gayà, después de cumplir sanción, y a Arnaut Danjuma, que se marchó de la concentración en Madrid por el fallecimiento de su padre.\nEn ese domingo 29N de Elecciones Generales, el Valencia tiene la obligación de convencer a su pueblo de Mestalla, por fin, con un juego convincente y, sobre todo, una victoria. El hecho de que aún no haya llegado en la temporada de la despedida del viejo Coliseo agranda la deshonra del Valencia de Lim en la última década. Esa misión no debe esperar más, ahora que el calendario se suaviza y que se da una jornada propicia para poder mirar algo más arriba que al descenso.\nOsasuna tiene el reto de romper su mala racha a domicilio y dar continuidad al triunfo ante el Málaga (1-0) para poner fin a una dinámica que se ha convertido en una de las grandes asignaturas pendientes de la temporada.\nLos de Jagoba Arrasate buscan trasladar esas buenas sensaciones a domicilio. Osasuna no gana fuera de casa desde el pasado mes de agosto, cuando se impuso al Celta, y Mestalla será un escenario exigente para intentar cambiar la dinámica.\nUna de las novedades será el regreso de Aimar Oroz al once titular. Su calidad y capacidad para conectar líneas pueden resultar fundamentales para dar un salto en el juego ofensivo rojillo. En defensa, Jorge Herrando apunta al once tras la sanción de Catena.\nTambién habrá que seguir de cerca a Rosier y Budimir, dos de los nombres propios del equipo en este tramo de campeonato. Especialmente al delantero croata, que está a un solo gol de alcanzar los cien tantos con Osasuna en todas las competiciones.\nValencia CF: Dimitrievski; Maffeo, Tárrega, Copete, Gayà; Raba, Pepelu, Guido Rodríguez, Rioja; Javi Guerra y Umar Sadiq.\nOsasuna: Sergio Herrera; Rosier, Boyomo, Herrando, Rico; Moi Gómez, Moncayola, Aimar; Rubén García, Budimir y Dubasin.\nÁrbitro: Javier Alberola (Comité castellanomanchego).",
+          "url": "https://www.superdeporte.es/valencia-cf/2026/11/28/valencia-cf-oportunidad-oro-obligacion-convencer-pueblo-mestalla-136968273.html",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Superdeporte",
+          "published_at_raw": "Sat, 28 Nov 2026 11:27:00 GMT",
+          "published_at_utc": "2026-11-28T11:27:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Dos bajas de peso en Osasuna para medirse al Valencia CF en Mestalla: Catena y Abel Bretones",
+          "summary": "Jagoba Arrasate pierde a dos defensas importantes en su esquema, pero recupera a Aimar Oroz y Valentin Rosier para el partido de la 14ª jornada en el estadio valencianista ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 285,
+          "text": "Jagoba Arrasate ha convocado a 22 futbolistas para visitar este domingo al Valencia CF (14:00 horas) en Mestalla. El entrenador de Osasuna tendrá que recomponer su línea defensiva para enfrentarse al conjunto de Javier Aguirre debido a las ausencias de varios especialistas en la retaguardia, entre los que destacan Alejandro Catena y Abel Bretones.\nCatena, sancionado, es la ausencia más significativa en la expedición del conjunto navarro. El madrileño ha sido la referencia en el eje de la zaga rojilla a lo largo de la temporada. Como recoge Diario de Navarra, las cuatro parejas de centrales utilizadas de inicio por Osasuna cuando ha apostado por una defensa de cuatro han tenido al madrileño como denominador común.\nLa baja de Catena, unida a la de Rockson Yeboah por lesión, apunta a la titularidad de Jorge Herrando junto a Enzo Boyomo . El central navarro ha dejado atrás una importante lesión muscular y tendrá la oportunidad de recuperar protagonismo en Mestalla.\nTampoco podrá contar Arrasate con Abel Bretones, el tercer futbolista de Osasuna con más minutos de competición esta temporada (979), debido a una lesión muscular en el sóleo de la pierna izquierda. Diego Rico se perfila como su sustituto en el lateral zurdo. Completa el capítulo de bajas el guardameta Aitor Fernández.\nEn el capítulo de altas, el técnico rojillo recupera la disponibilidad de Aimar Oroz y Valentin Rosier , que se reincorporaron a la dinámica colectiva en el tramo final de la semana y forman parte de la expedición que se desplaza a València.\nArrasate sí podrá contar con su principal amenaza ofensiva, Ante Budimir, cuya capacidad goleadora en el juego aéreo obligará al Valencia CF a extremar las precauciones en la defensa del área.",
+          "url": "https://www.superdeporte.es/valencia-cf/2026/11/28/bajas-peso-osasuna-medirse-valencia-cf-mestalla-136965164.html",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "MARCA",
+          "published_at_raw": "Sat, 28 Nov 2026 08:39:00 GMT",
+          "published_at_utc": "2026-11-28T08:39:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Dónde ver Valencia vs Osasuna: Hora y canal TV para el equipo de Javier Aguirre en la LaLiga 2026",
+          "summary": "El Valencia parte con una ligera ventaja por su condición de local y la recuperación de varios futbolistas importantes.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 641,
+          "text": "El Valencia parte con una ligera ventaja por su condición de local y la recuperación de varios futbolistas importantes.\nEl Valencia CF recibe al CA Osasuna este domingo 29 de noviembre de 2026 , en el partido correspondiente a la Jornada 14 de LaLiga 2026-27 .\nEl conjunto dirigido por Javier Aguirre afronta un compromiso importante en su lucha por alejarse de la zona de descenso. Los valencianistas ocupan el puesto 17 con 12 puntos y necesitan aprovechar la localía para conseguir una victoria que todavía se les resiste en Mestalla durante esta temporada.\nEnfrente estará un Osasuna que marcha en la decimotercera posición con 15 unidades. Los navarros también llegan después de ganar en la jornada anterior y buscarán aprovechar las dificultades de su rival en casa para sumar puntos fuera de Pamplona.\nEl técnico mexicano será uno de los protagonistas del encuentro. Desde su llegada al banquillo valencianista en septiembre, ha conseguido mejorar los resultados del equipo y sacarlo de los últimos puestos de la clasificación. Ahora tendrá el reto de conseguir su primer triunfo como local.\nEl Valencia CF llega con mejores sensaciones después de conseguir una victoria fundamental en su visita al Rayo Vallecano. Los dirigidos por Javier Aguirre se impusieron por 0-1, con un gol de Pepelu, y sumaron su segundo triunfo en las últimas tres jornadas de LaLiga.\nEl equipo ocupa el decimoséptimo lugar con 12 puntos , apenas fuera de la zona de descenso. Su balance es de tres victorias, tres empates y siete derrotas, números que reflejan las dificultades que ha tenido para encontrar regularidad durante el campeonato.\nLa principal preocupación del conjunto valencianista está en su rendimiento en Mestalla. Todavía no consigue ganar ante su afición y registra dos empates y cinco derrotas como local. Entre esos resultados destaca el tropiezo por 0-3 frente al Real Madrid.\nSin embargo, el triunfo ante el Rayo representa un impulso para afrontar esta jornada. Además, el cuerpo técnico recupera futbolistas importantes: José Luis Gayà, Arnaut Danjuma y David Otorbi vuelven a estar disponibles para el compromiso.\nEn el ataque, Umar Sadiq y Luis Rioja aparecen como alternativas importantes, mientras que Danjuma podría recuperar protagonismo en el once inicial. Pepelu también llega motivado después de marcar el gol que aseguró los tres puntos en la fecha anterior.\nEl Valencia necesita trasladar su mejoría como visitante a su propio estadio. Ganar ante Osasuna significaría un paso importante para alejarse de los puestos comprometidos y recuperar la confianza de su afición.\nEl CA Osasuna ocupa la decimotercera posición de LaLiga con 15 puntos , después de conseguir cuatro victorias, tres empates y seis derrotas. El conjunto navarro buscará prolongar su buen momento y aprovechar la presión que tendrá el Valencia por conseguir un resultado positivo en casa.\nLos dirigidos por su cuerpo técnico llegan después de vencer 1-0 al Málaga en El Sadar, resultado que les permitió recuperar confianza. Durante noviembre también empataron 1-1 frente al Athletic Club y perdieron 2-1 ante el Deportivo de La Coruña.\nUna de las principales fortalezas de Osasuna está en su rendimiento como local, pero sus actuaciones fuera de Pamplona han sido menos convincentes. Al equipo le cuesta mantener el orden defensivo y sostener los resultados cuando juega lejos de El Sadar.\nEn el apartado ofensivo, Ante Budimir es su principal referente. El delantero suma ocho goles en la temporada y representa la amenaza más importante para la defensa valencianista. Su capacidad para jugar de espaldas, encontrar espacios y definir dentro del área será clave en Mestalla.\nLa baja de Alejandro Catena , quien debe cumplir una sanción, representa un contratiempo para la zaga. Jorge Herrando apunta a ocupar su lugar y acompañar a Enzo Boyomo en el centro de la defensa.\nOsasuna intentará aprovechar los nervios del Valencia y mantener un partido equilibrado. Si consigue controlar los espacios y limitar las",
+          "url": "https://www.marca.com/mx/futbol/mexicanos-mundo/2026/11/28/ver-valencia-vs-osasuna-hora-canal-tv-equipo-javier-aguirre-laliga-2026.html",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Superdeporte",
+          "published_at_raw": "Sat, 28 Nov 2026 03:59:00 GMT",
+          "published_at_utc": "2026-11-28T03:59:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Tárrega y Copete reformulan el mercado del Valencia CF",
+          "summary": "El buen nivel de ambos centrales y el paso adelante en defensa del equipo con Javier Aguirre hacen virar la hoja de ruta hacia la delantera, que continúa con un déficit gigante ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 479,
+          "text": "Cuando Braulio Vázquez aterrizó en el Valencia CF en plena crisis, todas las miradas se centraban en la posición de central como la máxima urgencia y debilidad dentro de la plantilla . El propio director deportivo lo señaló en su presentación, señalando que era lo \"lógico\" y poniendo de manifiesto el hecho de que Pepelu estuviera actuando como central. Pero el gran nivel de César Tárrega y el regreso estelar de José Copete le han dado la vuelta a la situación, con un entrenador mucho más tranquilo con su parcela defensiva.\nCon el mexicano en el banquillo, el conjunto de Mestalla ha mejorado y mucho sus prestaciones atrás. Con él, el Valencia CF ha dejado tres veces la portería a cero en Liga y ha crecido mucho a la hora de defender su portería , en gran parte también por el paso al frente de Tárrega en términos de solidez y porque el nivel de Copete en su retorno fue muy alto. Asimismo, el Vasco conoce bien las prestaciones que puede darle el andaluz.\nGran actución de César Tárrega en el Rayo-Valencia CF / LaLiga\nEn este contexto, ahora el Valencia se siente más protegido atrás, con la opción de un serio Pepelu en la rotación atrás y la veteranía de Mouctar Diakhaby para dosificar a la pareja titular . El gran damnificado ha sido Justin De Haas, que ha retrocedido en la lista de opciones.\nEn cualquier caso, la evolución del Valencia de Aguirre ha sido completamente asimétrica. En defensa el paso al frente ha sido enorme tanto a nivel colectivo individual, pero en términos ofensivos y de producción de juego el equipo continúa siendo demasiado indolente, con muchas dificultades para marcar goles y dar continuidad a tramos de dominio .\nLa contratación del delantero ya era primordial, pero la evolución del equipo la sitúa sin discusión en la cúspide de necesidades con las que acudir a la siguiente ventana de contrataciones. Braulio peina el mercado en busca de un delantero que pueda marcar diferencias y que ayude a corregir el tremendo déficit de gol que arrastra el Valencia CF. Y no solo se quiere un '9', la idea es que el segundo refuerzo sea un futbolista con llegada, un extremo o futbolista de segunda línea con habilidad para el gol , tal y como informó Super el pasado 13 de noviembre.\nEn este escenario aparecen nombres como Artem Dovbyk , de elevado coste y que tendría que romper su cesión con el Bologna, pero por el que se han dado contactos. El ucraniano no es el único candidato a un fichaje que busca corregir lo que, al contrario que con la defensa, no se ha podido mejorar demasiado con los actuales integrantes de la plantilla . El buen nivel de Copete y Tárrega permitirá no diluir la inversión y apostar más fuerte por los refuerzos de ataque.",
+          "url": "https://www.superdeporte.es/valencia-cf/2026/11/28/tarrega-copete-reformulan-mercado-valencia-delantero-136953674.html",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        }
+      ]
+    }
+  },
+  "away": {
+    "team_id": 8371,
+    "name": "Osasuna",
+    "canonical_press_name": "CA Osasuna",
+    "coach": {
+      "current_name": "Jagoba Arrasate",
+      "matches_in_comp": 5,
+      "record_in_comp": "2W-1D-2L",
+      "piste_7_new_coach_active": false,
+      "coach_history": [
+        {
+          "season": "2026/2027",
+          "coach_name": "Jagoba Arrasate",
+          "league": "LaLiga",
+          "wins": 2,
+          "draws": 1,
+          "losses": 2,
+          "points_per_game": 1.4,
+          "win_pct": 0.4
+        },
+        {
+          "season": "2026/2027",
+          "coach_name": "Luis Ramis",
+          "league": "LaLiga",
+          "wins": 2,
+          "draws": 2,
+          "losses": 4,
+          "points_per_game": 1,
+          "win_pct": 0.25
+        },
+        {
+          "season": "2025/2026",
+          "coach_name": "Alessio Lisci",
+          "league": "LaLiga",
+          "wins": 11,
+          "draws": 9,
+          "losses": 18,
+          "points_per_game": 1.11,
+          "win_pct": 0.29
+        },
+        {
+          "season": "2024/2025",
+          "coach_name": "Vicente Moreno",
+          "league": "LaLiga",
+          "wins": 12,
+          "draws": 16,
+          "losses": 10,
+          "points_per_game": 1.37,
+          "win_pct": 0.32
+        },
+        {
+          "season": "2023/2024",
+          "coach_name": "Jagoba Arrasate",
+          "league": "LaLiga",
+          "wins": 12,
+          "draws": 9,
+          "losses": 17,
+          "points_per_game": 1.18,
+          "win_pct": 0.32
+        }
+      ]
+    },
+    "rest_and_fatigue_piste_5": {
+      "hours_since_last_match_all_comps": 163.5,
+      "last_match_all_comps": {
+        "match_id": "5868136",
+        "competition": "LaLiga",
+        "utc_time": "2026-11-22T17:30:00Z",
+        "is_home": true,
+        "opponent": "Málaga",
+        "score": "1 - 0"
+      },
+      "under_96h": false,
+      "recent_14d_matches_count": 1,
+      "line_by_line_minutes_last_midweek": {
+        "applicable": false,
+        "defense_midfield_starters_mins": [],
+        "attack_starters_mins": []
+      }
+    },
+    "season_splits": {
+      "home": {
+        "n": 7,
+        "wdl": "3 - 3 - 1",
+        "win_pct": "43 %",
+        "points_total": 12,
+        "points_per_match": 1.71,
+        "goals": "6 : 4",
+        "avg_gf": 0.86,
+        "avg_ga": 0.57,
+        "btts": "29 %",
+        "cs": "57 %",
+        "fts": "29 %",
+        "h1_goals": "4 : 2",
+        "h1_gf_avg": 0.57,
+        "h1_ga_avg": 0.29,
+        "h1_any": "71 %",
+        "h1_sc_conc": "57 % / 14 %",
+        "h2_goals": "2 : 2",
+        "h2_gf_avg": 0.29,
+        "h2_ga_avg": 0.29,
+        "h2_any": "43 %",
+        "h2_sc_conc": "29 % / 29 %",
+        "gf_dist": {
+          "0": "29 %",
+          "1": "57 %",
+          "2": "14 %",
+          "3": "0 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "57 %",
+          "1": "29 %",
+          "2": "14 %",
+          "3+": "0 %"
+        },
+        "corners_avg_for_against": [
+          4.86,
+          3.43
+        ],
+        "big_chances_avg_for_against": [
+          1.71,
+          1.86
+        ],
+        "yellows_avg": 2.71,
+        "reds_total": 1,
+        "fouls_avg": 16.0
+      },
+      "away": {
+        "n": 6,
+        "wdl": "1 - 0 - 5",
+        "win_pct": "17 %",
+        "points_total": 3,
+        "points_per_match": 0.5,
+        "goals": "7 : 19",
+        "avg_gf": 1.17,
+        "avg_ga": 3.17,
+        "btts": "67 %",
+        "cs": "0 %",
+        "fts": "33 %",
+        "h1_goals": "1 : 7",
+        "h1_gf_avg": 0.17,
+        "h1_ga_avg": 1.17,
+        "h1_any": "100 %",
+        "h1_sc_conc": "17 % / 83 %",
+        "h2_goals": "6 : 12",
+        "h2_gf_avg": 1.0,
+        "h2_ga_avg": 2.0,
+        "h2_any": "100 %",
+        "h2_sc_conc": "50 % / 83 %",
+        "gf_dist": {
+          "0": "33 %",
+          "1": "17 %",
+          "2": "50 %",
+          "3": "0 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "0 %",
+          "1": "17 %",
+          "2": "33 %",
+          "3+": "50 %"
+        },
+        "corners_avg_for_against": [
+          2.33,
+          6.67
+        ],
+        "big_chances_avg_for_against": [
+          1.83,
+          3.5
+        ],
+        "yellows_avg": 2.67,
+        "reds_total": 0,
+        "fouls_avg": 12.5
+      },
+      "total": {
+        "n": 13,
+        "wdl": "4 - 3 - 6",
+        "win_pct": "31 %",
+        "points_total": 15,
+        "points_per_match": 1.15,
+        "goals": "13 : 23",
+        "avg_gf": 1.0,
+        "avg_ga": 1.77,
+        "btts": "46 %",
+        "cs": "31 %",
+        "fts": "31 %",
+        "h1_goals": "5 : 9",
+        "h1_gf_avg": 0.38,
+        "h1_ga_avg": 0.69,
+        "h1_any": "85 %",
+        "h1_sc_conc": "38 % / 46 %",
+        "h2_goals": "8 : 14",
+        "h2_gf_avg": 0.62,
+        "h2_ga_avg": 1.08,
+        "h2_any": "69 %",
+        "h2_sc_conc": "38 % / 54 %",
+        "gf_dist": {
+          "0": "31 %",
+          "1": "38 %",
+          "2": "31 %",
+          "3": "0 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "31 %",
+          "1": "23 %",
+          "2": "23 %",
+          "3+": "23 %"
+        },
+        "corners_avg_for_against": [
+          3.69,
+          4.92
+        ],
+        "big_chances_avg_for_against": [
+          1.77,
+          2.62
+        ],
+        "yellows_avg": 2.69,
+        "reds_total": 1,
+        "fouls_avg": 14.38
+      }
+    },
+    "causal_facts_auto": [
+      {
+        "team": "Osasuna",
+        "num": "3",
+        "fact": "matchs consécutifs en marquant",
+        "why": "Pourquoi : adv. récents : Deportivo A Coruña, Athletic Club, Málaga ; 1.0 gr. occ. créées/m vs 3.3 subies/m ; 1 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Osasuna (Ext.)",
+        "num": "6",
+        "fact": "matchs (ext.) de suite en encaissant",
+        "why": "Pourquoi : adv. récents : Real Betis, Sevilla, Deportivo A Coruña ; 1.8 gr. occ. créées/m vs 3.5 subies/m ; 1 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Osasuna (Ext.)",
+        "num": "5",
+        "fact": "matchs (ext.) de suite sans victoire",
+        "why": "Pourquoi : adv. récents : Real Betis, Sevilla, Deportivo A Coruña ; 1.4 gr. occ. créées/m vs 4.2 subies/m ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Osasuna (Ext.)",
+        "num": "6/6",
+        "fact": "matchs (ext.) avec but en 1re mi-temps (1 M : 7 E)",
+        "why": "Pourquoi : adv. récents : Real Betis, Sevilla, Deportivo A Coruña ; 1.8 gr. occ. créées/m vs 3.5 subies/m ; 1 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Osasuna (Ext.)",
+        "num": "6/7",
+        "fact": "buts marqués (ext.) en 2e mi-temps (1 en 1re MT)",
+        "why": "Pourquoi : montée de pression après la pause et impact du banc ; attention aux 7 but(s) encaissé(s) en 1re MT."
+      },
+      {
+        "team": "Osasuna",
+        "num": "7/10",
+        "fact": "derniers buts encaissés concédés en 2e mi-temps (3 en 1re MT)",
+        "why": "Pourquoi : adv. récents : Deportivo A Coruña, Athletic Club, Málaga ; 1.5 gr. occ. créées/m vs 2.2 subies/m ; 1 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Osasuna",
+        "num": "3.0",
+        "fact": "cartons jaunes/m sur 6 matchs (1 rouge(s), 14.8 fautes/m)",
+        "why": "Pourquoi : duels en retard ; à croiser avec l'arbitre désigné (Piste 8)."
+      }
+    ],
+    "venue_halftime_scores_history": [
+      {
+        "match_id": "5868013",
+        "utc_time": "2026-08-27T18:30:00.000Z",
+        "opponent": "Celta Vigo",
+        "ht_score": "0 - 1",
+        "ft_score": "2 - 1"
+      },
+      {
+        "match_id": "5868041",
+        "utc_time": "2026-09-06T16:30:00.000Z",
+        "opponent": "Deportivo Alavés",
+        "ht_score": "0 - 2",
+        "ft_score": "2 - 5"
+      },
+      {
+        "match_id": "5868062",
+        "utc_time": "2026-09-16T17:00:00.000Z",
+        "opponent": "Atlético Madrid",
+        "ht_score": "0 - 1",
+        "ft_score": "0 - 4"
+      },
+      {
+        "match_id": "5868082",
+        "utc_time": "2026-10-11T16:30:00.000Z",
+        "opponent": "Real Betis",
+        "ht_score": "0 - 2",
+        "ft_score": "2 - 5"
+      },
+      {
+        "match_id": "5868109",
+        "utc_time": "2026-10-26T20:00:00.000Z",
+        "opponent": "Sevilla",
+        "ht_score": "0 - 1",
+        "ft_score": "0 - 2"
+      },
+      {
+        "match_id": "5868113",
+        "utc_time": "2026-11-02T20:00:00.000Z",
+        "opponent": "Deportivo A Coruña",
+        "ht_score": "1 - 0",
+        "ft_score": "1 - 2"
+      }
+    ],
+    "last_5_league_matches": [
+      {
+        "tag": "M-1",
+        "match_id": "5868136",
+        "utc_time": "2026-11-22T17:30:00.000Z",
+        "is_home": true,
+        "opponent": "Málaga",
+        "ht_score": "1 - 0",
+        "ft_score": "1 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-4-2",
+        "xg_for": 1.23,
+        "xg_against": 0.64,
+        "xgot_for": 0.96,
+        "xgot_against": 0.0,
+        "big_chances_for": 2,
+        "big_chances_against": 2,
+        "shots_total_for_against": [
+          11,
+          5
+        ],
+        "shots_on_target_for_against": [
+          2,
+          0
+        ],
+        "shots_blocked_for_against": [
+          6,
+          1
+        ],
+        "corners_for_against": [
+          4,
+          1
+        ],
+        "red_cards_for_against": [
+          1,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Sergio Herrera",
+          "saves": 0,
+          "goals_prevented": null
+        },
+        "minute_events_summary": [
+          "20' But Équipe: Ante Budimir",
+          "90 + 2' Rouge Équipe: Alejandro Catena"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-2",
+        "match_id": "5868126",
+        "utc_time": "2026-11-07T17:30:00.000Z",
+        "is_home": true,
+        "opponent": "Athletic Club",
+        "ht_score": "0 - 0",
+        "ft_score": "1 - 1",
+        "formation_team": "4-3-3",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 0.65,
+        "xg_against": 2.28,
+        "xgot_for": 0.54,
+        "xgot_against": 1.69,
+        "big_chances_for": 0,
+        "big_chances_against": 4,
+        "shots_total_for_against": [
+          17,
+          16
+        ],
+        "shots_on_target_for_against": [
+          5,
+          4
+        ],
+        "shots_blocked_for_against": [
+          4,
+          5
+        ],
+        "corners_for_against": [
+          6,
+          4
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Aitor Fernández",
+          "saves": 3,
+          "goals_prevented": 0.69
+        },
+        "minute_events_summary": [
+          "84' But Adv.: Nico Williams",
+          "90' But Équipe: Alejandro Catena"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-3",
+        "match_id": "5868113",
+        "utc_time": "2026-11-02T20:00:00.000Z",
+        "is_home": false,
+        "opponent": "Deportivo A Coruña",
+        "ht_score": "1 - 0",
+        "ft_score": "1 - 2",
+        "formation_team": "4-3-3",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 1.14,
+        "xg_against": 2.35,
+        "xgot_for": 1.07,
+        "xgot_against": 2.94,
+        "big_chances_for": 1,
+        "big_chances_against": 4,
+        "shots_total_for_against": [
+          11,
+          18
+        ],
+        "shots_on_target_for_against": [
+          2,
+          7
+        ],
+        "shots_blocked_for_against": [
+          4,
+          3
+        ],
+        "corners_for_against": [
+          2,
+          8
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Sergio Herrera",
+          "saves": 5,
+          "goals_prevented": 0.94
+        },
+        "minute_events_summary": [
+          "32' But Équipe: Ante Budimir",
+          "64' But Adv.: Mario Soriano",
+          "87' But Adv.: Bil Nsongo"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-4",
+        "match_id": "5868109",
+        "utc_time": "2026-10-26T20:00:00.000Z",
+        "is_home": false,
+        "opponent": "Sevilla",
+        "ht_score": "0 - 1",
+        "ft_score": "0 - 2",
+        "formation_team": "4-3-3",
+        "formation_opp": "4-4-2",
+        "xg_for": 0.61,
+        "xg_against": 1.17,
+        "xgot_for": 0.03,
+        "xgot_against": 1.24,
+        "big_chances_for": 1,
+        "big_chances_against": 0,
+        "shots_total_for_against": [
+          10,
+          17
+        ],
+        "shots_on_target_for_against": [
+          2,
+          7
+        ],
+        "shots_blocked_for_against": [
+          4,
+          3
+        ],
+        "corners_for_against": [
+          4,
+          7
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Aitor Fernández",
+          "saves": 5,
+          "goals_prevented": -0.76
+        },
+        "minute_events_summary": [
+          "24' But Adv.: Isaac Romero",
+          "82' But Adv.: Félix Correia"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-5",
+        "match_id": "5868097",
+        "utc_time": "2026-10-18T12:00:00.000Z",
+        "is_home": true,
+        "opponent": "Racing Santander",
+        "ht_score": "1 - 0",
+        "ft_score": "2 - 0",
+        "formation_team": "4-3-3",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 3.65,
+        "xg_against": 0.28,
+        "xgot_for": 4.52,
+        "xgot_against": 0.01,
+        "big_chances_for": 3,
+        "big_chances_against": 0,
+        "shots_total_for_against": [
+          20,
+          9
+        ],
+        "shots_on_target_for_against": [
+          7,
+          1
+        ],
+        "shots_blocked_for_against": [
+          4,
+          3
+        ],
+        "corners_for_against": [
+          7,
+          4
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          1,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Aitor Fernández",
+          "saves": 1,
+          "goals_prevented": 0.01
+        },
+        "minute_events_summary": [
+          "9' But Équipe: Ante Budimir (Pen.)",
+          "88' But Équipe: Asier Osambela"
+        ],
+        "suspect_flag": true
+      }
+    ],
+    "pressure_summary_last_5_6": {
+      "matches_analyzed": 6,
+      "matches": [
+        {
+          "match_id": "5868082",
+          "venue": "Ext.",
+          "opponent": "Real Betis",
+          "score": "2 - 5",
+          "h1_team_vs_opp": [
+            11.5,
+            51.7
+          ],
+          "h2_team_vs_opp": [
+            42.5,
+            32.0
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 2.4,
+              "opp_pressure": 49.8,
+              "intensity": 44.9
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 22.1,
+              "opp_pressure": 41.7,
+              "intensity": 48.3
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 9.9,
+              "opp_pressure": 63.6,
+              "intensity": 59.9
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 70.0,
+              "opp_pressure": 33.0,
+              "intensity": 73.7
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 15.4,
+              "opp_pressure": 43.7,
+              "intensity": 48.2
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 42.0,
+              "opp_pressure": 19.4,
+              "intensity": 47.2
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5868097",
+          "venue": "Dom.",
+          "opponent": "Racing Santander",
+          "score": "2 - 0",
+          "h1_team_vs_opp": [
+            34.0,
+            23.5
+          ],
+          "h2_team_vs_opp": [
+            38.3,
+            23.6
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 55.7,
+              "opp_pressure": 4.7,
+              "intensity": 51.4
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 7.8,
+              "opp_pressure": 32.3,
+              "intensity": 31.8
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 38.6,
+              "opp_pressure": 33.6,
+              "intensity": 54.0
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 37.7,
+              "opp_pressure": 7.7,
+              "intensity": 36.5
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 44.7,
+              "opp_pressure": 33.4,
+              "intensity": 57.2
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 32.6,
+              "opp_pressure": 29.7,
+              "intensity": 46.3
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5868109",
+          "venue": "Ext.",
+          "opponent": "Sevilla",
+          "score": "0 - 2",
+          "h1_team_vs_opp": [
+            17.3,
+            41.0
+          ],
+          "h2_team_vs_opp": [
+            20.6,
+            37.0
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 36.0,
+              "opp_pressure": 28.4,
+              "intensity": 48.6
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 14.6,
+              "opp_pressure": 35.2,
+              "intensity": 41.9
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 1.1,
+              "opp_pressure": 59.4,
+              "intensity": 53.3
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 23.4,
+              "opp_pressure": 24.8,
+              "intensity": 39.6
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 22.0,
+              "opp_pressure": 36.2,
+              "intensity": 47.2
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 16.4,
+              "opp_pressure": 50.2,
+              "intensity": 58.9
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5868113",
+          "venue": "Ext.",
+          "opponent": "Deportivo A Coruña",
+          "score": "1 - 2",
+          "h1_team_vs_opp": [
+            27.5,
+            39.7
+          ],
+          "h2_team_vs_opp": [
+            12.2,
+            56.5
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 2.2,
+              "opp_pressure": 61.7,
+              "intensity": 57.2
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 40.6,
+              "opp_pressure": 27.0,
+              "intensity": 50.9
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 39.7,
+              "opp_pressure": 30.6,
+              "intensity": 53.6
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 26.3,
+              "opp_pressure": 45.0,
+              "intensity": 51.1
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 4.8,
+              "opp_pressure": 59.7,
+              "intensity": 54.9
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 5.4,
+              "opp_pressure": 64.8,
+              "intensity": 59.3
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5868126",
+          "venue": "Dom.",
+          "opponent": "Athletic Club",
+          "score": "1 - 1",
+          "h1_team_vs_opp": [
+            29.2,
+            22.4
+          ],
+          "h2_team_vs_opp": [
+            26.2,
+            50.3
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 9.1,
+              "opp_pressure": 26.4,
+              "intensity": 29.5
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 33.7,
+              "opp_pressure": 21.4,
+              "intensity": 42.2
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 44.8,
+              "opp_pressure": 19.3,
+              "intensity": 51.1
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 8.3,
+              "opp_pressure": 47.4,
+              "intensity": 46.7
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 31.7,
+              "opp_pressure": 50.0,
+              "intensity": 61.9
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 38.6,
+              "opp_pressure": 53.4,
+              "intensity": 63.8
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5868136",
+          "venue": "Dom.",
+          "opponent": "Málaga",
+          "score": "1 - 0",
+          "h1_team_vs_opp": [
+            35.7,
+            14.5
+          ],
+          "h2_team_vs_opp": [
+            15.4,
+            28.1
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 8.1,
+              "opp_pressure": 7.6,
+              "intensity": 12.7
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 47.9,
+              "opp_pressure": 21.4,
+              "intensity": 53.8
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 51.2,
+              "opp_pressure": 14.4,
+              "intensity": 57.7
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 40.9,
+              "opp_pressure": 14.2,
+              "intensity": 44.9
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 5.0,
+              "opp_pressure": 28.2,
+              "intensity": 27.6
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 0.2,
+              "opp_pressure": 42.1,
+              "intensity": 36.9
+            }
+          ],
+          "red_cards": {
+            "home_min": 90,
+            "away_min": null
+          }
+        }
+      ],
+      "piste_19_post_score_behavior": {
+        "after_conceding_first": [
+          "vs Real Betis (2-5, 1er but encaissé 10')",
+          "vs Sevilla (0-2, 1er but encaissé 24')",
+          "vs Athletic Club (1-1, 1er but encaissé 84')"
+        ],
+        "when_leading_by_2_plus": [
+          "vs Racing Santander (menant +2 à la 88', final 2-0)"
+        ]
+      }
+    },
+    "game_phase_breakdown_season": {
+      "matches_with_shotmap": 13,
+      "attack": {
+        "open_play_and_fastbreak": {
+          "goals": 7,
+          "shots": 95,
+          "xg": 9.26,
+          "xgot": 8.13,
+          "goal_share_pct": 53.8
+        },
+        "set_pieces": {
+          "goals": 2,
+          "shots": 47,
+          "xg": 6.59,
+          "xgot": 4.85,
+          "goal_share_pct": 15.4
+        },
+        "penalties": {
+          "goals": 4,
+          "shots": 4,
+          "xg": 3.15,
+          "xgot": 3.2,
+          "goal_share_pct": 30.8
+        },
+        "own_goals": {
+          "goals": 0,
+          "goal_share_pct": 0.0
+        }
+      },
+      "defense": {
+        "open_play_and_fastbreak": {
+          "goals": 19,
+          "shots": 120,
+          "xg": 15.87,
+          "xgot": 17.92,
+          "goal_share_pct": 82.6
+        },
+        "set_pieces": {
+          "goals": 2,
+          "shots": 53,
+          "xg": 3.29,
+          "xgot": 0.59,
+          "goal_share_pct": 8.7
+        },
+        "penalties": {
+          "goals": 1,
+          "shots": 1,
+          "xg": 0.79,
+          "xgot": 0.86,
+          "goal_share_pct": 4.3
+        },
+        "own_goals": {
+          "goals": 1,
+          "goal_share_pct": 4.3
+        }
+      },
+      "unknown_situations": [],
+      "goals_accounting_check": {
+        "gf_records": 13,
+        "gf_shotmap": 13,
+        "ga_records": 23,
+        "ga_shotmap": 23,
+        "exact_match": true
+      }
+    },
+    "piste_21b_shooting_form": {
+      "window": "last_5_league",
+      "per_match": [
+        {
+          "tag": "M-1",
+          "match_id": "5868136",
+          "opponent": "Málaga",
+          "shots": 11,
+          "on_target": 8,
+          "xg_pre_shot": 1.35,
+          "xgot_post_shot": 0.96,
+          "goals": 1,
+          "shot_quality_delta": -0.38,
+          "conversion_delta": 0.04
+        },
+        {
+          "tag": "M-2",
+          "match_id": "5868126",
+          "opponent": "Athletic Club",
+          "shots": 17,
+          "on_target": 9,
+          "xg_pre_shot": 0.65,
+          "xgot_post_shot": 0.54,
+          "goals": 1,
+          "shot_quality_delta": -0.11,
+          "conversion_delta": 0.46
+        },
+        {
+          "tag": "M-3",
+          "match_id": "5868113",
+          "opponent": "Deportivo A Coruña",
+          "shots": 11,
+          "on_target": 6,
+          "xg_pre_shot": 1.14,
+          "xgot_post_shot": 1.07,
+          "goals": 1,
+          "shot_quality_delta": -0.07,
+          "conversion_delta": -0.07
+        },
+        {
+          "tag": "M-4",
+          "match_id": "5868109",
+          "opponent": "Sevilla",
+          "shots": 10,
+          "on_target": 6,
+          "xg_pre_shot": 0.61,
+          "xgot_post_shot": 0.03,
+          "goals": 0,
+          "shot_quality_delta": -0.59,
+          "conversion_delta": -0.03
+        },
+        {
+          "tag": "M-5",
+          "match_id": "5868097",
+          "opponent": "Racing Santander",
+          "shots": 20,
+          "on_target": 10,
+          "xg_pre_shot": 4.65,
+          "xgot_post_shot": 4.52,
+          "goals": 2,
+          "shot_quality_delta": -0.13,
+          "conversion_delta": -2.52
+        }
+      ],
+      "aggregate": {
+        "shots": 69,
+        "on_target": 39,
+        "xg_pre_shot": 8.4,
+        "xgot_post_shot": 7.12,
+        "goals": 5,
+        "shot_quality_delta": -1.27,
+        "conversion_delta": -2.12
+      },
+      "top_clinical_shooters": [
+        {
+          "player_id": 251269,
+          "name": "Ante Budimir",
+          "shots": 17,
+          "on_target": 9,
+          "xg": 2.49,
+          "xgot": 2.63,
+          "goals": 3,
+          "delta_xgot_minus_xg": 0.14,
+          "delta_goals_minus_xg": 0.51
+        },
+        {
+          "player_id": 1431121,
+          "name": "Asier Osambela",
+          "shots": 5,
+          "on_target": 3,
+          "xg": 0.67,
+          "xgot": 0.97,
+          "goals": 1,
+          "delta_xgot_minus_xg": 0.29,
+          "delta_goals_minus_xg": 0.33
+        },
+        {
+          "player_id": 814663,
+          "name": "Alejandro Catena",
+          "shots": 4,
+          "on_target": 3,
+          "xg": 0.87,
+          "xgot": 1.33,
+          "goals": 1,
+          "delta_xgot_minus_xg": 0.45,
+          "delta_goals_minus_xg": 0.13
+        }
+      ],
+      "top_wasteful_shooters": [
+        {
+          "player_id": 1242139,
+          "name": "Jonathan Dubasin",
+          "shots": 5,
+          "on_target": 4,
+          "xg": 2.24,
+          "xgot": 1.6,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.64,
+          "delta_goals_minus_xg": -2.24
+        },
+        {
+          "player_id": 574624,
+          "name": "Enrique Barja",
+          "shots": 3,
+          "on_target": 3,
+          "xg": 0.68,
+          "xgot": 0.34,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.35,
+          "delta_goals_minus_xg": -0.68
+        },
+        {
+          "player_id": 303879,
+          "name": "Lucas Torró",
+          "shots": 6,
+          "on_target": 5,
+          "xg": 0.22,
+          "xgot": 0.0,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.22,
+          "delta_goals_minus_xg": -0.22
+        }
+      ]
+    },
+    "tactical_and_1v1_duels_last_3": {
+      "formation_frequent": "4-3-3",
+      "key_attackers_creators": [
+        {
+          "player_id": 262592,
+          "name": "Moi Gómez",
+          "position": "mid",
+          "mins": 240,
+          "chances_created": 2,
+          "xa": 0.31,
+          "successful_dribbles": 6,
+          "was_fouled": 7,
+          "dispossessed": 2,
+          "dribbled_past": 2,
+          "ground_duels_won": 19,
+          "fouls_committed": 7,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 574624,
+          "name": "Enrique Barja",
+          "position": "att",
+          "mins": 76,
+          "chances_created": 2,
+          "xa": 0.34,
+          "successful_dribbles": 4,
+          "was_fouled": 1,
+          "dispossessed": 1,
+          "dribbled_past": 1,
+          "ground_duels_won": 5,
+          "fouls_committed": 1,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1169596,
+          "name": "Raúl Moro",
+          "position": "att",
+          "mins": 162,
+          "chances_created": 2,
+          "xa": 0.08,
+          "successful_dribbles": 4,
+          "was_fouled": 0,
+          "dispossessed": 0,
+          "dribbled_past": 1,
+          "ground_duels_won": 6,
+          "fouls_committed": 0,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 251269,
+          "name": "Ante Budimir",
+          "position": "att",
+          "mins": 244,
+          "chances_created": 0,
+          "xa": 0.08,
+          "successful_dribbles": 2,
+          "was_fouled": 3,
+          "dispossessed": 4,
+          "dribbled_past": 0,
+          "ground_duels_won": 8,
+          "fouls_committed": 5,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 921825,
+          "name": "Jon Moncayola",
+          "position": "mid",
+          "mins": 236,
+          "chances_created": 3,
+          "xa": 0.1,
+          "successful_dribbles": 0,
+          "was_fouled": 2,
+          "dispossessed": 0,
+          "dribbled_past": 8,
+          "ground_duels_won": 6,
+          "fouls_committed": 4,
+          "yellow_cards": 1,
+          "red_cards": 0
+        }
+      ],
+      "key_defenders_pivots": [
+        {
+          "player_id": 763970,
+          "name": "Valentin Rosier",
+          "position": "def",
+          "mins": 269,
+          "chances_created": 4,
+          "xa": 0.26,
+          "successful_dribbles": 7,
+          "was_fouled": 1,
+          "dispossessed": 1,
+          "dribbled_past": 2,
+          "ground_duels_won": 21,
+          "fouls_committed": 6,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 262592,
+          "name": "Moi Gómez",
+          "position": "mid",
+          "mins": 240,
+          "chances_created": 2,
+          "xa": 0.31,
+          "successful_dribbles": 6,
+          "was_fouled": 7,
+          "dispossessed": 2,
+          "dribbled_past": 2,
+          "ground_duels_won": 19,
+          "fouls_committed": 7,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 921825,
+          "name": "Jon Moncayola",
+          "position": "mid",
+          "mins": 236,
+          "chances_created": 3,
+          "xa": 0.1,
+          "successful_dribbles": 0,
+          "was_fouled": 2,
+          "dispossessed": 0,
+          "dribbled_past": 8,
+          "ground_duels_won": 6,
+          "fouls_committed": 4,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1323398,
+          "name": "Abel Bretones",
+          "position": "def",
+          "mins": 180,
+          "chances_created": 3,
+          "xa": 0.18,
+          "successful_dribbles": 3,
+          "was_fouled": 2,
+          "dispossessed": 2,
+          "dribbled_past": 2,
+          "ground_duels_won": 12,
+          "fouls_committed": 3,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 814663,
+          "name": "Alejandro Catena",
+          "position": "def",
+          "mins": 270,
+          "chances_created": 1,
+          "xa": 0.0,
+          "successful_dribbles": 0,
+          "was_fouled": 1,
+          "dispossessed": 0,
+          "dribbled_past": 0,
+          "ground_duels_won": 7,
+          "fouls_committed": 8,
+          "yellow_cards": 3,
+          "red_cards": 1
+        }
+      ],
+      "crosses_and_wing_share": {
+        "avg_crosses_per_match": 23.7,
+        "cross_accuracy_pct": 31.0
+      }
+    },
+    "defensive_anchors_season_audit": {
+      "total_league_matches": 13,
+      "anchors": [
+        {
+          "player_id": 814663,
+          "name": "Alejandro Catena",
+          "role": "DEF",
+          "starts_in_comp": 12,
+          "mins_in_comp": 1080,
+          "starts_share_pct": 92.3,
+          "available_today": false
+        },
+        {
+          "player_id": 921825,
+          "name": "Jon Moncayola",
+          "role": "MID",
+          "starts_in_comp": 12,
+          "mins_in_comp": 953,
+          "starts_share_pct": 92.3,
+          "available_today": true
+        },
+        {
+          "player_id": 1323398,
+          "name": "Abel Bretones",
+          "role": "DEF",
+          "starts_in_comp": 10,
+          "mins_in_comp": 900,
+          "starts_share_pct": 76.9,
+          "available_today": false
+        },
+        {
+          "player_id": 262592,
+          "name": "Moi Gómez",
+          "role": "MID",
+          "starts_in_comp": 9,
+          "mins_in_comp": 700,
+          "starts_share_pct": 69.2,
+          "available_today": true
+        },
+        {
+          "player_id": 1614872,
+          "name": "Iñigo Arguibide",
+          "role": "DEF",
+          "starts_in_comp": 8,
+          "mins_in_comp": 629,
+          "starts_share_pct": 61.5,
+          "available_today": true
+        },
+        {
+          "player_id": 683762,
+          "name": "Sergio Herrera",
+          "role": "GK",
+          "starts_in_comp": 7,
+          "mins_in_comp": 630,
+          "starts_share_pct": 53.8,
+          "available_today": true
+        },
+        {
+          "player_id": 1187734,
+          "name": "Flavien Boyomo",
+          "role": "DEF",
+          "starts_in_comp": 7,
+          "mins_in_comp": 600,
+          "starts_share_pct": 53.8,
+          "available_today": true
+        },
+        {
+          "player_id": 1323863,
+          "name": "Iker Muñoz",
+          "role": "MID",
+          "starts_in_comp": 7,
+          "mins_in_comp": 588,
+          "starts_share_pct": 53.8,
+          "available_today": true
+        },
+        {
+          "player_id": 213471,
+          "name": "Aitor Fernández",
+          "role": "GK",
+          "starts_in_comp": 6,
+          "mins_in_comp": 540,
+          "starts_share_pct": 46.2,
+          "available_today": false
+        },
+        {
+          "player_id": 1603025,
+          "name": "Rockson Yeboah",
+          "role": "DEF",
+          "starts_in_comp": 2,
+          "mins_in_comp": 180,
+          "starts_share_pct": 15.4,
+          "available_today": false
+        }
+      ]
+    },
+    "squad_and_availability": {
+      "top_season_producers": [
+        {
+          "player_id": 251269,
+          "name": "Ante Budimir",
+          "role": "att",
+          "goals": 9,
+          "assists": 0,
+          "rating": 7.31,
+          "starts": 11,
+          "mins": 1016,
+          "available_today": true
+        },
+        {
+          "player_id": 814663,
+          "name": "Alejandro Catena",
+          "role": "def",
+          "goals": 1,
+          "assists": 1,
+          "rating": 6.5,
+          "starts": 12,
+          "mins": 1080,
+          "available_today": false
+        },
+        {
+          "player_id": 262592,
+          "name": "Moi Gómez",
+          "role": "mid",
+          "goals": 0,
+          "assists": 2,
+          "rating": 7.13,
+          "starts": 9,
+          "mins": 716,
+          "available_today": true
+        },
+        {
+          "player_id": 384413,
+          "name": "Rubén García",
+          "role": "att",
+          "goals": 0,
+          "assists": 1,
+          "rating": 6.87,
+          "starts": 10,
+          "mins": 772,
+          "available_today": true
+        },
+        {
+          "player_id": 1323398,
+          "name": "Abel Bretones",
+          "role": "def",
+          "goals": 0,
+          "assists": 0,
+          "rating": 6.65,
+          "starts": 10,
+          "mins": 979,
+          "available_today": false
+        },
+        {
+          "player_id": 921825,
+          "name": "Jon Moncayola",
+          "role": "mid",
+          "goals": 0,
+          "assists": 0,
+          "rating": 6.58,
+          "starts": 12,
+          "mins": 972,
+          "available_today": true
+        },
+        {
+          "player_id": 1323863,
+          "name": "Iker Muñoz",
+          "role": "mid",
+          "goals": 0,
+          "assists": 0,
+          "rating": 6.52,
+          "starts": 7,
+          "mins": 674,
+          "available_today": true
+        },
+        {
+          "player_id": 1614872,
+          "name": "Iñigo Arguibide",
+          "role": "def",
+          "goals": 0,
+          "assists": 0,
+          "rating": 6.26,
+          "starts": 8,
+          "mins": 666,
+          "available_today": true
+        }
+      ],
+      "unavailable_fotmob": [
+        {
+          "player_id": 1752349,
+          "name": "Asier Bonel",
+          "type": "injury",
+          "expected_return": "Doubtful",
+          "season_rating": null,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 213471,
+          "name": "Aitor Fernández",
+          "type": "injury",
+          "expected_return": "Late December 2026",
+          "season_rating": 6.65,
+          "starts_in_comp": 6
+        },
+        {
+          "player_id": 1323398,
+          "name": "Abel Bretones",
+          "type": "injury",
+          "expected_return": "About 1-2 weeks",
+          "season_rating": 6.65,
+          "starts_in_comp": 10
+        },
+        {
+          "player_id": 814663,
+          "name": "Alejandro Catena",
+          "type": "suspension",
+          "expected_return": "Late November 2026",
+          "season_rating": 6.5,
+          "starts_in_comp": 12
+        },
+        {
+          "player_id": 1603025,
+          "name": "Rockson Yeboah",
+          "type": "injury",
+          "expected_return": "Early January 2027",
+          "season_rating": 6.38,
+          "starts_in_comp": 2
+        }
+      ],
+      "predicted_or_official_lineup": {
+        "lineup_type": "predicted",
+        "formation": "4-2-3-1",
+        "starters": [
+          {
+            "player_id": 683762,
+            "name": "Sergio Herrera",
+            "position_id": 11,
+            "shirt_number": "1"
+          },
+          {
+            "player_id": 763970,
+            "name": "Valentin Rosier",
+            "position_id": 32,
+            "shirt_number": "19"
+          },
+          {
+            "player_id": 1098365,
+            "name": "Jorge Herrando",
+            "position_id": 34,
+            "shirt_number": "5"
+          },
+          {
+            "player_id": 1187734,
+            "name": "Flavien Boyomo",
+            "position_id": 36,
+            "shirt_number": "22"
+          },
+          {
+            "player_id": 488718,
+            "name": "Diego Rico",
+            "position_id": 38,
+            "shirt_number": "15"
+          },
+          {
+            "player_id": 921825,
+            "name": "Jon Moncayola",
+            "position_id": 64,
+            "shirt_number": "7"
+          },
+          {
+            "player_id": 262592,
+            "name": "Moi Gómez",
+            "position_id": 66,
+            "shirt_number": "16"
+          },
+          {
+            "player_id": 384413,
+            "name": "Rubén García",
+            "position_id": 83,
+            "shirt_number": "14"
+          },
+          {
+            "player_id": 1054786,
+            "name": "Aimar Oroz",
+            "position_id": 85,
+            "shirt_number": "10"
+          },
+          {
+            "player_id": 574624,
+            "name": "Enrique Barja",
+            "position_id": 87,
+            "shirt_number": "11"
+          },
+          {
+            "player_id": 251269,
+            "name": "Ante Budimir",
+            "position_id": 115,
+            "shirt_number": "17"
+          }
+        ],
+        "bench": []
+      },
+      "piste_20_workload_flags": [
+        {
+          "player_id": 763970,
+          "name": "Valentin Rosier",
+          "last_3_league_mins": 269,
+          "season_mins": 451
+        },
+        {
+          "player_id": 1187734,
+          "name": "Flavien Boyomo",
+          "last_3_league_mins": 270,
+          "season_mins": 651
+        }
+      ],
+      "piste_21a_disciplinary_risks": [
+        {
+          "player_id": 763970,
+          "name": "Valentin Rosier",
+          "last_3_fouls": 6,
+          "last_3_yellows": 0,
+          "last_3_dribbled_past": 2,
+          "referee_yellows_per_match": 4.05
+        },
+        {
+          "player_id": 262592,
+          "name": "Moi Gómez",
+          "last_3_fouls": 7,
+          "last_3_yellows": 1,
+          "last_3_dribbled_past": 2,
+          "referee_yellows_per_match": 4.05
+        },
+        {
+          "player_id": 921825,
+          "name": "Jon Moncayola",
+          "last_3_fouls": 4,
+          "last_3_yellows": 1,
+          "last_3_dribbled_past": 8,
+          "referee_yellows_per_match": 4.05
+        },
+        {
+          "player_id": 814663,
+          "name": "Alejandro Catena",
+          "last_3_fouls": 8,
+          "last_3_yellows": 3,
+          "last_3_dribbled_past": 0,
+          "referee_yellows_per_match": 4.05
+        }
+      ]
+    },
+    "local_press": {
+      "status": "OK",
+      "city": "Pamplona",
+      "articles": [
+        {
+          "media_source": "MARCA",
+          "published_at_raw": "Sat, 28 Nov 2026 22:14:00 GMT",
+          "published_at_utc": "2026-11-28T22:14:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Braulio se reencuentra con su Osasuna: Arrasate y Budimir amenazan al Valencia en Mestalla",
+          "summary": "El actual director deportivo blanquinegro mide fuerzas ante el club que levantó tras el descenso, hoy dirigido por el técnico vasco, mientras el delantero croata, el fichaje más caro de la historia ro",
+          "quotes": "« Si llegamos a buen puerto será con este capitán y, si nos hundimos, nos hundiremos con este capitán »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 694,
+          "text": "El actual director deportivo blanquinegro mide fuerzas ante el club que levantó tras el descenso, hoy dirigido por el técnico vasco, mientras el delantero croata, el fichaje más caro de la historia rojilla, amenaza arriba\n\"Si llegamos a buen puerto será con este capitán y, si nos hundimos, nos hundiremos con este capitán\". Braulio Vázquez pronunció esa frase en noviembre de 2021 , en plena tormenta de resultados, para blindar a Jagoba Arrasate cuando más se dudaba de él. Cinco años después, el capitán está en el otro barco. Arrasate dirige de nuevo a Osasuna y llega a Mestalla para medirse al Valencia , donde ahora trabaja el ejecutivo que lo sostuvo.\nOsasuna se presenta en el estadio valencianista como el mejor espejo del trabajo de Braulio . El dirigente gallego se enfrenta a un equipo construido en buena medida por él mismo: el club que levantó tras el descenso y devolvió a Europa . En su plantilla siguen apareciendo algunas de sus decisiones más importantes, empezando por Ante Budimir , la gran amenaza rojilla y probablemente el fichaje más emblemático de su etapa en Pamplona . Y en el banquillo está el entrenador con el que formó la sociedad que cambió la historia reciente de Osasuna .\nSi llegamos a buen puerto será con este capitán y, si nos hundimos, nos hundiremos con este capitán\nBraulio dejó Osasuna el pasado septiembre para regresar al Valencia , que abonó su cláusula de rescisión de 290.000 euros . Volvía a una casa conocida, porque ya había sido director deportivo valencianista entre 2010 y 2013 .\nHabía aterrizado en Pamplona en 2017 , procedente del Valladolid , con el equipo recién descendido a Segunda . Lo que vino después fue el ascenso a Primera en 2019 , varias temporadas de consolidación en la élite, la final de la Copa del Rey de 2023 , la clasificación para la Conference League y la participación en la Supercopa de España . En ese ciclo firmó 64 fichajes y cinco entrenadores .\nDe todos esos técnicos, ninguno marcó tanto su etapa como Arrasate . Braulio apostó por el entrenador vasco en 2018 , después de un primer curso sin ascenso, y mantuvo su confianza incluso en los momentos de mayor dificultad. Fue uno de los grandes aciertos de su mandato: ascenso a Primera , seis temporadas consecutivas con Arrasate al frente, una final de Copa y el billete europeo .\nAquella defensa pública de noviembre de 2021 simbolizó una política de estabilidad poco habitual en el fútbol profesional , y los resultados posteriores le dieron la razón. La confianza de Braulio se vio recompensada con algunos de los mejores años de la historia reciente del club navarro. La transformación de Osasuna quedó ligada a dos nombres inseparables: el suyo en los despachos y el de Arrasate en el banquillo. En Mestalla se encontrarán en bandos opuestos.\nSobre el césped, es imposible no girar la mirada a Budimir . Braulio impulsó la llegada del delantero croata en 2020 . El club llevaba tiempo siguiéndolo, y su director deportivo esperó con paciencia a que el mercado le abriera una oportunidad para lanzarse a por él, según explicaría años después. La operación se cerró primero como una cesión por 270.000 euros , con la incorporación de Marc Cardona al Mallorca como parte del acuerdo. Después Osasuna ejecutó la opción de compra de ocho millones de euros , y Budimir se convirtió en el fichaje más caro de la historia del club.\nSé que como en Osasuna no voy a estar en ningún sitio\nEl croata no es la única huella de Braulio . Durante su etapa también cerró operaciones que marcaron el crecimiento rojillo, como las de Chimy Ávila , Rubén García , Sergio Herrera y Lucas Torró .\nEl reencuentro llega también a los palcos. José Antonio Prieto 'Cata' actual director deportivo de Osasuna , fue durante años la mano derecha de Braulio. Coincidieron en Valladolid y desde 2017 trabajaron juntos en Pamplona . Cuando Braulio se marchó al Valencia , Cata asumió la dirección deportiva rojilla.\nLa relación entre ambos va mucho más allá de lo profesional, y los dos",
+          "url": "https://www.marca.com/futbol/valencia/2026/11/29/braulio-reencuentra-osasuna-arrasate-budimir-amenazan-valencia-mestalla.html",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "MARCA",
+          "published_at_raw": "Sat, 28 Nov 2026 08:39:00 GMT",
+          "published_at_utc": "2026-11-28T08:39:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Dónde ver Valencia vs Osasuna: Hora y canal TV para el equipo de Javier Aguirre en la LaLiga 2026",
+          "summary": "El Valencia parte con una ligera ventaja por su condición de local y la recuperación de varios futbolistas importantes.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 641,
+          "text": "El Valencia parte con una ligera ventaja por su condición de local y la recuperación de varios futbolistas importantes.\nEl Valencia CF recibe al CA Osasuna este domingo 29 de noviembre de 2026 , en el partido correspondiente a la Jornada 14 de LaLiga 2026-27 .\nEl conjunto dirigido por Javier Aguirre afronta un compromiso importante en su lucha por alejarse de la zona de descenso. Los valencianistas ocupan el puesto 17 con 12 puntos y necesitan aprovechar la localía para conseguir una victoria que todavía se les resiste en Mestalla durante esta temporada.\nEnfrente estará un Osasuna que marcha en la decimotercera posición con 15 unidades. Los navarros también llegan después de ganar en la jornada anterior y buscarán aprovechar las dificultades de su rival en casa para sumar puntos fuera de Pamplona.\nEl técnico mexicano será uno de los protagonistas del encuentro. Desde su llegada al banquillo valencianista en septiembre, ha conseguido mejorar los resultados del equipo y sacarlo de los últimos puestos de la clasificación. Ahora tendrá el reto de conseguir su primer triunfo como local.\nEl Valencia CF llega con mejores sensaciones después de conseguir una victoria fundamental en su visita al Rayo Vallecano. Los dirigidos por Javier Aguirre se impusieron por 0-1, con un gol de Pepelu, y sumaron su segundo triunfo en las últimas tres jornadas de LaLiga.\nEl equipo ocupa el decimoséptimo lugar con 12 puntos , apenas fuera de la zona de descenso. Su balance es de tres victorias, tres empates y siete derrotas, números que reflejan las dificultades que ha tenido para encontrar regularidad durante el campeonato.\nLa principal preocupación del conjunto valencianista está en su rendimiento en Mestalla. Todavía no consigue ganar ante su afición y registra dos empates y cinco derrotas como local. Entre esos resultados destaca el tropiezo por 0-3 frente al Real Madrid.\nSin embargo, el triunfo ante el Rayo representa un impulso para afrontar esta jornada. Además, el cuerpo técnico recupera futbolistas importantes: José Luis Gayà, Arnaut Danjuma y David Otorbi vuelven a estar disponibles para el compromiso.\nEn el ataque, Umar Sadiq y Luis Rioja aparecen como alternativas importantes, mientras que Danjuma podría recuperar protagonismo en el once inicial. Pepelu también llega motivado después de marcar el gol que aseguró los tres puntos en la fecha anterior.\nEl Valencia necesita trasladar su mejoría como visitante a su propio estadio. Ganar ante Osasuna significaría un paso importante para alejarse de los puestos comprometidos y recuperar la confianza de su afición.\nEl CA Osasuna ocupa la decimotercera posición de LaLiga con 15 puntos , después de conseguir cuatro victorias, tres empates y seis derrotas. El conjunto navarro buscará prolongar su buen momento y aprovechar la presión que tendrá el Valencia por conseguir un resultado positivo en casa.\nLos dirigidos por su cuerpo técnico llegan después de vencer 1-0 al Málaga en El Sadar, resultado que les permitió recuperar confianza. Durante noviembre también empataron 1-1 frente al Athletic Club y perdieron 2-1 ante el Deportivo de La Coruña.\nUna de las principales fortalezas de Osasuna está en su rendimiento como local, pero sus actuaciones fuera de Pamplona han sido menos convincentes. Al equipo le cuesta mantener el orden defensivo y sostener los resultados cuando juega lejos de El Sadar.\nEn el apartado ofensivo, Ante Budimir es su principal referente. El delantero suma ocho goles en la temporada y representa la amenaza más importante para la defensa valencianista. Su capacidad para jugar de espaldas, encontrar espacios y definir dentro del área será clave en Mestalla.\nLa baja de Alejandro Catena , quien debe cumplir una sanción, representa un contratiempo para la zaga. Jorge Herrando apunta a ocupar su lugar y acompañar a Enzo Boyomo en el centro de la defensa.\nOsasuna intentará aprovechar los nervios del Valencia y mantener un partido equilibrado. Si consigue controlar los espacios y limitar las",
+          "url": "https://www.marca.com/mx/futbol/mexicanos-mundo/2026/11/28/ver-valencia-vs-osasuna-hora-canal-tv-equipo-javier-aguirre-laliga-2026.html",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Diario AS",
+          "published_at_raw": "Sat, 28 Nov 2026 08:30:00 GMT",
+          "published_at_utc": "2026-11-28T08:30:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Valencia - Osasuna: TV, horario y cómo ver LaLiga EA Sports online",
+          "summary": "Fecha, horario, cómo ver en vivo y en directo en televisión, y cómo seguir online el Valencia - Osasuna, de la jornada 14 de LaLiga EA Sports.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 281,
+          "text": "Fecha, horario, cómo ver en vivo y en directo en televisión, y cómo seguir online el Valencia - Osasuna, de la jornada 14 de LaLiga EA Sports.\nEste domingo, el Valencia vuelve a Mestalla con el objetivo de conseguir la primera victoria de la temporada en su feudo . Las últimas sensaciones no pueden ser mejores: victoria en Copa para conseguir el billete a la siguiente ronda y tres puntos en Vallecas para salir del descenso.\nEn el otro lado le espera el Osasuna, quienes llegan también con buena sintonía tras ganar en casa ante el Málaga . Los pupilos de Arrasate se encuentran en mitad de tabla y buscarán una victoria que les aleje aún más de la zona baja de la clasificación y, además, les acerque a los puestos europeos.\nEl Valencia - Osasuna de la jornada 14 de LaLiga EA Sports se juega este domingo 29 de octubre de 2026 a partir de las 14:00 horas en Mestalla .\nEl Valencia - Osasuna de la jornada 14 de LaLiga EA Sports se podrá disfrutar en directo en televisión a través de DAZN y LaLiga TV Bar .\nEl encuentro entre Valencia y Osasuna se podrá seguir en vivo online a través del directo de As.com actualizado al minuto. Desde una hora antes, la previa y los onces. Tras el choque, podrás leer la crónica, las declaraciones de los protagonistas, el resumen del partido en vídeo y las noticias más destacadas.\n¡Lleva el deporte contigo! Descarga la App de AS para recibir alertas al instante y configura en MiZona qué quieres leer, sigue a tus equipos y consulta sus partidos. Descárgala aquí. ¿Además buscas licenciar contenido? Haz clic aquí",
+          "url": "https://as.com/futbol/primera/valencia-osasuna-tv-horario-y-como-ver-laliga-ea-sports-online-f202611-n/",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Diario AS",
+          "published_at_raw": "Sat, 28 Nov 2026 04:27:00 GMT",
+          "published_at_utc": "2026-11-28T04:27:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Aguirre: “Quiero dar una alegría a la afición y un respiro a los jugadores”",
+          "summary": "El técnico del Valencia, Javier Aguirre, compareció antes del encuentro de mañana contra el Osasuna, el equipo con el que llegó a España, en Mestalla.",
+          "quotes": "« Braulio tiene experiencia, yo no. Yo no hablo con jugadores. Las hipótesis de los jugadores que quieren venir podrá decirlo Braulio » | « En seis partidos que llevamos ya vimos, pero nos faltan más. Y el otro factor es liberarse y eso nos lo puede dar una victoria en casa. Nos falta hacerlo bien durante muchos minutos y tener esa liberación mental que te la dan los resultados » | « La construcción de juego, automatismos, definiciones. Hemos tenido el xG mejor que el rival pero esta es la parte más compleja del fútbol » | « No puedo confirmar eso, habría que preguntarle a Braulio » | « Con Jagoba han ganado solidez defensiva. encajaba muchos goles pero ya defienden mejor. Son muy intensos, uno asocia Osasuna con un equipo intenso, con un cuerpo a cuerpo... Jugamos en nuestra casa y no nos pueden superar en esto »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 712,
+          "text": "El técnico del Valencia explicó que lo que ahora le ocupa es conseguir la primera victoria en Mestalla.\nEl técnico del Valencia, Javier Aguirre , compareció antes del encuentro de mañana contra el Osasuna, el equipo con el que llegó a España, en Mestalla.\nBajas y Guido se fue del entrenamiento : “Guido no tiene problemas. Yo no sé quién lo vio. Me sorprende que lo vieran. El trabajo del periodista es... pues eso. Estamos bien, esta es la respuesta. Canós está en la última etapa, Diego está en su recuperación y Jesús Vázquez también lesionado. Foulquier está muy bien”.\nMejoría en la defensa : “La idea es el resultado. Esto es de resultados. Tenemos dos victorias, dos empates y dos derrotas. Me gustaría ganar en casa. En casa hemos perdido con dos equipos Champions y hemos empatado con Athletic, en casa, y Racing fuera. Estoy ocupado en darle una alegría a los aficionados”.\nMercado : “Braulio tiene experiencia, yo no. Yo no hablo con jugadores. Las hipótesis de los jugadores que quieren venir podrá decirlo Braulio”.\nFalta de consistencia : “En seis partidos que llevamos ya vimos, pero nos faltan más. Y el otro factor es liberarse y eso nos lo puede dar una victoria en casa. Nos falta hacerlo bien durante muchos minutos y tener esa liberación mental que te la dan los resultados”.\n¿En qué tiene que mejorar el Valencia? : “La construcción de juego, automatismos, definiciones. Hemos tenido el xG mejor que el rival pero esta es la parte más compleja del fútbol”.\nHugo Duro, posible salida : “No puedo confirmar eso, habría que preguntarle a Braulio”.\nOsasuna que formó Braulio : “Es verdad que él intervino en todos los fichajes de Osasuna. Y es verdad que de los jugadores que juegan poco, él te puede dar el detalle fino. A fin de cuentas, juegan los jugadores y esto se decide ahí. La información es buena pero lo que vale es lo que pasa en el terreno de juego”.\nSensación personal : “Hace 24 años llegué con un hambre que no he perdido, esas ganas de hacer mejor a los siete equipos a los que he pertenecido. Ese compromiso y sentido de la responsabilidad quedan en mí. Las ganas de dar una alegría a la gente y un respiro a los jugadores. Queda un gran cariño por esa institución en la que jugué y dirigí. Es una ciudad que me marcó mucho”.\nRival : “Con Jagoba han ganado solidez defensiva. encajaba muchos goles pero ya defienden mejor. Son muy intensos, uno asocia Osasuna con un equipo intenso, con un cuerpo a cuerpo... Jugamos en nuestra casa y no nos pueden superar en esto”.\nDanjuma : “Tuvo un gesto muy importante con el vestuario. El valor de la gente que tienes delante y hay un momento que ya no los tienes. No sé si va a jugar mañana pero es un jugador útil”.\nCopete-De Haas, dos centrales zurdos : “De momento no contemplo la posibilidad de que jueguen juntos salvo un contratiempo. Los dos golpean bien con la derecha pero mañana no lo contemplo”.\n¿Qué le falta a su equipo después de seis partidos dirigidos? : “Nos falta asociarnos más y mejor, mejor juego con la pelota y mejorar la definición. Y en el plano de esfuerzo colectivo sin balón, el equipo lo ha hecho bastante bien. Es buscar un equilibrio, estamos en línea ascendente, hemos ganado dos partidos de los tres últimos. Sería una posibilidad muy importante de repetir victoria. Queremos ganar los tres puntos pero hay que trabajar mucho, con y sin balón. No podemos ser un equipo de 15 minutos buenos y 30 malos. A ver si podemos mantener el ritmo de juego”.\nAspecto mental. ¿Cómo lo trabaja? : “Ayudan mucho los resultados. Yo soy muy cercano a ellos. Hablo mucho, pregunto mucho. No hago dinámicas grupales pero sí que medimos el ánimo del jugador, cómo descansó, si hay alguna cosa que nos llama la atención, como el caso Danjuma, hemos hablado con él... Es una manera de encontrar al jugador y que se libere. Las redes sociales, algunos jóvenes las tienen y puede ser nocivo.... Siempre el diálogo, me quedo con eso”.\n¡Lleva el deporte contigo! Descarga la App de AS para recibir alertas al",
+          "url": "https://as.com/futbol/aguirre-quiero-dar-una-alegria-a-la-aficion-y-un-respiro-a-los-jugadores-f202611-n/",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "La Razón",
+          "published_at_raw": "Tue, 24 Nov 2026 12:12:00 GMT",
+          "published_at_utc": "2026-11-24T12:12:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Osasuna recurrirá su responsabilidad civil por delitos contra menores de un exojeador",
+          "summary": "La Audiencia Provincial de La Rioja le atribuye una responsabilidad civil subsidiaria a Osasuna de 27.000 euros en el procedimiento penal contra Guillermo de Soto León, condenado a 15 años y 10 meses ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 342,
+          "text": "Elecciones generales 29N: votaciones, participación, resultados y última hora\nOsasuna ha anunciado que recurrirá la sentencia de la Audiencia Provincial de La Rioja que le atribuye una responsabilidad civil subsidiaria de 27.000 euros en el procedimiento penal contra Guillermo de Soto León, condenado a 15 años y 10 meses de prisión por diez delitos contra menores de edad.\nDe Soto fue ojeador de Osasuna durante un periodo que coincide temporalmente con parte de los delitos cometidos. El club ha expresado \" su máximo respeto \" a la resolución judicial, pero ha manifestado su desacuerdo con la responsabilidad que se le atribuye y presentará el correspondiente recurso.\nLa entidad ha recordado que, al inicio del procedimiento, en 2023, solicitó personarse en la causa con el objetivo de reclamar la máxima pena posible para el acusado y defender sus propios derechos ante la utilización de su nombre en la comisión de los delitos.\nSin embargo, su petición no fue atendida y desde entonces ha participado en el proceso como responsable civil subsidiario.\nDurante el procedimiento, Osasuna ha defendido que no debía asumir responsabilidad al considerar que los delitos no estaban relacionados con las funciones profesionales que De Soto desempeñaba para el club, ni se cometieron durante su horario laboral o en instalaciones de la entidad.\nSegún ha explicado el club, la relación profesional del condenado con Osasuna se limitaba a labores de ojeador, una actividad que no requería contacto directo con menores ni acceso a ellos.\nEse contacto, señala la entidad, lo obtenía a través de su condición de entrenador de otro club deportivo.\nPor último, Osasuna ha reiterado su solidaridad con las víctimas y sus familias, a quienes asegura haber mostrado apoyo, respeto y empatía durante todo el proceso.\nLa entidad también ha reafirmado su compromiso con la protección de la infancia, un ámbito en el que trabaja desde la temporada 2022-2023 mediante un marco específico desarrollado junto a Kunina, organización especializada en protección infantil. Además, el club ha incorporado a su fútbol base la figura de un responsable de protección del menor.",
+          "url": "https://www.larazon.es/deportes/laotraliga/osasuna-recurrira-responsabilidad-civil-delitos-menores-exojeador_202611246b05e1b1c0d5c85b96c65a00.html",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "FútbolFantasy",
+          "published_at_raw": "Tue, 24 Nov 2026 03:24:00 GMT",
+          "published_at_utc": "2026-11-24T03:24:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Osasuna descansa con Catena sancionado y tres futbolistas en la enfermería",
+          "summary": "Arrasate deberá reorganizar la defensa para visitar al Valencia, mientras Rockson inicia su recuperación y Aitor Fernández y Bretones siguen pendientes de evolución.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 222,
+          "text": "Arrasate deberá reorganizar la defensa para visitar al Valencia, mientras Rockson inicia su recuperación y Aitor Fernández y Bretones siguen pendientes de evolución.\nOsasuna disfruta este martes 24 de noviembre de una jornada de descanso tras la victoria ante el Málaga y el entrenamiento regenerativo del lunes en Tajonar. Jagoba Arrasate afrontará la preparación de la visita al Valencia con especial atención a la defensa, condicionada por una sanción y varios problemas físicos.\nAlejandro Catena se perderá el encuentro después de ser expulsado por doble amonestación ante el conjunto malagueño. A su ausencia se suma la lesión de Rockson Yeboah, que sufrió un esguince del ligamento lateral interno de la rodilla derecha durante el entrenamiento del sábado. Con el diagnóstico confirmado, el central inicia su recuperación sin un plazo oficial de regreso. Jorge Herrando aparece como alternativa para acompañar a Enzo Boyomo.\nAbel Bretones y Aitor Fernández continúan recuperándose de sus respectivas lesiones musculares en el sóleo izquierdo y el gemelo derecho. Romain Del Castillo ya trabajó con el grupo el lunes y no quedan internacionales pendientes de regresar. Los rojillos volverán a ejercitarse el miércoles a las 10:30 horas en Tajonar y visitarán Mestalla el domingo 29 a las 14:00 horas.\nCEO y administrador de FutbolFantasy.com desde 2011. Programador informático y desarrollador de aplicaciones multiplataforma. Redactor jefe, community manager y streamer.",
+          "url": "https://www.futbolfantasy.com/laliga/noticias/155364-osasuna-descansa-con-catena-sancionado-y-tres-futbolista",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Europa Press",
+          "published_at_raw": "Sun, 22 Nov 2026 11:28:00 GMT",
+          "published_at_utc": "2026-11-22T11:28:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Osasuna 1 - 0 Málaga | Resumen, goles y resultado del partido de hoy",
+          "summary": "Madrid, 22 de noviembre de 2026. Osasuna se impuso este domingo por 1-0 al Málaga en un partido disputado en el Estadio El Sadar, correspondiente a la jornada 13 de LaLiga. El único gol del encuentro ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 231,
+          "text": "-Inicio de texto generado mediante inteligencia artificial\nOsasuna se impuso este domingo por 1-0 al Málaga en un partido disputado en el Estadio El Sadar, correspondiente a la jornada 13 de LaLiga. El único gol del encuentro fue obra de Ante Budimir en el minuto 20, tras una asistencia de Valentin Rosier. A pesar de que el conjunto visitante tuvo mayor posesión de balón, con un 53%, y realizó más pases totales, los locales se mostraron más efectivos en ataque con un total de 11 remates, de los cuales 5 fueron bloqueados. Alejandro Catena, del equipo local, fue expulsado en el tiempo de descuento, pero esto no alteró el marcador final. Budimir fue el jugador más destacado en el ataque de Osasuna, siendo determinante en el resultado final.\nCon esta victoria, Osasuna suma 18 puntos y se mantiene en la zona media de la tabla, mientras que el Málaga sigue en el último lugar con solo 5 puntos tras 13 partidos, lo que complica sus aspiraciones de mantenerse en la categoría. Barcelona, con 36 puntos, sigue liderando la clasificación, mientras que el Real Madrid y el Atlético de Madrid, con 33 y 28 puntos respectivamente, ocupan las posiciones de acceso directo a la Champions. La lucha por los puestos europeos se mantiene intensa, con equipos como el Betis y la Real Sociedad bien posicionados.\n-Fin de texto generado mediante inteligencia artificial",
+          "url": "https://www.europapress.es/deportes/estadisticas-deportivas/noticia-osasuna-malaga-resumen-goles-resultado-partido-hoy-20261122202801.html",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Cadena SER",
+          "published_at_raw": "Sun, 22 Nov 2026 09:30:00 GMT",
+          "published_at_utc": "2026-11-22T09:30:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Osasuna 1-0 Málaga: resumen, resultado y goles del partido de la jornada 13 de LaLiga",
+          "summary": "Osasuna volvió a la senda de la victoria ante el Málaga después de tres jornadas gracias a un gol de Ante Budimir en la primera parte, en un encuentro que dominó inicialmente, pero en el que terminó ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 432,
+          "text": "Un golazo de Budimir deja los tres puntos en El Sadar\nOsasuna volvió a la senda de la victoria ante el Málaga después de tres jornadas gracias a un gol de Ante Budimir en la primera parte, en un encuentro que dominó inicialmente, pero en el que terminó sufriendo ante el empuje de los andaluces.\nOsasuna, con varios cambios en el once, tiró de Aimar Oroz desde el comienzo para generar fútbol y buenas salidas de balón. Los locales avisaron con un gran centro de Rosier, con Barja recibiendo solo y preparando el disparo rápido, finalmente rechazado por la zaga malagueña. Osasuna buscó el gol desde el inicio.\nEn el minuto 20, con un Osasuna que iba a más, Rosier realizó un buen regate a Larrubia para poner un caramelo de centro hacia la cabeza de Ante Budimir. Testarazo del croata adelantándose a su marcador para hacer el noveno tanto de la temporada.\nSeguía el empuje con centros constantes desde los costados. Moi y Aimar sacaron toda su calidad. Mientras tanto, el Málaga apenas generaba en ataque, centrándose en defender. El segundo estuvo a punto de caer. Recorte y disparo de Barja con intervención de un Herrero que vio cómo Recio le hizo un favor sacando un gol cantado de Budimir en el rechace. Segundo después, potente volea de Budimir que se marchó a poco del palo.\nCon más orgullo que argumentos sobre el verde, los andaluces trataron de ir hacia arriba, pero su rival no dudó en despejar el esférico al cielo de Pamplona sin ningún tipo de contemplación. Con un último disparo de Budimir se llegó al descanso.\nSe reanudó el choque con el mismo guion. A las primeras de cambio, en el minuto 53, Budimir se hizo hueco y sacó un zurdazo que se topó con el travesaño. Tres cambios en quince minutos de Funes para intentar cambiar el rumbo del partido, que a partir de entonces sí pudieron hacerse con el control. Niño metió el miedo en la zaga rojilla con una buena jugada individual con posterior disparo. Despertó el Málaga con Osasuna jugando con fuego.\nSe impacientó El Sadar, viendo el cambio de nivel de los suyos de la primera a la segunda parte. Juan Cruz entró al remate de cabeza, cruzando el balón sin puntería.\nEmpujó y empujó el Málaga sin el premio final. De Burgos Bengoetxea sacó la segunda amarilla a Catena en el tiempo añadido. Osasuna fue de más a menos, hasta generar ciertas dudas, pero con el pitido final, los casi 20.000 espectadores respiraron aliviados para volver a ganar después de tres jornadas.",
+          "url": "https://cadenaser.com/nacional/2026/11/22/osasuna-1-0-malaga-resumen-resultado-y-goles-del-partido-de-la-jornada-13-de-laliga-cadena-ser/",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        }
+      ]
+    }
+  },
+  "score_distribution_compass": {
+    "inputs_used": {
+      "home_venue_rates": {
+        "name": "Valencia",
+        "h1_gf": 0.143,
+        "h1_ga": 0.714,
+        "h2_gf": 0.286,
+        "h2_ga": 1.286,
+        "h1_xg_for": 0.41,
+        "h1_xg_against": 0.653,
+        "h2_xg_for": 0.56,
+        "h2_xg_against": 1.139,
+        "h1_xgot_for": 0.377,
+        "h1_xgot_against": 0.687,
+        "h2_xgot_for": 0.373,
+        "h2_xgot_against": 1.151
+      },
+      "away_venue_rates": {
+        "name": "Osasuna",
+        "h1_gf": 0.167,
+        "h1_ga": 1.167,
+        "h2_gf": 1.0,
+        "h2_ga": 2.0,
+        "h1_xg_for": 0.448,
+        "h1_xg_against": 1.143,
+        "h2_xg_for": 0.955,
+        "h2_xg_against": 0.805,
+        "h1_xgot_for": 0.308,
+        "h1_xgot_against": 1.127,
+        "h2_xgot_for": 0.832,
+        "h2_xgot_against": 1.408
+      }
+    },
+    "baseline_neutral": {
+      "home_name": "Valencia",
+      "away_name": "Osasuna",
+      "scenario_label": "Neutre (données pures)",
+      "exp_h1": [
+        0.66,
+        0.44
+      ],
+      "exp_h2": [
+        1.14,
+        1.14
+      ],
+      "exp_ft": [
+        1.8,
+        1.58
+      ],
+      "home_h1_probs": {
+        "0": 0.5353756159786962,
+        "1": 0.3192998210480731,
+        "2": 0.10949810617093599,
+        "3+": 0.035826456802294744
+      },
+      "away_h1_probs": {
+        "0": 0.652752093019629,
+        "1": 0.2697158239102755,
+        "2": 0.06408146401395198,
+        "3+": 0.01345061905614351
+      },
+      "home_ft_probs": {
+        "0": 0.18642330755276681,
+        "1": 0.2930792934837462,
+        "2": 0.2486616380750732,
+        "3+": 0.271835760888414
+      },
+      "away_ft_probs": {
+        "0": 0.22729500664735688,
+        "1": 0.31569271786559366,
+        "2": 0.2383743327020082,
+        "3+": 0.2186379427850414
+      },
+      "h1_top_scores": [
+        [
+          "0 - 0",
+          0.3494675538817671
+        ],
+        [
+          "1 - 0",
+          0.2084236264899227
+        ],
+        [
+          "0 - 1",
+          0.1443992753651653
+        ],
+        [
+          "1 - 1",
+          0.08612021430838455
+        ],
+        [
+          "2 - 0",
+          0.07147511798476403
+        ],
+        [
+          "0 - 2",
+          0.0343076532692862
+        ]
+      ],
+      "ft_top_scores": [
+        [
+          "1 - 1",
+          0.0925229987100118
+        ],
+        [
+          "2 - 1",
+          0.07850066835283044
+        ],
+        [
+          "1 - 2",
+          0.069862581012964
+        ],
+        [
+          "1 - 0",
+          0.06661545996059073
+        ],
+        [
+          "2 - 2",
+          0.059274552044733836
+        ],
+        [
+          "0 - 1",
+          0.058852480634826405
+        ]
+      ],
+      "h1_1x2": [
+        0.34486553385580115,
+        0.44294005398915437,
+        0.21219441215504445
+      ],
+      "ft_1x2": [
+        0.43279980779385496,
+        0.2187339427099792,
+        0.3484662494961661
+      ],
+      "h1_over_1_5": 0.29770954426314494,
+      "h1_home_2_plus": 0.14532456297323074,
+      "h1_away_2_plus": 0.07753208307009549,
+      "h1_zero_zero": 0.3494675538817671,
+      "ft_btts": 0.6286547727293048,
+      "ft_over_2_5": 0.6386778935479344,
+      "markdown": "### Boussole de distribution — Valencia vs Osasuna (Neutre (données pures))\n- **1re mi-temps** : attendu `0.66 - 0.44` · `0 - 0` `35 %` · `2+` buts match `30 %` · `Valencia 2+` `15 %` · `Osasuna 2+` `8 %`\n  - Scores MT les plus probables : `0 - 0` (35 %), `1 - 0` (21 %), `0 - 1` (14 %), `1 - 1` (9 %), `2 - 0` (7 %)\n- **Match complet** : attendu `1.80 - 1.58` · Issue (`1 / N / 2`) : `43 %` / `22 %` / `35 %` · Les deux marquent `63 %` · `3+` buts `64 %`\n  - Scores finaux les plus probables : `1 - 1` (9 %), `2 - 1` (8 %), `1 - 2` (7 %), `1 - 0` (7 %), `2 - 2` (6 %)"
+    },
+    "baseline_blended_xg_xgot": {
+      "summary": {
+        "home_name": "Valencia",
+        "away_name": "Osasuna",
+        "scenario_label": "Neutre (données pures)",
+        "exp_h1": [
+          0.71,
+          0.48
+        ],
+        "exp_h2": [
+          0.95,
+          1.08
+        ],
+        "exp_ft": [
+          1.67,
+          1.57
+        ],
+        "home_h1_probs": {
+          "0": 0.5089287018885443,
+          "1": 0.326913950482409,
+          "2": 0.12074740549800328,
+          "3+": 0.043409942131043336
+        },
+        "away_h1_probs": {
+          "0": 0.6262056712115752,
+          "1": 0.28305884488759353,
+          "2": 0.07357060176506448,
+          "3+": 0.01716488213576671
+        },
+        "home_ft_probs": {
+          "0": 0.20859111613669654,
+          "1": 0.30813028931368075,
+          "2": 0.2449433164118195,
+          "3+": 0.23833527813780309
+        },
+        "away_ft_probs": {
+          "0": 0.22937824629536532,
+          "1": 0.3175377326124811,
+          "2": 0.23825881550957304,
+          "3+": 0.21482520558258048
+        },
+        "h1_top_scores": [
+          [
+            "0 - 0",
+            0.31869403936495155
+          ],
+          [
+            "1 - 0",
+            0.2047153697902646
+          ],
+          [
+            "0 - 1",
+            0.1440567704867138
+          ],
+          [
+            "1 - 1",
+            0.09253588520119065
+          ],
+          [
+            "2 - 0",
+            0.07561271010693339
+          ],
+          [
+            "0 - 2",
+            0.037442190853453315
+          ]
+        ],
+        "ft_top_scores": [
+          [
+            "1 - 1",
+            0.097842993417894
+          ],
+          [
+            "2 - 1",
+            0.0777787453119907
+          ],
+          [
+            "1 - 2",
+            0.07341475775449964
+          ],
+          [
+            "1 - 0",
+            0.07067838539325565
+          ],
+          [
+            "0 - 1",
+            0.06623555006115334
+          ],
+          [
+            "2 - 2",
+            0.058359904435266674
+          ]
+        ],
+        "h1_1x2": [
+          0.357317515323755,
+          0.4206167861753999,
+          0.2220656985008449
+        ],
+        "ft_1x2": [
+          0.4068338755948987,
+          0.2260175522894458,
+          0.36714857211565527
+        ],
+        "h1_over_1_5": 0.33253382035806994,
+        "h1_home_2_plus": 0.16415734762904663,
+        "h1_away_2_plus": 0.0907354839008312,
+        "h1_zero_zero": 0.31869403936495155,
+        "ft_btts": 0.6098769019801663,
+        "ft_over_2_5": 0.6115134660986055
+      },
+      "markdown": "### Boussole de distribution — Valencia vs Osasuna (Neutre (données pures))\n- **1re mi-temps** : attendu `0.71 - 0.48` · `0 - 0` `32 %` · `2+` buts match `33 %` · `Valencia 2+` `16 %` · `Osasuna 2+` `9 %`\n  - Scores MT les plus probables : `0 - 0` (32 %), `1 - 0` (20 %), `0 - 1` (14 %), `1 - 1` (9 %), `2 - 0` (8 %)\n- **Match complet** : attendu `1.67 - 1.57` · Issue (`1 / N / 2`) : `41 %` / `23 %` / `37 %` · Les deux marquent `61 %` · `3+` buts `61 %`\n  - Scores finaux les plus probables : `1 - 1` (10 %), `2 - 1` (8 %), `1 - 2` (7 %), `1 - 0` (7 %), `0 - 1` (7 %)"
+    }
+  },
+  "visual_artifacts": {
+    "01_faits_et_tendances": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/03_valencia_vs_osasuna_01_faits_et_tendances.png",
+    "02_stats_domicile": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/03_valencia_vs_osasuna_02_stats_domicile.png",
+    "03_stats_exterieur": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/03_valencia_vs_osasuna_03_stats_exterieur.png",
+    "pression_dom": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/03_valencia_vs_osasuna_pression_dom_10267.png",
+    "pression_ext": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/03_valencia_vs_osasuna_pression_ext_8371.png"
+  }
+}

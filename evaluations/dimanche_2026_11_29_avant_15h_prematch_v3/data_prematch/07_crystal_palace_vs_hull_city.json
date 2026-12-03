@@ -1,0 +1,3938 @@
+{
+  "schema_version": "prematch_v3.1",
+  "match_num": "07",
+  "match_id": "5795527",
+  "competition": {
+    "name": "Premier League",
+    "fotmob_league_id": 47,
+    "round": "12"
+  },
+  "timing_and_cutoff": {
+    "kickoff_utc": "2026-11-29T14:05:00Z",
+    "collection_utc": "2026-11-29T09:42:56Z",
+    "strict_pre_kickoff_ok": true,
+    "fotmob_started": false,
+    "fotmob_finished": false,
+    "fotmob_cancelled": false,
+    "lineup_status": "pre_h1"
+  },
+  "eligibility": {
+    "min_total_matches": 6,
+    "min_venue_matches": 3,
+    "home_total_in_comp": 11,
+    "home_at_home_in_comp": 5,
+    "away_total_in_comp": 11,
+    "away_at_away_in_comp": 5,
+    "eligible": true,
+    "exclusion_reason": null
+  },
+  "double_blind_audit": {
+    "odds_present": false,
+    "sanitizer_version": "fail_closed_multilingual_v3",
+    "post_audit_passed": true,
+    "rejected_press_items_count": 10
+  },
+  "stadium_and_weather": {
+    "stadium_name": "Selhurst Park",
+    "city": "London",
+    "country": "England",
+    "lat": 51.398278578,
+    "lon": -0.085503459,
+    "altitude_m": 59.0,
+    "capacity": 25486,
+    "surface": "grass",
+    "retractable_roof": null,
+    "away_travel": {
+      "air_km": 261.8,
+      "road_km": 332.9,
+      "road_hours": 4.35,
+      "source": "club-env/OSRM"
+    },
+    "kickoff_weather_utc": {
+      "target_hour_utc": "2026-11-29T14:00:00Z",
+      "interpolation_note": "Kickoff at :05 UTC — bounding hours 14:00Z and 15:00Z provided",
+      "hour_before": {
+        "time_utc": "2026-11-29T14:00Z",
+        "temperature_c": 10.5,
+        "apparent_temperature_c": 7.2,
+        "precipitation_mmh": 0.0,
+        "wind_speed_kmh": 14.0,
+        "wind_gusts_kmh": 29.2,
+        "humidity_pct": 68
+      },
+      "hour_after": {
+        "time_utc": "2026-11-29T15:00Z",
+        "temperature_c": 10.4,
+        "apparent_temperature_c": 7.5,
+        "precipitation_mmh": 0.0,
+        "wind_speed_kmh": 11.9,
+        "wind_gusts_kmh": 24.8,
+        "humidity_pct": 71
+      },
+      "status": "OK",
+      "source": "Open-Meteo forecast timezone=UTC"
+    }
+  },
+  "referee": {
+    "name": "Jarred Gillett",
+    "fotmob_id": 1001074568,
+    "country_code": "AUS",
+    "league_name": "Premier League",
+    "matches": 41,
+    "yellow_cards_per_match": 3.85,
+    "league_avg_yellow_cards": 3.87,
+    "yellow_cards_total": 158,
+    "red_cards_direct": 1,
+    "red_cards_second_yellow": 0,
+    "red_cards_total": 1,
+    "penalties_total": 9,
+    "penalties_per_match": 0.22,
+    "fouls_per_match": 20.93,
+    "league_avg_fouls": 21.98,
+    "existing_acteurs_file": null
+  },
+  "home": {
+    "team_id": 9826,
+    "name": "Crystal Palace",
+    "canonical_press_name": "Crystal Palace",
+    "coach": {
+      "current_name": "Thomas Frank",
+      "matches_in_comp": 1,
+      "record_in_comp": "0W-0D-1L",
+      "piste_7_new_coach_active": true,
+      "coach_history": [
+        {
+          "season": "2026/2027",
+          "coach_name": "Thomas Frank",
+          "league": "Premier League",
+          "wins": 0,
+          "draws": 0,
+          "losses": 1,
+          "points_per_game": 0,
+          "win_pct": 0
+        },
+        {
+          "season": "2026/2027",
+          "coach_name": "Pierre Sage",
+          "league": "Premier League",
+          "wins": 2,
+          "draws": 1,
+          "losses": 7,
+          "points_per_game": 0.7,
+          "win_pct": 0.2
+        },
+        {
+          "season": "2025/2026",
+          "coach_name": "Oliver Glasner",
+          "league": "Premier League",
+          "wins": 11,
+          "draws": 12,
+          "losses": 15,
+          "points_per_game": 1.18,
+          "win_pct": 0.29
+        },
+        {
+          "season": "2024/2025",
+          "coach_name": "Oliver Glasner",
+          "league": "Premier League",
+          "wins": 13,
+          "draws": 14,
+          "losses": 11,
+          "points_per_game": 1.39,
+          "win_pct": 0.34
+        },
+        {
+          "season": "2023/2024",
+          "coach_name": "Oliver Glasner",
+          "league": "Premier League",
+          "wins": 7,
+          "draws": 4,
+          "losses": 3,
+          "points_per_game": 1.79,
+          "win_pct": 0.5
+        }
+      ]
+    },
+    "rest_and_fatigue_piste_5": {
+      "hours_since_last_match_all_comps": 66.1,
+      "last_match_all_comps": {
+        "match_id": "6112322",
+        "competition": "Europa League",
+        "utc_time": "2026-11-26T20:00:00Z",
+        "is_home": true,
+        "opponent": "Real Sociedad",
+        "score": "2 - 1"
+      },
+      "under_96h": true,
+      "recent_14d_matches_count": 2,
+      "line_by_line_minutes_last_midweek": {
+        "applicable": true,
+        "defense_midfield_starters_mins": [
+          {
+            "player_id": 719330,
+            "name": "Dean Henderson",
+            "line": "gk",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 1664722,
+            "name": "Jaydee Canvot",
+            "line": "def",
+            "minutes_played": 79
+          },
+          {
+            "player_id": 696646,
+            "name": "Axel Disasi",
+            "line": "def",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 950829,
+            "name": "Chris Richards",
+            "line": "def",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 970563,
+            "name": "Quinten Timber",
+            "line": "mid",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 295067,
+            "name": "Will Hughes",
+            "line": "mid",
+            "minutes_played": 79
+          },
+          {
+            "player_id": 621515,
+            "name": "Daichi Kamada",
+            "line": "mid",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 672469,
+            "name": "Ben Chilwell",
+            "line": "mid",
+            "minutes_played": 80
+          }
+        ],
+        "attack_starters_mins": [
+          {
+            "player_id": 1047676,
+            "name": "Yéremi Pino",
+            "line": "att",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 706297,
+            "name": "Jean-Philippe Mateta",
+            "line": "att",
+            "minutes_played": 88
+          },
+          {
+            "player_id": 860920,
+            "name": "Edward Nketiah",
+            "line": "att",
+            "minutes_played": 57
+          }
+        ]
+      }
+    },
+    "season_splits": {
+      "home": {
+        "n": 5,
+        "wdl": "1 - 0 - 4",
+        "win_pct": "20 %",
+        "points_total": 3,
+        "points_per_match": 0.6,
+        "goals": "7 : 13",
+        "avg_gf": 1.4,
+        "avg_ga": 2.6,
+        "btts": "80 %",
+        "cs": "0 %",
+        "fts": "20 %",
+        "h1_goals": "3 : 5",
+        "h1_gf_avg": 0.6,
+        "h1_ga_avg": 1.0,
+        "h1_any": "80 %",
+        "h1_sc_conc": "40 % / 80 %",
+        "h2_goals": "4 : 8",
+        "h2_gf_avg": 0.8,
+        "h2_ga_avg": 1.6,
+        "h2_any": "100 %",
+        "h2_sc_conc": "80 % / 80 %",
+        "gf_dist": {
+          "0": "20 %",
+          "1": "40 %",
+          "2": "20 %",
+          "3": "20 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "0 %",
+          "1": "20 %",
+          "2": "20 %",
+          "3+": "60 %"
+        },
+        "corners_avg_for_against": [
+          4.8,
+          5.6
+        ],
+        "big_chances_avg_for_against": [
+          3.2,
+          4.6
+        ],
+        "yellows_avg": 1.8,
+        "reds_total": 1,
+        "fouls_avg": 9.4
+      },
+      "away": {
+        "n": 6,
+        "wdl": "1 - 1 - 4",
+        "win_pct": "17 %",
+        "points_total": 4,
+        "points_per_match": 0.67,
+        "goals": "5 : 14",
+        "avg_gf": 0.83,
+        "avg_ga": 2.33,
+        "btts": "33 %",
+        "cs": "17 %",
+        "fts": "67 %",
+        "h1_goals": "3 : 9",
+        "h1_gf_avg": 0.5,
+        "h1_ga_avg": 1.5,
+        "h1_any": "83 %",
+        "h1_sc_conc": "33 % / 83 %",
+        "h2_goals": "2 : 5",
+        "h2_gf_avg": 0.33,
+        "h2_ga_avg": 0.83,
+        "h2_any": "83 %",
+        "h2_sc_conc": "17 % / 67 %",
+        "gf_dist": {
+          "0": "67 %",
+          "1": "0 %",
+          "2": "17 %",
+          "3": "17 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "17 %",
+          "1": "0 %",
+          "2": "50 %",
+          "3+": "33 %"
+        },
+        "corners_avg_for_against": [
+          2.5,
+          7.67
+        ],
+        "big_chances_avg_for_against": [
+          3.33,
+          2.83
+        ],
+        "yellows_avg": 1.33,
+        "reds_total": 1,
+        "fouls_avg": 11.5
+      },
+      "total": {
+        "n": 11,
+        "wdl": "2 - 1 - 8",
+        "win_pct": "18 %",
+        "points_total": 7,
+        "points_per_match": 0.64,
+        "goals": "12 : 27",
+        "avg_gf": 1.09,
+        "avg_ga": 2.45,
+        "btts": "55 %",
+        "cs": "9 %",
+        "fts": "45 %",
+        "h1_goals": "6 : 14",
+        "h1_gf_avg": 0.55,
+        "h1_ga_avg": 1.27,
+        "h1_any": "82 %",
+        "h1_sc_conc": "36 % / 82 %",
+        "h2_goals": "6 : 13",
+        "h2_gf_avg": 0.55,
+        "h2_ga_avg": 1.18,
+        "h2_any": "91 %",
+        "h2_sc_conc": "45 % / 73 %",
+        "gf_dist": {
+          "0": "45 %",
+          "1": "18 %",
+          "2": "18 %",
+          "3": "18 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "9 %",
+          "1": "9 %",
+          "2": "36 %",
+          "3+": "45 %"
+        },
+        "corners_avg_for_against": [
+          3.55,
+          6.73
+        ],
+        "big_chances_avg_for_against": [
+          3.27,
+          3.64
+        ],
+        "yellows_avg": 1.55,
+        "reds_total": 2,
+        "fouls_avg": 10.55
+      }
+    },
+    "causal_facts_auto": [
+      {
+        "team": "Crystal Palace",
+        "num": "6",
+        "fact": "matchs de suite en encaissant un but",
+        "why": "Pourquoi : adv. récents : Tottenham Hotspur, Liverpool, Coventry City ; 3.3 gr. occ. créées/m vs 4.7 subies/m ; 1 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Crystal Palace",
+        "num": "5",
+        "fact": "matchs consécutifs sans victoire",
+        "why": "Pourquoi : adv. récents : Tottenham Hotspur, Liverpool, Coventry City ; 3.0 gr. occ. créées/m vs 4.0 subies/m ; 1 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Crystal Palace (Dom.)",
+        "num": "5",
+        "fact": "matchs (dom.) de suite en encaissant",
+        "why": "Pourquoi : adv. récents : Nottingham Forest, Newcastle United, Liverpool ; 3.2 gr. occ. créées/m vs 4.6 subies/m ; 1 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Crystal Palace (Dom.)",
+        "num": "4/5",
+        "fact": "matchs (dom.) avec but en 1re mi-temps (3 M : 5 E)",
+        "why": "Pourquoi : adv. récents : Nottingham Forest, Newcastle United, Liverpool ; 3.2 gr. occ. créées/m vs 4.6 subies/m ; 1 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Crystal Palace",
+        "num": "4.5",
+        "fact": "corners obtenus/m sur 6 matchs (8.3 concédés/m)",
+        "why": "Pourquoi : attaque par les ailes ou bloc bas subissant des centres (Piste 15)."
+      }
+    ],
+    "venue_halftime_scores_history": [
+      {
+        "match_id": "5795429",
+        "utc_time": "2026-08-28T19:00:00.000Z",
+        "opponent": "Manchester City",
+        "ht_score": "0 - 1",
+        "ft_score": "1 - 4"
+      },
+      {
+        "match_id": "5795449",
+        "utc_time": "2026-09-12T14:00:00.000Z",
+        "opponent": "Ipswich Town",
+        "ht_score": "1 - 2",
+        "ft_score": "2 - 3"
+      },
+      {
+        "match_id": "5795469",
+        "utc_time": "2026-10-11T13:00:00.000Z",
+        "opponent": "Nottingham Forest",
+        "ht_score": "2 - 1",
+        "ft_score": "3 - 1"
+      },
+      {
+        "match_id": "5795489",
+        "utc_time": "2026-10-25T14:00:00.000Z",
+        "opponent": "Newcastle United",
+        "ht_score": "0 - 0",
+        "ft_score": "0 - 2"
+      },
+      {
+        "match_id": "5795507",
+        "utc_time": "2026-11-08T14:00:00.000Z",
+        "opponent": "Liverpool",
+        "ht_score": "0 - 1",
+        "ft_score": "1 - 3"
+      }
+    ],
+    "last_5_league_matches": [
+      {
+        "tag": "M-1",
+        "match_id": "5795519",
+        "utc_time": "2026-11-21T15:00:00.000Z",
+        "is_home": false,
+        "opponent": "Coventry City",
+        "ht_score": "2 - 2",
+        "ft_score": "2 - 3",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 1.73,
+        "xg_against": 2.06,
+        "xgot_for": 2.01,
+        "xgot_against": 1.8,
+        "big_chances_for": 7,
+        "big_chances_against": 4,
+        "shots_total_for_against": [
+          14,
+          11
+        ],
+        "shots_on_target_for_against": [
+          5,
+          7
+        ],
+        "shots_blocked_for_against": [
+          4,
+          3
+        ],
+        "corners_for_against": [
+          6,
+          4
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Dean Henderson",
+          "saves": 4,
+          "goals_prevented": -0.2
+        },
+        "minute_events_summary": [
+          "5' But Adv.: Taiwo Awoniyi",
+          "13' But Équipe: Yéremi Pino",
+          "30' But Adv.: Tatsuhiro Sakamoto",
+          "45 + 1' But Équipe: Jørgen Strand Larsen",
+          "85' But Adv.: Dwight McNeil (CSC)"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-2",
+        "match_id": "5795507",
+        "utc_time": "2026-11-08T14:00:00.000Z",
+        "is_home": true,
+        "opponent": "Liverpool",
+        "ht_score": "0 - 1",
+        "ft_score": "1 - 3",
+        "formation_team": "3-4-2-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 2.6,
+        "xg_against": 2.65,
+        "xgot_for": 2.54,
+        "xgot_against": 2.17,
+        "big_chances_for": 5,
+        "big_chances_against": 5,
+        "shots_total_for_against": [
+          19,
+          20
+        ],
+        "shots_on_target_for_against": [
+          7,
+          8
+        ],
+        "shots_blocked_for_against": [
+          5,
+          4
+        ],
+        "corners_for_against": [
+          4,
+          7
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          1,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Dean Henderson",
+          "saves": 5,
+          "goals_prevented": -0.83
+        },
+        "minute_events_summary": [
+          "40' But Adv.: Alexis Mac Allister",
+          "54' But Adv.: Florian Wirtz",
+          "89' But Adv.: Alexander Isak",
+          "90 + 5' But Équipe: Edward Nketiah (Pen.)"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-3",
+        "match_id": "5795504",
+        "utc_time": "2026-10-31T17:30:00.000Z",
+        "is_home": false,
+        "opponent": "Tottenham Hotspur",
+        "ht_score": "0 - 1",
+        "ft_score": "0 - 2",
+        "formation_team": "3-4-2-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 0.14,
+        "xg_against": 3.47,
+        "xgot_for": 0.08,
+        "xgot_against": 3.11,
+        "big_chances_for": 0,
+        "big_chances_against": 6,
+        "shots_total_for_against": [
+          2,
+          34
+        ],
+        "shots_on_target_for_against": [
+          1,
+          9
+        ],
+        "shots_blocked_for_against": [
+          1,
+          13
+        ],
+        "corners_for_against": [
+          0,
+          19
+        ],
+        "red_cards_for_against": [
+          1,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Dean Henderson",
+          "saves": 7,
+          "goals_prevented": 1.11
+        },
+        "minute_events_summary": [
+          "13' Rouge Équipe: Jean-Philippe Mateta",
+          "25' But Adv.: Archie Gray",
+          "73' But Adv.: Jan Paul van Hecke"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-4",
+        "match_id": "5795489",
+        "utc_time": "2026-10-25T14:00:00.000Z",
+        "is_home": true,
+        "opponent": "Newcastle United",
+        "ht_score": "0 - 0",
+        "ft_score": "0 - 2",
+        "formation_team": "3-4-2-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 1.59,
+        "xg_against": 0.95,
+        "xgot_for": 0.86,
+        "xgot_against": 1.27,
+        "big_chances_for": 2,
+        "big_chances_against": 2,
+        "shots_total_for_against": [
+          17,
+          10
+        ],
+        "shots_on_target_for_against": [
+          4,
+          2
+        ],
+        "shots_blocked_for_against": [
+          5,
+          4
+        ],
+        "corners_for_against": [
+          7,
+          4
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Walter Benítez",
+          "saves": 0,
+          "goals_prevented": -0.73
+        },
+        "minute_events_summary": [
+          "47' But Adv.: William Osula",
+          "58' But Adv.: Harvey Barnes"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-5",
+        "match_id": "5795477",
+        "utc_time": "2026-10-18T13:00:00.000Z",
+        "is_home": false,
+        "opponent": "Brighton & Hove Albion",
+        "ht_score": "0 - 3",
+        "ft_score": "0 - 5",
+        "formation_team": "3-4-2-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 0.77,
+        "xg_against": 2.0,
+        "xgot_for": 0.05,
+        "xgot_against": 3.03,
+        "big_chances_for": 1,
+        "big_chances_against": 3,
+        "shots_total_for_against": [
+          5,
+          17
+        ],
+        "shots_on_target_for_against": [
+          1,
+          9
+        ],
+        "shots_blocked_for_against": [
+          1,
+          4
+        ],
+        "corners_for_against": [
+          5,
+          8
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Walter Benítez",
+          "saves": 5,
+          "goals_prevented": -0.97
+        },
+        "minute_events_summary": [
+          "4' But Adv.: Jaydee Canvot (CSC)",
+          "7' But Adv.: Diego Gómez",
+          "10' But Adv.: Yasin Ayari",
+          "49' But Adv.: Charalampos Kostoulas",
+          "84' But Adv.: Jack Hinshelwood"
+        ],
+        "suspect_flag": true
+      }
+    ],
+    "pressure_summary_last_5_6": {
+      "matches_analyzed": 6,
+      "matches": [
+        {
+          "match_id": "5795469",
+          "venue": "Dom.",
+          "opponent": "Nottingham Forest",
+          "score": "3 - 1",
+          "h1_team_vs_opp": [
+            18.7,
+            52.2
+          ],
+          "h2_team_vs_opp": [
+            31.2,
+            45.9
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 37.4,
+              "opp_pressure": 27.4,
+              "intensity": 49.3
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 0.9,
+              "opp_pressure": 73.9,
+              "intensity": 68.1
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 17.8,
+              "opp_pressure": 55.2,
+              "intensity": 55.9
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 44.3,
+              "opp_pressure": 54.3,
+              "intensity": 77.6
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 29.5,
+              "opp_pressure": 32.1,
+              "intensity": 51.1
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 19.9,
+              "opp_pressure": 51.4,
+              "intensity": 60.1
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795477",
+          "venue": "Ext.",
+          "opponent": "Brighton & Hove Albion",
+          "score": "0 - 5",
+          "h1_team_vs_opp": [
+            16.9,
+            46.7
+          ],
+          "h2_team_vs_opp": [
+            19.2,
+            38.7
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 24.9,
+              "opp_pressure": 40.0,
+              "intensity": 47.9
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 15.7,
+              "opp_pressure": 57.3,
+              "intensity": 56.0
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 10.1,
+              "opp_pressure": 42.8,
+              "intensity": 43.1
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 6.7,
+              "opp_pressure": 34.6,
+              "intensity": 34.8
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 31.4,
+              "opp_pressure": 35.5,
+              "intensity": 51.0
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 19.4,
+              "opp_pressure": 45.9,
+              "intensity": 52.4
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795489",
+          "venue": "Dom.",
+          "opponent": "Newcastle United",
+          "score": "0 - 2",
+          "h1_team_vs_opp": [
+            22.7,
+            26.9
+          ],
+          "h2_team_vs_opp": [
+            29.2,
+            30.8
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 43.1,
+              "opp_pressure": 24.4,
+              "intensity": 52.4
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 18.8,
+              "opp_pressure": 32.0,
+              "intensity": 42.6
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 6.3,
+              "opp_pressure": 24.2,
+              "intensity": 25.8
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 6.9,
+              "opp_pressure": 56.2,
+              "intensity": 53.9
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 45.1,
+              "opp_pressure": 34.7,
+              "intensity": 63.7
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 35.7,
+              "opp_pressure": 1.5,
+              "intensity": 31.9
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795504",
+          "venue": "Ext.",
+          "opponent": "Tottenham Hotspur",
+          "score": "0 - 2",
+          "h1_team_vs_opp": [
+            3.7,
+            63.8
+          ],
+          "h2_team_vs_opp": [
+            3.6,
+            86.2
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 9.5,
+              "opp_pressure": 31.2,
+              "intensity": 32.5
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 0.0,
+              "opp_pressure": 82.4,
+              "intensity": 76.6
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 1.7,
+              "opp_pressure": 77.9,
+              "intensity": 72.0
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 0.0,
+              "opp_pressure": 94.8,
+              "intensity": 91.4
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 10.8,
+              "opp_pressure": 79.9,
+              "intensity": 79.0
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 0.0,
+              "opp_pressure": 83.8,
+              "intensity": 78.1
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": 13
+          }
+        },
+        {
+          "match_id": "5795507",
+          "venue": "Dom.",
+          "opponent": "Liverpool",
+          "score": "1 - 3",
+          "h1_team_vs_opp": [
+            32.7,
+            46.7
+          ],
+          "h2_team_vs_opp": [
+            43.2,
+            29.0
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 17.1,
+              "opp_pressure": 54.2,
+              "intensity": 57.3
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 31.4,
+              "opp_pressure": 29.8,
+              "intensity": 47.0
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 49.6,
+              "opp_pressure": 56.0,
+              "intensity": 71.3
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 36.2,
+              "opp_pressure": 43.8,
+              "intensity": 59.0
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 38.0,
+              "opp_pressure": 10.2,
+              "intensity": 40.8
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 55.5,
+              "opp_pressure": 33.1,
+              "intensity": 66.5
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795519",
+          "venue": "Ext.",
+          "opponent": "Coventry City",
+          "score": "2 - 3",
+          "h1_team_vs_opp": [
+            23.6,
+            24.8
+          ],
+          "h2_team_vs_opp": [
+            43.5,
+            35.1
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 25.5,
+              "opp_pressure": 42.9,
+              "intensity": 52.2
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 17.9,
+              "opp_pressure": 12.8,
+              "intensity": 25.2
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 27.4,
+              "opp_pressure": 18.8,
+              "intensity": 37.2
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 32.5,
+              "opp_pressure": 44.7,
+              "intensity": 64.1
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 58.3,
+              "opp_pressure": 8.6,
+              "intensity": 56.4
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 39.8,
+              "opp_pressure": 51.9,
+              "intensity": 61.6
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        }
+      ],
+      "piste_19_post_score_behavior": {
+        "after_conceding_first": [
+          "vs Nottingham Forest (3-1, 1er but encaissé 3')",
+          "vs Brighton & Hove Albion (0-5, 1er but encaissé 4')",
+          "vs Newcastle United (0-2, 1er but encaissé 47')",
+          "vs Tottenham Hotspur (0-2, 1er but encaissé 25')",
+          "vs Liverpool (1-3, 1er but encaissé 40')",
+          "vs Coventry City (2-3, 1er but encaissé 5')"
+        ],
+        "when_leading_by_2_plus": [
+          "vs Nottingham Forest (menant +2 à la 59', final 3-1)"
+        ]
+      }
+    },
+    "game_phase_breakdown_season": {
+      "matches_with_shotmap": 11,
+      "attack": {
+        "open_play_and_fastbreak": {
+          "goals": 8,
+          "shots": 83,
+          "xg": 10.79,
+          "xgot": 9.49,
+          "goal_share_pct": 66.7
+        },
+        "set_pieces": {
+          "goals": 2,
+          "shots": 39,
+          "xg": 4.38,
+          "xgot": 3.49,
+          "goal_share_pct": 16.7
+        },
+        "penalties": {
+          "goals": 1,
+          "shots": 1,
+          "xg": 0.79,
+          "xgot": 0.92,
+          "goal_share_pct": 8.3
+        },
+        "own_goals": {
+          "goals": 1,
+          "goal_share_pct": 8.3
+        }
+      },
+      "defense": {
+        "open_play_and_fastbreak": {
+          "goals": 20,
+          "shots": 133,
+          "xg": 15.92,
+          "xgot": 18.59,
+          "goal_share_pct": 74.1
+        },
+        "set_pieces": {
+          "goals": 5,
+          "shots": 67,
+          "xg": 8.4,
+          "xgot": 6.08,
+          "goal_share_pct": 18.5
+        },
+        "penalties": {
+          "goals": 0,
+          "shots": 0,
+          "xg": 0.0,
+          "xgot": 0.0,
+          "goal_share_pct": 0.0
+        },
+        "own_goals": {
+          "goals": 2,
+          "goal_share_pct": 7.4
+        }
+      },
+      "unknown_situations": [],
+      "goals_accounting_check": {
+        "gf_records": 12,
+        "gf_shotmap": 12,
+        "ga_records": 27,
+        "ga_shotmap": 27,
+        "exact_match": true
+      }
+    },
+    "piste_21b_shooting_form": {
+      "window": "last_5_league",
+      "per_match": [
+        {
+          "tag": "M-1",
+          "match_id": "5795519",
+          "opponent": "Coventry City",
+          "shots": 14,
+          "on_target": 9,
+          "xg_pre_shot": 1.73,
+          "xgot_post_shot": 2.01,
+          "goals": 2,
+          "shot_quality_delta": 0.27,
+          "conversion_delta": -0.01
+        },
+        {
+          "tag": "M-2",
+          "match_id": "5795507",
+          "opponent": "Liverpool",
+          "shots": 19,
+          "on_target": 12,
+          "xg_pre_shot": 2.62,
+          "xgot_post_shot": 2.54,
+          "goals": 1,
+          "shot_quality_delta": -0.08,
+          "conversion_delta": -1.54
+        },
+        {
+          "tag": "M-3",
+          "match_id": "5795504",
+          "opponent": "Tottenham Hotspur",
+          "shots": 2,
+          "on_target": 2,
+          "xg_pre_shot": 0.14,
+          "xgot_post_shot": 0.08,
+          "goals": 0,
+          "shot_quality_delta": -0.06,
+          "conversion_delta": -0.08
+        },
+        {
+          "tag": "M-4",
+          "match_id": "5795489",
+          "opponent": "Newcastle United",
+          "shots": 17,
+          "on_target": 9,
+          "xg_pre_shot": 1.82,
+          "xgot_post_shot": 0.86,
+          "goals": 0,
+          "shot_quality_delta": -0.96,
+          "conversion_delta": -0.86
+        },
+        {
+          "tag": "M-5",
+          "match_id": "5795477",
+          "opponent": "Brighton & Hove Albion",
+          "shots": 5,
+          "on_target": 2,
+          "xg_pre_shot": 0.77,
+          "xgot_post_shot": 0.05,
+          "goals": 0,
+          "shot_quality_delta": -0.72,
+          "conversion_delta": -0.05
+        }
+      ],
+      "aggregate": {
+        "shots": 57,
+        "on_target": 34,
+        "xg_pre_shot": 7.08,
+        "xgot_post_shot": 5.54,
+        "goals": 3,
+        "shot_quality_delta": -1.54,
+        "conversion_delta": -2.54
+      },
+      "top_clinical_shooters": [
+        {
+          "player_id": 821100,
+          "name": "Jørgen Strand Larsen",
+          "shots": 5,
+          "on_target": 3,
+          "xg": 0.93,
+          "xgot": 1.07,
+          "goals": 1,
+          "delta_xgot_minus_xg": 0.14,
+          "delta_goals_minus_xg": 0.07
+        },
+        {
+          "player_id": 1047676,
+          "name": "Yéremi Pino",
+          "shots": 10,
+          "on_target": 8,
+          "xg": 1.25,
+          "xgot": 1.31,
+          "goals": 1,
+          "delta_xgot_minus_xg": 0.06,
+          "delta_goals_minus_xg": -0.25
+        },
+        {
+          "player_id": 1296650,
+          "name": "Adam Wharton",
+          "shots": 3,
+          "on_target": 3,
+          "xg": 0.28,
+          "xgot": 0.88,
+          "goals": 0,
+          "delta_xgot_minus_xg": 0.59,
+          "delta_goals_minus_xg": -0.28
+        }
+      ],
+      "top_wasteful_shooters": [
+        {
+          "player_id": 706297,
+          "name": "Jean-Philippe Mateta",
+          "shots": 4,
+          "on_target": 2,
+          "xg": 1.5,
+          "xgot": 0.73,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.77,
+          "delta_goals_minus_xg": -1.5
+        },
+        {
+          "player_id": 621515,
+          "name": "Daichi Kamada",
+          "shots": 6,
+          "on_target": 4,
+          "xg": 0.57,
+          "xgot": 0.48,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.09,
+          "delta_goals_minus_xg": -0.57
+        },
+        {
+          "player_id": 696646,
+          "name": "Axel Disasi",
+          "shots": 4,
+          "on_target": 3,
+          "xg": 0.32,
+          "xgot": 0.0,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.32,
+          "delta_goals_minus_xg": -0.32
+        }
+      ]
+    },
+    "tactical_and_1v1_duels_last_3": {
+      "formation_frequent": "3-4-2-1",
+      "key_attackers_creators": [
+        {
+          "player_id": 1120224,
+          "name": "Tyrick Mitchell",
+          "position": "mid",
+          "mins": 270,
+          "chances_created": 5,
+          "xa": 0.74,
+          "successful_dribbles": 3,
+          "was_fouled": 5,
+          "dispossessed": 5,
+          "dribbled_past": 1,
+          "ground_duels_won": 15,
+          "fouls_committed": 6,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1047676,
+          "name": "Yéremi Pino",
+          "position": "mid",
+          "mins": 226,
+          "chances_created": 4,
+          "xa": 0.55,
+          "successful_dribbles": 3,
+          "was_fouled": 5,
+          "dispossessed": 8,
+          "dribbled_past": 2,
+          "ground_duels_won": 13,
+          "fouls_committed": 4,
+          "yellow_cards": 2,
+          "red_cards": 0
+        },
+        {
+          "player_id": 621515,
+          "name": "Daichi Kamada",
+          "position": "mid",
+          "mins": 268,
+          "chances_created": 4,
+          "xa": 0.3,
+          "successful_dribbles": 1,
+          "was_fouled": 3,
+          "dispossessed": 2,
+          "dribbled_past": 3,
+          "ground_duels_won": 6,
+          "fouls_committed": 0,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1296650,
+          "name": "Adam Wharton",
+          "position": "mid",
+          "mins": 268,
+          "chances_created": 1,
+          "xa": 0.24,
+          "successful_dribbles": 1,
+          "was_fouled": 4,
+          "dispossessed": 1,
+          "dribbled_past": 4,
+          "ground_duels_won": 13,
+          "fouls_committed": 3,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 970563,
+          "name": "Quinten Timber",
+          "position": "mid",
+          "mins": 133,
+          "chances_created": 0,
+          "xa": 0.04,
+          "successful_dribbles": 1,
+          "was_fouled": 5,
+          "dispossessed": 0,
+          "dribbled_past": 1,
+          "ground_duels_won": 10,
+          "fouls_committed": 0,
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      ],
+      "key_defenders_pivots": [
+        {
+          "player_id": 1120224,
+          "name": "Tyrick Mitchell",
+          "position": "mid",
+          "mins": 270,
+          "chances_created": 5,
+          "xa": 0.74,
+          "successful_dribbles": 3,
+          "was_fouled": 5,
+          "dispossessed": 5,
+          "dribbled_past": 1,
+          "ground_duels_won": 15,
+          "fouls_committed": 6,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1296650,
+          "name": "Adam Wharton",
+          "position": "mid",
+          "mins": 268,
+          "chances_created": 1,
+          "xa": 0.24,
+          "successful_dribbles": 1,
+          "was_fouled": 4,
+          "dispossessed": 1,
+          "dribbled_past": 4,
+          "ground_duels_won": 13,
+          "fouls_committed": 3,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1047676,
+          "name": "Yéremi Pino",
+          "position": "mid",
+          "mins": 226,
+          "chances_created": 4,
+          "xa": 0.55,
+          "successful_dribbles": 3,
+          "was_fouled": 5,
+          "dispossessed": 8,
+          "dribbled_past": 2,
+          "ground_duels_won": 13,
+          "fouls_committed": 4,
+          "yellow_cards": 2,
+          "red_cards": 0
+        },
+        {
+          "player_id": 952095,
+          "name": "Óscar Mingueza",
+          "position": "mid",
+          "mins": 147,
+          "chances_created": 2,
+          "xa": 0.11,
+          "successful_dribbles": 1,
+          "was_fouled": 2,
+          "dispossessed": 2,
+          "dribbled_past": 3,
+          "ground_duels_won": 8,
+          "fouls_committed": 7,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 950829,
+          "name": "Chris Richards",
+          "position": "def",
+          "mins": 270,
+          "chances_created": 2,
+          "xa": 0.01,
+          "successful_dribbles": 0,
+          "was_fouled": 0,
+          "dispossessed": 0,
+          "dribbled_past": 2,
+          "ground_duels_won": 11,
+          "fouls_committed": 1,
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      ],
+      "crosses_and_wing_share": {
+        "avg_crosses_per_match": 15.0,
+        "cross_accuracy_pct": 28.9
+      }
+    },
+    "defensive_anchors_season_audit": {
+      "total_league_matches": 11,
+      "anchors": [
+        {
+          "player_id": 950829,
+          "name": "Chris Richards",
+          "role": "DEF",
+          "starts_in_comp": 11,
+          "mins_in_comp": 990,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1296650,
+          "name": "Adam Wharton",
+          "role": "MID",
+          "starts_in_comp": 11,
+          "mins_in_comp": 975,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 621515,
+          "name": "Daichi Kamada",
+          "role": "MID",
+          "starts_in_comp": 11,
+          "mins_in_comp": 971,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1120224,
+          "name": "Tyrick Mitchell",
+          "role": "MID",
+          "starts_in_comp": 11,
+          "mins_in_comp": 961,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1047676,
+          "name": "Yéremi Pino",
+          "role": "MID",
+          "starts_in_comp": 10,
+          "mins_in_comp": 736,
+          "starts_share_pct": 90.9,
+          "available_today": false
+        },
+        {
+          "player_id": 1664722,
+          "name": "Jaydee Canvot",
+          "role": "DEF",
+          "starts_in_comp": 8,
+          "mins_in_comp": 720,
+          "starts_share_pct": 72.7,
+          "available_today": true
+        },
+        {
+          "player_id": 1477878,
+          "name": "Anan Khalaili",
+          "role": "MID",
+          "starts_in_comp": 8,
+          "mins_in_comp": 688,
+          "starts_share_pct": 72.7,
+          "available_today": true
+        },
+        {
+          "player_id": 970563,
+          "name": "Quinten Timber",
+          "role": "MID",
+          "starts_in_comp": 7,
+          "mins_in_comp": 522,
+          "starts_share_pct": 63.6,
+          "available_today": true
+        },
+        {
+          "player_id": 719330,
+          "name": "Dean Henderson",
+          "role": "GK",
+          "starts_in_comp": 6,
+          "mins_in_comp": 540,
+          "starts_share_pct": 54.5,
+          "available_today": true
+        },
+        {
+          "player_id": 696646,
+          "name": "Axel Disasi",
+          "role": "DEF",
+          "starts_in_comp": 6,
+          "mins_in_comp": 484,
+          "starts_share_pct": 54.5,
+          "available_today": true
+        }
+      ]
+    },
+    "squad_and_availability": {
+      "top_season_producers": [
+        {
+          "player_id": 621515,
+          "name": "Daichi Kamada",
+          "role": "mid",
+          "goals": 1,
+          "assists": 3,
+          "rating": 7.09,
+          "starts": 11,
+          "mins": 971,
+          "available_today": true
+        },
+        {
+          "player_id": 1047676,
+          "name": "Yéremi Pino",
+          "role": "mid",
+          "goals": 2,
+          "assists": 1,
+          "rating": 7.0,
+          "starts": 10,
+          "mins": 771,
+          "available_today": false
+        },
+        {
+          "player_id": 821100,
+          "name": "Jørgen Strand Larsen",
+          "role": "att",
+          "goals": 2,
+          "assists": 1,
+          "rating": 6.63,
+          "starts": 7,
+          "mins": 596,
+          "available_today": true
+        },
+        {
+          "player_id": 1120224,
+          "name": "Tyrick Mitchell",
+          "role": "mid",
+          "goals": 2,
+          "assists": 0,
+          "rating": 6.81,
+          "starts": 11,
+          "mins": 961,
+          "available_today": true
+        },
+        {
+          "player_id": 1296650,
+          "name": "Adam Wharton",
+          "role": "mid",
+          "goals": 0,
+          "assists": 1,
+          "rating": 6.76,
+          "starts": 11,
+          "mins": 975,
+          "available_today": true
+        },
+        {
+          "player_id": 1477878,
+          "name": "Anan Khalaili",
+          "role": "mid",
+          "goals": 1,
+          "assists": 0,
+          "rating": 6.9,
+          "starts": 8,
+          "mins": 756,
+          "available_today": true
+        },
+        {
+          "player_id": 970563,
+          "name": "Quinten Timber",
+          "role": "mid",
+          "goals": 0,
+          "assists": 1,
+          "rating": 6.86,
+          "starts": 7,
+          "mins": 522,
+          "available_today": true
+        },
+        {
+          "player_id": 950829,
+          "name": "Chris Richards",
+          "role": "def",
+          "goals": 0,
+          "assists": 0,
+          "rating": 6.52,
+          "starts": 11,
+          "mins": 990,
+          "available_today": true
+        }
+      ],
+      "unavailable_fotmob": [
+        {
+          "player_id": 1187506,
+          "name": "Chadi Riad",
+          "type": "injury",
+          "expected_return": "Late June 2027",
+          "season_rating": 6.37,
+          "starts_in_comp": 1
+        },
+        {
+          "player_id": 664444,
+          "name": "Takehiro Tomiyasu",
+          "type": "injury",
+          "expected_return": "Late November 2026",
+          "season_rating": 6.28,
+          "starts_in_comp": 2
+        },
+        {
+          "player_id": 1047676,
+          "name": "Yéremi Pino",
+          "type": "suspension",
+          "expected_return": "Late November 2026",
+          "season_rating": 6.99,
+          "starts_in_comp": 10
+        },
+        {
+          "player_id": 771294,
+          "name": "Ismaïla Sarr",
+          "type": "injury",
+          "expected_return": "Late November 2026",
+          "season_rating": null,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 706297,
+          "name": "Jean-Philippe Mateta",
+          "type": "suspension",
+          "expected_return": "Late November 2026",
+          "season_rating": 6,
+          "starts_in_comp": 3
+        }
+      ],
+      "predicted_or_official_lineup": {
+        "lineup_type": "predicted",
+        "formation": "4-2-3-1",
+        "starters": [
+          {
+            "player_id": 719330,
+            "name": "Dean Henderson",
+            "position_id": 11,
+            "shirt_number": "1"
+          },
+          {
+            "player_id": 1664722,
+            "name": "Jaydee Canvot",
+            "position_id": 32,
+            "shirt_number": "6"
+          },
+          {
+            "player_id": 696646,
+            "name": "Axel Disasi",
+            "position_id": 34,
+            "shirt_number": "5"
+          },
+          {
+            "player_id": 950829,
+            "name": "Chris Richards",
+            "position_id": 36,
+            "shirt_number": "26"
+          },
+          {
+            "player_id": 1120224,
+            "name": "Tyrick Mitchell",
+            "position_id": 38,
+            "shirt_number": "3"
+          },
+          {
+            "player_id": 970563,
+            "name": "Quinten Timber",
+            "position_id": 64,
+            "shirt_number": "23"
+          },
+          {
+            "player_id": 1296650,
+            "name": "Adam Wharton",
+            "position_id": 66,
+            "shirt_number": "20"
+          },
+          {
+            "player_id": 1477878,
+            "name": "Anan Khalaili",
+            "position_id": 83,
+            "shirt_number": "25"
+          },
+          {
+            "player_id": 621515,
+            "name": "Daichi Kamada",
+            "position_id": 85,
+            "shirt_number": "18"
+          },
+          {
+            "player_id": 939542,
+            "name": "Dwight McNeil",
+            "position_id": 87,
+            "shirt_number": "11"
+          },
+          {
+            "player_id": 821100,
+            "name": "Jørgen Strand Larsen",
+            "position_id": 115,
+            "shirt_number": "22"
+          }
+        ],
+        "bench": []
+      },
+      "piste_20_workload_flags": [
+        {
+          "player_id": 621515,
+          "name": "Daichi Kamada",
+          "last_3_league_mins": 268,
+          "season_mins": 971
+        },
+        {
+          "player_id": 696646,
+          "name": "Axel Disasi",
+          "last_3_league_mins": 270,
+          "season_mins": 500
+        },
+        {
+          "player_id": 719330,
+          "name": "Dean Henderson",
+          "last_3_league_mins": 270,
+          "season_mins": 540
+        },
+        {
+          "player_id": 950829,
+          "name": "Chris Richards",
+          "last_3_league_mins": 270,
+          "season_mins": 990
+        },
+        {
+          "player_id": 1120224,
+          "name": "Tyrick Mitchell",
+          "last_3_league_mins": 270,
+          "season_mins": 961
+        },
+        {
+          "player_id": 1296650,
+          "name": "Adam Wharton",
+          "last_3_league_mins": 268,
+          "season_mins": 975
+        }
+      ],
+      "piste_21a_disciplinary_risks": [
+        {
+          "player_id": 1120224,
+          "name": "Tyrick Mitchell",
+          "last_3_fouls": 6,
+          "last_3_yellows": 0,
+          "last_3_dribbled_past": 1,
+          "referee_yellows_per_match": 3.85
+        },
+        {
+          "player_id": 1296650,
+          "name": "Adam Wharton",
+          "last_3_fouls": 3,
+          "last_3_yellows": 1,
+          "last_3_dribbled_past": 4,
+          "referee_yellows_per_match": 3.85
+        },
+        {
+          "player_id": 1047676,
+          "name": "Yéremi Pino",
+          "last_3_fouls": 4,
+          "last_3_yellows": 2,
+          "last_3_dribbled_past": 2,
+          "referee_yellows_per_match": 3.85
+        },
+        {
+          "player_id": 952095,
+          "name": "Óscar Mingueza",
+          "last_3_fouls": 7,
+          "last_3_yellows": 1,
+          "last_3_dribbled_past": 3,
+          "referee_yellows_per_match": 3.85
+        }
+      ]
+    },
+    "local_press": {
+      "status": "OK",
+      "city": "Greater London",
+      "articles": [
+        {
+          "media_source": "GOAL",
+          "published_at_raw": "Sat, 28 Nov 2026 12:06:00 GMT",
+          "published_at_utc": "2026-11-28T12:06:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Crystal Palace vs Hull City Premier League game preview: Team news and injury latest",
+          "summary": "Where to watch Crystal Palace vs Hull City in the Premier League: TV channel, kick-off time, team news, form guide and head-to-head record.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 511,
+          "text": "Everything you need to know about Premier League match between Crystal Palace and Hull City, including probable starting XIs and the latest injury news.\nCrystal Palace are without Chadi Riad, Ismaila Sarr and Takehiro Tomiyasu through injury, while Jean-Philippe Mateta and Yeremy Pino are listed as suspended. Thomas Frank's projected XI is Dean Henderson, Axel Disasi, Tyrick Mitchell, Chris Richards, Jaydee Canvot, Daichi Kamada, Anan Khalaili, Dwight McNeil, Adam Wharton, Quinten Timber and Joergen Strand Larsen.\nHull City have eight players injured: Eliot Matazo, Matt Targett, Darko Gyabi, Ilyas Ansah, Charlie Hughes, Hidemasa Morita, Joe Gelhardt and Tim Iroegbunam. No suspensions are listed. Sergej Jakirovic's projected XI is Konstantinos Tzolakis, Nobel Mendy, Semi Ajayi, Elliot Stroud, Lewie Coyle, Matt Crooks, Mohamed Belloumi, Lucas Gourna-Douath, Regan Slater, Sorba Thomas and Oli McBurnie. Updates will be added closer to kick-off.\nCrystal Palace host Hull City at Selhurst Park in London on Sunday in a Premier League fixture with plenty riding on it for the home side.\nThomas Frank finally has his first win as Palace manager. His team beat Real Sociedad 2-1 in the Europa League on Thursday after trailing in the 66th minute.\nJean-Philippe Mateta converted a penalty and Dwight McNeil snatched the winner late on. Dean Henderson made six saves to protect the lead at the finish.\nThe result eased some of the pressure after a 3-2 league defeat at Coventry City the previous Saturday. Palace still sit 20th in the Premier League table, and Frank's focus is firmly on climbing to safety.\nHull City arrive in better shape under Sergej Jakirovic. They won 2-0 against Brighton & Hove Albion in their last league outing and sit 11th.\nThe visitors have been hard to beat lately, though they have not won consecutive games in their last five. Palace will look to turn their midweek belief into league points.\nHere is everything you need to know about the TV channel and kick-off time.\nCrystal Palace have won one, drawn one and lost three of their last five matches across all competitions. Their latest result was the 2-1 Europa League win over Real Sociedad on November 26, and before that came a 3-2 Premier League loss at Coventry City. They also lost 3-1 to Liverpool and 2-0 to Tottenham Hotspur, and drew 1-1 with Hoffenheim. Palace scored six goals and conceded ten in that run.\nHull City have won one, drawn two and lost two. They beat Brighton & Hove Albion 2-0 on November 22 for a clean sheet, and drew 2-2 with Ipswich Town and 1-1 with Brentford. Defeats came 1-0 against both Arsenal and Fulham. Hull scored five and conceded five.\nThe most recent meeting in the dataset was a 4-0 Crystal Palace home win in the Premier League on May 14, 2017. Across the last five meetings, Palace and Hull City have each won two and one game ended in a 3-3 draw in December 2016. Palace scored eight goals in those matches and Hull seven.\nIn the Premier League table, Crystal Palace are 20th and Hull City are 11th.",
+          "url": "https://www.goal.com/en-gb/news/crystal-palace-v-hull-city-preview-team-news-injury-latest/blt0140e2394da94b27",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Sports Mole",
+          "published_at_raw": "Sat, 28 Nov 2026 06:05:00 GMT",
+          "published_at_utc": "2026-11-28T06:05:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Team News: Crystal Palace vs. Hull City injury, suspension list, predicted XIs",
+          "summary": "Sports Mole rounds up all of the latest injury and suspension news ahead of Sunday’s Premier League match between Crystal Palace and Hull City.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 174,
+          "text": "By Seye Omidiora | 28 Nov 2026 14:05 , Last updated: 28 Nov 2026 14:05\nBottom-placed Crystal Palace host Hull City at Selhurst Park on Sunday looking to build on their midweek European victory and claim a first Premier League win since early October in their bid to escape the relegation zone.\nMeanwhile, Sergej Jakirovic's 11th-placed Tigers travel to South London buoyed by a dramatic late triumph over Brighton & Hove Albion and aiming for consecutive league victories to push into the top half of the Premier League table .\nHere, Sports Mole rounds up all of the latest team news for both clubs.\nOut : Jean-Philippe Mateta (suspended), Yeremy Pino (suspended), Ismaila Sarr (groin), Takehiro Tomiyasu (calf), Chadi Riad (knee)\nSports Mole's predicted XI : Henderson; Khalaili, Richards, Disasi, Mitchell; Timber, Wharton; McNeil, Kamada, Guessand; Strand Larsen\nOut : Hidemasa Morita (muscle), Ilyas Ansah (back), Joe Gelhardt (thigh), Matt Targett (ankle), Eliot Matazo (knee), Tim Iroegbunam (thigh)\nSports Mole's predicted XI : Tzolakis; Coyle, Ajayi, Mendy, Stroud; Slater, Gourna-Douath; Belloumi, Crooks, Thomas; McBurnie",
+          "url": "https://www.sportsmole.co.uk/football/crystal-palace/injury-news/team-news/crystal-palace-vs-hull-city-injury-suspension-list-predicted-xis_609989.html",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "BBC",
+          "published_at_raw": "Sat, 28 Nov 2026 05:04:00 GMT",
+          "published_at_utc": "2026-11-28T05:04:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Crystal Palace v Hull City: Key stats and talking points",
+          "summary": "Crystal Palace aim to get a first Premier League win under new boss Thomas Frank against a Hull City side who beat Brighton last weekend. BBC Sport examines some of the key themes going into their ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 498,
+          "text": "Crystal Palace aim to get a first Premier League win under new boss Thomas Frank against a Hull City side who beat Brighton last weekend.\nBBC Sport examines some of the key themes going into their meeting at Selhurst Park on Sunday.\nThomas Frank's tenure began with defeat at Coventry City last weekend courtesy of a late Dwight McNeil own goal, but the Palace boss was upbeat about the chances his side had created before the disappointing finale.\nThat positivity proved to be well placed in the sense that Palace were triumphant in Frank's first home game in charge on Thursday night.\nThey defeated Real Sociedad 2-1 in the Europa League, with McNeil ending a personal 43-game drought to score the winner, although the manner of the victory may not have entirely satisfied Frank.\nHis side once again conceded the opening goal, with the contest turning on a 71st-minute red card for Sociedad defender Jon Martin, with Jean-Philippe Mateta equalising from the subsequent penalty.\nNext on the agenda is a first Premier League victory of Frank's reign and the need to address Palace's perennial problem.\nThey have conceded 58 goals in the Premier League in 2026, seven more than any other side and their most in a year since 2021 (64).\nSince a 3-1 defeat by Liverpool on 25 April, the Eagles have conceded more goals than any other side in Europe's big five leagues (42).\nFifteen of those goals have been conceded during Palace's current run of five league defeats, their longest sequence of losses in six years. They next face a Hull City side buoyed by an impressive win against Brighton.\nWhen Hull last faced Palace, a 4-0 defeat at Selhurst Park in the penultimate game of the 2016-17 season consigned the Tigers to relegation.\nIn that campaign, Hull were in 18th position on 10 points after 11 matches. On this occasion, they prepare to face the Eagles seven places higher in 11th after amassing 14 points.\nIt is the third time Hull have reached this tally at this point of a Premier League campaign, after 2008-09 (20) and 2013-14 (14). They went on to avoid relegation in both.\nTigers boss Sergej Jakirovic started with a back four for the first time in the Premier League this season against the Seagulls and it resulted in a classic smash-and-grab win.\nGoalkeeper Konstantinos Tzolakis and striker Oli McBurnie were the twin architects, the former for keeping Brighton at bay with seven saves, the latter for scoring an injury-time double – the first of McBurnie's Premier League career on his 107th appearance.\nMcBurnie has been involved in 14 goals in his past 27 Premier League appearances (10 goals, four assists), scoring four times in his past four matches. He also leads the competition for high-intensity pressures (736).\nTzolakis, meanwhile, leads the Premier League for both saves (48) and save success rate (81.4%). The continued form of both players could well be integral to the outcome of Hull City's campaign.",
+          "url": "https://www.bbc.com/sport/football/articles/cmwy85vljzyxo",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "The Sun",
+          "published_at_raw": "Sat, 28 Nov 2026 04:00:00 GMT",
+          "published_at_utc": "2026-11-28T04:00:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Crystal Palace vs Hull TV channel and live stream: How to watch Premier League clash",
+          "summary": "CRYSTAL PALACE welcome Hull City to Selhurst Park for the first time in nine years as they look to turn their season around. Palace go into this game rock bottom of the table with just seven ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 292,
+          "text": "CRYSTAL PALACE welcome Hull City to Selhurst Park for the first time in nine years as they look to turn their season around.\nPalace go into this game rock bottom of the table with just seven points on the board.\nThe poor form led to Palace sacking boss Pierre Sage and Thomas Frank replacing him earlier this month.\nFrank’s opening game was a 3-2 defeat away at Coventry.\nYou'll now receive top stories, breaking news, and more, straight to your email.\nHull have made a solid start in their first Premier League campaign in ten years.\nLast weekend, Oli McBurnie scored twice in injury time as they beat high-flying Brighton 2-0.\nEFL icon launches GoFundMe after brother involved in horrific accident\nHow 'complete football freak' Jobe Bellingham stepped out of brother Jude's shadow\nCrystal Palace play Hull on Sunday, November 29 at 2.05pm.\nThree separate Premier League games will be played at 2.05pm on Sunday as Brighton host Newcastle, Fulham play Bournemouth and Sunderland face Spurs.\nAll 2.05pm kick-offs will be shown live on Sky Sports and can be streamed on NOW.\nFans can tune into Crystal Palace vs Hull on Sky Sports Cricket.\nUK Championship snooker clash delayed due to bizarre reason\nPoch forces Man Utd flops to face fans who chanted 'not fit to wear shirt'\nMan Utd Wag puts on busty display in daring dress as fans brand her 'stunning'\nTyson Fury's son Prince, 15, left bloodied but wins on boxing debut\nGary Lineker becomes a grandfather as son Harry welcomes a baby girl\nWhy are Premier League games kicking-off at 2.05pm today?\nArbeloa ready to let record signing Kevin and former Arsenal star quit Fulham\nArsenal & Man City Wags including Dancing with Stars ace & famous influencer",
+          "url": "https://www.thesun.co.uk/sport/41146255/crystal-palace-vs-hull-tv-channel-live-stream/",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "FootballFanCast",
+          "published_at_raw": "Sat, 28 Nov 2026 01:10:00 GMT",
+          "published_at_utc": "2026-11-28T01:10:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Frank has his next Ollie Watkins brewing at Crystal Palace",
+          "summary": "Thomas Frank registered his first win in charge of Crystal Palace with a 2-1 victory against Real Sociedad at Selhurst Park in the Europa League on Thursday night. The Danish boss, who replaced Pierre ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 677,
+          "text": "Daniel is an experienced football journalist and editor at Football FanCast with over a decade of experience covering the EFL, Scottish football and the wider professional game. Since beginning his career in 2015, he has developed extensive expertise in data-led analysis and original football features.\nDaniel began his career at Fresh Press before writing and editing for publications including Read Norwich, Read Celtic and Anfield Watch. Throughout his career, he has interviewed football figures including Liverpool goalkeeping coach John Achterberg, former striker Adebayo Akinfenwa and journalist Fabrizio Romano.\nSince joining Football FanCast, Daniel has contributed as both a writer and editor. His specialist knowledge has also seen him contribute to BBC Norfolk and assist DAZN with commentary research. A Norwich City season-ticket holder, he combines professional reporting experience with first-hand knowledge of the English and Scottish games.\nThomas Frank registered his first win in charge of Crystal Palace with a 2-1 victory against Real Sociedad at Selhurst Park in the Europa League on Thursday night.\nThe Danish boss, who replaced Pierre Sage during the international break, had lost 3-2 to Coventry City in his first match in the dugout for the Eagles last weekend.\nThankfully, a penalty from Jean-Philippe Mateta and a winner from Dwight McNeil ensured that the home side secured all three points in Europe earlier this week.\nThat win provides the team with a platform to build from ahead of their clash with newly-promoted Hull City in the Premier League on Sunday afternoon.\nA problem that the Dane will have to figure out, though, is how to get a centre-forward to deliver consistently for Palace in the weeks and months to come in the league.\n11 matches into the top-flight season, no player in the squad has scored more than two goals. Jorgen Strand Larsen has scored twice, Eddie Nketiah has scored one, and Mateta has yet to score a single league goal.\nFrank's career so far suggests that he has the coaching pedigree to get a striker on form, though, because Ollie Watkins scored 34 goals in 83 matches, Ivan Toney scored 72 goals in 141 games, and Yoane Wissa scored 49 goals in 149 outings for him at Brentford.\nThe Danish tactician helped Watkins to win the Championship Player of the Season award for the 2019/20 campaign, as he scored 26 league goals in the second tier before signing for Aston Villa in 2020.\nIt is now his job to unearth his next version of Watkins at Selhurst Park in order to fire the Eagles to safety in the Premier League this season.\nThankfully, the club have an exciting young talent in their academy ranks who has the potential to emerge as the manager's next prolific goalscorer.\nCrystal Palace are at the start of a new era under Thomas Frank.\n18-year-old centre-forward Donte Martin has been on fire at Copers Cope this season for the U18s side, and looks like he could have a future in the first-team.\nWith the senior players in the squad, Strand Larsen, Nketiah, and Mateta, struggling for goals in the Premier League, Frank could decide to look to the academy to bring through a new star.\nIt would be a risky move by the Dane, given the situation that the Eagles are in at the moment, but it is one that could have a big reward if the teenage sensation can translate his form over to the first-team.\nLike Watkins, Martin is a versatile and mobile centre-forward who has also been deployed as a left-sided attacker and as a number ten at times, but he predominantly plays as a number nine.\nThe teenage marksman is an athletic striker who makes clever runs off the back of defenders, much like Frank's former Brentford star, and he has smashed in ten goals in all competitions so far this season.\nNine of those goals came in his ten outings in the U18 Premier League for the Eagles, which included back-to-back hat-tricks against Reading and Ipswich.\nThe English prospect also racked up 12 goals and three assists in 33 matches in",
+          "url": "https://www.footballfancast.com/frank-next-ollie-watkins-martin-brewing-at-crystal-palace/",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "CaughtOffside",
+          "published_at_raw": "Fri, 27 Nov 2026 22:44:00 GMT",
+          "published_at_utc": "2026-11-27T22:44:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Thomas Frank sends disciplinary warning to Yeremy Pino after Crystal Palace suspension blow",
+          "summary": "Thomas Frank has urged Yeremy Pino to improve his discipline after accumulating too many yellow cards, leaving Crystal Palace short of attacking options.",
+          "quotes": "« a4d4a9cbefb4056cf405aad4b13bc006 »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 426,
+          "text": "Crystal Palace manager Thomas Frank has urged Yeremy Pino to improve his disciplinary record after the Spanish attacker picked up another suspension ahead of Sunday’s crucial Premier League clash against Hull City.\nThe 24-year-old has emerged as one of Palace’s standout performers during an otherwise disappointing campaign, but his mounting yellow card tally has become a growing concern.\nPino picked up his fifth Premier League booking of the season during last weekend’s 3-2 defeat against Coventry City, ruling him out of Sunday’s encounter.\nThe Spaniard was cautioned again during Thursday’s 2-1 Europa League victory over 10-man Real Sociedad, receiving his fourth European booking of the campaign and incurring another suspension.\nSpeaking during his pre-match press conference ahead of the Hull City clash, Frank acknowledged Pino’s importance to Crystal Palace while insisting that the winger needs to address his disciplinary problems.\nThe Danish manager said (via The Standard ): “Yes, I think it’s fair to say. I think he’s a very good player , very important for us and has gone up a level this season, so of course it is disappointing.\n“Yes, I think it’s fair to say. I think he’s a very good player — very important for us and has gone up a level this season — so of course it is disappointing.\n“It is something he needs to work on. That is too many yellow cards. Of course, we would have loved to play with Yeremy and [Ismaïla] Sarr and JP [Jean-Philippe Mateta] in an important match — three of our best offensive players — but others will need to step up and show what they can do.”\nAppointed earlier this month on a two-and-a-half-year contract following Pierre Sage’s dismissal, Frank faces an uphill battle to keep the Eagles in the top flight.\nPalace currently sit bottom of the Premier League table with the division’s leakiest defense, having conceded 24 goals across their opening 10 matches.\nFrank suffered a disappointing 3-2 defeat against Coventry City in his first game in charge before securing a morale-boosting first victory against Real Sociedad on Thursday.\nThe Danish manager will now be hoping to carry that momentum into the Premier League as Palace look to climb out of the relegation zone.\nWhile improving Palace’s defensive record will undoubtedly be among Frank’s biggest priorities, keeping his most influential attacking players available will be equally important.\nWelcome to our Live Comments section, where new comments will appear automatically\nYour email address will not be published. Required fields are marked *\nComment * document.getElementById(\"comment\").setAttribute( \"id\", \"a4d4a9cbefb4056cf405aad4b13bc006\" );document.getElementById(\"ed52b693a0\").setAttribute( \"id\", \"comment\" );",
+          "url": "https://www.caughtoffside.com/2026/11/28/thomas-frank-yeremy-pino-crystal-palace-yellow-card-warning/",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        }
+      ]
+    }
+  },
+  "away": {
+    "team_id": 8667,
+    "name": "Hull City",
+    "canonical_press_name": "Hull City",
+    "coach": {
+      "current_name": "Sergej Jakirović",
+      "matches_in_comp": 11,
+      "record_in_comp": "3W-5D-3L",
+      "piste_7_new_coach_active": false,
+      "coach_history": [
+        {
+          "season": "2026/2027",
+          "coach_name": "Sergej Jakirović",
+          "league": "Premier League",
+          "wins": 3,
+          "draws": 5,
+          "losses": 3,
+          "points_per_game": 1.27,
+          "win_pct": 0.27
+        },
+        {
+          "season": "2025/2026",
+          "coach_name": "Sergej Jakirović",
+          "league": "Championship",
+          "wins": 21,
+          "draws": 10,
+          "losses": 15,
+          "points_per_game": 1.59,
+          "win_pct": 0.46
+        },
+        {
+          "season": "2024/2025",
+          "coach_name": "Rubén Sellés",
+          "league": "Championship",
+          "wins": 9,
+          "draws": 7,
+          "losses": 12,
+          "points_per_game": 1.21,
+          "win_pct": 0.32
+        },
+        {
+          "season": "2024/2025",
+          "coach_name": "Tim Walter",
+          "league": "Championship",
+          "wins": 3,
+          "draws": 6,
+          "losses": 8,
+          "points_per_game": 0.88,
+          "win_pct": 0.18
+        },
+        {
+          "season": "2023/2024",
+          "coach_name": "Liam Rosenior",
+          "league": "Championship",
+          "wins": 19,
+          "draws": 13,
+          "losses": 14,
+          "points_per_game": 1.52,
+          "win_pct": 0.41
+        }
+      ]
+    },
+    "rest_and_fatigue_piste_5": {
+      "hours_since_last_match_all_comps": 168.1,
+      "last_match_all_comps": {
+        "match_id": "5795520",
+        "competition": "Premier League",
+        "utc_time": "2026-11-22T14:00:00Z",
+        "is_home": true,
+        "opponent": "Brighton",
+        "score": "2 - 0"
+      },
+      "under_96h": false,
+      "recent_14d_matches_count": 1,
+      "line_by_line_minutes_last_midweek": {
+        "applicable": false,
+        "defense_midfield_starters_mins": [],
+        "attack_starters_mins": []
+      }
+    },
+    "season_splits": {
+      "home": {
+        "n": 6,
+        "wdl": "2 - 4 - 0",
+        "win_pct": "33 %",
+        "points_total": 10,
+        "points_per_match": 1.67,
+        "goals": "9 : 5",
+        "avg_gf": 1.5,
+        "avg_ga": 0.83,
+        "btts": "50 %",
+        "cs": "50 %",
+        "fts": "17 %",
+        "h1_goals": "3 : 1",
+        "h1_gf_avg": 0.5,
+        "h1_ga_avg": 0.17,
+        "h1_any": "50 %",
+        "h1_sc_conc": "33 % / 17 %",
+        "h2_goals": "6 : 4",
+        "h2_gf_avg": 1.0,
+        "h2_ga_avg": 0.67,
+        "h2_any": "67 %",
+        "h2_sc_conc": "50 % / 50 %",
+        "gf_dist": {
+          "0": "17 %",
+          "1": "17 %",
+          "2": "67 %",
+          "3": "0 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "50 %",
+          "1": "17 %",
+          "2": "33 %",
+          "3+": "0 %"
+        },
+        "corners_avg_for_against": [
+          4.17,
+          4.83
+        ],
+        "big_chances_avg_for_against": [
+          2.0,
+          4.17
+        ],
+        "yellows_avg": 1.83,
+        "reds_total": 0,
+        "fouls_avg": 10.83
+      },
+      "away": {
+        "n": 5,
+        "wdl": "1 - 1 - 3",
+        "win_pct": "20 %",
+        "points_total": 4,
+        "points_per_match": 0.8,
+        "goals": "4 : 6",
+        "avg_gf": 0.8,
+        "avg_ga": 1.2,
+        "btts": "40 %",
+        "cs": "20 %",
+        "fts": "40 %",
+        "h1_goals": "2 : 4",
+        "h1_gf_avg": 0.4,
+        "h1_ga_avg": 0.8,
+        "h1_any": "60 %",
+        "h1_sc_conc": "20 % / 60 %",
+        "h2_goals": "2 : 2",
+        "h2_gf_avg": 0.4,
+        "h2_ga_avg": 0.4,
+        "h2_any": "80 %",
+        "h2_sc_conc": "40 % / 40 %",
+        "gf_dist": {
+          "0": "40 %",
+          "1": "40 %",
+          "2": "20 %",
+          "3": "0 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "20 %",
+          "1": "40 %",
+          "2": "40 %",
+          "3+": "0 %"
+        },
+        "corners_avg_for_against": [
+          3.8,
+          7.4
+        ],
+        "big_chances_avg_for_against": [
+          1.2,
+          2.2
+        ],
+        "yellows_avg": 4.2,
+        "reds_total": 0,
+        "fouls_avg": 11.2
+      },
+      "total": {
+        "n": 11,
+        "wdl": "3 - 5 - 3",
+        "win_pct": "27 %",
+        "points_total": 14,
+        "points_per_match": 1.27,
+        "goals": "13 : 11",
+        "avg_gf": 1.18,
+        "avg_ga": 1.0,
+        "btts": "45 %",
+        "cs": "36 %",
+        "fts": "27 %",
+        "h1_goals": "5 : 5",
+        "h1_gf_avg": 0.45,
+        "h1_ga_avg": 0.45,
+        "h1_any": "55 %",
+        "h1_sc_conc": "27 % / 36 %",
+        "h2_goals": "8 : 6",
+        "h2_gf_avg": 0.73,
+        "h2_ga_avg": 0.55,
+        "h2_any": "73 %",
+        "h2_sc_conc": "45 % / 45 %",
+        "gf_dist": {
+          "0": "27 %",
+          "1": "27 %",
+          "2": "45 %",
+          "3": "0 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "36 %",
+          "1": "27 %",
+          "2": "36 %",
+          "3+": "0 %"
+        },
+        "corners_avg_for_against": [
+          4.0,
+          6.0
+        ],
+        "big_chances_avg_for_against": [
+          1.64,
+          3.27
+        ],
+        "yellows_avg": 2.91,
+        "reds_total": 0,
+        "fouls_avg": 11.0
+      }
+    },
+    "causal_facts_auto": [
+      {
+        "team": "Hull City",
+        "num": "3",
+        "fact": "matchs de suite sans marquer en 1re mi-temps",
+        "why": "Pourquoi : adv. récents : Ipswich Town, Arsenal, Brighton & Hove Albion ; 1.3 gr. occ. créées/m vs 4.3 subies/m ; 1 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Hull City (Ext.)",
+        "num": "4",
+        "fact": "matchs (ext.) de suite en encaissant",
+        "why": "Pourquoi : adv. récents : Newcastle United, Fulham, Arsenal ; 1.2 gr. occ. créées/m vs 2.5 subies/m ; 1 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Hull City (Ext.)",
+        "num": "4",
+        "fact": "matchs (ext.) de suite sans victoire",
+        "why": "Pourquoi : adv. récents : Newcastle United, Fulham, Arsenal ; 1.2 gr. occ. créées/m vs 2.5 subies/m ; 1 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Hull City",
+        "num": "5/7",
+        "fact": "derniers buts encaissés concédés en 2e mi-temps (2 en 1re MT)",
+        "why": "Pourquoi : adv. récents : Ipswich Town, Arsenal, Brighton & Hove Albion ; 1.3 gr. occ. créées/m vs 4.5 subies/m ; 2 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      }
+    ],
+    "venue_halftime_scores_history": [
+      {
+        "match_id": "5795428",
+        "utc_time": "2026-08-29T14:00:00.000Z",
+        "opponent": "Coventry City",
+        "ht_score": "0 - 0",
+        "ft_score": "1 - 0"
+      },
+      {
+        "match_id": "5795447",
+        "utc_time": "2026-09-12T14:00:00.000Z",
+        "opponent": "Chelsea",
+        "ht_score": "2 - 1",
+        "ft_score": "2 - 2"
+      },
+      {
+        "match_id": "5795462",
+        "utc_time": "2026-09-19T14:00:00.000Z",
+        "opponent": "Newcastle United",
+        "ht_score": "0 - 2",
+        "ft_score": "1 - 2"
+      },
+      {
+        "match_id": "5795479",
+        "utc_time": "2026-10-17T14:00:00.000Z",
+        "opponent": "Fulham",
+        "ht_score": "0 - 1",
+        "ft_score": "0 - 1"
+      },
+      {
+        "match_id": "5795505",
+        "utc_time": "2026-11-07T15:00:00.000Z",
+        "opponent": "Arsenal",
+        "ht_score": "0 - 0",
+        "ft_score": "0 - 1"
+      }
+    ],
+    "last_5_league_matches": [
+      {
+        "tag": "M-1",
+        "match_id": "5795520",
+        "utc_time": "2026-11-22T14:00:00.000Z",
+        "is_home": true,
+        "opponent": "Brighton & Hove Albion",
+        "ht_score": "0 - 0",
+        "ft_score": "2 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 1.83,
+        "xg_against": 2.23,
+        "xgot_for": 2.37,
+        "xgot_against": 1.46,
+        "big_chances_for": 3,
+        "big_chances_against": 7,
+        "shots_total_for_against": [
+          11,
+          15
+        ],
+        "shots_on_target_for_against": [
+          5,
+          8
+        ],
+        "shots_blocked_for_against": [
+          2,
+          3
+        ],
+        "corners_for_against": [
+          3,
+          4
+        ],
+        "red_cards_for_against": [
+          0,
+          1
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Konstantinos Tzolakis",
+          "saves": 7,
+          "goals_prevented": 1.46
+        },
+        "minute_events_summary": [
+          "89' Rouge Adv.: Costinha",
+          "90 + 2' But Équipe: Oli McBurnie",
+          "90 + 5' But Équipe: Oli McBurnie"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-2",
+        "match_id": "5795505",
+        "utc_time": "2026-11-07T15:00:00.000Z",
+        "is_home": false,
+        "opponent": "Arsenal",
+        "ht_score": "0 - 0",
+        "ft_score": "0 - 1",
+        "formation_team": "5-3-2",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 0.36,
+        "xg_against": 1.26,
+        "xgot_for": 0.73,
+        "xgot_against": 1.17,
+        "big_chances_for": 0,
+        "big_chances_against": 2,
+        "shots_total_for_against": [
+          7,
+          21
+        ],
+        "shots_on_target_for_against": [
+          2,
+          10
+        ],
+        "shots_blocked_for_against": [
+          2,
+          6
+        ],
+        "corners_for_against": [
+          4,
+          7
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Konstantinos Tzolakis",
+          "saves": 9,
+          "goals_prevented": 0.17
+        },
+        "minute_events_summary": [
+          "72' But Adv.: Martin Ødegaard"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-3",
+        "match_id": "5795500",
+        "utc_time": "2026-10-31T15:00:00.000Z",
+        "is_home": true,
+        "opponent": "Ipswich Town",
+        "ht_score": "0 - 1",
+        "ft_score": "2 - 2",
+        "formation_team": "5-4-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 0.78,
+        "xg_against": 1.06,
+        "xgot_for": 0.82,
+        "xgot_against": 0.88,
+        "big_chances_for": 1,
+        "big_chances_against": 4,
+        "shots_total_for_against": [
+          9,
+          15
+        ],
+        "shots_on_target_for_against": [
+          3,
+          3
+        ],
+        "shots_blocked_for_against": [
+          1,
+          6
+        ],
+        "corners_for_against": [
+          6,
+          3
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Konstantinos Tzolakis",
+          "saves": 1,
+          "goals_prevented": -1.12
+        },
+        "minute_events_summary": [
+          "22' But Adv.: Florentino",
+          "58' But Équipe: Tim Iroegbunam",
+          "68' But Équipe: Oli McBurnie",
+          "74' But Adv.: Julio Enciso"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-4",
+        "match_id": "5795490",
+        "utc_time": "2026-10-25T14:00:00.000Z",
+        "is_home": true,
+        "opponent": "Brentford",
+        "ht_score": "1 - 0",
+        "ft_score": "1 - 1",
+        "formation_team": "5-4-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 1.57,
+        "xg_against": 1.74,
+        "xgot_for": 0.9,
+        "xgot_against": 1.68,
+        "big_chances_for": 2,
+        "big_chances_against": 2,
+        "shots_total_for_against": [
+          12,
+          14
+        ],
+        "shots_on_target_for_against": [
+          2,
+          6
+        ],
+        "shots_blocked_for_against": [
+          2,
+          5
+        ],
+        "corners_for_against": [
+          5,
+          6
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          1,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Konstantinos Tzolakis",
+          "saves": 5,
+          "goals_prevented": 0.68
+        },
+        "minute_events_summary": [
+          "24' But Équipe: Oli McBurnie (Pen.)",
+          "63' But Adv.: Dango Ouattara"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-5",
+        "match_id": "5795479",
+        "utc_time": "2026-10-17T14:00:00.000Z",
+        "is_home": false,
+        "opponent": "Fulham",
+        "ht_score": "0 - 1",
+        "ft_score": "0 - 1",
+        "formation_team": "5-4-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 0.16,
+        "xg_against": 1.38,
+        "xgot_for": 0.0,
+        "xgot_against": 0.54,
+        "big_chances_for": 0,
+        "big_chances_against": 4,
+        "shots_total_for_against": [
+          5,
+          18
+        ],
+        "shots_on_target_for_against": [
+          0,
+          6
+        ],
+        "shots_blocked_for_against": [
+          1,
+          6
+        ],
+        "corners_for_against": [
+          2,
+          10
+        ],
+        "red_cards_for_against": [
+          0,
+          1
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Konstantinos Tzolakis",
+          "saves": 5,
+          "goals_prevented": -0.46
+        },
+        "minute_events_summary": [
+          "33' But Adv.: Alex Iwobi",
+          "90 + 4' Rouge Adv.: Ryan Sessegnon"
+        ],
+        "suspect_flag": true
+      }
+    ],
+    "pressure_summary_last_5_6": {
+      "matches_analyzed": 6,
+      "matches": [
+        {
+          "match_id": "5795470",
+          "venue": "Dom.",
+          "opponent": "Everton",
+          "score": "2 - 2",
+          "h1_team_vs_opp": [
+            21.9,
+            34.7
+          ],
+          "h2_team_vs_opp": [
+            26.0,
+            44.2
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 8.0,
+              "opp_pressure": 34.5,
+              "intensity": 35.6
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 20.5,
+              "opp_pressure": 27.8,
+              "intensity": 40.9
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 37.3,
+              "opp_pressure": 41.9,
+              "intensity": 56.0
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 34.2,
+              "opp_pressure": 62.5,
+              "intensity": 74.1
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 17.8,
+              "opp_pressure": 36.9,
+              "intensity": 46.1
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 26.1,
+              "opp_pressure": 33.2,
+              "intensity": 45.6
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795479",
+          "venue": "Ext.",
+          "opponent": "Fulham",
+          "score": "0 - 1",
+          "h1_team_vs_opp": [
+            5.1,
+            56.9
+          ],
+          "h2_team_vs_opp": [
+            6.2,
+            57.6
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 0.0,
+              "opp_pressure": 55.4,
+              "intensity": 49.5
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 9.9,
+              "opp_pressure": 56.0,
+              "intensity": 53.3
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 5.6,
+              "opp_pressure": 59.2,
+              "intensity": 55.7
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 2.1,
+              "opp_pressure": 54.7,
+              "intensity": 49.5
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 5.1,
+              "opp_pressure": 64.4,
+              "intensity": 59.1
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 11.5,
+              "opp_pressure": 53.7,
+              "intensity": 53.8
+            }
+          ],
+          "red_cards": {
+            "home_min": 90,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795490",
+          "venue": "Dom.",
+          "opponent": "Brentford",
+          "score": "1 - 1",
+          "h1_team_vs_opp": [
+            26.0,
+            29.3
+          ],
+          "h2_team_vs_opp": [
+            24.3,
+            48.7
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 29.3,
+              "opp_pressure": 35.9,
+              "intensity": 53.5
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 32.1,
+              "opp_pressure": 14.9,
+              "intensity": 39.4
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 16.5,
+              "opp_pressure": 37.0,
+              "intensity": 43.4
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 15.4,
+              "opp_pressure": 45.3,
+              "intensity": 51.6
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 41.6,
+              "opp_pressure": 41.0,
+              "intensity": 60.3
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 16.1,
+              "opp_pressure": 59.7,
+              "intensity": 60.1
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795500",
+          "venue": "Dom.",
+          "opponent": "Ipswich Town",
+          "score": "2 - 2",
+          "h1_team_vs_opp": [
+            16.8,
+            35.9
+          ],
+          "h2_team_vs_opp": [
+            32.8,
+            33.8
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 13.5,
+              "opp_pressure": 33.1,
+              "intensity": 35.0
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 1.9,
+              "opp_pressure": 53.2,
+              "intensity": 47.9
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 34.9,
+              "opp_pressure": 21.3,
+              "intensity": 43.9
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 20.2,
+              "opp_pressure": 30.8,
+              "intensity": 36.8
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 34.7,
+              "opp_pressure": 39.5,
+              "intensity": 58.9
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 43.7,
+              "opp_pressure": 31.1,
+              "intensity": 60.9
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795505",
+          "venue": "Ext.",
+          "opponent": "Arsenal",
+          "score": "0 - 1",
+          "h1_team_vs_opp": [
+            29.4,
+            40.2
+          ],
+          "h2_team_vs_opp": [
+            12.4,
+            59.1
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 34.9,
+              "opp_pressure": 34.8,
+              "intensity": 53.1
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 22.5,
+              "opp_pressure": 29.7,
+              "intensity": 39.1
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 30.9,
+              "opp_pressure": 56.0,
+              "intensity": 72.6
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 10.5,
+              "opp_pressure": 61.3,
+              "intensity": 58.1
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 9.8,
+              "opp_pressure": 51.1,
+              "intensity": 52.8
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 17.1,
+              "opp_pressure": 64.9,
+              "intensity": 68.1
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795520",
+          "venue": "Dom.",
+          "opponent": "Brighton & Hove Albion",
+          "score": "2 - 0",
+          "h1_team_vs_opp": [
+            22.3,
+            46.5
+          ],
+          "h2_team_vs_opp": [
+            17.8,
+            39.9
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 15.5,
+              "opp_pressure": 21.0,
+              "intensity": 28.8
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 18.7,
+              "opp_pressure": 63.6,
+              "intensity": 66.1
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 32.8,
+              "opp_pressure": 54.8,
+              "intensity": 65.9
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 11.3,
+              "opp_pressure": 52.1,
+              "intensity": 51.1
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 14.2,
+              "opp_pressure": 45.4,
+              "intensity": 48.1
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 28.0,
+              "opp_pressure": 22.3,
+              "intensity": 37.6
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": 89
+          }
+        }
+      ],
+      "piste_19_post_score_behavior": {
+        "after_conceding_first": [
+          "vs Fulham (0-1, 1er but encaissé 33')",
+          "vs Ipswich Town (2-2, 1er but encaissé 22')",
+          "vs Arsenal (0-1, 1er but encaissé 72')"
+        ],
+        "when_leading_by_2_plus": [
+          "vs Brighton & Hove Albion (menant +2 à la 90', final 2-0)"
+        ]
+      }
+    },
+    "game_phase_breakdown_season": {
+      "matches_with_shotmap": 11,
+      "attack": {
+        "open_play_and_fastbreak": {
+          "goals": 8,
+          "shots": 79,
+          "xg": 7.87,
+          "xgot": 7.36,
+          "goal_share_pct": 61.5
+        },
+        "set_pieces": {
+          "goals": 4,
+          "shots": 34,
+          "xg": 2.73,
+          "xgot": 3.44,
+          "goal_share_pct": 30.8
+        },
+        "penalties": {
+          "goals": 1,
+          "shots": 1,
+          "xg": 0.79,
+          "xgot": 0.78,
+          "goal_share_pct": 7.7
+        },
+        "own_goals": {
+          "goals": 0,
+          "goal_share_pct": 0.0
+        }
+      },
+      "defense": {
+        "open_play_and_fastbreak": {
+          "goals": 10,
+          "shots": 126,
+          "xg": 13.51,
+          "xgot": 10.03,
+          "goal_share_pct": 90.9
+        },
+        "set_pieces": {
+          "goals": 1,
+          "shots": 40,
+          "xg": 2.49,
+          "xgot": 1.95,
+          "goal_share_pct": 9.1
+        },
+        "penalties": {
+          "goals": 0,
+          "shots": 1,
+          "xg": 0.79,
+          "xgot": 0.92,
+          "goal_share_pct": 0.0
+        },
+        "own_goals": {
+          "goals": 0,
+          "goal_share_pct": 0.0
+        }
+      },
+      "unknown_situations": [],
+      "goals_accounting_check": {
+        "gf_records": 13,
+        "gf_shotmap": 13,
+        "ga_records": 11,
+        "ga_shotmap": 11,
+        "exact_match": true
+      }
+    },
+    "piste_21b_shooting_form": {
+      "window": "last_5_league",
+      "per_match": [
+        {
+          "tag": "M-1",
+          "match_id": "5795520",
+          "opponent": "Brighton & Hove Albion",
+          "shots": 11,
+          "on_target": 7,
+          "xg_pre_shot": 1.83,
+          "xgot_post_shot": 2.37,
+          "goals": 2,
+          "shot_quality_delta": 0.54,
+          "conversion_delta": -0.37
+        },
+        {
+          "tag": "M-2",
+          "match_id": "5795505",
+          "opponent": "Arsenal",
+          "shots": 7,
+          "on_target": 4,
+          "xg_pre_shot": 0.36,
+          "xgot_post_shot": 0.73,
+          "goals": 0,
+          "shot_quality_delta": 0.36,
+          "conversion_delta": -0.73
+        },
+        {
+          "tag": "M-3",
+          "match_id": "5795500",
+          "opponent": "Ipswich Town",
+          "shots": 9,
+          "on_target": 4,
+          "xg_pre_shot": 0.78,
+          "xgot_post_shot": 0.82,
+          "goals": 2,
+          "shot_quality_delta": 0.03,
+          "conversion_delta": 1.18
+        },
+        {
+          "tag": "M-4",
+          "match_id": "5795490",
+          "opponent": "Brentford",
+          "shots": 12,
+          "on_target": 4,
+          "xg_pre_shot": 1.57,
+          "xgot_post_shot": 0.9,
+          "goals": 1,
+          "shot_quality_delta": -0.67,
+          "conversion_delta": 0.1
+        },
+        {
+          "tag": "M-5",
+          "match_id": "5795479",
+          "opponent": "Fulham",
+          "shots": 5,
+          "on_target": 1,
+          "xg_pre_shot": 0.16,
+          "xgot_post_shot": 0.0,
+          "goals": 0,
+          "shot_quality_delta": -0.16,
+          "conversion_delta": 0.0
+        }
+      ],
+      "aggregate": {
+        "shots": 44,
+        "on_target": 20,
+        "xg_pre_shot": 4.71,
+        "xgot_post_shot": 4.81,
+        "goals": 5,
+        "shot_quality_delta": 0.1,
+        "conversion_delta": 0.19
+      },
+      "top_clinical_shooters": [
+        {
+          "player_id": 509151,
+          "name": "Oli McBurnie",
+          "shots": 5,
+          "on_target": 4,
+          "xg": 2.14,
+          "xgot": 2.8,
+          "goals": 4,
+          "delta_xgot_minus_xg": 0.67,
+          "delta_goals_minus_xg": 1.86
+        },
+        {
+          "player_id": 1203512,
+          "name": "Tim Iroegbunam",
+          "shots": 4,
+          "on_target": 2,
+          "xg": 0.4,
+          "xgot": 0.37,
+          "goals": 1,
+          "delta_xgot_minus_xg": -0.03,
+          "delta_goals_minus_xg": 0.6
+        },
+        {
+          "player_id": 1214915,
+          "name": "Brooke Norton-Cuffy",
+          "shots": 1,
+          "on_target": 1,
+          "xg": 0.04,
+          "xgot": 0.15,
+          "goals": 0,
+          "delta_xgot_minus_xg": 0.11,
+          "delta_goals_minus_xg": -0.04
+        }
+      ],
+      "top_wasteful_shooters": [
+        {
+          "player_id": 1231090,
+          "name": "Mohamed Belloumi",
+          "shots": 11,
+          "on_target": 4,
+          "xg": 0.79,
+          "xgot": 0.34,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.45,
+          "delta_goals_minus_xg": -0.79
+        },
+        {
+          "player_id": 295062,
+          "name": "John Egan",
+          "shots": 3,
+          "on_target": 0,
+          "xg": 0.23,
+          "xgot": 0.0,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.23,
+          "delta_goals_minus_xg": -0.23
+        },
+        {
+          "player_id": 807930,
+          "name": "Regan Slater",
+          "shots": 5,
+          "on_target": 2,
+          "xg": 0.13,
+          "xgot": 0.0,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.13,
+          "delta_goals_minus_xg": -0.13
+        }
+      ]
+    },
+    "tactical_and_1v1_duels_last_3": {
+      "formation_frequent": "5-4-1",
+      "key_attackers_creators": [
+        {
+          "player_id": 509151,
+          "name": "Oli McBurnie",
+          "position": "att",
+          "mins": 270,
+          "chances_created": 4,
+          "xa": 0.05,
+          "successful_dribbles": 2,
+          "was_fouled": 7,
+          "dispossessed": 3,
+          "dribbled_past": 2,
+          "ground_duels_won": 11,
+          "fouls_committed": 3,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1231090,
+          "name": "Mohamed Belloumi",
+          "position": "mid",
+          "mins": 180,
+          "chances_created": 4,
+          "xa": 0.6,
+          "successful_dribbles": 6,
+          "was_fouled": 3,
+          "dispossessed": 2,
+          "dribbled_past": 3,
+          "ground_duels_won": 11,
+          "fouls_committed": 1,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 807930,
+          "name": "Regan Slater",
+          "position": "mid",
+          "mins": 269,
+          "chances_created": 6,
+          "xa": 0.26,
+          "successful_dribbles": 1,
+          "was_fouled": 2,
+          "dispossessed": 0,
+          "dribbled_past": 5,
+          "ground_duels_won": 7,
+          "fouls_committed": 3,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1203512,
+          "name": "Tim Iroegbunam",
+          "position": "mid",
+          "mins": 196,
+          "chances_created": 0,
+          "xa": 0.11,
+          "successful_dribbles": 0,
+          "was_fouled": 7,
+          "dispossessed": 5,
+          "dribbled_past": 3,
+          "ground_duels_won": 17,
+          "fouls_committed": 3,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1180718,
+          "name": "Mohamed-Ali Cho",
+          "position": "att",
+          "mins": 135,
+          "chances_created": 2,
+          "xa": 0.16,
+          "successful_dribbles": 0,
+          "was_fouled": 2,
+          "dispossessed": 1,
+          "dribbled_past": 1,
+          "ground_duels_won": 3,
+          "fouls_committed": 1,
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      ],
+      "key_defenders_pivots": [
+        {
+          "player_id": 1203512,
+          "name": "Tim Iroegbunam",
+          "position": "mid",
+          "mins": 196,
+          "chances_created": 0,
+          "xa": 0.11,
+          "successful_dribbles": 0,
+          "was_fouled": 7,
+          "dispossessed": 5,
+          "dribbled_past": 3,
+          "ground_duels_won": 17,
+          "fouls_committed": 3,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 807930,
+          "name": "Regan Slater",
+          "position": "mid",
+          "mins": 269,
+          "chances_created": 6,
+          "xa": 0.26,
+          "successful_dribbles": 1,
+          "was_fouled": 2,
+          "dispossessed": 0,
+          "dribbled_past": 5,
+          "ground_duels_won": 7,
+          "fouls_committed": 3,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1231090,
+          "name": "Mohamed Belloumi",
+          "position": "mid",
+          "mins": 180,
+          "chances_created": 4,
+          "xa": 0.6,
+          "successful_dribbles": 6,
+          "was_fouled": 3,
+          "dispossessed": 2,
+          "dribbled_past": 3,
+          "ground_duels_won": 11,
+          "fouls_committed": 1,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1272349,
+          "name": "Elliot Stroud",
+          "position": "mid",
+          "mins": 202,
+          "chances_created": 0,
+          "xa": 0.0,
+          "successful_dribbles": 1,
+          "was_fouled": 0,
+          "dispossessed": 1,
+          "dribbled_past": 7,
+          "ground_duels_won": 3,
+          "fouls_committed": 4,
+          "yellow_cards": 2,
+          "red_cards": 0
+        },
+        {
+          "player_id": 410836,
+          "name": "Semi Ajayi",
+          "position": "def",
+          "mins": 249,
+          "chances_created": 1,
+          "xa": 0.01,
+          "successful_dribbles": 3,
+          "was_fouled": 1,
+          "dispossessed": 2,
+          "dribbled_past": 2,
+          "ground_duels_won": 10,
+          "fouls_committed": 1,
+          "yellow_cards": 1,
+          "red_cards": 0
+        }
+      ],
+      "crosses_and_wing_share": {
+        "avg_crosses_per_match": 15.0,
+        "cross_accuracy_pct": 24.4
+      }
+    },
+    "defensive_anchors_season_audit": {
+      "total_league_matches": 11,
+      "anchors": [
+        {
+          "player_id": 1072068,
+          "name": "Konstantinos Tzolakis",
+          "role": "GK",
+          "starts_in_comp": 11,
+          "mins_in_comp": 990,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 807930,
+          "name": "Regan Slater",
+          "role": "MID",
+          "starts_in_comp": 11,
+          "mins_in_comp": 947,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 410836,
+          "name": "Semi Ajayi",
+          "role": "DEF",
+          "starts_in_comp": 11,
+          "mins_in_comp": 943,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 709148,
+          "name": "Lewie Coyle",
+          "role": "DEF",
+          "starts_in_comp": 11,
+          "mins_in_comp": 818,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 295062,
+          "name": "John Egan",
+          "role": "DEF",
+          "starts_in_comp": 10,
+          "mins_in_comp": 843,
+          "starts_share_pct": 90.9,
+          "available_today": true
+        },
+        {
+          "player_id": 933635,
+          "name": "Ryan Giles",
+          "role": "DEF",
+          "starts_in_comp": 8,
+          "mins_in_comp": 664,
+          "starts_share_pct": 72.7,
+          "available_today": true
+        },
+        {
+          "player_id": 1231090,
+          "name": "Mohamed Belloumi",
+          "role": "MID",
+          "starts_in_comp": 8,
+          "mins_in_comp": 664,
+          "starts_share_pct": 72.7,
+          "available_today": true
+        },
+        {
+          "player_id": 1428427,
+          "name": "Nobel Mendy",
+          "role": "DEF",
+          "starts_in_comp": 8,
+          "mins_in_comp": 613,
+          "starts_share_pct": 72.7,
+          "available_today": true
+        },
+        {
+          "player_id": 1272349,
+          "name": "Elliot Stroud",
+          "role": "MID",
+          "starts_in_comp": 8,
+          "mins_in_comp": 545,
+          "starts_share_pct": 72.7,
+          "available_today": true
+        },
+        {
+          "player_id": 280507,
+          "name": "Matt Crooks",
+          "role": "MID",
+          "starts_in_comp": 6,
+          "mins_in_comp": 405,
+          "starts_share_pct": 54.5,
+          "available_today": true
+        }
+      ]
+    },
+    "squad_and_availability": {
+      "top_season_producers": [
+        {
+          "player_id": 509151,
+          "name": "Oli McBurnie",
+          "role": "att",
+          "goals": 4,
+          "assists": 2,
+          "rating": 7.08,
+          "starts": 11,
+          "mins": 978,
+          "available_today": true
+        },
+        {
+          "player_id": 1231090,
+          "name": "Mohamed Belloumi",
+          "role": "att",
+          "goals": 3,
+          "assists": 3,
+          "rating": 7.64,
+          "starts": 9,
+          "mins": 780,
+          "available_today": true
+        },
+        {
+          "player_id": 807930,
+          "name": "Regan Slater",
+          "role": "mid",
+          "goals": 0,
+          "assists": 1,
+          "rating": 6.98,
+          "starts": 11,
+          "mins": 947,
+          "available_today": true
+        },
+        {
+          "player_id": 410836,
+          "name": "Semi Ajayi",
+          "role": "def",
+          "goals": 1,
+          "assists": 0,
+          "rating": 7.1,
+          "starts": 11,
+          "mins": 943,
+          "available_today": true
+        },
+        {
+          "player_id": 933635,
+          "name": "Ryan Giles",
+          "role": "def",
+          "goals": 0,
+          "assists": 1,
+          "rating": 6.61,
+          "starts": 8,
+          "mins": 724,
+          "available_today": true
+        },
+        {
+          "player_id": 1428427,
+          "name": "Nobel Mendy",
+          "role": "def",
+          "goals": 1,
+          "assists": 0,
+          "rating": 7.02,
+          "starts": 8,
+          "mins": 613,
+          "available_today": true
+        },
+        {
+          "player_id": 1272349,
+          "name": "Elliot Stroud",
+          "role": "mid",
+          "goals": 0,
+          "assists": 1,
+          "rating": 6.67,
+          "starts": 8,
+          "mins": 571,
+          "available_today": true
+        },
+        {
+          "player_id": 1203512,
+          "name": "Tim Iroegbunam",
+          "role": "mid",
+          "goals": 1,
+          "assists": 0,
+          "rating": 6.6,
+          "starts": 4,
+          "mins": 404,
+          "available_today": false
+        }
+      ],
+      "unavailable_fotmob": [
+        {
+          "player_id": 1331703,
+          "name": "Charlie Hughes",
+          "type": "injury",
+          "expected_return": "Late November 2026",
+          "season_rating": null,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 538112,
+          "name": "Matt Targett",
+          "type": "injury",
+          "expected_return": "Mid December 2026",
+          "season_rating": null,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 1178514,
+          "name": "Eliot Matazo",
+          "type": "injury",
+          "expected_return": "Early February 2027",
+          "season_rating": null,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 915102,
+          "name": "Hidemasa Morita",
+          "type": "injury",
+          "expected_return": "Late November 2026",
+          "season_rating": 6.28,
+          "starts_in_comp": 1
+        },
+        {
+          "player_id": 1515977,
+          "name": "Ilyas Ansah",
+          "type": "injury",
+          "expected_return": "Early December 2026",
+          "season_rating": null,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 956161,
+          "name": "Joe Gelhardt",
+          "type": "injury",
+          "expected_return": "Mid December 2026",
+          "season_rating": 6.43,
+          "starts_in_comp": 1
+        },
+        {
+          "player_id": 1203512,
+          "name": "Tim Iroegbunam",
+          "type": "injury",
+          "expected_return": "Late February 2027",
+          "season_rating": 6.6,
+          "starts_in_comp": 4
+        }
+      ],
+      "predicted_or_official_lineup": {
+        "lineup_type": "predicted",
+        "formation": "4-2-3-1",
+        "starters": [
+          {
+            "player_id": 1072068,
+            "name": "Konstantinos Tzolakis",
+            "position_id": 11,
+            "shirt_number": "19"
+          },
+          {
+            "player_id": 709148,
+            "name": "Lewie Coyle",
+            "position_id": 32,
+            "shirt_number": "2"
+          },
+          {
+            "player_id": 410836,
+            "name": "Semi Ajayi",
+            "position_id": 34,
+            "shirt_number": "6"
+          },
+          {
+            "player_id": 1428427,
+            "name": "Nobel Mendy",
+            "position_id": 36,
+            "shirt_number": "32"
+          },
+          {
+            "player_id": 1272349,
+            "name": "Elliot Stroud",
+            "position_id": 38,
+            "shirt_number": "21"
+          },
+          {
+            "player_id": 807930,
+            "name": "Regan Slater",
+            "position_id": 64,
+            "shirt_number": "27"
+          },
+          {
+            "player_id": 1137106,
+            "name": "Lucas Gourna-Douath",
+            "position_id": 66,
+            "shirt_number": "29"
+          },
+          {
+            "player_id": 1231090,
+            "name": "Mohamed Belloumi",
+            "position_id": 83,
+            "shirt_number": "10"
+          },
+          {
+            "player_id": 280507,
+            "name": "Matt Crooks",
+            "position_id": 85,
+            "shirt_number": "25"
+          },
+          {
+            "player_id": 812982,
+            "name": "Sorba Thomas",
+            "position_id": 87,
+            "shirt_number": "7"
+          },
+          {
+            "player_id": 509151,
+            "name": "Oli McBurnie",
+            "position_id": 115,
+            "shirt_number": "9"
+          }
+        ],
+        "bench": []
+      },
+      "piste_20_workload_flags": [
+        {
+          "player_id": 509151,
+          "name": "Oli McBurnie",
+          "last_3_league_mins": 270,
+          "season_mins": 978
+        },
+        {
+          "player_id": 807930,
+          "name": "Regan Slater",
+          "last_3_league_mins": 269,
+          "season_mins": 947
+        },
+        {
+          "player_id": 1072068,
+          "name": "Konstantinos Tzolakis",
+          "last_3_league_mins": 270,
+          "season_mins": 990
+        },
+        {
+          "player_id": 1428427,
+          "name": "Nobel Mendy",
+          "last_3_league_mins": 270,
+          "season_mins": 613
+        }
+      ],
+      "piste_21a_disciplinary_risks": [
+        {
+          "player_id": 807930,
+          "name": "Regan Slater",
+          "last_3_fouls": 3,
+          "last_3_yellows": 0,
+          "last_3_dribbled_past": 5,
+          "referee_yellows_per_match": 3.85
+        },
+        {
+          "player_id": 1272349,
+          "name": "Elliot Stroud",
+          "last_3_fouls": 4,
+          "last_3_yellows": 2,
+          "last_3_dribbled_past": 7,
+          "referee_yellows_per_match": 3.85
+        }
+      ]
+    },
+    "local_press": {
+      "status": "OK",
+      "city": "Hull",
+      "articles": [
+        {
+          "media_source": "Hull Live",
+          "published_at_raw": "Sat, 28 Nov 2026 23:00:00 GMT",
+          "published_at_utc": "2026-11-28T23:00:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Crystal Palace boss Thomas Frank makes Brentford comparison Hull City will love",
+          "summary": "Thomas Frank has likened Hull City's start to life in the Premier League to when he led Brentford to promotion five years ago, as he prepares to face the Tigers with Crystal Palace on Sunday.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 583,
+          "text": "Thomas Frank has likened Hull City's start to life in the Premier League to when he led Brentford to promotion five years ago, as he prepares to face the Tigers with Crystal Palace on Sunday.\nFrank will take charge of his first home league outing at Selhurst Park with his new club rooted to the foot of the Premier League, aiming to end a run of five straight top-flight defeats. Should they secure a first win since beating Nottingham Forest months ago, they would swap places with Manchester United following their 4-0 hammering at home to Brentford.\nCity are seven points above the Eagles after last Sunday's terrific 2-0 win over Palace's bitter rivals Brighton and Hove Albion, which ended a run of eight games without a victory, and make it back-to-back wins for the second time this season.\nBoth Sergej Jakirovic and owner Acun Ilicali have spoken of their admiration for the way in which Brentford, along with Brighton and Bournemouth, have adapted to life in the Premier League, both on and off the pitch.\nFrank, who excelled with the Bees before moving to Tottenham Hotspur, is now back in the Premier League and will look to inspire a rare victory against a City side the Dane admits to admiring .\n“I know it will be difficult against a Hull team that clearly is fighting with every inch in their body, all players on the pitch. They’re very difficult to break down,\" he said ahead of the visit of the Tigers to Selhurst.\n“Seeing the games they’ve played, very few games they’ve lost, and they make it difficult for all their opponents. They’re physical, with their direct counters and set-pieces – that's difficult to handle. We need to handle that, and on top of that, make sure we create opportunities to score goals.\n“I think it's very impressive what he (Jakirovic) has done with his team. And I think it seems a little bit similar to what I did with our Brentford team when we first came up, to make sure they were very solid, very difficult to beat, very good defensively, and good on set-pieces.\n“I think all promoted teams know that they need to work very, very hard, but it seems like Hull know it a little bit more, if that makes sense. They really put a shift in, and they're staying in the game.\n“The last game against Brighton, you know, I think it's fair to say that Brighton probably should have won the game until the 89th minute, when it was a red card. But then the red card changed the momentum a little bit. Hull were still in the game, and they went on to win.\n\"So, I just think that's a very good example [of the fact] that it's difficult to beat them. Can we win? It would be perfect. That's what we aim for, but I'm just seeing Hull in front of us, and we need to go out there and put a performance out there to get us three points.”\nHere at Hull Live , we are dedicated to bringing you the best Hull City coverage and analysis. Make sure you don't miss out on the latest City news by joining our free WhatsApp group.\nYou can get all the breaking news and best analysis sent straight to your phone by clicking here to subscribe. You can also subscribe to our free newsletter service. Click here to be sent all the day's biggest stories.tic",
+          "url": "https://www.hulldailymail.co.uk/sport/football/crystal-palace-boss-thomas-frank-11259958",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Hull Live",
+          "published_at_raw": "Sat, 28 Nov 2026 21:00:00 GMT",
+          "published_at_utc": "2026-11-28T21:00:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Sergej Jakirovic sends firm warning his Hull City players must heed at Crystal Palace",
+          "summary": "HULL, ENGLAND - NOVEMBER 22: Hull City manager Sergej Jakirovic gestures during the Premier League 2026/27 match between Hull City and Brighton & Hove Albion at MKM Stadium on November 22, 2026 in ...",
+          "quotes": "« Of course it's a warning because we have to perform better, »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 517,
+          "text": "Hull City will arrive at Sehurst Park on Sunday to face Crystal Palace, knowing they can ill-afford a repeat of what happened six weeks ago on the other side of the River Thames.\nIn mid-October, City went to a Fulham side that were propping up the Premier League table, expecting to build on what had been a really good start to life back in the top flight.\nAs it was, City produced a desperately poor display which Sergej Jakirovic slammed as the worst in his tenure, but the Croatian hopes that will serve as a warning about what's required when his side face Palace , now propping up the rest of the division.\n\"Of course it's a warning because we have to perform better,\" the Croatian told Hull Live as he reflected on what happened at Craven Cottage a little over a month ago.\n\"I'm expecting this type of a game, but also I'm expecting that we will be much, much better, which is very crucial. When you look at how close the points are in the table, you know in this league, every game is so demanding.\n\"We have to be much better than Fulham. This is one hundred per cent what we need to be.\n\"We took the lessons from what happened there because it is unacceptable to perform like this. You cannot do anything because they will smash you. After this game, I think that we showed again a good mentality, that we are brave, we are aggressive, that we can create some problems for our opponents.\"\nJakirovic admits preparing for Palace under Frank has provided some pitfalls, given he's had very little time to implement his methods on the training pitch.\n\"It's hard because he doesn't have time for a big change, so right now he changed the system. They're trying to be in possession a lot; they try to overload the midfield, and we will see. We know Thomas' principles from Brentford, from Tottenham. We are trying to watch some of these games so we know these principles better. It's also about my team, how we will perform there, and we will see on the pitch.\"\nCity will be without the injured Tim Iroegbunam , with the midfielder now facing up to a three-month spell out after hamstring surgery. Morita, Matt Targett and Joe Gelhardt remain sidelined through injury. Robinio Vaz is not involved after an incident in Paris during the week , but Charlie Hughes could feature for the first time this season. Ilyas Ansah is nearing a first appearance in a matchday squad following his summer arrival, while Christos Mouzakitis will be in the travelling party.\nHere at Hull Live , we are dedicated to bringing you the best Hull City coverage and analysis. Make sure you don't miss out on the latest City news by joining our free WhatsApp group.\nYou can get all the breaking news and best analysis sent straight to your phone by clicking here to subscribe. You can also subscribe to our free newsletter service. Click here to be sent all the day's biggest stories.",
+          "url": "https://www.hulldailymail.co.uk/sport/football/football-news/sergej-jakirovic-sends-firm-warning-11259229",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "GOAL",
+          "published_at_raw": "Sat, 28 Nov 2026 12:06:00 GMT",
+          "published_at_utc": "2026-11-28T12:06:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Crystal Palace vs Hull City Premier League game preview: Team news and injury latest",
+          "summary": "Where to watch Crystal Palace vs Hull City in the Premier League: TV channel, kick-off time, team news, form guide and head-to-head record.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 511,
+          "text": "Everything you need to know about Premier League match between Crystal Palace and Hull City, including probable starting XIs and the latest injury news.\nCrystal Palace are without Chadi Riad, Ismaila Sarr and Takehiro Tomiyasu through injury, while Jean-Philippe Mateta and Yeremy Pino are listed as suspended. Thomas Frank's projected XI is Dean Henderson, Axel Disasi, Tyrick Mitchell, Chris Richards, Jaydee Canvot, Daichi Kamada, Anan Khalaili, Dwight McNeil, Adam Wharton, Quinten Timber and Joergen Strand Larsen.\nHull City have eight players injured: Eliot Matazo, Matt Targett, Darko Gyabi, Ilyas Ansah, Charlie Hughes, Hidemasa Morita, Joe Gelhardt and Tim Iroegbunam. No suspensions are listed. Sergej Jakirovic's projected XI is Konstantinos Tzolakis, Nobel Mendy, Semi Ajayi, Elliot Stroud, Lewie Coyle, Matt Crooks, Mohamed Belloumi, Lucas Gourna-Douath, Regan Slater, Sorba Thomas and Oli McBurnie. Updates will be added closer to kick-off.\nCrystal Palace host Hull City at Selhurst Park in London on Sunday in a Premier League fixture with plenty riding on it for the home side.\nThomas Frank finally has his first win as Palace manager. His team beat Real Sociedad 2-1 in the Europa League on Thursday after trailing in the 66th minute.\nJean-Philippe Mateta converted a penalty and Dwight McNeil snatched the winner late on. Dean Henderson made six saves to protect the lead at the finish.\nThe result eased some of the pressure after a 3-2 league defeat at Coventry City the previous Saturday. Palace still sit 20th in the Premier League table, and Frank's focus is firmly on climbing to safety.\nHull City arrive in better shape under Sergej Jakirovic. They won 2-0 against Brighton & Hove Albion in their last league outing and sit 11th.\nThe visitors have been hard to beat lately, though they have not won consecutive games in their last five. Palace will look to turn their midweek belief into league points.\nHere is everything you need to know about the TV channel and kick-off time.\nCrystal Palace have won one, drawn one and lost three of their last five matches across all competitions. Their latest result was the 2-1 Europa League win over Real Sociedad on November 26, and before that came a 3-2 Premier League loss at Coventry City. They also lost 3-1 to Liverpool and 2-0 to Tottenham Hotspur, and drew 1-1 with Hoffenheim. Palace scored six goals and conceded ten in that run.\nHull City have won one, drawn two and lost two. They beat Brighton & Hove Albion 2-0 on November 22 for a clean sheet, and drew 2-2 with Ipswich Town and 1-1 with Brentford. Defeats came 1-0 against both Arsenal and Fulham. Hull scored five and conceded five.\nThe most recent meeting in the dataset was a 4-0 Crystal Palace home win in the Premier League on May 14, 2017. Across the last five meetings, Palace and Hull City have each won two and one game ended in a 3-3 draw in December 2016. Palace scored eight goals in those matches and Hull seven.\nIn the Premier League table, Crystal Palace are 20th and Hull City are 11th.",
+          "url": "https://www.goal.com/en-gb/news/crystal-palace-v-hull-city-preview-team-news-injury-latest/blt0140e2394da94b27",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Sports Mole",
+          "published_at_raw": "Sat, 28 Nov 2026 06:05:00 GMT",
+          "published_at_utc": "2026-11-28T06:05:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Team News: Crystal Palace vs. Hull City injury, suspension list, predicted XIs",
+          "summary": "Sports Mole rounds up all of the latest injury and suspension news ahead of Sunday’s Premier League match between Crystal Palace and Hull City.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 174,
+          "text": "By Seye Omidiora | 28 Nov 2026 14:05 , Last updated: 28 Nov 2026 14:05\nBottom-placed Crystal Palace host Hull City at Selhurst Park on Sunday looking to build on their midweek European victory and claim a first Premier League win since early October in their bid to escape the relegation zone.\nMeanwhile, Sergej Jakirovic's 11th-placed Tigers travel to South London buoyed by a dramatic late triumph over Brighton & Hove Albion and aiming for consecutive league victories to push into the top half of the Premier League table .\nHere, Sports Mole rounds up all of the latest team news for both clubs.\nOut : Jean-Philippe Mateta (suspended), Yeremy Pino (suspended), Ismaila Sarr (groin), Takehiro Tomiyasu (calf), Chadi Riad (knee)\nSports Mole's predicted XI : Henderson; Khalaili, Richards, Disasi, Mitchell; Timber, Wharton; McNeil, Kamada, Guessand; Strand Larsen\nOut : Hidemasa Morita (muscle), Ilyas Ansah (back), Joe Gelhardt (thigh), Matt Targett (ankle), Eliot Matazo (knee), Tim Iroegbunam (thigh)\nSports Mole's predicted XI : Tzolakis; Coyle, Ajayi, Mendy, Stroud; Slater, Gourna-Douath; Belloumi, Crooks, Thomas; McBurnie",
+          "url": "https://www.sportsmole.co.uk/football/crystal-palace/injury-news/team-news/crystal-palace-vs-hull-city-injury-suspension-list-predicted-xis_609989.html",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "GOAL",
+          "published_at_raw": "Sat, 28 Nov 2026 06:05:00 GMT",
+          "published_at_utc": "2026-11-28T06:05:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Watch Crystal Palace vs Hull City live today: Who is broadcasting the match on TV and via live stream?",
+          "summary": "Where to watch Crystal Palace vs Hull City in the Premier League at Selhurst Park. Get the live stream and TV channel status, kick-off time, team news, form guide and head-to-head record.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 341,
+          "text": "An all-you-need-to-know guide on how to watch Crystal Palace vs Hull City in live Premier League action today.\nWant to access your usual streaming service with greater security, or from a different part of the world where you may run into geo-restrictions? This is where a Virtual Private Network (VPN) comes in handy.\nStream live football in buffer-free HD from anywhere in the world.\nSales tax applied at checkout where applicable. Any discounts reflect a reduction based on the current monthly service price for the selected tier.\n✅ Streams every single one of the 380 Premier League matches live, acting as the absolute sole broadcaster in the country.\n✅ Broadcasts selected marquee matches in 4K Ultra HD for a high-end home viewing experience.\n✅ Includes built-in DVR and full on-demand match replays, which is essential for West Coast viewers sleeping through the early morning UK kick-off times.\nCrystal Palace host Hull City at Selhurst Park in London on Sunday in a Premier League fixture that carries real weight at the bottom end of the table.\nThomas Frank's side have the more pressing need. Palace sit 20th, and Frank's first league match in charge ended in a 3-2 defeat at Coventry City on November 21.\nThe mood improved on Thursday. Palace beat Real Sociedad 2-1 in the Europa League after trailing to Mamadou Sarr's 66th-minute goal.\nJean-Philippe Mateta levelled from the penalty spot after Jon Martin was sent off, and Dwight McNeil struck the winner from Jorgen Strand Larsen's overhead kick. It was Frank's first win since taking over, and Dean Henderson made six saves.\nHull arrive in far better shape, 11th in the table under Sergej Jakirovic. They won 2-0 against Brighton & Hove Albion on November 22, a result that followed a run of three draws and defeats.\nPalace have little time to recover after a European night, and Hull will fancy their chances of testing a side still searching for league points.\nHere is everything you need to know about the broadcast, team news and recent form before kick-off.",
+          "url": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-crystal-palace-v-hull-city/blta7e9fd5502da38af",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "BBC",
+          "published_at_raw": "Sat, 28 Nov 2026 05:04:00 GMT",
+          "published_at_utc": "2026-11-28T05:04:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Crystal Palace v Hull City: Key stats and talking points",
+          "summary": "Crystal Palace aim to get a first Premier League win under new boss Thomas Frank against a Hull City side who beat Brighton last weekend. BBC Sport examines some of the key themes going into their ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 498,
+          "text": "Crystal Palace aim to get a first Premier League win under new boss Thomas Frank against a Hull City side who beat Brighton last weekend.\nBBC Sport examines some of the key themes going into their meeting at Selhurst Park on Sunday.\nThomas Frank's tenure began with defeat at Coventry City last weekend courtesy of a late Dwight McNeil own goal, but the Palace boss was upbeat about the chances his side had created before the disappointing finale.\nThat positivity proved to be well placed in the sense that Palace were triumphant in Frank's first home game in charge on Thursday night.\nThey defeated Real Sociedad 2-1 in the Europa League, with McNeil ending a personal 43-game drought to score the winner, although the manner of the victory may not have entirely satisfied Frank.\nHis side once again conceded the opening goal, with the contest turning on a 71st-minute red card for Sociedad defender Jon Martin, with Jean-Philippe Mateta equalising from the subsequent penalty.\nNext on the agenda is a first Premier League victory of Frank's reign and the need to address Palace's perennial problem.\nThey have conceded 58 goals in the Premier League in 2026, seven more than any other side and their most in a year since 2021 (64).\nSince a 3-1 defeat by Liverpool on 25 April, the Eagles have conceded more goals than any other side in Europe's big five leagues (42).\nFifteen of those goals have been conceded during Palace's current run of five league defeats, their longest sequence of losses in six years. They next face a Hull City side buoyed by an impressive win against Brighton.\nWhen Hull last faced Palace, a 4-0 defeat at Selhurst Park in the penultimate game of the 2016-17 season consigned the Tigers to relegation.\nIn that campaign, Hull were in 18th position on 10 points after 11 matches. On this occasion, they prepare to face the Eagles seven places higher in 11th after amassing 14 points.\nIt is the third time Hull have reached this tally at this point of a Premier League campaign, after 2008-09 (20) and 2013-14 (14). They went on to avoid relegation in both.\nTigers boss Sergej Jakirovic started with a back four for the first time in the Premier League this season against the Seagulls and it resulted in a classic smash-and-grab win.\nGoalkeeper Konstantinos Tzolakis and striker Oli McBurnie were the twin architects, the former for keeping Brighton at bay with seven saves, the latter for scoring an injury-time double – the first of McBurnie's Premier League career on his 107th appearance.\nMcBurnie has been involved in 14 goals in his past 27 Premier League appearances (10 goals, four assists), scoring four times in his past four matches. He also leads the competition for high-intensity pressures (736).\nTzolakis, meanwhile, leads the Premier League for both saves (48) and save success rate (81.4%). The continued form of both players could well be integral to the outcome of Hull City's campaign.",
+          "url": "https://www.bbc.com/sport/football/articles/cmwy85vljzyxo",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "The Sun",
+          "published_at_raw": "Sat, 28 Nov 2026 04:00:00 GMT",
+          "published_at_utc": "2026-11-28T04:00:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Crystal Palace vs Hull TV channel and live stream: How to watch Premier League clash",
+          "summary": "CRYSTAL PALACE welcome Hull City to Selhurst Park for the first time in nine years as they look to turn their season around. Palace go into this game rock bottom of the table with just seven ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 292,
+          "text": "CRYSTAL PALACE welcome Hull City to Selhurst Park for the first time in nine years as they look to turn their season around.\nPalace go into this game rock bottom of the table with just seven points on the board.\nThe poor form led to Palace sacking boss Pierre Sage and Thomas Frank replacing him earlier this month.\nFrank’s opening game was a 3-2 defeat away at Coventry.\nYou'll now receive top stories, breaking news, and more, straight to your email.\nHull have made a solid start in their first Premier League campaign in ten years.\nLast weekend, Oli McBurnie scored twice in injury time as they beat high-flying Brighton 2-0.\nEFL icon launches GoFundMe after brother involved in horrific accident\nHow 'complete football freak' Jobe Bellingham stepped out of brother Jude's shadow\nCrystal Palace play Hull on Sunday, November 29 at 2.05pm.\nThree separate Premier League games will be played at 2.05pm on Sunday as Brighton host Newcastle, Fulham play Bournemouth and Sunderland face Spurs.\nAll 2.05pm kick-offs will be shown live on Sky Sports and can be streamed on NOW.\nFans can tune into Crystal Palace vs Hull on Sky Sports Cricket.\nUK Championship snooker clash delayed due to bizarre reason\nPoch forces Man Utd flops to face fans who chanted 'not fit to wear shirt'\nMan Utd Wag puts on busty display in daring dress as fans brand her 'stunning'\nTyson Fury's son Prince, 15, left bloodied but wins on boxing debut\nGary Lineker becomes a grandfather as son Harry welcomes a baby girl\nWhy are Premier League games kicking-off at 2.05pm today?\nArbeloa ready to let record signing Kevin and former Arsenal star quit Fulham\nArsenal & Man City Wags including Dancing with Stars ace & famous influencer",
+          "url": "https://www.thesun.co.uk/sport/41146255/crystal-palace-vs-hull-tv-channel-live-stream/",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        }
+      ]
+    }
+  },
+  "score_distribution_compass": {
+    "inputs_used": {
+      "home_venue_rates": {
+        "name": "Crystal Palace",
+        "h1_gf": 0.6,
+        "h1_ga": 1.0,
+        "h2_gf": 0.8,
+        "h2_ga": 1.6,
+        "h1_xg_for": 0.796,
+        "h1_xg_against": 1.384,
+        "h2_xg_for": 0.776,
+        "h2_xg_against": 0.78,
+        "h1_xgot_for": 0.876,
+        "h1_xgot_against": 1.172,
+        "h2_xgot_for": 0.578,
+        "h2_xgot_against": 1.308
+      },
+      "away_venue_rates": {
+        "name": "Hull City",
+        "h1_gf": 0.4,
+        "h1_ga": 0.8,
+        "h2_gf": 0.4,
+        "h2_ga": 0.4,
+        "h1_xg_for": 0.234,
+        "h1_xg_against": 0.676,
+        "h2_xg_for": 0.608,
+        "h2_xg_against": 0.58,
+        "h1_xgot_for": 0.372,
+        "h1_xgot_against": 0.644,
+        "h2_xgot_for": 0.474,
+        "h2_xgot_against": 0.662
+      }
+    },
+    "baseline_neutral": {
+      "home_name": "Crystal Palace",
+      "away_name": "Hull City",
+      "scenario_label": "Neutre (données pures)",
+      "exp_h1": [
+        0.7,
+        0.7
+      ],
+      "exp_h2": [
+        0.6,
+        1.0
+      ],
+      "exp_ft": [
+        1.3,
+        1.7
+      ],
+      "home_h1_probs": {
+        "0": 0.5139467765457397,
+        "1": 0.32557714351313854,
+        "2": 0.11859257942446891,
+        "3+": 0.04188350051665279
+      },
+      "away_h1_probs": {
+        "0": 0.5139467765457397,
+        "1": 0.32557714351313854,
+        "2": 0.11859257942446891,
+        "3+": 0.04188350051665279
+      },
+      "home_ft_probs": {
+        "0": 0.2893397888905442,
+        "1": 0.34256178252141356,
+        "2": 0.21807059394605738,
+        "3+": 0.1500278346419848
+      },
+      "away_ft_probs": {
+        "0": 0.20242580614785752,
+        "1": 0.3042559824846809,
+        "2": 0.24622815118495048,
+        "3+": 0.24709006018251103
+      },
+      "h1_top_scores": [
+        [
+          "0 - 0",
+          0.2641412891217565
+        ],
+        [
+          "0 - 1",
+          0.16732932342554724
+        ],
+        [
+          "1 - 0",
+          0.16732932342554724
+        ],
+        [
+          "1 - 1",
+          0.10600047637817481
+        ],
+        [
+          "0 - 2",
+          0.060950273917450414
+        ],
+        [
+          "2 - 0",
+          0.060950273917450414
+        ]
+      ],
+      "ft_top_scores": [
+        [
+          "1 - 1",
+          0.10422647170275628
+        ],
+        [
+          "0 - 1",
+          0.08803336174080269
+        ],
+        [
+          "1 - 2",
+          0.08434835437686874
+        ],
+        [
+          "0 - 2",
+          0.07124360128276257
+        ],
+        [
+          "1 - 0",
+          0.06934334498234418
+        ],
+        [
+          "2 - 1",
+          0.0663492828120756
+        ]
+      ],
+      "h1_1x2": [
+        0.30733795975434414,
+        0.38532408049131167,
+        0.30733795975434414
+      ],
+      "ft_1x2": [
+        0.30115436552691494,
+        0.2332753317879105,
+        0.4655703026851746
+      ],
+      "h1_over_1_5": 0.4012000640271489,
+      "h1_home_2_plus": 0.1604760799411217,
+      "h1_away_2_plus": 0.1604760799411217,
+      "h1_zero_zero": 0.2641412891217565,
+      "ft_btts": 0.5668042449784175,
+      "ft_over_2_5": 0.5644402644978421,
+      "markdown": "### Boussole de distribution — Crystal Palace vs Hull City (Neutre (données pures))\n- **1re mi-temps** : attendu `0.70 - 0.70` · `0 - 0` `26 %` · `2+` buts match `40 %` · `Crystal Palace 2+` `16 %` · `Hull City 2+` `16 %`\n  - Scores MT les plus probables : `0 - 0` (26 %), `0 - 1` (17 %), `1 - 0` (17 %), `1 - 1` (11 %), `0 - 2` (6 %)\n- **Match complet** : attendu `1.30 - 1.70` · Issue (`1 / N / 2`) : `30 %` / `23 %` / `47 %` · Les deux marquent `57 %` · `3+` buts `56 %`\n  - Scores finaux les plus probables : `1 - 1` (10 %), `0 - 1` (9 %), `1 - 2` (8 %), `0 - 2` (7 %), `1 - 0` (7 %)"
+    },
+    "baseline_blended_xg_xgot": {
+      "summary": {
+        "home_name": "Crystal Palace",
+        "away_name": "Hull City",
+        "scenario_label": "Neutre (données pures)",
+        "exp_h1": [
+          0.72,
+          0.75
+        ],
+        "exp_h2": [
+          0.63,
+          0.89
+        ],
+        "exp_ft": [
+          1.35,
+          1.63
+        ],
+        "home_h1_probs": {
+          "0": 0.5034669619248802,
+          "1": 0.3283104960929104,
+          "2": 0.12310236668516841,
+          "3+": 0.045120175297041036
+        },
+        "away_h1_probs": {
+          "0": 0.4925672321454185,
+          "1": 0.3309131922467144,
+          "2": 0.12782932329344424,
+          "3+": 0.04869025231442293
+        },
+        "home_ft_probs": {
+          "0": 0.276416773936511,
+          "1": 0.33875801645138864,
+          "2": 0.22321226729607083,
+          "3+": 0.1616129423160296
+        },
+        "away_ft_probs": {
+          "0": 0.21430633222507617,
+          "1": 0.3116418293091962,
+          "2": 0.24368571363631156,
+          "3+": 0.23036612482941612
+        },
+        "h1_top_scores": [
+          [
+            "0 - 0",
+            0.24799132791200101
+          ],
+          [
+            "0 - 1",
+            0.1666038595613171
+          ],
+          [
+            "1 - 0",
+            0.1617149923447741
+          ],
+          [
+            "1 - 1",
+            0.10864227431020744
+          ],
+          [
+            "0 - 2",
+            0.06435784104346369
+          ],
+          [
+            "2 - 0",
+            0.06063619202866378
+          ]
+        ],
+        "ft_top_scores": [
+          [
+            "1 - 1",
+            0.10557116794006553
+          ],
+          [
+            "0 - 1",
+            0.08614302908132082
+          ],
+          [
+            "1 - 2",
+            0.082550488988978
+          ],
+          [
+            "1 - 0",
+            0.07259798801753911
+          ],
+          [
+            "2 - 1",
+            0.06956227930440077
+          ],
+          [
+            "0 - 2",
+            0.06735881881776568
+          ]
+        ],
+        "h1_1x2": [
+          0.3064151283763276,
+          0.3737422474067151,
+          0.31984262421695736
+        ],
+        "ft_1x2": [
+          0.3232503815731182,
+          0.23617482031882245,
+          0.44057479810805933
+        ],
+        "h1_over_1_5": 0.4236898201819078,
+        "h1_home_2_plus": 0.16822254198220946,
+        "h1_away_2_plus": 0.17651957560786716,
+        "h1_zero_zero": 0.24799132791200101,
+        "ft_btts": 0.5685147588262346,
+        "ft_over_2_5": 0.561255328843623
+      },
+      "markdown": "### Boussole de distribution — Crystal Palace vs Hull City (Neutre (données pures))\n- **1re mi-temps** : attendu `0.72 - 0.75` · `0 - 0` `25 %` · `2+` buts match `42 %` · `Crystal Palace 2+` `17 %` · `Hull City 2+` `18 %`\n  - Scores MT les plus probables : `0 - 0` (25 %), `0 - 1` (17 %), `1 - 0` (16 %), `1 - 1` (11 %), `0 - 2` (6 %)\n- **Match complet** : attendu `1.35 - 1.63` · Issue (`1 / N / 2`) : `32 %` / `24 %` / `44 %` · Les deux marquent `57 %` · `3+` buts `56 %`\n  - Scores finaux les plus probables : `1 - 1` (11 %), `0 - 1` (9 %), `1 - 2` (8 %), `1 - 0` (7 %), `2 - 1` (7 %)"
+    }
+  },
+  "visual_artifacts": {
+    "01_faits_et_tendances": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/07_crystal_palace_vs_hull_city_01_faits_et_tendances.png",
+    "02_stats_domicile": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/07_crystal_palace_vs_hull_city_02_stats_domicile.png",
+    "03_stats_exterieur": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/07_crystal_palace_vs_hull_city_03_stats_exterieur.png",
+    "pression_dom": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/07_crystal_palace_vs_hull_city_pression_dom_9826.png",
+    "pression_ext": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/07_crystal_palace_vs_hull_city_pression_ext_8667.png"
+  }
+}

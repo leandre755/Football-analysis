@@ -1,0 +1,3905 @@
+{
+  "schema_version": "prematch_v3.1",
+  "match_num": "08",
+  "match_id": "5795529",
+  "competition": {
+    "name": "Premier League",
+    "fotmob_league_id": 47,
+    "round": "12"
+  },
+  "timing_and_cutoff": {
+    "kickoff_utc": "2026-11-29T14:05:00Z",
+    "collection_utc": "2026-11-29T09:43:21Z",
+    "strict_pre_kickoff_ok": true,
+    "fotmob_started": false,
+    "fotmob_finished": false,
+    "fotmob_cancelled": false,
+    "lineup_status": "pre_h1"
+  },
+  "eligibility": {
+    "min_total_matches": 6,
+    "min_venue_matches": 3,
+    "home_total_in_comp": 11,
+    "home_at_home_in_comp": 5,
+    "away_total_in_comp": 11,
+    "away_at_away_in_comp": 5,
+    "eligible": true,
+    "exclusion_reason": null
+  },
+  "double_blind_audit": {
+    "odds_present": false,
+    "sanitizer_version": "fail_closed_multilingual_v3",
+    "post_audit_passed": true,
+    "rejected_press_items_count": 20
+  },
+  "stadium_and_weather": {
+    "stadium_name": "Craven Cottage",
+    "city": "London",
+    "country": "England",
+    "lat": 51.474897956,
+    "lon": -0.221647024,
+    "altitude_m": 11.0,
+    "capacity": 29589,
+    "surface": "grass",
+    "retractable_roof": null,
+    "away_travel": {
+      "air_km": 139.7,
+      "road_km": 165.6,
+      "road_hours": 2.07,
+      "source": "club-env/OSRM"
+    },
+    "kickoff_weather_utc": {
+      "target_hour_utc": "2026-11-29T14:00:00Z",
+      "interpolation_note": "Kickoff at :05 UTC — bounding hours 14:00Z and 15:00Z provided",
+      "hour_before": {
+        "time_utc": "2026-11-29T14:00Z",
+        "temperature_c": 10.7,
+        "apparent_temperature_c": 7.8,
+        "precipitation_mmh": 0.0,
+        "wind_speed_kmh": 11.9,
+        "wind_gusts_kmh": 23.8,
+        "humidity_pct": 71
+      },
+      "hour_after": {
+        "time_utc": "2026-11-29T15:00Z",
+        "temperature_c": 10.3,
+        "apparent_temperature_c": 7.9,
+        "precipitation_mmh": 0.0,
+        "wind_speed_kmh": 9.7,
+        "wind_gusts_kmh": 20.2,
+        "humidity_pct": 74
+      },
+      "status": "OK",
+      "source": "Open-Meteo forecast timezone=UTC"
+    }
+  },
+  "referee": {
+    "name": "Stuart Attwell",
+    "fotmob_id": 1001075752,
+    "country_code": "ENG",
+    "league_name": "Premier League",
+    "matches": 43,
+    "yellow_cards_per_match": 4.56,
+    "league_avg_yellow_cards": 3.87,
+    "yellow_cards_total": 196,
+    "red_cards_direct": 3,
+    "red_cards_second_yellow": 3,
+    "red_cards_total": 6,
+    "penalties_total": 10,
+    "penalties_per_match": 0.23,
+    "fouls_per_match": 22.21,
+    "league_avg_fouls": 21.98,
+    "existing_acteurs_file": null
+  },
+  "home": {
+    "team_id": 9879,
+    "name": "Fulham",
+    "canonical_press_name": "Fulham",
+    "coach": {
+      "current_name": "Álvaro Arbeloa",
+      "matches_in_comp": 11,
+      "record_in_comp": "2W-5D-4L",
+      "piste_7_new_coach_active": false,
+      "coach_history": [
+        {
+          "season": "2026/2027",
+          "coach_name": "Álvaro Arbeloa",
+          "league": "Premier League",
+          "wins": 2,
+          "draws": 5,
+          "losses": 4,
+          "points_per_game": 1,
+          "win_pct": 0.18
+        },
+        {
+          "season": "2025/2026",
+          "coach_name": "Marco Silva",
+          "league": "Premier League",
+          "wins": 15,
+          "draws": 7,
+          "losses": 16,
+          "points_per_game": 1.37,
+          "win_pct": 0.39
+        },
+        {
+          "season": "2024/2025",
+          "coach_name": "Marco Silva",
+          "league": "Premier League",
+          "wins": 15,
+          "draws": 9,
+          "losses": 14,
+          "points_per_game": 1.42,
+          "win_pct": 0.39
+        },
+        {
+          "season": "2023/2024",
+          "coach_name": "Marco Silva",
+          "league": "Premier League",
+          "wins": 13,
+          "draws": 8,
+          "losses": 17,
+          "points_per_game": 1.24,
+          "win_pct": 0.34
+        },
+        {
+          "season": "2022/2023",
+          "coach_name": "Marco Silva",
+          "league": "Premier League",
+          "wins": 15,
+          "draws": 7,
+          "losses": 16,
+          "points_per_game": 1.37,
+          "win_pct": 0.39
+        }
+      ]
+    },
+    "rest_and_fatigue_piste_5": {
+      "hours_since_last_match_all_comps": 193.6,
+      "last_match_all_comps": {
+        "match_id": "5795522",
+        "competition": "Premier League",
+        "utc_time": "2026-11-21T12:30:00Z",
+        "is_home": false,
+        "opponent": "Man City",
+        "score": "1 - 1"
+      },
+      "under_96h": false,
+      "recent_14d_matches_count": 1,
+      "line_by_line_minutes_last_midweek": {
+        "applicable": false,
+        "defense_midfield_starters_mins": [],
+        "attack_starters_mins": []
+      }
+    },
+    "season_splits": {
+      "home": {
+        "n": 5,
+        "wdl": "1 - 2 - 2",
+        "win_pct": "20 %",
+        "points_total": 5,
+        "points_per_match": 1.0,
+        "goals": "7 : 8",
+        "avg_gf": 1.4,
+        "avg_ga": 1.6,
+        "btts": "80 %",
+        "cs": "20 %",
+        "fts": "0 %",
+        "h1_goals": "4 : 3",
+        "h1_gf_avg": 0.8,
+        "h1_ga_avg": 0.6,
+        "h1_any": "60 %",
+        "h1_sc_conc": "60 % / 40 %",
+        "h2_goals": "3 : 5",
+        "h2_gf_avg": 0.6,
+        "h2_ga_avg": 1.0,
+        "h2_any": "80 %",
+        "h2_sc_conc": "60 % / 80 %",
+        "gf_dist": {
+          "0": "0 %",
+          "1": "60 %",
+          "2": "40 %",
+          "3": "0 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "20 %",
+          "1": "40 %",
+          "2": "0 %",
+          "3+": "40 %"
+        },
+        "corners_avg_for_against": [
+          5.8,
+          4.6
+        ],
+        "big_chances_avg_for_against": [
+          2.2,
+          3.0
+        ],
+        "yellows_avg": 1.4,
+        "reds_total": 1,
+        "fouls_avg": 9.8
+      },
+      "away": {
+        "n": 6,
+        "wdl": "1 - 3 - 2",
+        "win_pct": "17 %",
+        "points_total": 6,
+        "points_per_match": 1.0,
+        "goals": "4 : 5",
+        "avg_gf": 0.67,
+        "avg_ga": 0.83,
+        "btts": "50 %",
+        "cs": "33 %",
+        "fts": "33 %",
+        "h1_goals": "1 : 1",
+        "h1_gf_avg": 0.17,
+        "h1_ga_avg": 0.17,
+        "h1_any": "33 %",
+        "h1_sc_conc": "17 % / 17 %",
+        "h2_goals": "3 : 4",
+        "h2_gf_avg": 0.5,
+        "h2_ga_avg": 0.67,
+        "h2_any": "83 %",
+        "h2_sc_conc": "50 % / 50 %",
+        "gf_dist": {
+          "0": "33 %",
+          "1": "67 %",
+          "2": "0 %",
+          "3": "0 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "33 %",
+          "1": "50 %",
+          "2": "17 %",
+          "3+": "0 %"
+        },
+        "corners_avg_for_against": [
+          6.0,
+          4.83
+        ],
+        "big_chances_avg_for_against": [
+          1.83,
+          2.67
+        ],
+        "yellows_avg": 2.5,
+        "reds_total": 0,
+        "fouls_avg": 11.17
+      },
+      "total": {
+        "n": 11,
+        "wdl": "2 - 5 - 4",
+        "win_pct": "18 %",
+        "points_total": 11,
+        "points_per_match": 1.0,
+        "goals": "11 : 13",
+        "avg_gf": 1.0,
+        "avg_ga": 1.18,
+        "btts": "64 %",
+        "cs": "27 %",
+        "fts": "18 %",
+        "h1_goals": "5 : 4",
+        "h1_gf_avg": 0.45,
+        "h1_ga_avg": 0.36,
+        "h1_any": "45 %",
+        "h1_sc_conc": "36 % / 27 %",
+        "h2_goals": "6 : 9",
+        "h2_gf_avg": 0.55,
+        "h2_ga_avg": 0.82,
+        "h2_any": "82 %",
+        "h2_sc_conc": "55 % / 64 %",
+        "gf_dist": {
+          "0": "18 %",
+          "1": "64 %",
+          "2": "18 %",
+          "3": "0 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "27 %",
+          "1": "45 %",
+          "2": "9 %",
+          "3+": "18 %"
+        },
+        "corners_avg_for_against": [
+          5.91,
+          4.73
+        ],
+        "big_chances_avg_for_against": [
+          2.0,
+          2.82
+        ],
+        "yellows_avg": 2.0,
+        "reds_total": 1,
+        "fouls_avg": 10.55
+      }
+    },
+    "causal_facts_auto": [
+      {
+        "team": "Fulham",
+        "num": "7",
+        "fact": "matchs consécutifs en marquant",
+        "why": "Pourquoi : adv. récents : Aston Villa, Newcastle United, Manchester City ; 2.1 gr. occ. créées/m vs 1.9 subies/m ; 1 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Fulham",
+        "num": "3",
+        "fact": "matchs de suite en encaissant un but",
+        "why": "Pourquoi : adv. récents : Aston Villa, Newcastle United, Manchester City ; 1.7 gr. occ. créées/m vs 3.0 subies/m ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Fulham",
+        "num": "3",
+        "fact": "matchs consécutifs avec buts des deux équipes",
+        "why": "Pourquoi : adv. récents : Aston Villa, Newcastle United, Manchester City ; 1.7 gr. occ. créées/m vs 3.0 subies/m ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Fulham",
+        "num": "3",
+        "fact": "matchs consécutifs sans victoire",
+        "why": "Pourquoi : adv. récents : Aston Villa, Newcastle United, Manchester City ; 1.7 gr. occ. créées/m vs 3.0 subies/m ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Fulham",
+        "num": "5",
+        "fact": "matchs consécutifs sans défaite",
+        "why": "Pourquoi : adv. récents : Aston Villa, Newcastle United, Manchester City ; 1.8 gr. occ. créées/m vs 1.8 subies/m ; 1 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Fulham (Dom.)",
+        "num": "5",
+        "fact": "matchs (dom.) de suite en marquant",
+        "why": "Pourquoi : adv. récents : Manchester United, Hull City, Newcastle United ; 2.2 gr. occ. créées/m vs 3.0 subies/m ; 1 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Fulham",
+        "num": "6.2",
+        "fact": "corners obtenus/m sur 6 matchs (4.3 concédés/m)",
+        "why": "Pourquoi : attaque par les ailes ou bloc bas subissant des centres (Piste 15)."
+      }
+    ],
+    "venue_halftime_scores_history": [
+      {
+        "match_id": "5795372",
+        "utc_time": "2026-08-24T19:00:00.000Z",
+        "opponent": "Chelsea",
+        "ht_score": "1 - 2",
+        "ft_score": "2 - 3"
+      },
+      {
+        "match_id": "5795439",
+        "utc_time": "2026-09-05T14:00:00.000Z",
+        "opponent": "Crystal Palace",
+        "ht_score": "2 - 1",
+        "ft_score": "2 - 3"
+      },
+      {
+        "match_id": "5795459",
+        "utc_time": "2026-09-20T15:30:00.000Z",
+        "opponent": "Manchester United",
+        "ht_score": "0 - 0",
+        "ft_score": "1 - 1"
+      },
+      {
+        "match_id": "5795479",
+        "utc_time": "2026-10-17T14:00:00.000Z",
+        "opponent": "Hull City",
+        "ht_score": "1 - 0",
+        "ft_score": "1 - 0"
+      },
+      {
+        "match_id": "5795509",
+        "utc_time": "2026-11-07T15:00:00.000Z",
+        "opponent": "Newcastle United",
+        "ht_score": "0 - 0",
+        "ft_score": "1 - 1"
+      }
+    ],
+    "last_5_league_matches": [
+      {
+        "tag": "M-1",
+        "match_id": "5795522",
+        "utc_time": "2026-11-21T12:30:00.000Z",
+        "is_home": false,
+        "opponent": "Manchester City",
+        "ht_score": "1 - 0",
+        "ft_score": "1 - 1",
+        "formation_team": "4-3-3",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 0.74,
+        "xg_against": 1.87,
+        "xgot_for": 1.0,
+        "xgot_against": 0.46,
+        "big_chances_for": 1,
+        "big_chances_against": 2,
+        "shots_total_for_against": [
+          5,
+          15
+        ],
+        "shots_on_target_for_against": [
+          4,
+          3
+        ],
+        "shots_blocked_for_against": [
+          1,
+          8
+        ],
+        "corners_for_against": [
+          6,
+          8
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Bernd Leno",
+          "saves": 2,
+          "goals_prevented": -0.54
+        },
+        "minute_events_summary": [
+          "16' But Équipe: Rodrigo Muniz",
+          "57' But Adv.: Elliot Anderson"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-2",
+        "match_id": "5795509",
+        "utc_time": "2026-11-07T15:00:00.000Z",
+        "is_home": true,
+        "opponent": "Newcastle United",
+        "ht_score": "0 - 0",
+        "ft_score": "1 - 1",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 0.7,
+        "xg_against": 1.14,
+        "xgot_for": 1.24,
+        "xgot_against": 1.45,
+        "big_chances_for": 0,
+        "big_chances_against": 3,
+        "shots_total_for_against": [
+          11,
+          9
+        ],
+        "shots_on_target_for_against": [
+          5,
+          5
+        ],
+        "shots_blocked_for_against": [
+          1,
+          1
+        ],
+        "corners_for_against": [
+          3,
+          3
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Bernd Leno",
+          "saves": 4,
+          "goals_prevented": 0.45
+        },
+        "minute_events_summary": [
+          "80' But Adv.: Jacob Murphy",
+          "83' But Équipe: Rodrigo Muniz"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-3",
+        "match_id": "5795496",
+        "utc_time": "2026-10-31T20:00:00.000Z",
+        "is_home": false,
+        "opponent": "Aston Villa",
+        "ht_score": "0 - 1",
+        "ft_score": "1 - 1",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 2.24,
+        "xg_against": 1.83,
+        "xgot_for": 1.87,
+        "xgot_against": 0.62,
+        "big_chances_for": 4,
+        "big_chances_against": 4,
+        "shots_total_for_against": [
+          14,
+          16
+        ],
+        "shots_on_target_for_against": [
+          5,
+          3
+        ],
+        "shots_blocked_for_against": [
+          3,
+          6
+        ],
+        "corners_for_against": [
+          7,
+          7
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Bernd Leno",
+          "saves": 2,
+          "goals_prevented": -0.38
+        },
+        "minute_events_summary": [
+          "16' Penalty manqué Adv.: John McGinn",
+          "39' But Adv.: Nicolas Jackson",
+          "64' But Équipe: Zion Suzuki (CSC)"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-4",
+        "match_id": "5795488",
+        "utc_time": "2026-10-24T14:00:00.000Z",
+        "is_home": false,
+        "opponent": "Coventry City",
+        "ht_score": "0 - 0",
+        "ft_score": "1 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 0.55,
+        "xg_against": 0.51,
+        "xgot_for": 1.01,
+        "xgot_against": 0.47,
+        "big_chances_for": 0,
+        "big_chances_against": 0,
+        "shots_total_for_against": [
+          12,
+          13
+        ],
+        "shots_on_target_for_against": [
+          3,
+          2
+        ],
+        "shots_blocked_for_against": [
+          4,
+          3
+        ],
+        "corners_for_against": [
+          6,
+          4
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Bernd Leno",
+          "saves": 2,
+          "goals_prevented": 0.47
+        },
+        "minute_events_summary": [
+          "80' But Équipe: Oscar Bobb"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-5",
+        "match_id": "5795479",
+        "utc_time": "2026-10-17T14:00:00.000Z",
+        "is_home": true,
+        "opponent": "Hull City",
+        "ht_score": "1 - 0",
+        "ft_score": "1 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "5-4-1",
+        "xg_for": 1.38,
+        "xg_against": 0.16,
+        "xgot_for": 0.54,
+        "xgot_against": 0.0,
+        "big_chances_for": 4,
+        "big_chances_against": 0,
+        "shots_total_for_against": [
+          18,
+          5
+        ],
+        "shots_on_target_for_against": [
+          6,
+          0
+        ],
+        "shots_blocked_for_against": [
+          6,
+          1
+        ],
+        "corners_for_against": [
+          10,
+          2
+        ],
+        "red_cards_for_against": [
+          1,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Bernd Leno",
+          "saves": 0,
+          "goals_prevented": null
+        },
+        "minute_events_summary": [
+          "33' But Équipe: Alex Iwobi",
+          "90 + 4' Rouge Équipe: Ryan Sessegnon"
+        ],
+        "suspect_flag": true
+      }
+    ],
+    "pressure_summary_last_5_6": {
+      "matches_analyzed": 6,
+      "matches": [
+        {
+          "match_id": "5795471",
+          "venue": "Ext.",
+          "opponent": "Ipswich Town",
+          "score": "1 - 2",
+          "h1_team_vs_opp": [
+            32.8,
+            16.1
+          ],
+          "h2_team_vs_opp": [
+            24.4,
+            39.9
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 8.3,
+              "opp_pressure": 18.5,
+              "intensity": 22.0
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 49.4,
+              "opp_pressure": 20.0,
+              "intensity": 58.2
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 40.8,
+              "opp_pressure": 9.8,
+              "intensity": 41.8
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 45.1,
+              "opp_pressure": 29.3,
+              "intensity": 56.8
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 19.0,
+              "opp_pressure": 35.2,
+              "intensity": 41.0
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 9.1,
+              "opp_pressure": 55.2,
+              "intensity": 52.2
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795479",
+          "venue": "Dom.",
+          "opponent": "Hull City",
+          "score": "1 - 0",
+          "h1_team_vs_opp": [
+            56.9,
+            5.1
+          ],
+          "h2_team_vs_opp": [
+            57.6,
+            6.2
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 55.4,
+              "opp_pressure": 0.0,
+              "intensity": 49.5
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 56.0,
+              "opp_pressure": 9.9,
+              "intensity": 53.3
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 59.2,
+              "opp_pressure": 5.6,
+              "intensity": 55.7
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 54.7,
+              "opp_pressure": 2.1,
+              "intensity": 49.5
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 64.4,
+              "opp_pressure": 5.1,
+              "intensity": 59.1
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 53.7,
+              "opp_pressure": 11.5,
+              "intensity": 53.8
+            }
+          ],
+          "red_cards": {
+            "home_min": 90,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795488",
+          "venue": "Ext.",
+          "opponent": "Coventry City",
+          "score": "1 - 0",
+          "h1_team_vs_opp": [
+            36.0,
+            26.4
+          ],
+          "h2_team_vs_opp": [
+            38.0,
+            26.1
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 22.4,
+              "opp_pressure": 34.2,
+              "intensity": 48.3
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 56.9,
+              "opp_pressure": 33.5,
+              "intensity": 68.3
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 28.7,
+              "opp_pressure": 11.6,
+              "intensity": 31.7
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 29.2,
+              "opp_pressure": 21.9,
+              "intensity": 40.4
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 43.3,
+              "opp_pressure": 28.6,
+              "intensity": 56.0
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 41.5,
+              "opp_pressure": 27.8,
+              "intensity": 57.3
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795496",
+          "venue": "Ext.",
+          "opponent": "Aston Villa",
+          "score": "1 - 1",
+          "h1_team_vs_opp": [
+            18.7,
+            36.6
+          ],
+          "h2_team_vs_opp": [
+            47.9,
+            26.6
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 11.1,
+              "opp_pressure": 45.9,
+              "intensity": 49.2
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 5.2,
+              "opp_pressure": 35.4,
+              "intensity": 34.4
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 39.8,
+              "opp_pressure": 28.6,
+              "intensity": 52.3
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 61.8,
+              "opp_pressure": 11.4,
+              "intensity": 60.0
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 45.9,
+              "opp_pressure": 27.4,
+              "intensity": 51.3
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 35.9,
+              "opp_pressure": 41.0,
+              "intensity": 60.6
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795509",
+          "venue": "Dom.",
+          "opponent": "Newcastle United",
+          "score": "1 - 1",
+          "h1_team_vs_opp": [
+            31.5,
+            15.6
+          ],
+          "h2_team_vs_opp": [
+            29.5,
+            31.1
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 27.5,
+              "opp_pressure": 4.6,
+              "intensity": 27.2
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 43.7,
+              "opp_pressure": 28.9,
+              "intensity": 58.6
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 23.3,
+              "opp_pressure": 13.5,
+              "intensity": 30.9
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 25.1,
+              "opp_pressure": 27.0,
+              "intensity": 41.7
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 7.6,
+              "opp_pressure": 33.5,
+              "intensity": 33.9
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 55.8,
+              "opp_pressure": 32.9,
+              "intensity": 64.6
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795522",
+          "venue": "Ext.",
+          "opponent": "Manchester City",
+          "score": "1 - 1",
+          "h1_team_vs_opp": [
+            15.9,
+            39.2
+          ],
+          "h2_team_vs_opp": [
+            20.7,
+            38.1
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 13.5,
+              "opp_pressure": 31.3,
+              "intensity": 36.6
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 22.7,
+              "opp_pressure": 41.8,
+              "intensity": 55.8
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 11.4,
+              "opp_pressure": 44.5,
+              "intensity": 45.7
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 12.5,
+              "opp_pressure": 49.5,
+              "intensity": 49.3
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 24.3,
+              "opp_pressure": 47.4,
+              "intensity": 57.1
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 25.2,
+              "opp_pressure": 17.6,
+              "intensity": 34.2
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        }
+      ],
+      "piste_19_post_score_behavior": {
+        "after_conceding_first": [
+          "vs Aston Villa (1-1, 1er but encaissé 39')",
+          "vs Newcastle United (1-1, 1er but encaissé 80')"
+        ],
+        "when_leading_by_2_plus": [
+          "Aucune avance de +2 buts sur la fenêtre"
+        ]
+      }
+    },
+    "game_phase_breakdown_season": {
+      "matches_with_shotmap": 11,
+      "attack": {
+        "open_play_and_fastbreak": {
+          "goals": 7,
+          "shots": 108,
+          "xg": 12.55,
+          "xgot": 9.34,
+          "goal_share_pct": 63.6
+        },
+        "set_pieces": {
+          "goals": 2,
+          "shots": 37,
+          "xg": 2.8,
+          "xgot": 1.96,
+          "goal_share_pct": 18.2
+        },
+        "penalties": {
+          "goals": 0,
+          "shots": 0,
+          "xg": 0.0,
+          "xgot": 0.0,
+          "goal_share_pct": 0.0
+        },
+        "own_goals": {
+          "goals": 2,
+          "goal_share_pct": 18.2
+        }
+      },
+      "defense": {
+        "open_play_and_fastbreak": {
+          "goals": 11,
+          "shots": 103,
+          "xg": 11.92,
+          "xgot": 9.28,
+          "goal_share_pct": 84.6
+        },
+        "set_pieces": {
+          "goals": 2,
+          "shots": 48,
+          "xg": 3.07,
+          "xgot": 3.38,
+          "goal_share_pct": 15.4
+        },
+        "penalties": {
+          "goals": 0,
+          "shots": 1,
+          "xg": 0.79,
+          "xgot": 0.0,
+          "goal_share_pct": 0.0
+        },
+        "own_goals": {
+          "goals": 0,
+          "goal_share_pct": 0.0
+        }
+      },
+      "unknown_situations": [],
+      "goals_accounting_check": {
+        "gf_records": 11,
+        "gf_shotmap": 11,
+        "ga_records": 13,
+        "ga_shotmap": 13,
+        "exact_match": true
+      }
+    },
+    "piste_21b_shooting_form": {
+      "window": "last_5_league",
+      "per_match": [
+        {
+          "tag": "M-1",
+          "match_id": "5795522",
+          "opponent": "Manchester City",
+          "shots": 5,
+          "on_target": 5,
+          "xg_pre_shot": 0.74,
+          "xgot_post_shot": 1.0,
+          "goals": 1,
+          "shot_quality_delta": 0.25,
+          "conversion_delta": 0.0
+        },
+        {
+          "tag": "M-2",
+          "match_id": "5795509",
+          "opponent": "Newcastle United",
+          "shots": 11,
+          "on_target": 6,
+          "xg_pre_shot": 0.7,
+          "xgot_post_shot": 1.24,
+          "goals": 1,
+          "shot_quality_delta": 0.54,
+          "conversion_delta": -0.24
+        },
+        {
+          "tag": "M-3",
+          "match_id": "5795496",
+          "opponent": "Aston Villa",
+          "shots": 14,
+          "on_target": 8,
+          "xg_pre_shot": 2.33,
+          "xgot_post_shot": 1.87,
+          "goals": 0,
+          "shot_quality_delta": -0.45,
+          "conversion_delta": -1.87
+        },
+        {
+          "tag": "M-4",
+          "match_id": "5795488",
+          "opponent": "Coventry City",
+          "shots": 12,
+          "on_target": 7,
+          "xg_pre_shot": 0.55,
+          "xgot_post_shot": 1.01,
+          "goals": 1,
+          "shot_quality_delta": 0.46,
+          "conversion_delta": -0.01
+        },
+        {
+          "tag": "M-5",
+          "match_id": "5795479",
+          "opponent": "Hull City",
+          "shots": 18,
+          "on_target": 12,
+          "xg_pre_shot": 1.4,
+          "xgot_post_shot": 0.54,
+          "goals": 1,
+          "shot_quality_delta": -0.86,
+          "conversion_delta": 0.46
+        }
+      ],
+      "aggregate": {
+        "shots": 60,
+        "on_target": 38,
+        "xg_pre_shot": 5.72,
+        "xgot_post_shot": 5.66,
+        "goals": 4,
+        "shot_quality_delta": -0.06,
+        "conversion_delta": -1.66
+      },
+      "top_clinical_shooters": [
+        {
+          "player_id": 1128945,
+          "name": "Rodrigo Muniz",
+          "shots": 6,
+          "on_target": 4,
+          "xg": 0.59,
+          "xgot": 1.49,
+          "goals": 2,
+          "delta_xgot_minus_xg": 0.9,
+          "delta_goals_minus_xg": 1.41
+        },
+        {
+          "player_id": 604785,
+          "name": "Alex Iwobi",
+          "shots": 9,
+          "on_target": 5,
+          "xg": 0.96,
+          "xgot": 0.5,
+          "goals": 1,
+          "delta_xgot_minus_xg": -0.46,
+          "delta_goals_minus_xg": 0.04
+        },
+        {
+          "player_id": 182962,
+          "name": "Tom Cairney",
+          "shots": 1,
+          "on_target": 1,
+          "xg": 0.03,
+          "xgot": 0.09,
+          "goals": 0,
+          "delta_xgot_minus_xg": 0.06,
+          "delta_goals_minus_xg": -0.03
+        }
+      ],
+      "top_wasteful_shooters": [
+        {
+          "player_id": 1413847,
+          "name": "Gonzalo García",
+          "shots": 6,
+          "on_target": 3,
+          "xg": 1.06,
+          "xgot": 0.0,
+          "goals": 0,
+          "delta_xgot_minus_xg": -1.06,
+          "delta_goals_minus_xg": -1.06
+        },
+        {
+          "player_id": 1281452,
+          "name": "Shea Charles",
+          "shots": 4,
+          "on_target": 3,
+          "xg": 0.55,
+          "xgot": 0.09,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.46,
+          "delta_goals_minus_xg": -0.55
+        },
+        {
+          "player_id": 1422593,
+          "name": "Joshua King",
+          "shots": 9,
+          "on_target": 6,
+          "xg": 0.47,
+          "xgot": 0.36,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.11,
+          "delta_goals_minus_xg": -0.47
+        }
+      ]
+    },
+    "tactical_and_1v1_duels_last_3": {
+      "formation_frequent": "4-2-3-1",
+      "key_attackers_creators": [
+        {
+          "player_id": 1113790,
+          "name": "Oscar Bobb",
+          "position": "att",
+          "mins": 233,
+          "chances_created": 2,
+          "xa": 0.24,
+          "successful_dribbles": 10,
+          "was_fouled": 2,
+          "dispossessed": 4,
+          "dribbled_past": 5,
+          "ground_duels_won": 15,
+          "fouls_committed": 4,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 604785,
+          "name": "Alex Iwobi",
+          "position": "mid",
+          "mins": 235,
+          "chances_created": 7,
+          "xa": 0.37,
+          "successful_dribbles": 1,
+          "was_fouled": 0,
+          "dispossessed": 1,
+          "dribbled_past": 0,
+          "ground_duels_won": 3,
+          "fouls_committed": 1,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1128945,
+          "name": "Rodrigo Muniz",
+          "position": "att",
+          "mins": 111,
+          "chances_created": 0,
+          "xa": 0.0,
+          "successful_dribbles": 0,
+          "was_fouled": 7,
+          "dispossessed": 0,
+          "dribbled_past": 0,
+          "ground_duels_won": 7,
+          "fouls_committed": 2,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1422593,
+          "name": "Joshua King",
+          "position": "mid",
+          "mins": 221,
+          "chances_created": 1,
+          "xa": 0.23,
+          "successful_dribbles": 1,
+          "was_fouled": 4,
+          "dispossessed": 5,
+          "dribbled_past": 2,
+          "ground_duels_won": 12,
+          "fouls_committed": 3,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1281452,
+          "name": "Shea Charles",
+          "position": "mid",
+          "mins": 270,
+          "chances_created": 3,
+          "xa": 0.22,
+          "successful_dribbles": 0,
+          "was_fouled": 2,
+          "dispossessed": 2,
+          "dribbled_past": 2,
+          "ground_duels_won": 11,
+          "fouls_committed": 3,
+          "yellow_cards": 1,
+          "red_cards": 0
+        }
+      ],
+      "key_defenders_pivots": [
+        {
+          "player_id": 1073980,
+          "name": "David Affengruber",
+          "position": "def",
+          "mins": 270,
+          "chances_created": 0,
+          "xa": 0.04,
+          "successful_dribbles": 1,
+          "was_fouled": 0,
+          "dispossessed": 0,
+          "dribbled_past": 4,
+          "ground_duels_won": 8,
+          "fouls_committed": 5,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1422593,
+          "name": "Joshua King",
+          "position": "mid",
+          "mins": 221,
+          "chances_created": 1,
+          "xa": 0.23,
+          "successful_dribbles": 1,
+          "was_fouled": 4,
+          "dispossessed": 5,
+          "dribbled_past": 2,
+          "ground_duels_won": 12,
+          "fouls_committed": 3,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1281452,
+          "name": "Shea Charles",
+          "position": "mid",
+          "mins": 270,
+          "chances_created": 3,
+          "xa": 0.22,
+          "successful_dribbles": 0,
+          "was_fouled": 2,
+          "dispossessed": 2,
+          "dribbled_past": 2,
+          "ground_duels_won": 11,
+          "fouls_committed": 3,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 877401,
+          "name": "Calvin Bassey",
+          "position": "def",
+          "mins": 270,
+          "chances_created": 0,
+          "xa": 0.02,
+          "successful_dribbles": 3,
+          "was_fouled": 5,
+          "dispossessed": 3,
+          "dribbled_past": 1,
+          "ground_duels_won": 11,
+          "fouls_committed": 2,
+          "yellow_cards": 2,
+          "red_cards": 0
+        },
+        {
+          "player_id": 469804,
+          "name": "Kenny Tete",
+          "position": "def",
+          "mins": 114,
+          "chances_created": 0,
+          "xa": 0.01,
+          "successful_dribbles": 0,
+          "was_fouled": 1,
+          "dispossessed": 0,
+          "dribbled_past": 1,
+          "ground_duels_won": 10,
+          "fouls_committed": 1,
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      ],
+      "crosses_and_wing_share": {
+        "avg_crosses_per_match": 15.0,
+        "cross_accuracy_pct": 26.7
+      }
+    },
+    "defensive_anchors_season_audit": {
+      "total_league_matches": 11,
+      "anchors": [
+        {
+          "player_id": 215168,
+          "name": "Bernd Leno",
+          "role": "GK",
+          "starts_in_comp": 11,
+          "mins_in_comp": 990,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 877401,
+          "name": "Calvin Bassey",
+          "role": "DEF",
+          "starts_in_comp": 11,
+          "mins_in_comp": 990,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 604785,
+          "name": "Alex Iwobi",
+          "role": "MID",
+          "starts_in_comp": 11,
+          "mins_in_comp": 897,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1422593,
+          "name": "Joshua King",
+          "role": "MID",
+          "starts_in_comp": 11,
+          "mins_in_comp": 883,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 662428,
+          "name": "Antonee Robinson",
+          "role": "DEF",
+          "starts_in_comp": 9,
+          "mins_in_comp": 791,
+          "starts_share_pct": 81.8,
+          "available_today": true
+        },
+        {
+          "player_id": 1281452,
+          "name": "Shea Charles",
+          "role": "MID",
+          "starts_in_comp": 9,
+          "mins_in_comp": 780,
+          "starts_share_pct": 81.8,
+          "available_today": true
+        },
+        {
+          "player_id": 540963,
+          "name": "Sander Berge",
+          "role": "MID",
+          "starts_in_comp": 9,
+          "mins_in_comp": 773,
+          "starts_share_pct": 81.8,
+          "available_today": true
+        },
+        {
+          "player_id": 465750,
+          "name": "Timothy Castagne",
+          "role": "DEF",
+          "starts_in_comp": 9,
+          "mins_in_comp": 754,
+          "starts_share_pct": 81.8,
+          "available_today": true
+        },
+        {
+          "player_id": 1073980,
+          "name": "David Affengruber",
+          "role": "DEF",
+          "starts_in_comp": 8,
+          "mins_in_comp": 720,
+          "starts_share_pct": 72.7,
+          "available_today": true
+        },
+        {
+          "player_id": 503659,
+          "name": "Joachim Andersen",
+          "role": "DEF",
+          "starts_in_comp": 2,
+          "mins_in_comp": 180,
+          "starts_share_pct": 18.2,
+          "available_today": false
+        }
+      ]
+    },
+    "squad_and_availability": {
+      "top_season_producers": [
+        {
+          "player_id": 1422593,
+          "name": "Joshua King",
+          "role": "mid",
+          "goals": 2,
+          "assists": 1,
+          "rating": 7.1,
+          "starts": 11,
+          "mins": 883,
+          "available_today": true
+        },
+        {
+          "player_id": 1113790,
+          "name": "Oscar Bobb",
+          "role": "att",
+          "goals": 1,
+          "assists": 1,
+          "rating": 7.13,
+          "starts": 11,
+          "mins": 816,
+          "available_today": true
+        },
+        {
+          "player_id": 604785,
+          "name": "Alex Iwobi",
+          "role": "mid",
+          "goals": 1,
+          "assists": 0,
+          "rating": 7.22,
+          "starts": 11,
+          "mins": 897,
+          "available_today": true
+        },
+        {
+          "player_id": 1413847,
+          "name": "Gonzalo García",
+          "role": "att",
+          "goals": 1,
+          "assists": 0,
+          "rating": 6.58,
+          "starts": 10,
+          "mins": 838,
+          "available_today": true
+        },
+        {
+          "player_id": 540963,
+          "name": "Sander Berge",
+          "role": "mid",
+          "goals": 0,
+          "assists": 1,
+          "rating": 6.87,
+          "starts": 9,
+          "mins": 829,
+          "available_today": true
+        },
+        {
+          "player_id": 465750,
+          "name": "Timothy Castagne",
+          "role": "def",
+          "goals": 0,
+          "assists": 1,
+          "rating": 7.0,
+          "starts": 9,
+          "mins": 754,
+          "available_today": true
+        },
+        {
+          "player_id": 1403691,
+          "name": "César Palacios",
+          "role": "att",
+          "goals": 1,
+          "assists": 0,
+          "rating": 6.62,
+          "starts": 3,
+          "mins": 286,
+          "available_today": true
+        },
+        {
+          "player_id": 215168,
+          "name": "Bernd Leno",
+          "role": "gk",
+          "goals": 0,
+          "assists": 0,
+          "rating": 6.68,
+          "starts": 11,
+          "mins": 990,
+          "available_today": true
+        }
+      ],
+      "unavailable_fotmob": [
+        {
+          "player_id": 210114,
+          "name": "Benjamin Lecomte",
+          "type": "injury",
+          "expected_return": "Early July 2027",
+          "season_rating": null,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 503659,
+          "name": "Joachim Andersen",
+          "type": "injury",
+          "expected_return": "Mid December 2026",
+          "season_rating": 6.62,
+          "starts_in_comp": 2
+        },
+        {
+          "player_id": 889534,
+          "name": "Emile Smith Rowe",
+          "type": "injury",
+          "expected_return": "Late November 2026",
+          "season_rating": 6.12,
+          "starts_in_comp": 0
+        }
+      ],
+      "predicted_or_official_lineup": {
+        "lineup_type": "predicted",
+        "formation": "4-2-3-1",
+        "starters": [
+          {
+            "player_id": 215168,
+            "name": "Bernd Leno",
+            "position_id": 11,
+            "shirt_number": "1"
+          },
+          {
+            "player_id": 469804,
+            "name": "Kenny Tete",
+            "position_id": 32,
+            "shirt_number": "2"
+          },
+          {
+            "player_id": 1073980,
+            "name": "David Affengruber",
+            "position_id": 34,
+            "shirt_number": "22"
+          },
+          {
+            "player_id": 877401,
+            "name": "Calvin Bassey",
+            "position_id": 36,
+            "shirt_number": "3"
+          },
+          {
+            "player_id": 773991,
+            "name": "Ryan Sessegnon",
+            "position_id": 38,
+            "shirt_number": "30"
+          },
+          {
+            "player_id": 540963,
+            "name": "Sander Berge",
+            "position_id": 64,
+            "shirt_number": "16"
+          },
+          {
+            "player_id": 1281452,
+            "name": "Shea Charles",
+            "position_id": 66,
+            "shirt_number": "19"
+          },
+          {
+            "player_id": 1113790,
+            "name": "Oscar Bobb",
+            "position_id": 83,
+            "shirt_number": "14"
+          },
+          {
+            "player_id": 1422593,
+            "name": "Joshua King",
+            "position_id": 85,
+            "shirt_number": "24"
+          },
+          {
+            "player_id": 604785,
+            "name": "Alex Iwobi",
+            "position_id": 87,
+            "shirt_number": "17"
+          },
+          {
+            "player_id": 1128945,
+            "name": "Rodrigo Muniz",
+            "position_id": 115,
+            "shirt_number": "9"
+          }
+        ],
+        "bench": []
+      },
+      "piste_20_workload_flags": [
+        {
+          "player_id": 215168,
+          "name": "Bernd Leno",
+          "last_3_league_mins": 270,
+          "season_mins": 990
+        },
+        {
+          "player_id": 540963,
+          "name": "Sander Berge",
+          "last_3_league_mins": 270,
+          "season_mins": 829
+        },
+        {
+          "player_id": 877401,
+          "name": "Calvin Bassey",
+          "last_3_league_mins": 270,
+          "season_mins": 990
+        },
+        {
+          "player_id": 1073980,
+          "name": "David Affengruber",
+          "last_3_league_mins": 270,
+          "season_mins": 720
+        },
+        {
+          "player_id": 1281452,
+          "name": "Shea Charles",
+          "last_3_league_mins": 270,
+          "season_mins": 825
+        }
+      ],
+      "piste_21a_disciplinary_risks": [
+        {
+          "player_id": 1073980,
+          "name": "David Affengruber",
+          "last_3_fouls": 5,
+          "last_3_yellows": 1,
+          "last_3_dribbled_past": 4,
+          "referee_yellows_per_match": 4.56
+        },
+        {
+          "player_id": 877401,
+          "name": "Calvin Bassey",
+          "last_3_fouls": 2,
+          "last_3_yellows": 2,
+          "last_3_dribbled_past": 1,
+          "referee_yellows_per_match": 4.56
+        }
+      ]
+    },
+    "local_press": {
+      "status": "OK",
+      "city": "Greater London",
+      "articles": [
+        {
+          "media_source": "GOAL",
+          "published_at_raw": "Sat, 28 Nov 2026 11:59:00 GMT",
+          "published_at_utc": "2026-11-28T11:59:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Fulham vs AFC Bournemouth Premier League game preview: Team news and injury latest",
+          "summary": "Where to watch Fulham vs Bournemouth in the Premier League at Craven Cottage. Get the TV channel, kick-off time, team news, form and head-to-head record.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 482,
+          "text": "Everything you need to know about Premier League match between Fulham and AFC Bournemouth, including probable starting XIs and the latest injury news.\nFulham have three players on the injury list: Emile Smith Rowe, Benjamin Lecomte and Joachim Andersen. No suspensions are listed. Arbeloa's projected XI features Bernd Leno in goal, Bassey in defence and Rodrigo Muniz leading the line.\nBournemouth are without Alex Toth, Julian Araujo and Juanlu Sanchez through injury, and none of Rose's squad is suspended. The projected XI includes Djordje Petrovic in goal, Antonio Silva in defence, Tyler Adams in midfield and Evanilson up front. Further updates will be added closer to kick-off.\nFulham host Bournemouth at Craven Cottage on Sunday in a Premier League fixture that pits a side searching for its first win in weeks against a team on a club-record run.\nBournemouth arrive on a 10-match winning streak in all competitions. On Thursday, Marco Rose's men came from a goal and a man down to beat Celta Vigo 2-1 in the Europa League, with Alvaro Rodriguez and substitute Rayan scoring after Bafode Diakite's first-half red card.\nThe turnaround under Rose has been striking. Bournemouth sat just above the relegation zone after a 5-1 loss to Chelsea on October 10, and they now occupy fifth place and lead the Europa League table with five wins from five.\nFulham are in a different place. Alvaro Arbeloa's side have drawn their last three Premier League games, with the most recent a 1-1 stalemate against Manchester City, and they sit 16th.\nArbeloa also has off-field matters to manage. Captain Calvin Bassey has been linked with Manchester United, but the Fulham boss has said the defender is not for sale in January and that talks over a new contract are under way.\nHere is how to watch the match, along with the latest team news and form.\nFulham's last five matches read one win, three draws and one defeat. They drew 1-1 with Manchester City on November 21 and have also drawn 1-1 with Newcastle United and Aston Villa. A 1-0 Carabao Cup loss to Crystal Palace on October 28 was followed by a 1-0 win at Coventry City earlier that month. Fulham scored four goals and conceded three across the five games.\nBournemouth have won all five of their recent matches. They beat Celta Vigo 2-1 in the Europa League on Thursday and Nottingham Forest 2-0 in the Premier League on November 21. Rose's side have scored 11 goals and conceded three, with clean sheets against Forest and Leeds United.\nThe most recent meeting was a 1-0 Bournemouth win at Craven Cottage on May 9, 2026, in the Premier League. Across the last five meetings, Bournemouth have won three, Fulham one and one game was drawn. Bournemouth have scored eight goals in those fixtures and Fulham six.\nIn the Premier League table, Fulham are 16th and Bournemouth are fifth.",
+          "url": "https://www.goal.com/en-gb/news/fulham-v-afc-bournemouth-preview-team-news-injury-latest/blt7ad7e8b4403a7dd1",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "GOAL",
+          "published_at_raw": "Sat, 28 Nov 2026 09:17:00 GMT",
+          "published_at_utc": "2026-11-28T09:17:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Watch Fulham vs AFC Bournemouth live today: Who is broadcasting the match on TV and via live stream?",
+          "summary": "Where to watch Fulham vs Bournemouth in the Premier League at Craven Cottage on November 29, plus kick-off time details, team news, form guide and head-to-head record.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 345,
+          "text": "An all-you-need-to-know guide on how to watch Fulham vs AFC Bournemouth in live Premier League action today.\nWant to access your usual streaming service with greater security, or from a different part of the world where you may run into geo-restrictions? This is where a Virtual Private Network (VPN) comes in handy.\nStream live football in buffer-free HD from anywhere in the world.\nSales tax applied at checkout where applicable. Any discounts reflect a reduction based on the current monthly service price for the selected tier.\n✅ Exclusive home for Saturday 12:30pm kick-offs\n✅ Completely free on UK terrestrial television\n✅ All ten final-day matches broadcast simultaneously\nFulham host Bournemouth at Craven Cottage in London on Sunday, November 29, in a Premier League fixture that pairs a side searching for consistency with one on a club-record run.\nBournemouth arrive after a remarkable few weeks under Marco Rose. They have won 10 matches in a row in all competitions, and the latest came on Thursday in the Europa League at Celta Vigo.\nThat 2-1 win was a comeback. Bournemouth went a goal down, lost Bafode Diakite to a red card in the first half, and still turned the game around through Alvaro Rodriguez and substitute Rayan.\nFulham have been harder to read under Alvaro Arbeloa. They have drawn their last three league games, including a 1-1 result at Manchester City, and they sit 16th in the table.\nArbeloa has other matters to handle too. He said this week that captain Calvin Bassey is not for sale in January, and he confirmed that the club is working on a new contract for the defender.\nBournemouth's schedule is heavy, with a Sunday trip following a midweek game in Spain. Fulham have had the full week to prepare at home.\nHere is everything you need to know about the TV channel and live stream options, plus kick-off time details, team news and form.\nOfficial broadcast information for Fulham vs Bournemouth is not currently available. We will add TV channel and live stream details as soon as they are confirmed.",
+          "url": "https://www.goal.com/en-gb/news/live-stream-online-tv-where-to-watch-fulham-v-afc-bournemouth/blt10d8ca832e6c5ef2",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Football Insider",
+          "published_at_raw": "Fri, 27 Nov 2026 04:15:00 GMT",
+          "published_at_utc": "2026-11-27T04:15:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Rodrigo Muniz will transform Fulham, deep data proves he's their secret weapon",
+          "summary": "Rodrigo Muniz can help Fulham navigate their issues in front of goal. The Cottagers are one of the worst in the Premier League when it comes to scoring, with on ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 442,
+          "text": "Correspondent AUTHORITY Sports journalist with experience at GamingINTEL and GRV Media; University of Wolverhampton graduate. FOCUS Data content, opinion, and general news coverage across the Breaking Media network. THE INSIGHT Scott utilises a network of club and industry contacts to deliver verified, broad-spectrum reporting. He provides the data and opinion foundations behind the headlines to ensure fans get the full story as it happens.\nRodrigo Muniz can help Fulham navigate their issues in front of goal.\nThe Cottagers are one of the worst in the Premier League when it comes to scoring, with only Sunderland (eight) and Nottingham Forest (nine) scoring fewer than Fulham's 11 goals.\nBrazilian striker Muniz has not been favoured by Alvaro Arbeloa this season at all, with the 25-year-old managing just one start from nine appearances in the league.\nHowever, his lack of opportunities is becoming increasingly difficult to justify given Fulham's struggles in the final third.\nAnd his recent performances have only further added to the debate over Fulham's striker position.\nWith data showing he is the better option going forward for the London side.\nEven in his limited minutes, Muniz has already proven to be better in front of goal compared to Gonzalo Garcia .\nIn 179 minutes, Muniz has racked up 0.99 xG, with an xGOT of 1.61 as per FotMob , showing that with his shot placement, he improves the quality of his chances.\nFrom those chances, he has netted two goals in the Premier League, which is more than his Spanish counterpart has scored this campaign.\nGarcia has been frustrating in front of goal, with his shooting erratic. In direct contrast to Muniz, he has drastically made his own chances worse.\nFrom 4.07 xG, he has managed just 0.95 xGOT, suggesting his shot placement has significantly reduced the quality of the chances he has been given.\nIf Fulham are to get wins over the line, they cannot afford to continue trusting Garcia, who has started 10 of the 11 games so far.\nIt is time for Muniz to get a long run of games leading the line, and the London side may finally begin climbing the table.\nAnytime a player's data is analysed despite limited minutes, there will be concerns over the sample size.\nHowever, throughout his time in the Premier League, he has proven his clinical ability.\nIn 2023-24, he had an xG and xGOT difference of +1.01, while in 2024-25 that total stood at +2.41.\nLast season was not quite there, as he had a negative total of -2.48.\nBut nonetheless, the trend is that he is often able to make more out of his chances than the original value suggests.",
+          "url": "https://www.footballinsider247.com/fulham/rodrigo-muniz-will-transform-fulham-deep-data-proves-hes-their-secret-weapon",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Talksport",
+          "published_at_raw": "Mon, 23 Nov 2026 04:24:00 GMT",
+          "published_at_utc": "2026-11-23T04:24:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Fulham’s Baresi quit Champions League for second tier and is now locking up Premier League’s best",
+          "summary": "I told Calvin [Bassey] and David [Affengruber], ‘You were like [Paulo] Maldini and [Franco] Baresi today!'” Those were the words of Fulham boss Alvaro Arbeloa to talkSPORT ...",
+          "quotes": "« It is a really good start, and I feel confident he will build on that - am I surprised about how quickly it's come together? Yes, definitely. »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 634,
+          "text": "Those were the words of Fulham boss Alvaro Arbeloa to talkSPORT immediately following his side's 1-1 draw with Manchester City .\nAffengruber, in particular, was tasked with going man-to-man against Erling Haaland and frustrated the Norwegian throughout.\nThe Premier League 's top scorer did have a goal ruled out , with his blank in front of goal proving just reward for Fulham 's 'Baresi'.\nAffengruber has now claimed the Player of the Match award while up directly against the two leading contenders for the Golden Boot: Haaland and Liverpool 's Alexander Isak .\nFulham fans will have hardly believed the start to life the 25-year-old has made since his arrival on deadline day from Elche on September 1.\nTwo years to that exact date, Affengruber was nominated as the most random transfer of the summer the last time he moved clubs.\nFulham's new No.22, who came through the academy at Red Bull Salzburg, was plying his trade at the time at SK Sturm Graz.\nAfter helping the club secure an automatic spot in the league phase of the 2024–25 Champions League, Affengruber joined Spanish side Elche as a free agent, just weeks before 'Die Schwoazn' kicked off their European campaign.\nWhile his decision raised eyebrows, the defender instantly helped the second division outfit secure promotion to LaLiga in his first season.\nAffengruber's form last term saw him earn his first senior cap in March, and he was also named in Austria 's World Cup squad.\nHe announced himself on his Fulham debut at Anfield, helping boss Arbeloa claim his first Premier League point of the season.\nDespite not playing a minute in the first four top-flight games, Affengruber tops Fulham's ranking for clearances (57), is second for interceptions, and third for successful short passes - while all three of the club's clean sheets have come with him starting.\nEuropean football expert Andy Brassell told talkSPORT.com: \"It's a pleasant surprise. And I think it's interesting when you look at the more high-profile signings that have happened under Arbeloa from La Liga . He's the one that's really stood out so far.\n\"I think really, if you're looking at making Arbeloa's style work, he is absolutely crucial in being able to do that.\n\"I think because of the timing of the deal, people thought it was a bit of a shot in the dark, a trolley dash, but I don't think that's it at all.\n\"Arbeloa wanted him for a while, and they managed to get it over the line with that extra Premier League financial muscle.\n\"Affengruber is so suited to the Premier League and to Fulham because he is someone who's physically imposing but just doesn't give the ball away.\n\"And that's why Abeloa wanted him, because he's so good on the ball.\n\"He's someone who can defend by circulating the ball as well as by sort of muscling defenders off. And because he's so good on the ball, I think that's afforded him the extra time to get used to the physical level of the Premier League, which he's adapted to very well as well.\"\n\"The longer that Affengruber performs consistently in the Premier League, he's putting himself towards that top bracket of defenders.\n\"If he continues this season the way he started it, we are looking at a big asset for Fulham going forward. Regardless of what happens to them in terms of whether finish, in terms of how Arboloa gets on, whether he lasts, all of those things.\n\"Whether Arboloa is still there in three years' time or only lasts for the next three months, I think Affengruber is going to be a success.\n\"It is a really good start, and I feel confident he will build on that - am I surprised about how quickly it's come together? Yes, definitely.\"",
+          "url": "https://talksport.com/football/4725278/fulham-baresi-david-affengruber-quit-champions-league-stats/",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "The Guardian",
+          "published_at_raw": "Sat, 21 Nov 2026 07:05:00 GMT",
+          "published_at_utc": "2026-11-21T07:05:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Manchester City 1-1 Fulham: Premier League – as it happened",
+          "summary": "Will City return to winning ways at home after a run of three successive league defeats? Join Barry Glendenning ...",
+          "quotes": "« I am happy with a point but would prefer three, » | « I’m so happy for him, » | « I think it’s quite clear but they decided something different, » | « It’s a tough moment in terms of results. We don’t like these moments. It’s also normal when you are trying to build something new. Today we changed something Ayyoub and Elliot. Elliot was a bit more in front, near the box. » | « I had the ball in my hands, »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 734,
+          "text": "Alvaro Arbeloa: “I am happy with a point but would prefer three,” the Fulham boss tells the BBC. “I’m so happy with our performance - how we played and pressed them. We came here thinking we can beat them and not just defending. We could have scored one or two more. I’m so proud of the players.\n“It wasn’t easy. After the international break it’s never easy, especially coming here. I told them we lost the 20 games before, we’re not playing those 20 games. If we believe we can beat them, if we fight for every ball and play with character and personality we’ll have the chance to beat them. They believed and played so well.”\nOn Rodrigo Muniz: “I’m so happy for him,” he says. “He was waiting for the opportunity and working hard. It will be the same for any of the players. We’re playing with more or less the same 11 and building a good team. I have 23 amazing players. Rodrigo scored an amazing goal. He was pressing and helping in defence. We are fighters.”\nEnzo Maresca on Erling Haaland’s disallowed goal: “I think it’s quite clear but they decided something different,” the Manchester City head coach tells the BBC. “It’s a tough moment in terms of results. We don’t like these moments. It’s also normal when you are trying to build something new. Today we changed something Ayyoub and Elliot. Elliot was a bit more in front, near the box.”\nBernd Leno on Erling Haaland’s disallowed goal: “I had the ball in my hands,” says the Fulham goalkeeper in an interview with the BBC. “I had the feeling I controlled the ball and Haaland crashed into me and slid into me. It was a wet pitch. I was hoping VAR doesn’t overturn it. For me it was a foul. Hopefully the referee made the right decision.\n“The pitch was very quick and Haaland came with a lot of speed. I was on the line. Every unbalanced moment can push me into the goal. Haaland made me go into the goal. I saw [pundit] Joe Hart is defending the goalkeepers really well. I really like listening to him because it’s a different point of view. A lot of people don’t understand being a goalkeeper. Hopefully he’ll support me [on Match of the Day].”\nElliot Anderson: “I’m pretty disappointedf to be honest, because these are the kind of games we should be winning,” says City’s standout player, in an interview with TNT. “It was poor start, which seems to have been what’s happening in the last few games but the second half was a lot better. We just need to play like that from the start, you know, the fight and the desire. We’ll move on, we’ll recover and get ready to go again.”\nPremier League match report: Manchester City are living in Premier League purgatory after being found guilty of finanicial breaches and without a win in four, but at least they ended their three-game losing run against spirited Fulham. Will Unwin reports from the Etihad Stadium …\nRodrigo Muniz: “I’m really happy first for the three points,,” says the Fulham striker in an interview with TNT, having briefly forgotten his side didn’t actually win. “I’m also really happy to score as well. The fans deserve it because Manchester is too far from London. I work a lot to receive a chance [to start] and today I was happy to play and to help my teammates.”\nOn his goal: “Yeah, it was good. We train every week. We train hard and I’m really happy to score this goal. I have a good relationshi with Bobby [Oscar Bobb]. We know each other really good and I’m really happy to play with him.”\nMuniz is asked about the miscarriage his wife, who is pregnant again, suffered last year and today’s ball-up-the-shirt baby-bump celebration: “It’s a new chapter for my family and for me and I’m really to score my second goal for my baby. It was really tough for my wife and for me. It was a bad moment but God is good, all the time. The most important thing is my wife is happy now, she is pregnant again and God is good.”\nAlvaro Arbeloa: Fulham’s head coach could scarcely be more pleased and is taking the time to give each of his players in turn a big post-match hug.",
+          "url": "https://www.theguardian.com/football/live/2026/nov/21/manchester-city-v-fulham-premier-league-live",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Manchester City FC",
+          "published_at_raw": "Wed, 18 Nov 2026 04:00:00 GMT",
+          "published_at_utc": "2026-11-18T04:00:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Analysing Fulham ahead of Saturday’s Premier League clash",
+          "summary": "Antonee Robinson and Timothy Castagne are the preferred full-backs, either side of Calvin Bassey and David Affengruber in the middle. Former City Academy star Shea Charles has become a firm fixture in ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 698,
+          "text": "We welcome the Cottagers to the Etihad Stadium in a 12:30 (UK) kick-off for the first Premier League game after the recent international break.\nCity had a difficult run just before the window, losing our last three Premier League games.\nThat’s left us third with 21 points from our opening 10 games of Enzo Maresca’s debut season in charge.\nWe’ll be looking to get back on form this Saturday.\nWith the help of Opta data, we find out more about the side standing in our way…\nAfter four defeats and two draws in their first six games, Fulham are unbeaten in their last four.\nIn that time, they’ve beaten Hull and Coventry before draws with Aston Villa and Newcastle United.\nIt leaves them 15th with 10 points. It’s very compact in the bottom half, with one result either way potentially seeing them drop to 19th or climb to 10th.\nOur visitors this weekend seem to play 4-2-3-1 no matter the opposition.\nBernd Leno has been undisputed first choice between the sticks at Craven Cottage since 2022.\nAntonee Robinson and Timothy Castagne are the preferred full-backs, either side of Calvin Bassey and David Affengruber in the middle.\nFormer City Academy star Shea Charles has become a firm fixture in the double pivot, mostly alongside Sander Berge.\nYoungster Josh King has provided a sprinkling of magic behind striker Gonzalo Garcia.\nThere’s another City connection on the right wing through Oscar Bobb, with Alex Iwobi on the left.\nRodrigo Muniz, Cesar Palacios, Kenny Tete and Joachim Andersen are amongst the first names called into the team off the bench.\nFormer Liverpool and Real Madrid defender Arbeloa only began his senior coaching career in January when he took over from Xabi Alonso at the Bernabeu.\nHe looked after the Spanish giants until the end of the season, although he announced he wouldn’t go beyond the summer before the end of the campaign.\nInstead, he came back to England for the unenviable task of following on from Marco Silva on the banks of the River Thames.\nAfter a poor start for Fulham, it’s picked up in recent weeks and the Spaniard’s messaging appears to be getting through to his young squad.\nWe have won our last 20 games against Fulham in all competitions, the longest winning streak one team has had against another in English football.\nIncluded in that are 17 Premier League games, with City scoring at least twice each time.\nFulham’s last clean sheet against us came on their first visit to the Etihad Stadium in March 2004.\nIn 36 Premier League meetings in total, we’ve won 23 and scored 87 – conceding just 40.\nThe two sides in this game are the top two in the Premier League this season for build-up attacks (50 and 48 respectively) and passes per sequence (4.9 and 4.6), while ranking 19th and 20th for direct speed (1.5 and 1.4 m/s).\nAs that would suggest, they tend to focus on keeping the ball. With 572 passes per match, they are the third most possession focused side in the division.\nFulham tend to get the ball out to the wings as quickly as possible, with only 24.2% of their touches coming through the middle third. Only Everton attack down the wings more, with 23.6% of their play through the middle.\nWith 14.2xG, they are creating more chances than the 10 goals they’ve scored so far would suggest. However, they have converted only 9.5% of their Opta-defined big chances – the worst ratio in the division.\nDespite not recording an assist yet, Alex Iwobi leads the competition for expected assists (2.95) and is only behind Pascal Gross (29) for chances created (24).\nHe’s also second for defensive line-breaking passes (39), while only three players have more line-breaking passes leading to shots than his 20.\nWith 12 goals conceded, Fulham are firmly in the middle of the pack defensively.\nHowever, they’re strong from set pieces – having not let in a goal from a corner yet.\nThe best time to get at them is in the final 15 minutes, with only three sides conceding more than their five in the closing stages.\nExpect a clean game too, with",
+          "url": "https://www.mancity.com/news/mens/fulham-opta-premier-league-november-2026-analysis-63930516",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        }
+      ]
+    }
+  },
+  "away": {
+    "team_id": 8678,
+    "name": "AFC Bournemouth",
+    "canonical_press_name": "AFC Bournemouth",
+    "coach": {
+      "current_name": "Marco Rose",
+      "matches_in_comp": 11,
+      "record_in_comp": "5W-3D-3L",
+      "piste_7_new_coach_active": false,
+      "coach_history": [
+        {
+          "season": "2026/2027",
+          "coach_name": "Marco Rose",
+          "league": "Premier League",
+          "wins": 5,
+          "draws": 3,
+          "losses": 3,
+          "points_per_game": 1.64,
+          "win_pct": 0.45
+        },
+        {
+          "season": "2025/2026",
+          "coach_name": "Andoni Iraola",
+          "league": "Premier League",
+          "wins": 13,
+          "draws": 18,
+          "losses": 7,
+          "points_per_game": 1.5,
+          "win_pct": 0.34
+        },
+        {
+          "season": "2024/2025",
+          "coach_name": "Andoni Iraola",
+          "league": "Premier League",
+          "wins": 15,
+          "draws": 11,
+          "losses": 12,
+          "points_per_game": 1.47,
+          "win_pct": 0.39
+        },
+        {
+          "season": "2023/2024",
+          "coach_name": "Andoni Iraola",
+          "league": "Premier League",
+          "wins": 13,
+          "draws": 9,
+          "losses": 16,
+          "points_per_game": 1.26,
+          "win_pct": 0.34
+        },
+        {
+          "season": "2022/2023",
+          "coach_name": "Gary O'Neil",
+          "league": "Premier League",
+          "wins": 10,
+          "draws": 6,
+          "losses": 18,
+          "points_per_game": 1.06,
+          "win_pct": 0.29
+        }
+      ]
+    },
+    "rest_and_fatigue_piste_5": {
+      "hours_since_last_match_all_comps": 68.3,
+      "last_match_all_comps": {
+        "match_id": "6112348",
+        "competition": "Europa League",
+        "utc_time": "2026-11-26T17:45:00Z",
+        "is_home": false,
+        "opponent": "Celta Vigo",
+        "score": "1 - 2"
+      },
+      "under_96h": true,
+      "recent_14d_matches_count": 2,
+      "line_by_line_minutes_last_midweek": {
+        "applicable": true,
+        "defense_midfield_starters_mins": [
+          {
+            "player_id": 766062,
+            "name": "Michele Di Gregorio",
+            "line": "gk",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 979752,
+            "name": "Bafodé Diakité",
+            "line": "def",
+            "minutes_played": 23
+          },
+          {
+            "player_id": 959407,
+            "name": "James Hill",
+            "line": "def",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 1292092,
+            "name": "António Silva",
+            "line": "def",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 1358655,
+            "name": "Julio Soler",
+            "line": "def",
+            "minutes_played": 68
+          },
+          {
+            "player_id": 674014,
+            "name": "David Brooks",
+            "line": "mid",
+            "minutes_played": 68
+          },
+          {
+            "player_id": 562724,
+            "name": "Lewis Cook",
+            "line": "mid",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 1233655,
+            "name": "Alex Scott",
+            "line": "mid",
+            "minutes_played": 65
+          },
+          {
+            "player_id": 1079557,
+            "name": "Amine Adli",
+            "line": "mid",
+            "minutes_played": 68
+          }
+        ],
+        "attack_starters_mins": [
+          {
+            "player_id": 794253,
+            "name": "Justin Kluivert",
+            "line": "att",
+            "minutes_played": 45
+          },
+          {
+            "player_id": 1327406,
+            "name": "Álvaro Rodríguez",
+            "line": "att",
+            "minutes_played": 90
+          }
+        ]
+      }
+    },
+    "season_splits": {
+      "home": {
+        "n": 6,
+        "wdl": "3 - 2 - 1",
+        "win_pct": "50 %",
+        "points_total": 11,
+        "points_per_match": 1.83,
+        "goals": "9 : 4",
+        "avg_gf": 1.5,
+        "avg_ga": 0.67,
+        "btts": "33 %",
+        "cs": "50 %",
+        "fts": "17 %",
+        "h1_goals": "6 : 1",
+        "h1_gf_avg": 1.0,
+        "h1_ga_avg": 0.17,
+        "h1_any": "83 %",
+        "h1_sc_conc": "83 % / 17 %",
+        "h2_goals": "3 : 3",
+        "h2_gf_avg": 0.5,
+        "h2_ga_avg": 0.5,
+        "h2_any": "83 %",
+        "h2_sc_conc": "50 % / 50 %",
+        "gf_dist": {
+          "0": "17 %",
+          "1": "17 %",
+          "2": "67 %",
+          "3": "0 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "50 %",
+          "1": "33 %",
+          "2": "17 %",
+          "3+": "0 %"
+        },
+        "corners_avg_for_against": [
+          5.0,
+          3.67
+        ],
+        "big_chances_avg_for_against": [
+          4.0,
+          1.5
+        ],
+        "yellows_avg": 2.5,
+        "reds_total": 0,
+        "fouls_avg": 12.17
+      },
+      "away": {
+        "n": 5,
+        "wdl": "2 - 1 - 2",
+        "win_pct": "40 %",
+        "points_total": 7,
+        "points_per_match": 1.4,
+        "goals": "9 : 10",
+        "avg_gf": 1.8,
+        "avg_ga": 2.0,
+        "btts": "80 %",
+        "cs": "20 %",
+        "fts": "0 %",
+        "h1_goals": "6 : 3",
+        "h1_gf_avg": 1.2,
+        "h1_ga_avg": 0.6,
+        "h1_any": "100 %",
+        "h1_sc_conc": "80 % / 40 %",
+        "h2_goals": "3 : 7",
+        "h2_gf_avg": 0.6,
+        "h2_ga_avg": 1.4,
+        "h2_any": "100 %",
+        "h2_sc_conc": "60 % / 80 %",
+        "gf_dist": {
+          "0": "0 %",
+          "1": "40 %",
+          "2": "40 %",
+          "3": "20 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "20 %",
+          "1": "20 %",
+          "2": "40 %",
+          "3+": "20 %"
+        },
+        "corners_avg_for_against": [
+          4.8,
+          4.0
+        ],
+        "big_chances_avg_for_against": [
+          3.2,
+          1.8
+        ],
+        "yellows_avg": 2.6,
+        "reds_total": 0,
+        "fouls_avg": 16.0
+      },
+      "total": {
+        "n": 11,
+        "wdl": "5 - 3 - 3",
+        "win_pct": "45 %",
+        "points_total": 18,
+        "points_per_match": 1.64,
+        "goals": "18 : 14",
+        "avg_gf": 1.64,
+        "avg_ga": 1.27,
+        "btts": "55 %",
+        "cs": "36 %",
+        "fts": "9 %",
+        "h1_goals": "12 : 4",
+        "h1_gf_avg": 1.09,
+        "h1_ga_avg": 0.36,
+        "h1_any": "91 %",
+        "h1_sc_conc": "82 % / 27 %",
+        "h2_goals": "6 : 10",
+        "h2_gf_avg": 0.55,
+        "h2_ga_avg": 0.91,
+        "h2_any": "91 %",
+        "h2_sc_conc": "55 % / 64 %",
+        "gf_dist": {
+          "0": "9 %",
+          "1": "27 %",
+          "2": "55 %",
+          "3": "9 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "36 %",
+          "1": "27 %",
+          "2": "27 %",
+          "3+": "9 %"
+        },
+        "corners_avg_for_against": [
+          4.91,
+          3.82
+        ],
+        "big_chances_avg_for_against": [
+          3.64,
+          1.64
+        ],
+        "yellows_avg": 2.55,
+        "reds_total": 0,
+        "fouls_avg": 13.91
+      }
+    },
+    "causal_facts_auto": [
+      {
+        "team": "AFC Bournemouth",
+        "num": "6",
+        "fact": "matchs consécutifs en marquant",
+        "why": "Pourquoi : adv. récents : Leeds United, Ipswich Town, Nottingham Forest ; 4.3 gr. occ. créées/m vs 1.2 subies/m ; 1 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "AFC Bournemouth",
+        "num": "5",
+        "fact": "matchs consécutifs sans défaite",
+        "why": "Pourquoi : adv. récents : Leeds United, Ipswich Town, Nottingham Forest ; 4.6 gr. occ. créées/m vs 1.0 subies/m ; 1 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "AFC Bournemouth (Ext.)",
+        "num": "5",
+        "fact": "matchs (ext.) de suite en marquant",
+        "why": "Pourquoi : adv. récents : Chelsea, Manchester United, Ipswich Town ; 3.2 gr. occ. créées/m vs 1.8 subies/m ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "AFC Bournemouth (Ext.)",
+        "num": "5/5",
+        "fact": "matchs (ext.) avec but en 1re mi-temps (6 M : 3 E)",
+        "why": "Pourquoi : adv. récents : Chelsea, Manchester United, Ipswich Town ; 3.2 gr. occ. créées/m vs 1.8 subies/m ; croiser avec gardien et onze H-1."
+      }
+    ],
+    "venue_halftime_scores_history": [
+      {
+        "match_id": "5795370",
+        "utc_time": "2026-08-23T13:00:00.000Z",
+        "opponent": "Manchester City",
+        "ht_score": "1 - 0",
+        "ft_score": "1 - 2"
+      },
+      {
+        "match_id": "5795443",
+        "utc_time": "2026-09-05T11:30:00.000Z",
+        "opponent": "Newcastle United",
+        "ht_score": "2 - 1",
+        "ft_score": "2 - 2"
+      },
+      {
+        "match_id": "5795467",
+        "utc_time": "2026-10-10T14:00:00.000Z",
+        "opponent": "Chelsea",
+        "ht_score": "0 - 2",
+        "ft_score": "1 - 5"
+      },
+      {
+        "match_id": "5795493",
+        "utc_time": "2026-10-25T14:00:00.000Z",
+        "opponent": "Manchester United",
+        "ht_score": "2 - 0",
+        "ft_score": "3 - 0"
+      },
+      {
+        "match_id": "5795510",
+        "utc_time": "2026-11-08T14:00:00.000Z",
+        "opponent": "Ipswich Town",
+        "ht_score": "1 - 0",
+        "ft_score": "2 - 1"
+      }
+    ],
+    "last_5_league_matches": [
+      {
+        "tag": "M-1",
+        "match_id": "5795515",
+        "utc_time": "2026-11-21T15:00:00.000Z",
+        "is_home": true,
+        "opponent": "Nottingham Forest",
+        "ht_score": "2 - 0",
+        "ft_score": "2 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "3-4-2-1",
+        "xg_for": 2.89,
+        "xg_against": 1.99,
+        "xgot_for": 2.88,
+        "xgot_against": 0.64,
+        "big_chances_for": 5,
+        "big_chances_against": 2,
+        "shots_total_for_against": [
+          19,
+          18
+        ],
+        "shots_on_target_for_against": [
+          7,
+          1
+        ],
+        "shots_blocked_for_against": [
+          5,
+          8
+        ],
+        "corners_for_against": [
+          6,
+          4
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Djordje Petrović",
+          "saves": 1,
+          "goals_prevented": 0.64
+        },
+        "minute_events_summary": [
+          "19' But Équipe: Evanilson",
+          "45 + 3' But Équipe: Justin Kluivert"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-2",
+        "match_id": "5795510",
+        "utc_time": "2026-11-08T14:00:00.000Z",
+        "is_home": false,
+        "opponent": "Ipswich Town",
+        "ht_score": "1 - 0",
+        "ft_score": "2 - 1",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 2.23,
+        "xg_against": 1.26,
+        "xgot_for": 1.64,
+        "xgot_against": 1.14,
+        "big_chances_for": 4,
+        "big_chances_against": 2,
+        "shots_total_for_against": [
+          15,
+          10
+        ],
+        "shots_on_target_for_against": [
+          4,
+          2
+        ],
+        "shots_blocked_for_against": [
+          5,
+          3
+        ],
+        "corners_for_against": [
+          7,
+          2
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          1
+        ],
+        "goalkeeper": {
+          "name": "Djordje Petrović",
+          "saves": 1,
+          "goals_prevented": 0.14
+        },
+        "minute_events_summary": [
+          "5' But Équipe: Evanilson",
+          "46' But Équipe: Leif Davis (CSC)",
+          "73' But Adv.: Jack Clarke (Pen.)"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-3",
+        "match_id": "5795495",
+        "utc_time": "2026-10-31T15:00:00.000Z",
+        "is_home": true,
+        "opponent": "Leeds United",
+        "ht_score": "1 - 0",
+        "ft_score": "2 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "3-4-2-1",
+        "xg_for": 1.29,
+        "xg_against": 0.71,
+        "xgot_for": 2.99,
+        "xgot_against": 0.45,
+        "big_chances_for": 2,
+        "big_chances_against": 1,
+        "shots_total_for_against": [
+          11,
+          10
+        ],
+        "shots_on_target_for_against": [
+          5,
+          1
+        ],
+        "shots_blocked_for_against": [
+          3,
+          2
+        ],
+        "corners_for_against": [
+          4,
+          4
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Djordje Petrović",
+          "saves": 1,
+          "goals_prevented": 0.45
+        },
+        "minute_events_summary": [
+          "31' But Équipe: Evanilson",
+          "90 + 4' But Équipe: Amine Adli"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-4",
+        "match_id": "5795493",
+        "utc_time": "2026-10-25T14:00:00.000Z",
+        "is_home": false,
+        "opponent": "Manchester United",
+        "ht_score": "2 - 0",
+        "ft_score": "3 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 2.15,
+        "xg_against": 1.17,
+        "xgot_for": 2.81,
+        "xgot_against": 0.34,
+        "big_chances_for": 6,
+        "big_chances_against": 0,
+        "shots_total_for_against": [
+          10,
+          17
+        ],
+        "shots_on_target_for_against": [
+          4,
+          5
+        ],
+        "shots_blocked_for_against": [
+          1,
+          5
+        ],
+        "corners_for_against": [
+          4,
+          5
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Djordje Petrović",
+          "saves": 3,
+          "goals_prevented": 0.34
+        },
+        "minute_events_summary": [
+          "38' But Équipe: Rayan",
+          "43' But Équipe: Marcus Tavernier",
+          "71' But Équipe: Evanilson"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-5",
+        "match_id": "5795475",
+        "utc_time": "2026-10-18T13:00:00.000Z",
+        "is_home": true,
+        "opponent": "Sunderland",
+        "ht_score": "1 - 0",
+        "ft_score": "2 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 4.23,
+        "xg_against": 0.07,
+        "xgot_for": 2.89,
+        "xgot_against": 0.0,
+        "big_chances_for": 6,
+        "big_chances_against": 0,
+        "shots_total_for_against": [
+          29,
+          3
+        ],
+        "shots_on_target_for_against": [
+          6,
+          0
+        ],
+        "shots_blocked_for_against": [
+          8,
+          0
+        ],
+        "corners_for_against": [
+          5,
+          3
+        ],
+        "red_cards_for_against": [
+          0,
+          1
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Djordje Petrović",
+          "saves": 0,
+          "goals_prevented": null
+        },
+        "minute_events_summary": [
+          "6' But Équipe: Marcus Tavernier",
+          "17' Rouge Adv.: Kevin Danso",
+          "48' But Équipe: Evanilson"
+        ],
+        "suspect_flag": true
+      }
+    ],
+    "pressure_summary_last_5_6": {
+      "matches_analyzed": 6,
+      "matches": [
+        {
+          "match_id": "5795467",
+          "venue": "Ext.",
+          "opponent": "Chelsea",
+          "score": "1 - 5",
+          "h1_team_vs_opp": [
+            17.7,
+            28.3
+          ],
+          "h2_team_vs_opp": [
+            43.4,
+            19.8
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 11.4,
+              "opp_pressure": 32.6,
+              "intensity": 36.0
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 14.3,
+              "opp_pressure": 28.7,
+              "intensity": 35.1
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 27.5,
+              "opp_pressure": 23.7,
+              "intensity": 42.2
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 56.4,
+              "opp_pressure": 21.2,
+              "intensity": 62.5
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 24.1,
+              "opp_pressure": 36.2,
+              "intensity": 52.1
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 49.8,
+              "opp_pressure": 2.0,
+              "intensity": 45.3
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795475",
+          "venue": "Dom.",
+          "opponent": "Sunderland",
+          "score": "2 - 0",
+          "h1_team_vs_opp": [
+            48.2,
+            10.7
+          ],
+          "h2_team_vs_opp": [
+            67.7,
+            10.5
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 37.0,
+              "opp_pressure": 14.7,
+              "intensity": 43.8
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 30.4,
+              "opp_pressure": 17.4,
+              "intensity": 39.0
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 77.4,
+              "opp_pressure": 0.0,
+              "intensity": 71.8
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 81.2,
+              "opp_pressure": 2.5,
+              "intensity": 75.5
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 72.9,
+              "opp_pressure": 7.2,
+              "intensity": 68.9
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 49.1,
+              "opp_pressure": 21.9,
+              "intensity": 59.0
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": 17
+          }
+        },
+        {
+          "match_id": "5795493",
+          "venue": "Ext.",
+          "opponent": "Manchester United",
+          "score": "3 - 0",
+          "h1_team_vs_opp": [
+            32.4,
+            13.0
+          ],
+          "h2_team_vs_opp": [
+            20.9,
+            45.6
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 40.6,
+              "opp_pressure": 1.8,
+              "intensity": 37.4
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 12.6,
+              "opp_pressure": 15.0,
+              "intensity": 22.9
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 44.0,
+              "opp_pressure": 22.4,
+              "intensity": 49.7
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 29.5,
+              "opp_pressure": 32.2,
+              "intensity": 46.9
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 21.8,
+              "opp_pressure": 47.1,
+              "intensity": 52.4
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 11.4,
+              "opp_pressure": 57.4,
+              "intensity": 59.8
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795495",
+          "venue": "Dom.",
+          "opponent": "Leeds United",
+          "score": "2 - 0",
+          "h1_team_vs_opp": [
+            19.0,
+            31.9
+          ],
+          "h2_team_vs_opp": [
+            22.4,
+            28.9
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 1.7,
+              "opp_pressure": 62.7,
+              "intensity": 56.5
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 10.6,
+              "opp_pressure": 26.3,
+              "intensity": 29.9
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 44.8,
+              "opp_pressure": 6.7,
+              "intensity": 42.2
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 15.7,
+              "opp_pressure": 16.7,
+              "intensity": 25.1
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 41.5,
+              "opp_pressure": 23.0,
+              "intensity": 50.9
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 10.1,
+              "opp_pressure": 47.0,
+              "intensity": 47.8
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795510",
+          "venue": "Ext.",
+          "opponent": "Ipswich Town",
+          "score": "2 - 1",
+          "h1_team_vs_opp": [
+            33.8,
+            26.6
+          ],
+          "h2_team_vs_opp": [
+            27.3,
+            26.2
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 41.3,
+              "opp_pressure": 36.2,
+              "intensity": 58.4
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 33.3,
+              "opp_pressure": 32.7,
+              "intensity": 49.0
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 26.8,
+              "opp_pressure": 10.9,
+              "intensity": 31.6
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 50.6,
+              "opp_pressure": 16.1,
+              "intensity": 51.0
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 14.2,
+              "opp_pressure": 26.4,
+              "intensity": 34.1
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 17.1,
+              "opp_pressure": 36.1,
+              "intensity": 39.4
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795515",
+          "venue": "Dom.",
+          "opponent": "Nottingham Forest",
+          "score": "2 - 0",
+          "h1_team_vs_opp": [
+            41.1,
+            26.6
+          ],
+          "h2_team_vs_opp": [
+            36.9,
+            43.2
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 53.8,
+              "opp_pressure": 29.3,
+              "intensity": 64.7
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 40.7,
+              "opp_pressure": 17.8,
+              "intensity": 46.1
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 28.7,
+              "opp_pressure": 32.8,
+              "intensity": 46.3
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 34.8,
+              "opp_pressure": 36.4,
+              "intensity": 52.6
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 51.8,
+              "opp_pressure": 28.1,
+              "intensity": 64.4
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 24.2,
+              "opp_pressure": 65.0,
+              "intensity": 71.3
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        }
+      ],
+      "piste_19_post_score_behavior": {
+        "after_conceding_first": [
+          "vs Chelsea (1-5, 1er but encaissé 2')"
+        ],
+        "when_leading_by_2_plus": [
+          "vs Sunderland (menant +2 à la 48', final 2-0)",
+          "vs Manchester United (menant +2 à la 43', final 3-0)",
+          "vs Leeds United (menant +2 à la 90', final 2-0)",
+          "vs Ipswich Town (menant +2 à la 46', final 2-1)",
+          "vs Nottingham Forest (menant +2 à la 45', final 2-0)"
+        ]
+      }
+    },
+    "game_phase_breakdown_season": {
+      "matches_with_shotmap": 11,
+      "attack": {
+        "open_play_and_fastbreak": {
+          "goals": 14,
+          "shots": 127,
+          "xg": 16.55,
+          "xgot": 18.51,
+          "goal_share_pct": 77.8
+        },
+        "set_pieces": {
+          "goals": 2,
+          "shots": 34,
+          "xg": 4.5,
+          "xgot": 4.27,
+          "goal_share_pct": 11.1
+        },
+        "penalties": {
+          "goals": 0,
+          "shots": 0,
+          "xg": 0.0,
+          "xgot": 0.0,
+          "goal_share_pct": 0.0
+        },
+        "own_goals": {
+          "goals": 2,
+          "goal_share_pct": 11.1
+        }
+      },
+      "defense": {
+        "open_play_and_fastbreak": {
+          "goals": 9,
+          "shots": 82,
+          "xg": 8.62,
+          "xgot": 8.72,
+          "goal_share_pct": 64.3
+        },
+        "set_pieces": {
+          "goals": 4,
+          "shots": 39,
+          "xg": 3.86,
+          "xgot": 2.37,
+          "goal_share_pct": 28.6
+        },
+        "penalties": {
+          "goals": 1,
+          "shots": 1,
+          "xg": 0.79,
+          "xgot": 0.78,
+          "goal_share_pct": 7.1
+        },
+        "own_goals": {
+          "goals": 0,
+          "goal_share_pct": 0.0
+        }
+      },
+      "unknown_situations": [],
+      "goals_accounting_check": {
+        "gf_records": 18,
+        "gf_shotmap": 18,
+        "ga_records": 14,
+        "ga_shotmap": 14,
+        "exact_match": true
+      }
+    },
+    "piste_21b_shooting_form": {
+      "window": "last_5_league",
+      "per_match": [
+        {
+          "tag": "M-1",
+          "match_id": "5795515",
+          "opponent": "Nottingham Forest",
+          "shots": 19,
+          "on_target": 12,
+          "xg_pre_shot": 2.89,
+          "xgot_post_shot": 2.88,
+          "goals": 2,
+          "shot_quality_delta": -0.01,
+          "conversion_delta": -0.88
+        },
+        {
+          "tag": "M-2",
+          "match_id": "5795510",
+          "opponent": "Ipswich Town",
+          "shots": 15,
+          "on_target": 9,
+          "xg_pre_shot": 2.23,
+          "xgot_post_shot": 1.64,
+          "goals": 1,
+          "shot_quality_delta": -0.59,
+          "conversion_delta": -0.64
+        },
+        {
+          "tag": "M-3",
+          "match_id": "5795495",
+          "opponent": "Leeds United",
+          "shots": 11,
+          "on_target": 8,
+          "xg_pre_shot": 1.4,
+          "xgot_post_shot": 3.04,
+          "goals": 2,
+          "shot_quality_delta": 1.64,
+          "conversion_delta": -1.04
+        },
+        {
+          "tag": "M-4",
+          "match_id": "5795493",
+          "opponent": "Manchester United",
+          "shots": 10,
+          "on_target": 5,
+          "xg_pre_shot": 2.15,
+          "xgot_post_shot": 2.81,
+          "goals": 3,
+          "shot_quality_delta": 0.67,
+          "conversion_delta": 0.19
+        },
+        {
+          "tag": "M-5",
+          "match_id": "5795475",
+          "opponent": "Sunderland",
+          "shots": 29,
+          "on_target": 14,
+          "xg_pre_shot": 4.25,
+          "xgot_post_shot": 2.89,
+          "goals": 2,
+          "shot_quality_delta": -1.37,
+          "conversion_delta": -0.89
+        }
+      ],
+      "aggregate": {
+        "shots": 84,
+        "on_target": 48,
+        "xg_pre_shot": 12.92,
+        "xgot_post_shot": 13.26,
+        "goals": 10,
+        "shot_quality_delta": 0.33,
+        "conversion_delta": -3.26
+      },
+      "top_clinical_shooters": [
+        {
+          "player_id": 1098096,
+          "name": "Evanilson",
+          "shots": 20,
+          "on_target": 11,
+          "xg": 4.08,
+          "xgot": 4.9,
+          "goals": 5,
+          "delta_xgot_minus_xg": 0.82,
+          "delta_goals_minus_xg": 0.92
+        },
+        {
+          "player_id": 1079557,
+          "name": "Amine Adli",
+          "shots": 2,
+          "on_target": 1,
+          "xg": 0.6,
+          "xgot": 0.9,
+          "goals": 1,
+          "delta_xgot_minus_xg": 0.31,
+          "delta_goals_minus_xg": 0.4
+        },
+        {
+          "player_id": 1327406,
+          "name": "Álvaro Rodriguez",
+          "shots": 2,
+          "on_target": 2,
+          "xg": 0.44,
+          "xgot": 0.96,
+          "goals": 0,
+          "delta_xgot_minus_xg": 0.52,
+          "delta_goals_minus_xg": -0.44
+        }
+      ],
+      "top_wasteful_shooters": [
+        {
+          "player_id": 1478295,
+          "name": "Rayan",
+          "shots": 19,
+          "on_target": 12,
+          "xg": 2.01,
+          "xgot": 2.08,
+          "goals": 1,
+          "delta_xgot_minus_xg": 0.07,
+          "delta_goals_minus_xg": -1.01
+        },
+        {
+          "player_id": 789630,
+          "name": "Marcus Tavernier",
+          "shots": 9,
+          "on_target": 7,
+          "xg": 2.58,
+          "xgot": 3.5,
+          "goals": 2,
+          "delta_xgot_minus_xg": 0.92,
+          "delta_goals_minus_xg": -0.58
+        },
+        {
+          "player_id": 439369,
+          "name": "Ryan Christie",
+          "shots": 8,
+          "on_target": 5,
+          "xg": 0.54,
+          "xgot": 0.0,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.54,
+          "delta_goals_minus_xg": -0.54
+        }
+      ]
+    },
+    "tactical_and_1v1_duels_last_3": {
+      "formation_frequent": "4-2-3-1",
+      "key_attackers_creators": [
+        {
+          "player_id": 789630,
+          "name": "Marcus Tavernier",
+          "position": "att",
+          "mins": 270,
+          "chances_created": 7,
+          "xa": 1.03,
+          "successful_dribbles": 5,
+          "was_fouled": 2,
+          "dispossessed": 4,
+          "dribbled_past": 1,
+          "ground_duels_won": 8,
+          "fouls_committed": 0,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1098096,
+          "name": "Evanilson",
+          "position": "att",
+          "mins": 251,
+          "chances_created": 4,
+          "xa": 0.09,
+          "successful_dribbles": 2,
+          "was_fouled": 7,
+          "dispossessed": 5,
+          "dribbled_past": 1,
+          "ground_duels_won": 11,
+          "fouls_committed": 5,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 439369,
+          "name": "Ryan Christie",
+          "position": "mid",
+          "mins": 204,
+          "chances_created": 2,
+          "xa": 0.09,
+          "successful_dribbles": 3,
+          "was_fouled": 5,
+          "dispossessed": 2,
+          "dribbled_past": 3,
+          "ground_duels_won": 9,
+          "fouls_committed": 3,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1478295,
+          "name": "Rayan",
+          "position": "att",
+          "mins": 262,
+          "chances_created": 5,
+          "xa": 0.3,
+          "successful_dribbles": 2,
+          "was_fouled": 2,
+          "dispossessed": 4,
+          "dribbled_past": 0,
+          "ground_duels_won": 8,
+          "fouls_committed": 4,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 794253,
+          "name": "Justin Kluivert",
+          "position": "mid",
+          "mins": 205,
+          "chances_created": 5,
+          "xa": 0.27,
+          "successful_dribbles": 1,
+          "was_fouled": 3,
+          "dispossessed": 6,
+          "dribbled_past": 0,
+          "ground_duels_won": 4,
+          "fouls_committed": 6,
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      ],
+      "key_defenders_pivots": [
+        {
+          "player_id": 959407,
+          "name": "James Hill",
+          "position": "def",
+          "mins": 270,
+          "chances_created": 2,
+          "xa": 0.05,
+          "successful_dribbles": 0,
+          "was_fouled": 4,
+          "dispossessed": 0,
+          "dribbled_past": 4,
+          "ground_duels_won": 9,
+          "fouls_committed": 2,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1292092,
+          "name": "António Silva",
+          "position": "def",
+          "mins": 270,
+          "chances_created": 2,
+          "xa": 0.16,
+          "successful_dribbles": 0,
+          "was_fouled": 1,
+          "dispossessed": 0,
+          "dribbled_past": 2,
+          "ground_duels_won": 7,
+          "fouls_committed": 6,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 729769,
+          "name": "Tyler Adams",
+          "position": "mid",
+          "mins": 249,
+          "chances_created": 1,
+          "xa": 0.02,
+          "successful_dribbles": 0,
+          "was_fouled": 2,
+          "dispossessed": 1,
+          "dribbled_past": 4,
+          "ground_duels_won": 7,
+          "fouls_committed": 4,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 439369,
+          "name": "Ryan Christie",
+          "position": "mid",
+          "mins": 204,
+          "chances_created": 2,
+          "xa": 0.09,
+          "successful_dribbles": 3,
+          "was_fouled": 5,
+          "dispossessed": 2,
+          "dribbled_past": 3,
+          "ground_duels_won": 9,
+          "fouls_committed": 3,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 160447,
+          "name": "Adam Smith",
+          "position": "def",
+          "mins": 254,
+          "chances_created": 3,
+          "xa": 0.02,
+          "successful_dribbles": 2,
+          "was_fouled": 4,
+          "dispossessed": 1,
+          "dribbled_past": 4,
+          "ground_duels_won": 5,
+          "fouls_committed": 5,
+          "yellow_cards": 1,
+          "red_cards": 0
+        }
+      ],
+      "crosses_and_wing_share": {
+        "avg_crosses_per_match": 11.3,
+        "cross_accuracy_pct": 11.8
+      }
+    },
+    "defensive_anchors_season_audit": {
+      "total_league_matches": 11,
+      "anchors": [
+        {
+          "player_id": 1067256,
+          "name": "Djordje Petrović",
+          "role": "GK",
+          "starts_in_comp": 11,
+          "mins_in_comp": 990,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 959407,
+          "name": "James Hill",
+          "role": "DEF",
+          "starts_in_comp": 11,
+          "mins_in_comp": 990,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1292092,
+          "name": "António Silva",
+          "role": "DEF",
+          "starts_in_comp": 11,
+          "mins_in_comp": 990,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1177358,
+          "name": "Adrien Truffert",
+          "role": "DEF",
+          "starts_in_comp": 11,
+          "mins_in_comp": 984,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 160447,
+          "name": "Adam Smith",
+          "role": "DEF",
+          "starts_in_comp": 11,
+          "mins_in_comp": 938,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 729769,
+          "name": "Tyler Adams",
+          "role": "MID",
+          "starts_in_comp": 9,
+          "mins_in_comp": 764,
+          "starts_share_pct": 81.8,
+          "available_today": true
+        },
+        {
+          "player_id": 794253,
+          "name": "Justin Kluivert",
+          "role": "MID",
+          "starts_in_comp": 8,
+          "mins_in_comp": 566,
+          "starts_share_pct": 72.7,
+          "available_today": true
+        },
+        {
+          "player_id": 439369,
+          "name": "Ryan Christie",
+          "role": "MID",
+          "starts_in_comp": 6,
+          "mins_in_comp": 442,
+          "starts_share_pct": 54.5,
+          "available_today": true
+        },
+        {
+          "player_id": 1233655,
+          "name": "Alex Scott",
+          "role": "MID",
+          "starts_in_comp": 5,
+          "mins_in_comp": 446,
+          "starts_share_pct": 45.5,
+          "available_today": true
+        }
+      ]
+    },
+    "squad_and_availability": {
+      "top_season_producers": [
+        {
+          "player_id": 1098096,
+          "name": "Evanilson",
+          "role": "att",
+          "goals": 6,
+          "assists": 4,
+          "rating": 7.72,
+          "starts": 11,
+          "mins": 932,
+          "available_today": true
+        },
+        {
+          "player_id": 789630,
+          "name": "Marcus Tavernier",
+          "role": "att",
+          "goals": 5,
+          "assists": 1,
+          "rating": 7.61,
+          "starts": 11,
+          "mins": 935,
+          "available_today": true
+        },
+        {
+          "player_id": 794253,
+          "name": "Justin Kluivert",
+          "role": "mid",
+          "goals": 2,
+          "assists": 2,
+          "rating": 7.12,
+          "starts": 8,
+          "mins": 594,
+          "available_today": true
+        },
+        {
+          "player_id": 959407,
+          "name": "James Hill",
+          "role": "def",
+          "goals": 0,
+          "assists": 1,
+          "rating": 7.3,
+          "starts": 11,
+          "mins": 990,
+          "available_today": true
+        },
+        {
+          "player_id": 1177358,
+          "name": "Adrien Truffert",
+          "role": "def",
+          "goals": 0,
+          "assists": 1,
+          "rating": 7.08,
+          "starts": 11,
+          "mins": 984,
+          "available_today": true
+        },
+        {
+          "player_id": 1478295,
+          "name": "Rayan",
+          "role": "att",
+          "goals": 1,
+          "assists": 0,
+          "rating": 6.98,
+          "starts": 11,
+          "mins": 969,
+          "available_today": true
+        },
+        {
+          "player_id": 1233655,
+          "name": "Alex Scott",
+          "role": "mid",
+          "goals": 1,
+          "assists": 0,
+          "rating": 7.35,
+          "starts": 5,
+          "mins": 467,
+          "available_today": true
+        },
+        {
+          "player_id": 1067256,
+          "name": "Djordje Petrović",
+          "role": "gk",
+          "goals": 0,
+          "assists": 0,
+          "rating": 6.57,
+          "starts": 11,
+          "mins": 990,
+          "available_today": true
+        }
+      ],
+      "unavailable_fotmob": [
+        {
+          "player_id": 1324871,
+          "name": "Ben Gannon-Doak",
+          "type": "injury",
+          "expected_return": "Doubtful",
+          "season_rating": 6.43,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 1460534,
+          "name": "Junior Kroupi",
+          "type": "injury",
+          "expected_return": "Doubtful",
+          "season_rating": 6.67,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 1158512,
+          "name": "Juanlu Sánchez",
+          "type": "injury",
+          "expected_return": "Late November 2026",
+          "season_rating": 6.19,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 1027447,
+          "name": "Julián Araujo",
+          "type": "injury",
+          "expected_return": "Late November 2026",
+          "season_rating": null,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 1449690,
+          "name": "Alex Tóth",
+          "type": "injury",
+          "expected_return": "Early February 2027",
+          "season_rating": 6.13,
+          "starts_in_comp": 0
+        }
+      ],
+      "predicted_or_official_lineup": {
+        "lineup_type": "predicted",
+        "formation": "4-2-3-1",
+        "starters": [
+          {
+            "player_id": 1067256,
+            "name": "Djordje Petrović",
+            "position_id": 11,
+            "shirt_number": "1"
+          },
+          {
+            "player_id": 160447,
+            "name": "Adam Smith",
+            "position_id": 32,
+            "shirt_number": "15"
+          },
+          {
+            "player_id": 959407,
+            "name": "James Hill",
+            "position_id": 34,
+            "shirt_number": "5"
+          },
+          {
+            "player_id": 1292092,
+            "name": "António Silva",
+            "position_id": 36,
+            "shirt_number": "14"
+          },
+          {
+            "player_id": 1177358,
+            "name": "Adrien Truffert",
+            "position_id": 38,
+            "shirt_number": "3"
+          },
+          {
+            "player_id": 729769,
+            "name": "Tyler Adams",
+            "position_id": 64,
+            "shirt_number": "12"
+          },
+          {
+            "player_id": 439369,
+            "name": "Ryan Christie",
+            "position_id": 66,
+            "shirt_number": "10"
+          },
+          {
+            "player_id": 1478295,
+            "name": "Rayan",
+            "position_id": 83,
+            "shirt_number": "37"
+          },
+          {
+            "player_id": 794253,
+            "name": "Justin Kluivert",
+            "position_id": 85,
+            "shirt_number": "19"
+          },
+          {
+            "player_id": 789630,
+            "name": "Marcus Tavernier",
+            "position_id": 87,
+            "shirt_number": "16"
+          },
+          {
+            "player_id": 1098096,
+            "name": "Evanilson",
+            "position_id": 115,
+            "shirt_number": "9"
+          }
+        ],
+        "bench": []
+      },
+      "piste_20_workload_flags": [
+        {
+          "player_id": 789630,
+          "name": "Marcus Tavernier",
+          "last_3_league_mins": 270,
+          "season_mins": 935
+        },
+        {
+          "player_id": 959407,
+          "name": "James Hill",
+          "last_3_league_mins": 270,
+          "season_mins": 990
+        },
+        {
+          "player_id": 1067256,
+          "name": "Djordje Petrović",
+          "last_3_league_mins": 270,
+          "season_mins": 990
+        },
+        {
+          "player_id": 1177358,
+          "name": "Adrien Truffert",
+          "last_3_league_mins": 270,
+          "season_mins": 984
+        },
+        {
+          "player_id": 1292092,
+          "name": "António Silva",
+          "last_3_league_mins": 270,
+          "season_mins": 990
+        },
+        {
+          "player_id": 1478295,
+          "name": "Rayan",
+          "last_3_league_mins": 262,
+          "season_mins": 969
+        }
+      ],
+      "piste_21a_disciplinary_risks": [
+        {
+          "player_id": 959407,
+          "name": "James Hill",
+          "last_3_fouls": 2,
+          "last_3_yellows": 0,
+          "last_3_dribbled_past": 4,
+          "referee_yellows_per_match": 4.56
+        },
+        {
+          "player_id": 1292092,
+          "name": "António Silva",
+          "last_3_fouls": 6,
+          "last_3_yellows": 1,
+          "last_3_dribbled_past": 2,
+          "referee_yellows_per_match": 4.56
+        },
+        {
+          "player_id": 729769,
+          "name": "Tyler Adams",
+          "last_3_fouls": 4,
+          "last_3_yellows": 1,
+          "last_3_dribbled_past": 4,
+          "referee_yellows_per_match": 4.56
+        },
+        {
+          "player_id": 160447,
+          "name": "Adam Smith",
+          "last_3_fouls": 5,
+          "last_3_yellows": 1,
+          "last_3_dribbled_past": 4,
+          "referee_yellows_per_match": 4.56
+        }
+      ]
+    },
+    "local_press": {
+      "status": "OK",
+      "city": "Bournemouth",
+      "articles": [
+        {
+          "media_source": "GOAL",
+          "published_at_raw": "Sat, 28 Nov 2026 11:59:00 GMT",
+          "published_at_utc": "2026-11-28T11:59:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Fulham vs AFC Bournemouth Premier League game preview: Team news and injury latest",
+          "summary": "Where to watch Fulham vs Bournemouth in the Premier League at Craven Cottage. Get the TV channel, kick-off time, team news, form and head-to-head record.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 482,
+          "text": "Everything you need to know about Premier League match between Fulham and AFC Bournemouth, including probable starting XIs and the latest injury news.\nFulham have three players on the injury list: Emile Smith Rowe, Benjamin Lecomte and Joachim Andersen. No suspensions are listed. Arbeloa's projected XI features Bernd Leno in goal, Bassey in defence and Rodrigo Muniz leading the line.\nBournemouth are without Alex Toth, Julian Araujo and Juanlu Sanchez through injury, and none of Rose's squad is suspended. The projected XI includes Djordje Petrovic in goal, Antonio Silva in defence, Tyler Adams in midfield and Evanilson up front. Further updates will be added closer to kick-off.\nFulham host Bournemouth at Craven Cottage on Sunday in a Premier League fixture that pits a side searching for its first win in weeks against a team on a club-record run.\nBournemouth arrive on a 10-match winning streak in all competitions. On Thursday, Marco Rose's men came from a goal and a man down to beat Celta Vigo 2-1 in the Europa League, with Alvaro Rodriguez and substitute Rayan scoring after Bafode Diakite's first-half red card.\nThe turnaround under Rose has been striking. Bournemouth sat just above the relegation zone after a 5-1 loss to Chelsea on October 10, and they now occupy fifth place and lead the Europa League table with five wins from five.\nFulham are in a different place. Alvaro Arbeloa's side have drawn their last three Premier League games, with the most recent a 1-1 stalemate against Manchester City, and they sit 16th.\nArbeloa also has off-field matters to manage. Captain Calvin Bassey has been linked with Manchester United, but the Fulham boss has said the defender is not for sale in January and that talks over a new contract are under way.\nHere is how to watch the match, along with the latest team news and form.\nFulham's last five matches read one win, three draws and one defeat. They drew 1-1 with Manchester City on November 21 and have also drawn 1-1 with Newcastle United and Aston Villa. A 1-0 Carabao Cup loss to Crystal Palace on October 28 was followed by a 1-0 win at Coventry City earlier that month. Fulham scored four goals and conceded three across the five games.\nBournemouth have won all five of their recent matches. They beat Celta Vigo 2-1 in the Europa League on Thursday and Nottingham Forest 2-0 in the Premier League on November 21. Rose's side have scored 11 goals and conceded three, with clean sheets against Forest and Leeds United.\nThe most recent meeting was a 1-0 Bournemouth win at Craven Cottage on May 9, 2026, in the Premier League. Across the last five meetings, Bournemouth have won three, Fulham one and one game was drawn. Bournemouth have scored eight goals in those fixtures and Fulham six.\nIn the Premier League table, Fulham are 16th and Bournemouth are fifth.",
+          "url": "https://www.goal.com/en-gb/news/fulham-v-afc-bournemouth-preview-team-news-injury-latest/blt7ad7e8b4403a7dd1",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Tribal Football",
+          "published_at_raw": "Fri, 27 Nov 2026 01:13:00 GMT",
+          "published_at_utc": "2026-11-27T01:13:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Bournemouth set eye-watering Kroupi sale price for 2027",
+          "summary": "Bournemouth are not actively looking to sell their star asset and they will not consider any bids in January. If he returns to his previous level in the months ahead, a summer offer could be ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 150,
+          "text": "Bournemouth striker Eli Junior Kroupi could leave the club next summer.\nKroupi has emerged on the transfer radar of several huge European clubs in recent months following his impressive 2025/26 campaign at the Vitality Stadium.\nThe 20-year-old finally returned to action after a lengthy injury lay off at the end of October, with Marco Rose looking to ease him back into the squad, after the club held off transfer offers for him back in August.\nAs per reports from talkSPORT , French and European Champions PSG have reignited their previous interest in the former Lorient man, following season-ending injuries for Desire Doue and Khvicha Kvaratskhelia.\nBournemouth are not actively looking to sell their star asset and they will not consider any bids in January.\nIf he returns to his previous level in the months ahead, a summer offer could be forthcoming from PSG, but the Cherries will demand £100 million.",
+          "url": "https://www.tribalfootball.com/article/soccer-premier-league-bournemouth-set-eye-watering-kroupi-sale-price-for-2027-7faa6ed5-dbbf-4162-a4d9-2d73fb909ab2",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "BBC",
+          "published_at_raw": "Thu, 26 Nov 2026 14:28:00 GMT",
+          "published_at_utc": "2026-11-26T14:28:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Bournemouth 'allowed to dream' as fans book Europa League final hotels",
+          "summary": "Bournemouth are dreaming of winning the Europa League after joining a select band of teams who have won their first five European games.",
+          "quotes": "« Of course that's our dream. When you grow up wanting to be a footballer you dream of winning trophies, » | « For players, it's a dream to be on the pitch playing for this club. We have still got wins to get to qualify into the top eight, and from there all focus is on pushing forward and hopefully we can go on and win it. » | « If you get a competition like this you want to achieve the best possible thing. We know it's far away to go. Many games. Now it's about getting into the top eight to avoid more games and then we can see step by step. » | « I've not seen a team go down to 10 men for so long and dictate a game and deserve to win the game. They were absolutely brilliant. » | « You feel if you're one player down that it's a difficult night, but to handle a difficult night like this, it just shows the character of the team and of the whole group. »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 737,
+          "text": "Marco Rose replaced Andoni Iraola - who ended up at Liverpool - in the summer\nBournemouth are dreaming of winning the Europa League after staging a 10-man fightback to join a select band of teams to win their first five European games.\nThe Cherries trailed 1-0 to Iago Aspas' goal at Celta Vigo, and then went down to 10 men midway through the first half when Bafode Diakite was sent off.\nBut second-half goals from Alvaro Rodriguez and Rayan gave the Cherries a 10th consecutive win in all competitions, extending their club record run.\nBournemouth are only the third side to win each of their first five European matches (excluding qualifiers and including the Inter-Cities Fairs Cup), after Nuremberg in 1961-62 and Ararat in 1972-73.\nThey top this season's table as the only club to win five out of five - and are closing in on a top-eight spot, which would mean they skip a play-off round and go straight into the last 16.\nSome fans have told the BBC they have already booked hotels in Frankfurt for the final on 26 May.\nAs supporters sang about reaching that game, midfielder Alex Scott was asked for his thoughts on TNT Sports.\n\"Of course that's our dream. When you grow up wanting to be a footballer you dream of winning trophies,\" Scott said.\n\"Where this club has come from to where it is now, full credit to everyone who has built it.\n\"For players, it's a dream to be on the pitch playing for this club. We have still got wins to get to qualify into the top eight, and from there all focus is on pushing forward and hopefully we can go on and win it.\"\n'Living the dream' - Bournemouth fan after Europa League win\nThe Cherries are in unprecedented times, with their biggest trophy to date being when they won the second-tier Championship in 2014-15.\nIn terms of cups, they won the 1983–84 Associate Members' Cup - which later became the EFL Trophy.\nHead coach Marco Rose, who replaced Andoni Iraola in the summer, said: \"It's always allowed to dream.\n\"If you get a competition like this you want to achieve the best possible thing. We know it's far away to go. Many games. Now it's about getting into the top eight to avoid more games and then we can see step by step.\"\nAs well as just winning their games, Bournemouth are firing in the goals. They have netted at least twice in each match during this 10-game winning run.\nAnd they are the first side to score at least twice in each of their first five matches in Europe since Queens Park Rangers in 1976.\nThe win on Thursday was made even more impressive by the fact they contested 75% of the game with 10 men.\nIt came days after Manchester United seemed to implode after an early red card against Liverpool , losing 4-0.\nFormer England manager Glenn Hoddle said on TNT: \"They have deserved this result. They've played beautifully with 10 men - probably as good as I've seen a team play defensively and with the ball.\n\"I've not seen a team go down to 10 men for so long and dictate a game and deserve to win the game. They were absolutely brilliant.\"\nCherries boss Rose told BBC Radio Solent: \"What a team, what a spirit, what an energy.\n\"I said to Ty [Tyler Adams] sometimes it's not about tactics and formations and stuff like this. [David] Brooks did a great job when we got one player less - he played right defender like he played it for 10 years. We changed in the right moment. Everyone did his job on a really high level.\n\"We were just relentless and we never stopped to believe in this win and that's why big, big, big congratulations to the team.\n\"You feel if you're one player down that it's a difficult night, but to handle a difficult night like this, it just shows the character of the team and of the whole group.\"\nThe coach's belief in what they are doing filters through to the players.\nAmine Adli, who set up the equaliser, told the BBC: \"At half-time, everyone still believed we can turn the game in our way and this is what happened.\n\"Everyone was like 'guys we can make it, we have to believe. If we score the game can",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmq5v84vw818o",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "ESPN United Kingdom",
+          "published_at_raw": "Thu, 26 Nov 2026 14:24:00 GMT",
+          "published_at_utc": "2026-11-26T14:24:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Bournemouth set new English record in Europe with 5th straight win",
+          "summary": "Bournemouth's dream Europa League start continued on Thursday as the south-coast club set a new record for a debuting English club in Europe.",
+          "quotes": "« We showed a lot of character, » | « What's fantastic is that in the dressing room, even before the coach started speaking, everybody was saying, 'we can do this.' Everyone was motivated and still believed we could turn things around. » | « I was looking for someone in the box, » | « I know Alvaro is very good in the air and he was in a good position so I just tried to deliver a dangerous ball towards the far post. »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 409,
+          "text": "Bournemouth 's dream Europa League start continued on Thursday as the south-coast club set a new record for a debuting English club in Europe.\nMarco Rose's side fought back from a goal down in Spain against Celta Vigo to win 2-1 and extend their perfect start to the competition to five games.\n- Europa League game halted amid police clashes over fans' Palestine banner\nThey are the first English club in history to win their first five European games and are only the third team ever in major European competitions to achieve that feat, after Nürnberg in 1961-62 and Ararat in 1972-73.\nIt was also a club-record extending 10th straight win in all competitions for Marco Rose's side, who sit an impressive fifth in the Premier League .\nThursday's win, which keeps them top of the Europa League league phase table, was made all the more impressive by the fact it came after playing for more than an hour with 10 men following Bafodé Diakité 's red card in the 23rd minute.\n\"We showed a lot of character,\" Bournemouth's Amine Adli TNT Sport. \"It's amazing to come back in this way and go back home with the three points.\n\"I think it was down to the mentality of the players. From the moment we conceded the goal, and even after the red card, we always believed in ourselves.\n\"What's fantastic is that in the dressing room, even before the coach started speaking, everybody was saying, 'we can do this.' Everyone was motivated and still believed we could turn things around.\"\nAdli's cross shortly after time set up Álvaro Rodríguez to head an equalising goal, turning the tables on Celta after they had gone in at halftime a goal up and a man up.\n\"I was looking for someone in the box,\" Adli added. \"I know Alvaro is very good in the air and he was in a good position so I just tried to deliver a dangerous ball towards the far post.\"\nThe visitors looked in trouble when, minutes after Iago Aspas had curled Celta in front, Diakité was red-carded for a poorly timed tackle.\nRodríguez's goal then set the tone for an excellent second half in which Rose's team were comfortably the better side despite their numerical disadvantage.\nSubstitute Rayan swept in the winner 12 minutes from time to give Bournemouth one foot into the knockout rounds.\nInformation from ESPN Global Research and PA contributed to this report.",
+          "url": "https://www.espn.co.uk/football/story/_/id/50606618/bournemouth-uefa-europa-league-record-english-europe",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "The Guardian",
+          "published_at_raw": "Thu, 26 Nov 2026 12:44:00 GMT",
+          "published_at_utc": "2026-11-26T12:44:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Europa League: Bournemouth make it a perfect 10 while Celtic leave it late",
+          "summary": "Marco Rose’s team recovered from Bafodé Diakité red card and being a goal down while Milan come back to defeat Olympiakos ...",
+          "quotes": "« Five people were taken to hospital with eye injuries, head trauma and a dislocated shoulder, » | « in the strongest possible terms … acts of violence targeting Bulgarian fans »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 670,
+          "text": "Marseille v Levski Sofia marred by crowd trouble\nBournemouth moved a step closer to automatic qualification for the Europa League last 16 after coming from behind with 10 men to win 2-1 at Celta Vigo .\nIt was a remarkable 10th victory in succession in all competitions for Marco Rose’s side and it might have been the most satisfying of the lot for the manager, coming as it did after his team had found themselves a goal down and a man down at half-time.\nThe visitors looked in trouble when, minutes after Iago Aspas had curled Celta in front, Bafodé Diakité was red-carded for a poorly timed tackle.\nBournemouth might have folded then, but instead they came roaring back, Álvaro Rodríguez heading them level almost immediately after the start of the second half. A draw would have been an excellent result in the circumstances. Substitute Rayan had other ideas, waiting at the end of a rapid breakaway to sweep in the winner 12 minutes from time. Rose’s team could secure a top-eight finish and a last-16 berth when they host Viktoria Plzen , 4-0 winners over Benfica , in two weeks’ time.\nCamilo Durán came to Celtic ’s rescue in Europe again after coming off the bench to head a late winner against Torreense in Portugal.\nThe Colombian striker peeled off to the back post to meet a cross from fellow substitute James Forrest and send a downward header into the net in the 85th minute. Durán’s 15th goal of the season earned a 2-1 victory over the Portuguese second-tier side and put Celtic on six points in the Europa League after his double off the bench inspired a comeback win over Besiktas last time out.\nCeltic took the lead in the ninth minute when Javi Vázquez sliced Jota’s cross into his own net with Yang Hyun-jun right behind him. But the Portuguese Cup winners levelled 10 minutes later after some sloppy defending. Both Kieran Tierney and Colby Donovan had chances to deal with bouncing balls after Álex Alfaro hit the bar from 22 yards but they could not clear and Haiti international Dany Jean volleyed home.\nCeltic dominated second-half possession but clear chances were at a premium until Durán struck. Torreense sit 13th in the Portuguese second tier and hosted Celtic in Leiria, 60 miles away from their home town. Hoops fans formed the vast majority of the 4,971 crowd. But the hosts started the game three points ahead of Celtic after wins over Lillestrøm and Ararat-Armenia, and they had taken the lead against Sunderland before the Premier League side netted a stoppage-time winner.\nThe lead-up to Marseille against Levski Sofia was marred by incidents in the stands between supporters, including the throwing of projectiles and flares. Several Marseille fans ran from the stand about 10 minutes before kick-off, appearing to pursue a group of Bulgarian supporters. They breached the stand designated for away fans, where around 500 Levski supporters were gathered.\nSecurity personnel eventually managed to restore calm as the game kicked off on time. “Five people were taken to hospital with eye injuries, head trauma and a dislocated shoulder,” the Marseille police prefecture said. Six others were treated on site for various wounds. The home team went on to win the game 1-0 thanks to a first-half Amine Gouiri penalty.\nFrance’s president, Emmanuel Macron, condemned “in the strongest possible terms … acts of violence targeting Bulgarian fans”, the Élysée Palace said. His Bulgarian counterpart, Iliana Iotova, said it was “unacceptable” and “shocking”.\nKick off your evenings with the Guardian's take on the world of football\nThe Brighton head coach Fabian Hürzeler hailed a “very impressive” impact from Ibrahim Osman after his first goals for the club helped secure a 4-0 success over 10-man Universitatea Craiova .\nWinger Osman finished a flowing team move to give Albion a third-minute lead at the Amex Stadium before Maxim De Cuyper superbly curled home his fifth goal of the campaign to double the advantage.\nRomanian champions Craiova were left with little",
+          "url": "https://www.theguardian.com/football/2026/nov/26/europa-league-roundup-bournemouth-celta-vigo-celtic-milan-benfica",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Express & Star",
+          "published_at_raw": "Thu, 26 Nov 2026 11:42:00 GMT",
+          "published_at_utc": "2026-11-26T11:42:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Rayan fires 10-man Bournemouth to Europa League victory at Celta Vigo",
+          "summary": "The Cherries lost Bafode Diakite to a 23rd-minute red card but battled back from going a goal behind to win in Spain.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 499,
+          "text": "Bournemouth moved a step closer to automatic qualification for the Europa League last 16 after coming from behind with 10 men to win 2-1 at Celta Vigo.\nIt was a remarkable 10th victory in a row in all competitions for Marco Rose’s side and it might have been the most satisfying of the lot for the manager, coming as it did after his team had found themselves a goal down and a man down at half-time.\nDid you know with a Plus subscription to Express and Star you get full access to our award winning journalism for the news that matters to you and more.\nThe visitors looked in trouble when, minutes after Iago Aspas had curled Celta in front, Bafode Diakite was red-carded for a poorly timed tackle.\nBournemouth might have folded then, but instead they came roaring back, Alvaro Rodriguez heading them level almost immediately after the start of the second half.\nA draw would have been an excellent result in the circumstances. Substitute Rayan had other ideas, waiting at the end of a rapid breakaway to sweep in the winner 12 minutes from time.\nVictory against Viktoria Plzen in December will almost certainly now be enough to earn direct passage to the last 16.\nPablo Duran had the ball in the Bournemouth net after 10 minutes after it spilled back to him off Michele Di Gregorio, the goalkeeper relieved to see the offside flag go up against the Celta striker.\nThe stand-in keeper redeemed himself minutes later with a solid save from an outrageous bicycle kick by Aspas. It would have been a remarkable goal but the Celta great would not be denied. Bournemouth failed fully to get the ball away, and from the edge of the box Aspas curled a beauty in off the far post.\nBournemouth had gone behind in the first half of their last game in this competition at Sparta Prague. That night, the balance was tipped almost immediately in their favour by a red card for the Czech side, but here it was Rose’s team who found themselves down to 10 men.\nDiakite made an honest attempt to win the ball but was late and his studs landed on the ankle of Couhaib Driouech. An initial yellow card was overturned following a VAR check and Bournemouth were on the ropes.\nIt had been the most challenging half of their debut European campaign, but within minutes of the start of the second period, they were level.\nAmine Adli was left in space outside the box to send over a wonderful cross to the far post. Arriving there was Rodriguez, sneaking ahead of his defender to get a head on the ball and nod in the equaliser.\nA wonderful counter-attack brought the Premier League side their winner. Adrien Truffert showed good strength out on left to outmuscle Sergio Carreira, and he fed the ball up to Marcus Tavernier. He might have shot himself but instead moved it on to Rayan who swept home.",
+          "url": "https://www.expressandstar.com/uk-sports/rayan-fires-10-man-bournemouth-to-europa-league-victory-at-celta-vigo-9377247",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "BBC",
+          "published_at_raw": "Thu, 26 Nov 2026 11:37:00 GMT",
+          "published_at_utc": "2026-11-26T11:37:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Ten-man Bournemouth beat Celta for 10th win in row",
+          "summary": "Ten-man Bournemouth extend their winning run to 10 games as they come from behind to beat Celta Vigo in Spain.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 673,
+          "text": "Rayan has scored three Europa League goals this season\nTen-man Bournemouth came from behind to beat Celta Vigo in the Europa League and extend their club-record winning run to 10 games.\nThe Cherries, in their debut European campaign, top the table with five wins from five.\nIago Aspas curled in a wonderful opener for Celta via the inside of the post moments after having a bicycle kick saved.\nWhen Bournemouth's Bafode Diakite was sent off after video assistant referee intervention midway through the first half, for catching Couhaib Driouech high on the ankle, it looked as if the visitors were facing a first European defeat.\nBut Alvaro Rodriguez headed in Amine Adli's cross to level for Marco Rose's side soon after the break.\nRayan then swept home the winner at the end of a move that involved fellow substitutes Adrien Truffert and Marcus Tavernier.\nBournemouth are only the third side to win each of their first five European matches, after Nuremberg in 1961-62 and Ararat in 1972-73.\nCelta, who have lost four of their first Europa League games this season, had goals disallowed for offside on three separate occasions.\n'Living the dream' - Bournemouth fan after Europa League win\nIt feels a long time since head coach Rose's slow start at Bournemouth, after replacing Andoni Iraola, placed him under early pressure - externally at least.\nThey lost 5-1 to Chelsea on 10 October and sat one place outside the relegation zone with no wins from their opening six Premier League games.\nSince then they have won every single fixture, 10 of them in all competitions, and have scored at least twice in each one.\nThat is 10 wins while juggling Europe and domestic football for the first time - with Rose making eight changes from their last league game here.\nThey are now fifth in the Premier League and top of this Europa League table.\nAnd what character they had to show, after falling behind on the road and then playing three-quarters of the game with 10 men.\nFunnily, they fared better with the one-man deficit. In the first half they managed three shots - and in the second half they had seven and scored with two of them.\nMomentum turned when Rodriguez, whose five starts have all come in cup competitions, nodded in an inswinging cross delivered with pace from Adli.\nAnd Rose's subs ultimately won them the game. Truffert won the ball on the left wing and found Tavernier, who squared it for Rayan to net the winner.\nBournemouth's German boss now has an increasingly familiar quick turnaround to contend with, preparing his players for a Sunday trip to Fulham as they bid to keep that winning run going.\nAfter the opportunity to rate players has closed, the score displayed represents the average from all the submissions by BBC Sport users.\nSecond Half ends, Celta Vigo 1, Bournemouth 2.\nÁlvaro Núñez (Celta Vigo) wins a free kick in the defensive half.\nAttempt missed. Ángel Arcos (Celta Vigo) right footed shot from the centre of the box is close, but misses to the left. Assisted by Aleix Febas.\nFourth official has announced 3 minutes of added time.\nAttempt blocked. Williot Swedberg (Celta Vigo) right footed shot from the centre of the box is blocked. Assisted by Marcos Alonso.\nCorner, Celta Vigo. Conceded by Adrien Truffert.\nCorner, Celta Vigo. Conceded by Marcus Tavernier.\nAttempt blocked. Rayan (Bournemouth) left footed shot from outside the box is blocked. Assisted by Marcus Tavernier.\nAttempt missed. Iago Aspas (Celta Vigo) left footed shot from outside the box is close, but misses the top left corner. Assisted by Álvaro Núñez.\nAttempt missed. Ryan Christie (Bournemouth) left footed shot from outside the box is too high following a set piece situation.\nRyan Christie (Bournemouth) wins a free kick in the attacking half.\nSubstitution, Celta Vigo. Ángel Arcos replaces Hugo Burcio.\nOffside, Celta Vigo. Ferran Jutglà is caught offside.\nWilliot Swedberg (Celta Vigo) wins a free kick on the left wing.\nIago Aspas (Celta Vigo) is shown the yellow card.",
+          "url": "https://www.bbc.com/sport/football/live/cje39qwypkx7t",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        }
+      ]
+    }
+  },
+  "score_distribution_compass": {
+    "inputs_used": {
+      "home_venue_rates": {
+        "name": "Fulham",
+        "h1_gf": 0.8,
+        "h1_ga": 0.6,
+        "h2_gf": 0.6,
+        "h2_ga": 1.0,
+        "h1_xg_for": 0.88,
+        "h1_xg_against": 0.804,
+        "h2_xg_for": 0.754,
+        "h2_xg_against": 0.616,
+        "h1_xgot_for": 0.638,
+        "h1_xgot_against": 0.702,
+        "h2_xgot_for": 0.612,
+        "h2_xgot_against": 0.718
+      },
+      "away_venue_rates": {
+        "name": "AFC Bournemouth",
+        "h1_gf": 1.2,
+        "h1_ga": 0.6,
+        "h2_gf": 0.6,
+        "h2_ga": 1.4,
+        "h1_xg_for": 0.948,
+        "h1_xg_against": 0.286,
+        "h2_xg_for": 0.608,
+        "h2_xg_against": 1.012,
+        "h1_xgot_for": 1.504,
+        "h1_xgot_against": 0.622,
+        "h2_xgot_for": 0.41,
+        "h2_xgot_against": 1.004
+      }
+    },
+    "baseline_neutral": {
+      "home_name": "Fulham",
+      "away_name": "AFC Bournemouth",
+      "scenario_label": "Neutre (données pures)",
+      "exp_h1": [
+        0.7,
+        0.9
+      ],
+      "exp_h2": [
+        1.0,
+        0.8
+      ],
+      "exp_ft": [
+        1.7,
+        1.7
+      ],
+      "home_h1_probs": {
+        "0": 0.5139467765457397,
+        "1": 0.32557714351313854,
+        "2": 0.11859257942446891,
+        "3+": 0.04188350051665279
+      },
+      "away_h1_probs": {
+        "0": 0.4298935440642586,
+        "1": 0.3408847485972095,
+        "2": 0.1554254250211944,
+        "3+": 0.07379628231733751
+      },
+      "home_ft_probs": {
+        "0": 0.20242580614785755,
+        "1": 0.30425598248468094,
+        "2": 0.24622815118495048,
+        "3+": 0.2470900601825111
+      },
+      "away_ft_probs": {
+        "0": 0.20194856522511975,
+        "1": 0.3043844013304984,
+        "2": 0.246640851086766,
+        "3+": 0.24702618235761595
+      },
+      "h1_top_scores": [
+        [
+          "0 - 0",
+          0.22094240122964964
+        ],
+        [
+          "0 - 1",
+          0.1751966177151407
+        ],
+        [
+          "1 - 0",
+          0.13996351209118088
+        ],
+        [
+          "1 - 1",
+          0.11098428271547384
+        ],
+        [
+          "0 - 2",
+          0.07988039618289443
+        ],
+        [
+          "2 - 0",
+          0.050982184268507015
+        ]
+      ],
+      "ft_top_scores": [
+        [
+          "1 - 1",
+          0.09261077507982221
+        ],
+        [
+          "1 - 2",
+          0.07504195446826188
+        ],
+        [
+          "2 - 1",
+          0.07494800838914659
+        ],
+        [
+          "0 - 1",
+          0.06161525781815913
+        ],
+        [
+          "1 - 0",
+          0.06144405912394048
+        ],
+        [
+          "2 - 2",
+          0.060729920769777075
+        ]
+      ],
+      "h1_1x2": [
+        0.27069271784428456,
+        0.35221866480116226,
+        0.3770886173545531
+      ],
+      "ft_1x2": [
+        0.3900302302739577,
+        0.21961243398888364,
+        0.39035733573715886
+      ],
+      "h1_over_1_5": 0.4638974689640288,
+      "h1_home_2_plus": 0.1604760799411217,
+      "h1_away_2_plus": 0.22922170733853192,
+      "h1_zero_zero": 0.22094240122964964,
+      "ft_btts": 0.6365052297431208,
+      "ft_over_2_5": 0.6437984119019133,
+      "markdown": "### Boussole de distribution — Fulham vs AFC Bournemouth (Neutre (données pures))\n- **1re mi-temps** : attendu `0.70 - 0.90` · `0 - 0` `22 %` · `2+` buts match `46 %` · `Fulham 2+` `16 %` · `AFC Bournemouth 2+` `23 %`\n  - Scores MT les plus probables : `0 - 0` (22 %), `0 - 1` (18 %), `1 - 0` (14 %), `1 - 1` (11 %), `0 - 2` (8 %)\n- **Match complet** : attendu `1.70 - 1.70` · Issue (`1 / N / 2`) : `39 %` / `22 %` / `39 %` · Les deux marquent `64 %` · `3+` buts `64 %`\n  - Scores finaux les plus probables : `1 - 1` (9 %), `1 - 2` (8 %), `2 - 1` (7 %), `0 - 1` (6 %), `1 - 0` (6 %)"
+    },
+    "baseline_blended_xg_xgot": {
+      "summary": {
+        "home_name": "Fulham",
+        "away_name": "AFC Bournemouth",
+        "scenario_label": "Neutre (données pures)",
+        "exp_h1": [
+          0.65,
+          0.93
+        ],
+        "exp_h2": [
+          0.93,
+          0.7
+        ],
+        "exp_ft": [
+          1.58,
+          1.63
+        ],
+        "home_h1_probs": {
+          "0": 0.5373785839043668,
+          "1": 0.3186666972749165,
+          "2": 0.10865778525861491,
+          "3+": 0.03529693356210187
+        },
+        "away_h1_probs": {
+          "0": 0.41745428877409846,
+          "1": 0.34179685541507854,
+          "2": 0.16091444924654125,
+          "3+": 0.07983440656428174
+        },
+        "home_ft_probs": {
+          "0": 0.22569351331210025,
+          "1": 0.31742730033312855,
+          "2": 0.2403763275831593,
+          "3+": 0.21650285877161204
+        },
+        "away_ft_probs": {
+          "0": 0.21524958142994846,
+          "1": 0.31196103033926337,
+          "2": 0.24330309760773158,
+          "3+": 0.2294862906230567
+        },
+        "h1_top_scores": [
+          [
+            "0 - 0",
+            0.22433099454622962
+          ],
+          [
+            "0 - 1",
+            0.1836743101459205
+          ],
+          [
+            "1 - 0",
+            0.1330287794668912
+          ],
+          [
+            "1 - 1",
+            0.10891927505407523
+          ],
+          [
+            "0 - 2",
+            0.08647197886585743
+          ],
+          [
+            "1 - 2",
+            0.05127807608520747
+          ]
+        ],
+        "ft_top_scores": [
+          [
+            "1 - 1",
+            0.09902494766973356
+          ],
+          [
+            "1 - 2",
+            0.07723104543630989
+          ],
+          [
+            "2 - 1",
+            0.07498804682201066
+          ],
+          [
+            "0 - 1",
+            0.07040758095373104
+          ],
+          [
+            "1 - 0",
+            0.06832609353114445
+          ],
+          [
+            "2 - 2",
+            0.05848430509255346
+          ]
+        ],
+        "h1_1x2": [
+          0.2484517393113773,
+          0.35243605807671796,
+          0.3991122026119049
+        ],
+        "ft_1x2": [
+          0.37564525650266894,
+          0.22763833893888755,
+          0.3967164045584436
+        ],
+        "h1_over_1_5": 0.4589659158409587,
+        "h1_home_2_plus": 0.14395471882071678,
+        "h1_away_2_plus": 0.240748855810823,
+        "h1_zero_zero": 0.22433099454622962,
+        "ft_btts": 0.6076373395298355,
+        "ft_over_2_5": 0.607008108776758
+      },
+      "markdown": "### Boussole de distribution — Fulham vs AFC Bournemouth (Neutre (données pures))\n- **1re mi-temps** : attendu `0.65 - 0.93` · `0 - 0` `22 %` · `2+` buts match `46 %` · `Fulham 2+` `14 %` · `AFC Bournemouth 2+` `24 %`\n  - Scores MT les plus probables : `0 - 0` (22 %), `0 - 1` (18 %), `1 - 0` (13 %), `1 - 1` (11 %), `0 - 2` (9 %)\n- **Match complet** : attendu `1.58 - 1.63` · Issue (`1 / N / 2`) : `38 %` / `23 %` / `40 %` · Les deux marquent `61 %` · `3+` buts `61 %`\n  - Scores finaux les plus probables : `1 - 1` (10 %), `1 - 2` (8 %), `2 - 1` (7 %), `0 - 1` (7 %), `1 - 0` (7 %)"
+    }
+  },
+  "visual_artifacts": {
+    "01_faits_et_tendances": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/08_fulham_vs_bournemouth_01_faits_et_tendances.png",
+    "02_stats_domicile": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/08_fulham_vs_bournemouth_02_stats_domicile.png",
+    "03_stats_exterieur": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/08_fulham_vs_bournemouth_03_stats_exterieur.png",
+    "pression_dom": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/08_fulham_vs_bournemouth_pression_dom_9879.png",
+    "pression_ext": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/08_fulham_vs_bournemouth_pression_ext_8678.png"
+  }
+}

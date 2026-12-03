@@ -1,0 +1,3885 @@
+{
+  "schema_version": "prematch_v3.1",
+  "match_num": "02",
+  "match_id": "5795528",
+  "competition": {
+    "name": "Premier League",
+    "fotmob_league_id": 47,
+    "round": "12"
+  },
+  "timing_and_cutoff": {
+    "kickoff_utc": "2026-11-29T12:00:00Z",
+    "collection_utc": "2026-11-29T09:41:03Z",
+    "strict_pre_kickoff_ok": true,
+    "fotmob_started": false,
+    "fotmob_finished": false,
+    "fotmob_cancelled": false,
+    "lineup_status": "pre_h1"
+  },
+  "eligibility": {
+    "min_total_matches": 6,
+    "min_venue_matches": 3,
+    "home_total_in_comp": 11,
+    "home_at_home_in_comp": 5,
+    "away_total_in_comp": 11,
+    "away_at_away_in_comp": 5,
+    "eligible": true,
+    "exclusion_reason": null
+  },
+  "double_blind_audit": {
+    "odds_present": false,
+    "sanitizer_version": "fail_closed_multilingual_v3",
+    "post_audit_passed": true,
+    "rejected_press_items_count": 23
+  },
+  "stadium_and_weather": {
+    "stadium_name": "Hill Dickinson Stadium",
+    "city": "Liverpool, Merseyside",
+    "country": "England",
+    "lat": 53.42498148,
+    "lon": -3.002691341,
+    "altitude_m": 1.0,
+    "capacity": 52769,
+    "surface": "grass",
+    "retractable_roof": null,
+    "away_travel": {
+      "air_km": 2.9,
+      "road_km": 3.4,
+      "road_hours": 0.11,
+      "source": "club-env/OSRM"
+    },
+    "kickoff_weather_utc": {
+      "target_hour_utc": "2026-11-29T12:00:00Z",
+      "interpolation_note": "Exact hour match",
+      "hour_before": {
+        "time_utc": "2026-11-29T12:00Z",
+        "temperature_c": 8.5,
+        "apparent_temperature_c": 5.9,
+        "precipitation_mmh": 0.2,
+        "wind_speed_kmh": 11.9,
+        "wind_gusts_kmh": 24.5,
+        "humidity_pct": 86
+      },
+      "hour_after": {
+        "time_utc": "2026-11-29T13:00Z",
+        "temperature_c": 9.7,
+        "apparent_temperature_c": 6.8,
+        "precipitation_mmh": 0.0,
+        "wind_speed_kmh": 13.7,
+        "wind_gusts_kmh": 28.1,
+        "humidity_pct": 80
+      },
+      "status": "OK",
+      "source": "Open-Meteo forecast timezone=UTC"
+    }
+  },
+  "referee": {
+    "name": "Michael Oliver",
+    "fotmob_id": 1001072180,
+    "country_code": "ENG",
+    "league_name": "Premier League",
+    "matches": 54,
+    "yellow_cards_per_match": 3.43,
+    "league_avg_yellow_cards": 3.87,
+    "yellow_cards_total": 185,
+    "red_cards_direct": 5,
+    "red_cards_second_yellow": 4,
+    "red_cards_total": 9,
+    "penalties_total": 8,
+    "penalties_per_match": 0.15,
+    "fouls_per_match": 23.07,
+    "league_avg_fouls": 21.98,
+    "existing_acteurs_file": null
+  },
+  "home": {
+    "team_id": 8668,
+    "name": "Everton",
+    "canonical_press_name": "Everton",
+    "coach": {
+      "current_name": "David Moyes",
+      "matches_in_comp": 11,
+      "record_in_comp": "4W-4D-3L",
+      "piste_7_new_coach_active": false,
+      "coach_history": [
+        {
+          "season": "2026/2027",
+          "coach_name": "David Moyes",
+          "league": "Premier League",
+          "wins": 4,
+          "draws": 4,
+          "losses": 3,
+          "points_per_game": 1.45,
+          "win_pct": 0.36
+        },
+        {
+          "season": "2025/2026",
+          "coach_name": "David Moyes",
+          "league": "Premier League",
+          "wins": 13,
+          "draws": 10,
+          "losses": 15,
+          "points_per_game": 1.29,
+          "win_pct": 0.34
+        },
+        {
+          "season": "2024/2025",
+          "coach_name": "David Moyes",
+          "league": "Premier League",
+          "wins": 8,
+          "draws": 7,
+          "losses": 4,
+          "points_per_game": 1.63,
+          "win_pct": 0.42
+        },
+        {
+          "season": "2024/2025",
+          "coach_name": "Sean Dyche",
+          "league": "Premier League",
+          "wins": 3,
+          "draws": 8,
+          "losses": 8,
+          "points_per_game": 0.89,
+          "win_pct": 0.16
+        },
+        {
+          "season": "2023/2024",
+          "coach_name": "Sean Dyche",
+          "league": "Premier League",
+          "wins": 13,
+          "draws": 9,
+          "losses": 16,
+          "points_per_game": 1.26,
+          "win_pct": 0.34
+        }
+      ]
+    },
+    "rest_and_fatigue_piste_5": {
+      "hours_since_last_match_all_comps": 136.0,
+      "last_match_all_comps": {
+        "match_id": "5795517",
+        "competition": "Premier League",
+        "utc_time": "2026-11-23T20:00:00Z",
+        "is_home": false,
+        "opponent": "Brentford",
+        "score": "4 - 0"
+      },
+      "under_96h": false,
+      "recent_14d_matches_count": 1,
+      "line_by_line_minutes_last_midweek": {
+        "applicable": false,
+        "defense_midfield_starters_mins": [],
+        "attack_starters_mins": []
+      }
+    },
+    "season_splits": {
+      "home": {
+        "n": 5,
+        "wdl": "3 - 1 - 1",
+        "win_pct": "60 %",
+        "points_total": 10,
+        "points_per_match": 2.0,
+        "goals": "8 : 5",
+        "avg_gf": 1.6,
+        "avg_ga": 1.0,
+        "btts": "40 %",
+        "cs": "40 %",
+        "fts": "20 %",
+        "h1_goals": "2 : 0",
+        "h1_gf_avg": 0.4,
+        "h1_ga_avg": 0.0,
+        "h1_any": "40 %",
+        "h1_sc_conc": "40 % / 0 %",
+        "h2_goals": "6 : 5",
+        "h2_gf_avg": 1.2,
+        "h2_ga_avg": 1.0,
+        "h2_any": "80 %",
+        "h2_sc_conc": "60 % / 60 %",
+        "gf_dist": {
+          "0": "20 %",
+          "1": "20 %",
+          "2": "40 %",
+          "3": "20 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "40 %",
+          "1": "20 %",
+          "2": "40 %",
+          "3+": "0 %"
+        },
+        "corners_avg_for_against": [
+          3.8,
+          3.2
+        ],
+        "big_chances_avg_for_against": [
+          2.8,
+          2.4
+        ],
+        "yellows_avg": 1.8,
+        "reds_total": 0,
+        "fouls_avg": 7.2
+      },
+      "away": {
+        "n": 6,
+        "wdl": "1 - 3 - 2",
+        "win_pct": "17 %",
+        "points_total": 6,
+        "points_per_match": 1.0,
+        "goals": "4 : 9",
+        "avg_gf": 0.67,
+        "avg_ga": 1.5,
+        "btts": "33 %",
+        "cs": "33 %",
+        "fts": "50 %",
+        "h1_goals": "0 : 4",
+        "h1_gf_avg": 0.0,
+        "h1_ga_avg": 0.67,
+        "h1_any": "50 %",
+        "h1_sc_conc": "0 % / 50 %",
+        "h2_goals": "4 : 5",
+        "h2_gf_avg": 0.67,
+        "h2_ga_avg": 0.83,
+        "h2_any": "83 %",
+        "h2_sc_conc": "50 % / 50 %",
+        "gf_dist": {
+          "0": "50 %",
+          "1": "33 %",
+          "2": "17 %",
+          "3": "0 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "33 %",
+          "1": "17 %",
+          "2": "33 %",
+          "3+": "17 %"
+        },
+        "corners_avg_for_against": [
+          5.0,
+          7.33
+        ],
+        "big_chances_avg_for_against": [
+          3.33,
+          2.83
+        ],
+        "yellows_avg": 1.67,
+        "reds_total": 1,
+        "fouls_avg": 9.5
+      },
+      "total": {
+        "n": 11,
+        "wdl": "4 - 4 - 3",
+        "win_pct": "36 %",
+        "points_total": 16,
+        "points_per_match": 1.45,
+        "goals": "12 : 14",
+        "avg_gf": 1.09,
+        "avg_ga": 1.27,
+        "btts": "36 %",
+        "cs": "36 %",
+        "fts": "36 %",
+        "h1_goals": "2 : 4",
+        "h1_gf_avg": 0.18,
+        "h1_ga_avg": 0.36,
+        "h1_any": "45 %",
+        "h1_sc_conc": "18 % / 27 %",
+        "h2_goals": "10 : 10",
+        "h2_gf_avg": 0.91,
+        "h2_ga_avg": 0.91,
+        "h2_any": "82 %",
+        "h2_sc_conc": "55 % / 55 %",
+        "gf_dist": {
+          "0": "36 %",
+          "1": "27 %",
+          "2": "27 %",
+          "3": "9 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "36 %",
+          "1": "18 %",
+          "2": "36 %",
+          "3+": "9 %"
+        },
+        "corners_avg_for_against": [
+          4.45,
+          5.45
+        ],
+        "big_chances_avg_for_against": [
+          3.09,
+          2.64
+        ],
+        "yellows_avg": 1.73,
+        "reds_total": 1,
+        "fouls_avg": 8.45
+      }
+    },
+    "causal_facts_auto": [
+      {
+        "team": "Everton",
+        "num": "6",
+        "fact": "matchs de suite sans marquer en 1re mi-temps",
+        "why": "Pourquoi : adv. récents : Newcastle United, Coventry City, Brentford ; 3.7 gr. occ. créées/m vs 2.7 subies/m ; 2 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Everton (Dom.)",
+        "num": "6/8",
+        "fact": "buts marqués (dom.) en 2e mi-temps (2 en 1re MT)",
+        "why": "Pourquoi : montée de pression après la pause et impact du banc ; attention aux 0 but(s) encaissé(s) en 1re MT."
+      },
+      {
+        "team": "Everton",
+        "num": "8/11",
+        "fact": "derniers buts encaissés concédés en 2e mi-temps (3 en 1re MT)",
+        "why": "Pourquoi : adv. récents : Newcastle United, Coventry City, Brentford ; 3.7 gr. occ. créées/m vs 2.7 subies/m ; 2 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      }
+    ],
+    "venue_halftime_scores_history": [
+      {
+        "match_id": "5795365",
+        "utc_time": "2026-08-22T14:00:00.000Z",
+        "opponent": "Crystal Palace",
+        "ht_score": "1 - 0",
+        "ft_score": "2 - 0"
+      },
+      {
+        "match_id": "5795438",
+        "utc_time": "2026-09-06T13:00:00.000Z",
+        "opponent": "Manchester United",
+        "ht_score": "0 - 0",
+        "ft_score": "2 - 2"
+      },
+      {
+        "match_id": "5795458",
+        "utc_time": "2026-09-19T14:00:00.000Z",
+        "opponent": "Ipswich Town",
+        "ht_score": "1 - 0",
+        "ft_score": "1 - 0"
+      },
+      {
+        "match_id": "5795478",
+        "utc_time": "2026-10-17T11:30:00.000Z",
+        "opponent": "Chelsea",
+        "ht_score": "0 - 0",
+        "ft_score": "0 - 2"
+      },
+      {
+        "match_id": "5795508",
+        "utc_time": "2026-11-06T20:00:00.000Z",
+        "opponent": "Coventry City",
+        "ht_score": "0 - 0",
+        "ft_score": "3 - 1"
+      }
+    ],
+    "last_5_league_matches": [
+      {
+        "tag": "M-1",
+        "match_id": "5795517",
+        "utc_time": "2026-11-23T20:00:00.000Z",
+        "is_home": false,
+        "opponent": "Brentford",
+        "ht_score": "0 - 2",
+        "ft_score": "0 - 4",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 0.23,
+        "xg_against": 2.57,
+        "xgot_for": 0.56,
+        "xgot_against": 2.38,
+        "big_chances_for": 1,
+        "big_chances_against": 3,
+        "shots_total_for_against": [
+          4,
+          21
+        ],
+        "shots_on_target_for_against": [
+          2,
+          7
+        ],
+        "shots_blocked_for_against": [
+          1,
+          10
+        ],
+        "corners_for_against": [
+          3,
+          6
+        ],
+        "red_cards_for_against": [
+          1,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Jordan Pickford",
+          "saves": 3,
+          "goals_prevented": -1.62
+        },
+        "minute_events_summary": [
+          "23' But Adv.: Keane Lewis-Potter",
+          "25' But Adv.: Keane Lewis-Potter",
+          "40' Rouge Équipe: James Tarkowski",
+          "67' But Adv.: Vitaly Janelt",
+          "90' But Adv.: Fábio Carvalho"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-2",
+        "match_id": "5795508",
+        "utc_time": "2026-11-06T20:00:00.000Z",
+        "is_home": true,
+        "opponent": "Coventry City",
+        "ht_score": "0 - 0",
+        "ft_score": "3 - 1",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 1.43,
+        "xg_against": 1.21,
+        "xgot_for": 2.09,
+        "xgot_against": 0.74,
+        "big_chances_for": 5,
+        "big_chances_against": 3,
+        "shots_total_for_against": [
+          15,
+          15
+        ],
+        "shots_on_target_for_against": [
+          7,
+          4
+        ],
+        "shots_blocked_for_against": [
+          3,
+          3
+        ],
+        "corners_for_against": [
+          2,
+          2
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Jordan Pickford",
+          "saves": 3,
+          "goals_prevented": -0.26
+        },
+        "minute_events_summary": [
+          "52' But Adv.: Yann Gboho",
+          "56' But Équipe: Thierno Barry",
+          "61' But Équipe: Thierno Barry",
+          "81' But Équipe: Kiernan Dewsbury-Hall"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-3",
+        "match_id": "5795503",
+        "utc_time": "2026-11-02T20:00:00.000Z",
+        "is_home": false,
+        "opponent": "Newcastle United",
+        "ht_score": "0 - 0",
+        "ft_score": "1 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 2.34,
+        "xg_against": 1.29,
+        "xgot_for": 2.38,
+        "xgot_against": 0.2,
+        "big_chances_for": 4,
+        "big_chances_against": 2,
+        "shots_total_for_against": [
+          16,
+          17
+        ],
+        "shots_on_target_for_against": [
+          5,
+          2
+        ],
+        "shots_blocked_for_against": [
+          1,
+          6
+        ],
+        "corners_for_against": [
+          5,
+          4
+        ],
+        "red_cards_for_against": [
+          0,
+          1
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Jordan Pickford",
+          "saves": 2,
+          "goals_prevented": 0.2
+        },
+        "minute_events_summary": [
+          "49' But Équipe: Thierno Barry",
+          "90 + 8' Rouge Adv.: Jacob Ramsey"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-4",
+        "match_id": "5795485",
+        "utc_time": "2026-10-24T14:00:00.000Z",
+        "is_home": false,
+        "opponent": "Arsenal",
+        "ht_score": "0 - 1",
+        "ft_score": "0 - 2",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 0.63,
+        "xg_against": 1.96,
+        "xgot_for": 0.48,
+        "xgot_against": 2.26,
+        "big_chances_for": 2,
+        "big_chances_against": 3,
+        "shots_total_for_against": [
+          8,
+          20
+        ],
+        "shots_on_target_for_against": [
+          3,
+          4
+        ],
+        "shots_blocked_for_against": [
+          2,
+          10
+        ],
+        "corners_for_against": [
+          3,
+          12
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Jordan Pickford",
+          "saves": 2,
+          "goals_prevented": 0.26
+        },
+        "minute_events_summary": [
+          "7' But Adv.: Ezri Konsa",
+          "68' But Adv.: Gabriel"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-5",
+        "match_id": "5795478",
+        "utc_time": "2026-10-17T11:30:00.000Z",
+        "is_home": true,
+        "opponent": "Chelsea",
+        "ht_score": "0 - 0",
+        "ft_score": "0 - 2",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 0.43,
+        "xg_against": 1.47,
+        "xgot_for": 0.7,
+        "xgot_against": 2.13,
+        "big_chances_for": 2,
+        "big_chances_against": 3,
+        "shots_total_for_against": [
+          6,
+          18
+        ],
+        "shots_on_target_for_against": [
+          5,
+          7
+        ],
+        "shots_blocked_for_against": [
+          0,
+          5
+        ],
+        "corners_for_against": [
+          5,
+          7
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Jordan Pickford",
+          "saves": 4,
+          "goals_prevented": 0.13
+        },
+        "minute_events_summary": [
+          "46' But Adv.: Pedro Neto",
+          "90' But Adv.: Pedro Neto"
+        ],
+        "suspect_flag": false
+      }
+    ],
+    "pressure_summary_last_5_6": {
+      "matches_analyzed": 6,
+      "matches": [
+        {
+          "match_id": "5795470",
+          "venue": "Ext.",
+          "opponent": "Hull City",
+          "score": "2 - 2",
+          "h1_team_vs_opp": [
+            34.7,
+            21.9
+          ],
+          "h2_team_vs_opp": [
+            44.2,
+            26.0
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 34.5,
+              "opp_pressure": 8.0,
+              "intensity": 35.6
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 27.8,
+              "opp_pressure": 20.5,
+              "intensity": 40.9
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 41.9,
+              "opp_pressure": 37.3,
+              "intensity": 56.0
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 62.5,
+              "opp_pressure": 34.2,
+              "intensity": 74.1
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 36.9,
+              "opp_pressure": 17.8,
+              "intensity": 46.1
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 33.2,
+              "opp_pressure": 26.1,
+              "intensity": 45.6
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795478",
+          "venue": "Dom.",
+          "opponent": "Chelsea",
+          "score": "0 - 2",
+          "h1_team_vs_opp": [
+            25.1,
+            26.5
+          ],
+          "h2_team_vs_opp": [
+            13.1,
+            41.1
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 7.8,
+              "opp_pressure": 17.4,
+              "intensity": 20.3
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 25.9,
+              "opp_pressure": 39.6,
+              "intensity": 54.9
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 41.5,
+              "opp_pressure": 22.4,
+              "intensity": 50.9
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 7.7,
+              "opp_pressure": 63.8,
+              "intensity": 62.2
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 7.8,
+              "opp_pressure": 12.8,
+              "intensity": 16.3
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 23.8,
+              "opp_pressure": 46.8,
+              "intensity": 53.4
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795485",
+          "venue": "Ext.",
+          "opponent": "Arsenal",
+          "score": "0 - 2",
+          "h1_team_vs_opp": [
+            14.0,
+            53.1
+          ],
+          "h2_team_vs_opp": [
+            16.5,
+            34.6
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 15.9,
+              "opp_pressure": 47.3,
+              "intensity": 55.0
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 20.4,
+              "opp_pressure": 55.7,
+              "intensity": 65.0
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 5.8,
+              "opp_pressure": 56.3,
+              "intensity": 52.3
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 8.4,
+              "opp_pressure": 49.5,
+              "intensity": 47.4
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 2.2,
+              "opp_pressure": 44.7,
+              "intensity": 40.5
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 38.9,
+              "opp_pressure": 9.7,
+              "intensity": 38.3
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795503",
+          "venue": "Ext.",
+          "opponent": "Newcastle United",
+          "score": "1 - 0",
+          "h1_team_vs_opp": [
+            32.6,
+            25.4
+          ],
+          "h2_team_vs_opp": [
+            39.8,
+            36.4
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 22.0,
+              "opp_pressure": 6.9,
+              "intensity": 23.4
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 40.3,
+              "opp_pressure": 28.2,
+              "intensity": 56.8
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 35.5,
+              "opp_pressure": 41.2,
+              "intensity": 58.2
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 65.6,
+              "opp_pressure": 10.7,
+              "intensity": 62.9
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 39.5,
+              "opp_pressure": 57.0,
+              "intensity": 65.9
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 14.3,
+              "opp_pressure": 41.5,
+              "intensity": 43.4
+            }
+          ],
+          "red_cards": {
+            "home_min": 90,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795508",
+          "venue": "Dom.",
+          "opponent": "Coventry City",
+          "score": "3 - 1",
+          "h1_team_vs_opp": [
+            22.0,
+            26.2
+          ],
+          "h2_team_vs_opp": [
+            41.0,
+            37.6
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 33.1,
+              "opp_pressure": 7.1,
+              "intensity": 33.3
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 27.1,
+              "opp_pressure": 19.6,
+              "intensity": 37.5
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 5.9,
+              "opp_pressure": 52.0,
+              "intensity": 48.2
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 39.6,
+              "opp_pressure": 53.3,
+              "intensity": 68.9
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 44.4,
+              "opp_pressure": 31.9,
+              "intensity": 56.0
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 38.8,
+              "opp_pressure": 27.6,
+              "intensity": 54.1
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795517",
+          "venue": "Ext.",
+          "opponent": "Brentford",
+          "score": "0 - 4",
+          "h1_team_vs_opp": [
+            10.1,
+            47.0
+          ],
+          "h2_team_vs_opp": [
+            7.0,
+            71.7
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 1.6,
+              "opp_pressure": 33.5,
+              "intensity": 30.5
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 6.5,
+              "opp_pressure": 60.1,
+              "intensity": 56.9
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 22.1,
+              "opp_pressure": 47.2,
+              "intensity": 54.3
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 7.7,
+              "opp_pressure": 84.3,
+              "intensity": 79.3
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 3.9,
+              "opp_pressure": 57.5,
+              "intensity": 52.6
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 9.5,
+              "opp_pressure": 73.4,
+              "intensity": 69.4
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": 40
+          }
+        }
+      ],
+      "piste_19_post_score_behavior": {
+        "after_conceding_first": [
+          "vs Hull City (2-2, 1er but encaissé 48')",
+          "vs Chelsea (0-2, 1er but encaissé 46')",
+          "vs Arsenal (0-2, 1er but encaissé 7')",
+          "vs Coventry City (3-1, 1er but encaissé 52')",
+          "vs Brentford (0-4, 1er but encaissé 23')"
+        ],
+        "when_leading_by_2_plus": [
+          "vs Coventry City (menant +2 à la 81', final 3-1)"
+        ]
+      }
+    },
+    "game_phase_breakdown_season": {
+      "matches_with_shotmap": 11,
+      "attack": {
+        "open_play_and_fastbreak": {
+          "goals": 8,
+          "shots": 103,
+          "xg": 9.98,
+          "xgot": 8.76,
+          "goal_share_pct": 66.7
+        },
+        "set_pieces": {
+          "goals": 4,
+          "shots": 41,
+          "xg": 4.21,
+          "xgot": 5.36,
+          "goal_share_pct": 33.3
+        },
+        "penalties": {
+          "goals": 0,
+          "shots": 0,
+          "xg": 0.0,
+          "xgot": 0.0,
+          "goal_share_pct": 0.0
+        },
+        "own_goals": {
+          "goals": 0,
+          "goal_share_pct": 0.0
+        }
+      },
+      "defense": {
+        "open_play_and_fastbreak": {
+          "goals": 10,
+          "shots": 131,
+          "xg": 12.25,
+          "xgot": 8.61,
+          "goal_share_pct": 71.4
+        },
+        "set_pieces": {
+          "goals": 4,
+          "shots": 38,
+          "xg": 4.55,
+          "xgot": 4.82,
+          "goal_share_pct": 28.6
+        },
+        "penalties": {
+          "goals": 0,
+          "shots": 0,
+          "xg": 0.0,
+          "xgot": 0.0,
+          "goal_share_pct": 0.0
+        },
+        "own_goals": {
+          "goals": 0,
+          "goal_share_pct": 0.0
+        }
+      },
+      "unknown_situations": [],
+      "goals_accounting_check": {
+        "gf_records": 12,
+        "gf_shotmap": 12,
+        "ga_records": 14,
+        "ga_shotmap": 14,
+        "exact_match": true
+      }
+    },
+    "piste_21b_shooting_form": {
+      "window": "last_5_league",
+      "per_match": [
+        {
+          "tag": "M-1",
+          "match_id": "5795517",
+          "opponent": "Brentford",
+          "shots": 4,
+          "on_target": 3,
+          "xg_pre_shot": 0.23,
+          "xgot_post_shot": 0.56,
+          "goals": 0,
+          "shot_quality_delta": 0.33,
+          "conversion_delta": -0.56
+        },
+        {
+          "tag": "M-2",
+          "match_id": "5795508",
+          "opponent": "Coventry City",
+          "shots": 15,
+          "on_target": 10,
+          "xg_pre_shot": 1.43,
+          "xgot_post_shot": 2.09,
+          "goals": 3,
+          "shot_quality_delta": 0.66,
+          "conversion_delta": 0.91
+        },
+        {
+          "tag": "M-3",
+          "match_id": "5795503",
+          "opponent": "Newcastle United",
+          "shots": 16,
+          "on_target": 6,
+          "xg_pre_shot": 2.44,
+          "xgot_post_shot": 2.38,
+          "goals": 1,
+          "shot_quality_delta": -0.06,
+          "conversion_delta": -1.38
+        },
+        {
+          "tag": "M-4",
+          "match_id": "5795485",
+          "opponent": "Arsenal",
+          "shots": 8,
+          "on_target": 5,
+          "xg_pre_shot": 0.63,
+          "xgot_post_shot": 0.48,
+          "goals": 0,
+          "shot_quality_delta": -0.15,
+          "conversion_delta": -0.48
+        },
+        {
+          "tag": "M-5",
+          "match_id": "5795478",
+          "opponent": "Chelsea",
+          "shots": 6,
+          "on_target": 5,
+          "xg_pre_shot": 0.43,
+          "xgot_post_shot": 0.7,
+          "goals": 0,
+          "shot_quality_delta": 0.27,
+          "conversion_delta": -0.7
+        }
+      ],
+      "aggregate": {
+        "shots": 49,
+        "on_target": 29,
+        "xg_pre_shot": 5.16,
+        "xgot_post_shot": 6.21,
+        "goals": 4,
+        "shot_quality_delta": 1.06,
+        "conversion_delta": -2.21
+      },
+      "top_clinical_shooters": [
+        {
+          "player_id": 886016,
+          "name": "Kiernan Dewsbury-Hall",
+          "shots": 7,
+          "on_target": 3,
+          "xg": 0.4,
+          "xgot": 0.23,
+          "goals": 1,
+          "delta_xgot_minus_xg": -0.17,
+          "delta_goals_minus_xg": 0.6
+        },
+        {
+          "player_id": 1398392,
+          "name": "Thierno Barry",
+          "shots": 15,
+          "on_target": 10,
+          "xg": 3.0,
+          "xgot": 3.63,
+          "goals": 3,
+          "delta_xgot_minus_xg": 0.63,
+          "delta_goals_minus_xg": 0.0
+        },
+        {
+          "player_id": 982394,
+          "name": "Hayden Hackney",
+          "shots": 2,
+          "on_target": 2,
+          "xg": 0.07,
+          "xgot": 0.1,
+          "goals": 0,
+          "delta_xgot_minus_xg": 0.03,
+          "delta_goals_minus_xg": -0.07
+        }
+      ],
+      "top_wasteful_shooters": [
+        {
+          "player_id": 1559637,
+          "name": "Harrison Armstrong",
+          "shots": 4,
+          "on_target": 2,
+          "xg": 0.46,
+          "xgot": 0.37,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.09,
+          "delta_goals_minus_xg": -0.46
+        },
+        {
+          "player_id": 950474,
+          "name": "James Garner",
+          "shots": 4,
+          "on_target": 2,
+          "xg": 0.24,
+          "xgot": 0.14,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.1,
+          "delta_goals_minus_xg": -0.24
+        },
+        {
+          "player_id": 1424875,
+          "name": "Tyrique George",
+          "shots": 6,
+          "on_target": 4,
+          "xg": 0.22,
+          "xgot": 0.2,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.02,
+          "delta_goals_minus_xg": -0.22
+        }
+      ]
+    },
+    "tactical_and_1v1_duels_last_3": {
+      "formation_frequent": "4-2-3-1",
+      "key_attackers_creators": [
+        {
+          "player_id": 1424875,
+          "name": "Tyrique George",
+          "position": "att",
+          "mins": 223,
+          "chances_created": 4,
+          "xa": 0.62,
+          "successful_dribbles": 8,
+          "was_fouled": 1,
+          "dispossessed": 2,
+          "dribbled_past": 1,
+          "ground_duels_won": 13,
+          "fouls_committed": 2,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 886016,
+          "name": "Kiernan Dewsbury-Hall",
+          "position": "mid",
+          "mins": 249,
+          "chances_created": 4,
+          "xa": 0.39,
+          "successful_dribbles": 4,
+          "was_fouled": 1,
+          "dispossessed": 8,
+          "dribbled_past": 3,
+          "ground_duels_won": 12,
+          "fouls_committed": 0,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1398392,
+          "name": "Thierno Barry",
+          "position": "att",
+          "mins": 239,
+          "chances_created": 3,
+          "xa": 0.31,
+          "successful_dribbles": 2,
+          "was_fouled": 4,
+          "dispossessed": 1,
+          "dribbled_past": 1,
+          "ground_duels_won": 7,
+          "fouls_committed": 9,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 950474,
+          "name": "James Garner",
+          "position": "mid",
+          "mins": 265,
+          "chances_created": 2,
+          "xa": 0.17,
+          "successful_dribbles": 3,
+          "was_fouled": 3,
+          "dispossessed": 1,
+          "dribbled_past": 2,
+          "ground_duels_won": 17,
+          "fouls_committed": 5,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1559637,
+          "name": "Harrison Armstrong",
+          "position": "mid",
+          "mins": 253,
+          "chances_created": 2,
+          "xa": 0.05,
+          "successful_dribbles": 2,
+          "was_fouled": 2,
+          "dispossessed": 0,
+          "dribbled_past": 3,
+          "ground_duels_won": 8,
+          "fouls_committed": 0,
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      ],
+      "key_defenders_pivots": [
+        {
+          "player_id": 950474,
+          "name": "James Garner",
+          "position": "mid",
+          "mins": 265,
+          "chances_created": 2,
+          "xa": 0.17,
+          "successful_dribbles": 3,
+          "was_fouled": 3,
+          "dispossessed": 1,
+          "dribbled_past": 2,
+          "ground_duels_won": 17,
+          "fouls_committed": 5,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 886016,
+          "name": "Kiernan Dewsbury-Hall",
+          "position": "mid",
+          "mins": 249,
+          "chances_created": 4,
+          "xa": 0.39,
+          "successful_dribbles": 4,
+          "was_fouled": 1,
+          "dispossessed": 8,
+          "dribbled_past": 3,
+          "ground_duels_won": 12,
+          "fouls_committed": 0,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1210384,
+          "name": "Merlin Röhl",
+          "position": "def",
+          "mins": 232,
+          "chances_created": 2,
+          "xa": 0.14,
+          "successful_dribbles": 3,
+          "was_fouled": 1,
+          "dispossessed": 1,
+          "dribbled_past": 0,
+          "ground_duels_won": 10,
+          "fouls_committed": 2,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1559637,
+          "name": "Harrison Armstrong",
+          "position": "mid",
+          "mins": 253,
+          "chances_created": 2,
+          "xa": 0.05,
+          "successful_dribbles": 2,
+          "was_fouled": 2,
+          "dispossessed": 0,
+          "dribbled_past": 3,
+          "ground_duels_won": 8,
+          "fouls_committed": 0,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1030829,
+          "name": "Jarrad Branthwaite",
+          "position": "def",
+          "mins": 261,
+          "chances_created": 2,
+          "xa": 0.18,
+          "successful_dribbles": 1,
+          "was_fouled": 3,
+          "dispossessed": 1,
+          "dribbled_past": 1,
+          "ground_duels_won": 6,
+          "fouls_committed": 3,
+          "yellow_cards": 1,
+          "red_cards": 0
+        }
+      ],
+      "crosses_and_wing_share": {
+        "avg_crosses_per_match": 16.7,
+        "cross_accuracy_pct": 28.0
+      }
+    },
+    "defensive_anchors_season_audit": {
+      "total_league_matches": 11,
+      "anchors": [
+        {
+          "player_id": 303919,
+          "name": "Jordan Pickford",
+          "role": "GK",
+          "starts_in_comp": 11,
+          "mins_in_comp": 990,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 886016,
+          "name": "Kiernan Dewsbury-Hall",
+          "role": "MID",
+          "starts_in_comp": 11,
+          "mins_in_comp": 963,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1559637,
+          "name": "Harrison Armstrong",
+          "role": "MID",
+          "starts_in_comp": 11,
+          "mins_in_comp": 952,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 243138,
+          "name": "James Tarkowski",
+          "role": "DEF",
+          "starts_in_comp": 11,
+          "mins_in_comp": 940,
+          "starts_share_pct": 100.0,
+          "available_today": false
+        },
+        {
+          "player_id": 1030829,
+          "name": "Jarrad Branthwaite",
+          "role": "DEF",
+          "starts_in_comp": 10,
+          "mins_in_comp": 891,
+          "starts_share_pct": 90.9,
+          "available_today": true
+        },
+        {
+          "player_id": 874025,
+          "name": "Vitaliy Mykolenko",
+          "role": "DEF",
+          "starts_in_comp": 10,
+          "mins_in_comp": 884,
+          "starts_share_pct": 90.9,
+          "available_today": true
+        },
+        {
+          "player_id": 950474,
+          "name": "James Garner",
+          "role": "MID",
+          "starts_in_comp": 10,
+          "mins_in_comp": 854,
+          "starts_share_pct": 90.9,
+          "available_today": true
+        },
+        {
+          "player_id": 1210384,
+          "name": "Merlin Röhl",
+          "role": "DEF",
+          "starts_in_comp": 8,
+          "mins_in_comp": 663,
+          "starts_share_pct": 72.7,
+          "available_today": true
+        },
+        {
+          "player_id": 1076756,
+          "name": "Brennan Johnson",
+          "role": "MID",
+          "starts_in_comp": 5,
+          "mins_in_comp": 345,
+          "starts_share_pct": 45.5,
+          "available_today": true
+        }
+      ]
+    },
+    "squad_and_availability": {
+      "top_season_producers": [
+        {
+          "player_id": 1398392,
+          "name": "Thierno Barry",
+          "role": "att",
+          "goals": 6,
+          "assists": 1,
+          "rating": 7.18,
+          "starts": 11,
+          "mins": 924,
+          "available_today": true
+        },
+        {
+          "player_id": 886016,
+          "name": "Kiernan Dewsbury-Hall",
+          "role": "mid",
+          "goals": 3,
+          "assists": 1,
+          "rating": 7.39,
+          "starts": 11,
+          "mins": 963,
+          "available_today": true
+        },
+        {
+          "player_id": 243138,
+          "name": "James Tarkowski",
+          "role": "def",
+          "goals": 1,
+          "assists": 1,
+          "rating": 7.26,
+          "starts": 11,
+          "mins": 940,
+          "available_today": false
+        },
+        {
+          "player_id": 1559637,
+          "name": "Harrison Armstrong",
+          "role": "mid",
+          "goals": 0,
+          "assists": 1,
+          "rating": 6.97,
+          "starts": 11,
+          "mins": 952,
+          "available_today": true
+        },
+        {
+          "player_id": 874025,
+          "name": "Vitaliy Mykolenko",
+          "role": "def",
+          "goals": 0,
+          "assists": 1,
+          "rating": 7.12,
+          "starts": 10,
+          "mins": 884,
+          "available_today": true
+        },
+        {
+          "player_id": 1424875,
+          "name": "Tyrique George",
+          "role": "att",
+          "goals": 1,
+          "assists": 0,
+          "rating": 6.89,
+          "starts": 8,
+          "mins": 684,
+          "available_today": true
+        },
+        {
+          "player_id": 303919,
+          "name": "Jordan Pickford",
+          "role": "gk",
+          "goals": 0,
+          "assists": 0,
+          "rating": 6.97,
+          "starts": 11,
+          "mins": 990,
+          "available_today": true
+        },
+        {
+          "player_id": 1030829,
+          "name": "Jarrad Branthwaite",
+          "role": "def",
+          "goals": 0,
+          "assists": 0,
+          "rating": 7.09,
+          "starts": 10,
+          "mins": 891,
+          "available_today": true
+        }
+      ],
+      "unavailable_fotmob": [
+        {
+          "player_id": 243138,
+          "name": "James Tarkowski",
+          "type": "suspension",
+          "expected_return": "Early December 2026",
+          "season_rating": 7.25,
+          "starts_in_comp": 11
+        }
+      ],
+      "predicted_or_official_lineup": {
+        "lineup_type": "predicted",
+        "formation": "4-2-3-1",
+        "starters": [
+          {
+            "player_id": 303919,
+            "name": "Jordan Pickford",
+            "position_id": 11,
+            "shirt_number": "1"
+          },
+          {
+            "player_id": 1098607,
+            "name": "Jake O'Brien",
+            "position_id": 32,
+            "shirt_number": "15"
+          },
+          {
+            "player_id": 290410,
+            "name": "Michael Keane",
+            "position_id": 34,
+            "shirt_number": "5"
+          },
+          {
+            "player_id": 1030829,
+            "name": "Jarrad Branthwaite",
+            "position_id": 36,
+            "shirt_number": "4"
+          },
+          {
+            "player_id": 874025,
+            "name": "Vitaliy Mykolenko",
+            "position_id": 38,
+            "shirt_number": "16"
+          },
+          {
+            "player_id": 1559637,
+            "name": "Harrison Armstrong",
+            "position_id": 64,
+            "shirt_number": "45"
+          },
+          {
+            "player_id": 950474,
+            "name": "James Garner",
+            "position_id": 66,
+            "shirt_number": "37"
+          },
+          {
+            "player_id": 1210384,
+            "name": "Merlin Röhl",
+            "position_id": 83,
+            "shirt_number": "34"
+          },
+          {
+            "player_id": 886016,
+            "name": "Kiernan Dewsbury-Hall",
+            "position_id": 85,
+            "shirt_number": "8"
+          },
+          {
+            "player_id": 312765,
+            "name": "Jack Grealish",
+            "position_id": 87,
+            "shirt_number": "10"
+          },
+          {
+            "player_id": 1398392,
+            "name": "Thierno Barry",
+            "position_id": 115,
+            "shirt_number": "11"
+          }
+        ],
+        "bench": []
+      },
+      "piste_20_workload_flags": [
+        {
+          "player_id": 303919,
+          "name": "Jordan Pickford",
+          "last_3_league_mins": 270,
+          "season_mins": 990
+        },
+        {
+          "player_id": 874025,
+          "name": "Vitaliy Mykolenko",
+          "last_3_league_mins": 270,
+          "season_mins": 884
+        },
+        {
+          "player_id": 950474,
+          "name": "James Garner",
+          "last_3_league_mins": 265,
+          "season_mins": 865
+        },
+        {
+          "player_id": 1030829,
+          "name": "Jarrad Branthwaite",
+          "last_3_league_mins": 261,
+          "season_mins": 891
+        }
+      ],
+      "piste_21a_disciplinary_risks": [
+        {
+          "player_id": 950474,
+          "name": "James Garner",
+          "last_3_fouls": 5,
+          "last_3_yellows": 0,
+          "last_3_dribbled_past": 2,
+          "referee_yellows_per_match": 3.43
+        }
+      ]
+    },
+    "local_press": {
+      "status": "OK",
+      "city": "Liverpool",
+      "articles": [
+        {
+          "media_source": "The Mirror",
+          "published_at_raw": "Sun, 29 Nov 2026 00:00:00 GMT",
+          "published_at_utc": "2026-11-29T00:00:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "7 players could miss Liverpool vs Everton after Andoni Iraola gives 'difficult' update",
+          "summary": "Everton host Liverpool in the Merseyside Derby on Sunday with Andoni Iraola's side aiming for four straight wins while the Toffees need to bounce back after a thrashing by Brentford ...",
+          "quotes": "« The important thing is when he comes back he comes with no pain so he can play as free as possible. » | « Tarky will be a miss because of his leadership and a lot of things he brings to the side, » | « So, we’ll miss him, but it’s the one position where we have got some cover – we’re not short there. » | « Cody is definitely not [available], » | « He did it in the last game against Germany... Normally I don't like to say timelines with injuries because every injury is different and some of them go quicker than others, but it wasn't a big injury. »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 677,
+          "text": "Andoni Iraola has more injury concerns than Everton (Image: Carl Recine/Getty Images)\nLiverpool will be without a clutch of players for the Merseyside Derby when they take on Everton on Sunday afternoon.\nThe Reds come into the derby in good form having followed up their 4-0 thrashing of Manchester United with a 3-0 win over Club Brugge in the Champions League in midweek. Liverpool will be big favourites, having won the last three derbies. Everton, meanwhile, have just one win from the last 10 derbies.\nEverton come into the match on the back of a 4-0 thrashing at the hands of Brentford on Monday and will need to be at their best to stop the in-form attacking trio of Alexander Isak, Bradley Barcola and Florian Wirtz.\nThe home side's chances may be helped by Liverpool's injury problems. The Reds will certainly be without Cody Gakpo , who picked up an injury on international duty. \"Cody is definitely not [available],\" Iraola confirmed on Friday. \"So we have to wait a little bit until the process goes on and he heals. This kind of injury is normally about two to three weeks.\nFOLLOW OUR LIVERPOOL FB PAGE! Latest Reds news and more on our dedicated Facebook page\nGet our comprehensive football coverage, with news, updates, opinions, analysis and everything that matters to you, straight to your inbox.\n\"He did it in the last game against Germany... Normally I don't like to say timelines with injuries because every injury is different and some of them go quicker than others, but it wasn't a big injury.\"\nThere was better news for Liverpool fans on Victor Munoz , who was forced off in the 3-0 win over Club Brugge in midweek, but could feature. “With Victor, I think the good news is that after assessing him, there is no disruption in the knee, everything is fine,\" Iraola said in his pre-match press conference.\n\"But he has a big knock. It’s a big knock. He hasn’t trained today but he wants to try tomorrow. We’ll see how the bruise is. But I cannot tell you right now.\"\nMake sure you don't miss the best Liverpool coverage by making the Daily Mirror one of your Google preferred sources .\nVictor Munoz picked up an injury against Club Brugge (Image: ANP via Getty Images)\nRyan Gravenberch is ruled out for Liverpool. “It’s going to be difficult [for Gravenberch]. I cannot say no because these kinds of injuries are difficult. They don’t look like a big thing but you have the pain, it doesn’t go. Sometimes it’s better, you don’t know why. The next day, you come and it’s worse. He is dealing with this situation, we are trying to help him.\n“The important thing is when he comes back he comes with no pain so he can play as free as possible.”\nLiverpool also have three long-term absentees, in Giovanni Leoni , Hugo Ekitike and Conor Bradley meaning six potentially unavailable players for the Reds in total.\nJames Tarkowski is suspended after being sent off vs Brentford (Image: Jacques Feeney/Getty Images)\nIn contrast, Everton don't have any reported injury worries, with just one player unavailable, albeit a significant one, with captain James Tarkowski suspended after being sent off in the 4-0 defeat by Brentford on Monday night.\n“Tarky will be a miss because of his leadership and a lot of things he brings to the side,” said David Moyes . “So, we’ll miss him, but it’s the one position where we have got some cover – we’re not short there.”\nMoyes wasn't keen to give away any other team news in his press conference. “We’ve got bits and pieces going on, which I’m sure everybody else has as well,\" he said cryptically.\nJoin our WhatsApp community and receive your daily dose of Mirror Football content. We also treat our community members to special offers, promotions, and adverts from us and our partners. If you don't like our community, you can check out any time you like. If you're curious, you can read our Privacy Notice.",
+          "url": "https://www.mirror.co.uk/sport/football/news/liverpool-everton-injury-news-gakpo-37925856",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "GOAL",
+          "published_at_raw": "Sat, 28 Nov 2026 10:00:00 GMT",
+          "published_at_utc": "2026-11-28T10:00:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Everton vs Liverpool Premier League game preview: Team news and injury latest",
+          "summary": "Where to watch Everton vs Liverpool in the Premier League on Sunday, November 29. Find the TV channel, kick-off time, team news, form and head-to-head record.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 441,
+          "text": "Everything you need to know about Premier League match between Everton and Liverpool, including probable starting XIs and the latest injury news.\nEverton will be without James Tarkowski, who is listed as suspended, and no injuries are currently reported in Moyes' squad.\nLiverpool have a longer absence list, with Hugo Ekitike, Giovanni Leoni, Conor Bradley, Cody Gakpo, Ryan Gravenberch and Vitezslav Jaros all injured. Projected XIs are not yet available, and updates will be added closer to kick-off.\nEverton host Liverpool at Hill Dickinson Stadium on Sunday in a Premier League Merseyside Derby. The game kicks off at 12:00 GMT.\nDavid Moyes' side arrive on the back of a heavy defeat. Brentford beat them 4-0 on Monday night, which ended a run of wins against Coventry City and Newcastle United.\nLiverpool come in with far better momentum. Andoni Iraola's team won 3-0 at Club Brugge in the Champions League on Wednesday, with Alexander Isak scoring twice.\nThat result followed a 4-0 home win over Manchester United in the league. Liverpool have now won three in a row after losses to Arsenal and Fenerbahce earlier this month.\nEverton sit ninth and Liverpool fourth, so the visitors carry the stronger league position into a fixture that rarely follows form. The derby also has fresh history in the new ground, where Liverpool won 2-1 in April.\nHere is how to watch the match, including the TV channel and live stream options.\nEverton have won three, drawn none and lost two of their last five games across all competitions. Their latest result was a 4-0 league defeat at Brentford on November 23. Before that they beat Coventry City 3-1 and won 1-0 at Newcastle United in the Premier League, then beat Newcastle 3-1 in the Carabao Cup. They have scored seven goals and conceded eight in that spell, and Arsenal beat them 2-0 on October 24.\nLiverpool have also won three and lost two, with no draws. Their most recent game was a 3-0 win at Club Brugge in the Champions League, and they beat Manchester United 4-0 three days earlier. They won 3-1 at Crystal Palace on November 8 and lost 3-2 to Fenerbahce in Europe on November 4. Liverpool have scored 12 and conceded five, with consecutive clean sheets in their last two matches.\nThe most recent meeting was a Premier League game on April 19, 2026, when Liverpool won 2-1 at Everton. Across the last five league meetings, Liverpool have won three, Everton one and one game was drawn. Liverpool have scored seven goals in those matches and Everton six.\nIn the Premier League table, Everton are ninth and Liverpool are fourth.",
+          "url": "https://www.goal.com/en-gb/news/everton-v-liverpool-preview-team-news-injury-latest/bltb8e3c8dd49a39470",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "ToffeeWeb",
+          "published_at_raw": "Sat, 28 Nov 2026 04:00:00 GMT",
+          "published_at_utc": "2026-11-28T04:00:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Everton and the Merseyside derby: It’s all in the mind",
+          "summary": "Everton have had to face some very good Liverpool teams, especially in the last decade. They have, by and large, managed to avoid defeat at home, losing 3 home derbies since the start of the 2016-17 ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 686,
+          "text": "Everton and Liverpool will meet again on Sunday, as Hill Dickinson Stadium hosts the first Merseyside derby of the season.\nLet’s not try to dress it up any differently. Everton’s record in this fixture is appalling. Liverpool have won 128 of these matches. Evertonians have had to experience so many lows as of late, and very few highs.\nThere’s been moments, of course. That superb performance and win under Sean Dyche in April 2024, the victory at Anfield in 2021, and that last-gasp James Tarkowski equaliser in the final derby at Goodison Park.\nBut the fact that those are about the only highlights for Everton in this fixture, dating back to the latter days of David Moyes’ first spell in charge, says enough.\nAnd it’s hardly like it was great in Moyes’ first stint, either. Everton won the derby just 4 times across those 11 years. It’s just a terrible, terrible record.\nAnd there’s been plenty of times when Everton have gone into the derby, if not as favourites, certainly in a good run of form, or with something to really aim for. As ever, the weight of expectation has just seemed too much for the Toffees to handle.\nThe temptation is to lay the blame for this all at Moyes’ door, but let’s face it, it’s not just a problem with him. An Everton team managed by Carlo Ancelotti went to Anfield and played a Liverpool team made up of kids and squad players in the FA Cup, and lost. Just last season, Everton went into the home Derby with the tantalising prospect of a European place right there to take. We know how that turned out.\nEverton have won just two of their last 31 Premier League games against Liverpool, and it all comes down to mentality.\nThis is where major questions can definitely be asked of Moyes, because really, his mentality in these kinds of games has rarely been as bullish and brave as Evertonians would have liked.\nBut it’s about the club, too. It’s about the players. It’s about having that confidence and desire and self-belief to overcome those mental hurdles.\nIt’s a self-fulfilling prophecy, to an extent, too. Every time Everton are on the end of a derby hammer blow, the confidence is chipped away at further still. It’s tough to get out of the cycle when there’s so much evidence to suggest Everton just don’t get the rub of the green, but get out of the cycle Everton must.\nIt has to start on the pitch, but it has to be helped by those off it, too. That’s the manager and his staff, but also the fans. There needs to be an intensity, which simply wasn’t there against Brentford, or in those meek defeats to Arsenal and Chelsea last month.\nEverton have had to face some very good Liverpool teams, especially in the last decade. They have, by and large, managed to avoid defeat at home, losing 3 home derbies since the start of the 2016-17 season.\nBut it’s time to have the belief to go and win it, to get one over on our rivals and enjoy having some bragging rights.\nIt’s doable, too. This is a strong Liverpool team but it is not a world class side. Andoni Iraola is an excellent manager, and Liverpool were decisive in dismissing Arne Slot and going and getting who they felt was the best available coach on the market. It’s that kind of decisive decision making that Everton have lacked in the past, and still lack now.\nBut Iraola’s side can be got at. They do give up chances, and they have not always been clinical. Keeping their attack quiet is going to be tough, but Everton can’t just focus on Liverpool’s strengths. That’s where Moyes has to get out of his own way, too.\nIt really is all in the mind, and it’s time to change this miserable derby record.\nSee – Can you top the ToffeeWeb table? Join Dixie60, ToffeeWeb’s free prediction game\nRead more – Everton v Liverpool: A statistical look back at 30 years of derby history",
+          "url": "https://www.toffeeweb.com/season/26-27/news/everton-and-the-merseyside-derby-its-all-in-the-mind/",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "TEAMtalk",
+          "published_at_raw": "Fri, 27 Nov 2026 03:54:00 GMT",
+          "published_at_utc": "2026-11-27T03:54:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Everton facing major decision as £13m star will do ‘everything’ to leave in January – report",
+          "summary": "Alcaraz, 23, joined Everton on an initial loan move from Flamengo in January 2025, before his signing was made permanent for around £13million (including add-ons) the following summer.",
+          "quotes": "« If it were up to Carlos Alcaraz, he would do everything possible to play for Racing next year. If Everton let him, »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 481,
+          "text": "Everton are not expected to be overly busy in the January transfer window, but face a big decision over the future of Charly Alcaraz , who is keen to leave the club and return to South America.\nThe Toffees have made signing a new striker and left-back their two major priorities, but with David Moyes having just 18 senior players in his squad, they are extremely reluctant to let anyone go.\nAlcaraz, 23, joined Everton on an initial loan move from Flamengo in January 2025, before his signing was made permanent for around £13million (including add-ons) the following summer.\nHe signed a contract until the summer of 2027 when joining, meaning his current deal expires at the end of this season. This puts Everton at risk of losing him on a free transfer.\nReports in the past few days have heavily linked Alcaraz with a return to his former side Racing Club, and now it has been suggested that he could take matters into his own hands to make the deal happen.\nAccording to Argentine journalist Gonzalo Cardozo, as cited by Sport Witness , Alcaraz is ready to re-join Racing, but control of his future does still lie with Everton.\n“If it were up to Carlos Alcaraz, he would do everything possible to play for Racing next year. If Everton let him,” he said.\nREAD NEXT – Man Utd: Jarrad Branthwaite ‘exit clause’ bombshell gives INEOS dream transfer boost\nSport Witness cover other reports from Argentina, which say that Racing Club may have to ‘rely’ on Alcaraz to facilitate the move.\nThey are limited in what they can do financially, and would likely only be able to afford a loan move, while Alcaraz’s wages also represent a significant hurdle.\nFrom Everton’s point of view, a loan deal makes little sense unless a sizeable fee is paid for it, given Alcaraz’s contract is expiring at the end of the season.\nThe only way around that could be if Alcaraz actually signs a new contract. If he were to agree to a one-year extension, that could mean Everton would be more open to a loan exit.\nBut a full sale is probably the most likely way Everton would consider letting Alcaraz go this winter.\nThere is some hope on that front, as the report says Alcaraz has been the subject of enquiries from Italy, Germany and Soain.\nBut with a paper thin squad, Everton would be taking a risk letting Alcaraz go, even if he has played just 13 minutes of Premier League football so far this term. An injury to fellow attacking midfielder Kiernan Dewsbury-Hall, for example, could see his playing time increase dramatically.\nREAD MORE – Richarlison reacts after learning Everton want to sign him after Tottenham decide January price-tag\nThe 23-year-old has put in some excellent performances for Everton in the past but now his future lies in the balance",
+          "url": "https://www.teamtalk.com/everton/major-decision-13m-star-do-everything-leave-in-january",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "ESPN United Kingdom",
+          "published_at_raw": "Fri, 27 Nov 2026 01:33:00 GMT",
+          "published_at_utc": "2026-11-27T01:33:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Everton vs Liverpool: TV channel, kick-off time (Sun Nov 29)",
+          "summary": "Where to watch Everton and Liverpool on TV and live stream in the UK, plus kick-off time, latest team news, injury updates and line-ups.",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 580,
+          "text": "The stage is set for the 249th Merseyside derby between Everton and Liverpool at the Hill Dickinson Stadium with the match kicking off at 12 p.m. GMT on Sunday.\nLiverpool are on a good run -- they defeated Manchester United in their previous league match and followed it up with a solid victory over Club Brugge in the UEFA Champions League . They are currently fourth in the Premier League with 21 points from 11 games and will be keen to move up in the standings while maintaining their dominance over their city rivals.\nMeanwhile, Everton endured a shocker against Brentford last weekend, suffering a 4-0 loss. David Moyes' team has been inconsistent so far this season, winning just four times, losing thrice and played out four draws. They are currently ninth with 16 points.\nHere's everything you need to know about the match:\nThe match will be available to watch on TNT Sports 1 in the UK, USA Network in the U.S., Star Sports in India, and Stan Sport in Australia.\nThe match will be available to stream on HBO Max in the UK, NBC Sports Digital in the U.S., Jio Hotstar in India, and Stan Sport in Australia.\nRyan Gravenberch , M: heel injury, DOUBT Víctor Muñoz, F: knock, DOUBT Hugo Ekitiké, F: achilles tendon injury, OUT Conor Bradley , D: knee injury, OUT Giovanni Leoni , D: cruciate ligament injury, OUT Cody Gakpo , F: muscle injury, DOUBT\nJordan Pickford Vitalii Mykolenko | Jarrad Branthwaite | Jake O'Brien | Merlin Röhl Harrison Armstrong |James Garner Tyrique George | Kiernan Dewsbury-Hall | Tyler Dibling Thierno Barry\nAlisson Becker Milos Kerkez | Virgil van Dijk | Jérémy Jacquet | Ronald Araújo Dominik Szoboszlai | Alexis Mac Allister Rio Ngumoha | Florian Wirtz | Bradley Barcola Alexander Isak\nFlorian Wirtz has six goals and two assists in his last five games for club and country. Alexander Isak scored twice in midweek and already has 10 goals for the season. Rio Ngumoha is among goals and assists in his last two games for the club. Bradley Barcola's finishing needs improving but he's also having his moments more consistently.\nAlthough Victor Muñoz and Cody Gakpo are injury doubts ahead of the match, there's a lot of optimism with Liverpool's attacking play. It took time for Andoni Iraola to make it work, and sure enough the attack has to deliver consistently, but he would be very happy to see Wirtz and Isak, his two most important players in the attack, making their impact in the last few games. Isak may not have scored against Manchester United in their previous game, but he was heavily involved in the attacking areas.\nAfter beating Manchester United at home and Club Brugge away, Iraola will be eager to make it three wins in three. A good performance again followed by a win against the derby rivals will be a proper statement to their rivals.\nEverton will be without their club captain and defensive mainstay James Tarkowski. He's suspended for the match after getting a red card against Brentford. Losing Tarkowski for a derby match and that too against a team who have been impressive in the attacking front will no doubt worry Moyes.\nAgainst Brentford, Everton struggled big time. They were poor in all areas and couldn't deal with Brentford's energy on the pitch. Moyes will want to make overall improvements and also hope that his players will find the derby motivation to go an extra mile.",
+          "url": "https://www.espn.co.uk/football/story/_/id/50609902/everton-vs-liverpool-channel-how-watch-uk-kickoff-live-stream-team-news-predicted-lineups",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "FootballFanCast",
+          "published_at_raw": "Thu, 26 Nov 2026 23:41:00 GMT",
+          "published_at_utc": "2026-11-26T23:41:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Everton player absolutely determined to leave after transfer meeting with club chief",
+          "summary": "Emilio is an experienced football journalist at Football FanCast with over six years of experience covering transfer news, the Premier League and the business of football. Since beginning his career ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 629,
+          "text": "Emilio is an experienced football journalist at Football FanCast with over six years of experience covering transfer news, the Premier League and the business of football. Since beginning his career in 2019, he has established himself as a knowledgeable voice in football journalism, providing insight into some of the game's biggest stories.\nAfter graduating with first-class honours from the University of Central Lancashire in 2019, Emilio began his journalism career at Snack Media, now part of Valnet. He has since written for several of the company's football publications, including Vital Football, The Transfer Tavern and Football FanCast.\nThroughout his career, Emilio has developed an extensive understanding of English football, building trusted relationships with industry contacts that help inform his reporting. His work combines transfer insight with an interest in the financial and commercial aspects of the modern game. Away from football journalism, Emilio enjoys travelling the world and spending time in the boxing ring.\nEverton 's next exit is shaping up to be a pretty obvious looking one, but on the pitch, an immediate response is needed.\nThe Toffees host Liverpool in Sunday’s Merseyside derby at Hill Dickinson Stadium, with the midday kick-off arriving after a bruising 4-0 defeat at Brentford on Monday.\nDavid Moyes also has to cope without James Tarkowski, whose red card against the Bees has left the captain suspended for the meeting with Everton’s fiercest rivals.\nLiverpool, meanwhile, arrive with their confidence soaring after beating Man United 4-0 and following that with a 3-0 Champions League victory at Club Brugge under Andoni Iraola.\nEverton hardly need reminding how painful this fixture can be, having lost last season’s home derby to a Virgil van Dijk winner in the 100th minute.\nThey have managed just two victories in their last 31 league derby meetings.\nThat makes concentration and composure essential, particularly with a reshuffle required in defence, while Moyes will also need his attacking players to offer enough to trouble Liverpool.\nAway from the derby preparations, however, a report from Argentina has raised another question about the future of a player struggling to force his way into the side.\nAs per El Intransigente , backing other reports this week , Racing Club president Diego Milito has spoken to Carlos Alcaraz about bringing the Everton midfielder back to Argentina for the 2027 season.\nThe outlet relays information from journalist Gonzalo Cardozo, who says Alcaraz is determined to make the return happen if Everton allow him to leave.\nRacing are looking at a loan, which would give them a route to reuniting with their former player without having to fund a permanent transfer.\nThat leaves Everton with the decisive say, because Racing’s interest and the player’s reported enthusiasm still need to be matched by an agreement between the clubs.\nThere is an emotional pull for Alcaraz, who developed at Racing before building a career that has taken him through Southampton, Juventus and Flamengo.\nHis first Racing spell produced 12 goals in 83 appearances, including the decisive strike against Boca Juniors in the 2022 Trofeo de Campeones final.\nThe report presents him as someone Milito believes could help Racing rebuild, combining familiarity with the club and experience gained in European football.\nFor now, though, this remains a proposed return, with Everton’s response to the loan idea set to determine whether those early conversations can become something more concrete.\nThe frustration for Everton is that Alcaraz has already shown he can make things happen, scoring twice and providing three assists in 16 appearances during his initial loan spell.\nHis opportunities have since dried up, with five Premier League appearances this season, all from the bench, which helps explain why a return to familiar surroundings might appeal.\nMoyes must decide whether he genuinely sees a role for those bursts of energy and",
+          "url": "https://www.footballfancast.com/everton-transfers-charly-alcaraz-january-racing-update/",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "BBC",
+          "published_at_raw": "Sun, 22 Nov 2026 14:45:00 GMT",
+          "published_at_utc": "2026-11-22T14:45:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Brentford hit Everton for four as Tarkowski sees red",
+          "summary": "A long weekend of Premier League action concludes tonight with Everton's trip south to face Brentford. A place in the top six is up for grabs for both sides.",
+          "quotes": "« Really high [rated performance] - it'll probably go a bit under the radar because of the sending off but 11 v 11 we were outstanding. We played with a tempo and a desire. » | « He's been excellent, growing all the time since I've been here. Finds himself in unnatural positions - we give him the freedom to go and roam and he's proving very difficult for the opposition to mark. » | « Long way to go. Onto Old Trafford on Saturday and we're really looking forward to it. » | « We've just got to put it behind us, try be as positive as we can, train hard and go into the next game firing. » | « We were still in with a chance at 2-0 down. We had a late chance in the first half so we thought what we wanted to do was keep a clean sheet really and you never know but it just never happened from us. »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 734,
+          "text": "We'll be back tomorrow with the return of the Champions League but if Premier League is your tipple then we're back to that on Friday.\nJanelt scores stunner as Brentford beat 10-man Everton\nHere's how that result leaves things in the Premier League table.\nBrentford up to sixth in the table. Everton miss the chance to move into the top five and instead drop to ninth.\nBrentford boss Keith Andrews speaking to Sky Sports:\n\"Really high [rated performance] - it'll probably go a bit under the radar because of the sending off but 11 v 11 we were outstanding. We played with a tempo and a desire.\"\nOn changes made tonight: \"Big impact, it's the nature of the game and the squad, We have the luxury of choosing from very good players. Some will be disappointed not to play more minutes but the reality is we need everybody. We want to be ambitious and so we do need everybody. The boys that came in tonight did really well.\"\nOn Keane Lewis-Potter: \"He's been excellent, growing all the time since I've been here. Finds himself in unnatural positions - we give him the freedom to go and roam and he's proving very difficult for the opposition to mark.\"\nOn playing against 10: \"We know what the other side feels like but I wanted to keep our habits, be professional, try to control the game and wait for the right openings.\n\"Each game is very different, very difficult. The expectation levels at this club have changed and regardless of the performance tonight the win to go sixth in the league and still questions about 'should they be doing better?' - I think people need to get real. I'm really happy with the group, the club and long may it continue.\n\"Long way to go. Onto Old Trafford on Saturday and we're really looking forward to it.\"\nEverton defender Jake O'Brien, speaking to Sky Sports: \"Honestly, it was just really bad from start to finish. A knock-on effect of bad decisions and mistakes and just cost us goals. It carried on from there really.\n\"There's no excuses really - we were really bad tonight. But I think we can just put this behind us, we know we're much better than this and we have really big games coming up, especially next week.\n\"We've just got to put it behind us, try be as positive as we can, train hard and go into the next game firing.\"\nOn half-time team talk: \"We were still in with a chance at 2-0 down. We had a late chance in the first half so we thought what we wanted to do was keep a clean sheet really and you never know but it just never happened from us.\"\nOn the opportunity to bounce back in the Merseyside derby: \"Tonight was a really bad game and we apologise to the fans that travelled but we think we can put this behind us and there'll be no better game to come in firing and change things around.\"\nJamie Carragher Former Liverpool defender on Sky Sports\nIt will be one of them where they have to forget about it and move on really quickly. Everton have the Merseyside derby early on Sunday.\nThey'll be really disappointed and upset - it was probably one of the worst performances from them this season - but on the main they've done quite well.\nFed up with Moyes and his inability to fire up his players. Started super slow and got worse. Prove me wrong Sunday, Moyes.\nThe debate around the red card will rumble on - James Tarkowski's first ever Premier League sending off - but ultimately Everton were not good enough tonight.\nThey were already 2-0 down when the red card happened and never looked like getting back into it.\nEverton boss David Moyes, speaking to BBC Match of the Day: \"We didn't play well enough and Brentford did so, we have no complaints and they thoroughly deserved to win.\"\nOn being 2-0 down early in the game: \"We could have been much better. With two shots, both deflected in and took the goalkeeper the wrong way, and the third goal was a worldie outside the box. We could use them as excuses but there's no excuses tonight.\n\"The performance was way below the standards we've set and the way we've been playing recently.\n\"We just",
+          "url": "https://www.bbc.com/sport/football/live/c64gnwyv7kvjt",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        }
+      ]
+    }
+  },
+  "away": {
+    "team_id": 8650,
+    "name": "Liverpool",
+    "canonical_press_name": "Liverpool",
+    "coach": {
+      "current_name": "Andoni Iraola",
+      "matches_in_comp": 11,
+      "record_in_comp": "6W-3D-2L",
+      "piste_7_new_coach_active": false,
+      "coach_history": [
+        {
+          "season": "2026/2027",
+          "coach_name": "Andoni Iraola",
+          "league": "Premier League",
+          "wins": 6,
+          "draws": 3,
+          "losses": 2,
+          "points_per_game": 1.91,
+          "win_pct": 0.55
+        },
+        {
+          "season": "2025/2026",
+          "coach_name": "Arne Slot",
+          "league": "Premier League",
+          "wins": 17,
+          "draws": 9,
+          "losses": 12,
+          "points_per_game": 1.58,
+          "win_pct": 0.45
+        },
+        {
+          "season": "2024/2025",
+          "coach_name": "Arne Slot",
+          "league": "Premier League",
+          "wins": 25,
+          "draws": 9,
+          "losses": 4,
+          "points_per_game": 2.21,
+          "win_pct": 0.66
+        },
+        {
+          "season": "2023/2024",
+          "coach_name": "Jürgen Klopp",
+          "league": "Premier League",
+          "wins": 24,
+          "draws": 10,
+          "losses": 4,
+          "points_per_game": 2.16,
+          "win_pct": 0.63
+        },
+        {
+          "season": "2022/2023",
+          "coach_name": "Jürgen Klopp",
+          "league": "Premier League",
+          "wins": 19,
+          "draws": 10,
+          "losses": 9,
+          "points_per_game": 1.76,
+          "win_pct": 0.5
+        }
+      ]
+    },
+    "rest_and_fatigue_piste_5": {
+      "hours_since_last_match_all_comps": 88.0,
+      "last_match_all_comps": {
+        "match_id": "6106294",
+        "competition": "Champions League",
+        "utc_time": "2026-11-25T20:00:00Z",
+        "is_home": false,
+        "opponent": "Club Brugge",
+        "score": "0 - 3"
+      },
+      "under_96h": true,
+      "recent_14d_matches_count": 2,
+      "line_by_line_minutes_last_midweek": {
+        "applicable": true,
+        "defense_midfield_starters_mins": [
+          {
+            "player_id": 319784,
+            "name": "Alisson Becker",
+            "line": "gk",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 966018,
+            "name": "Jeremie Frimpong",
+            "line": "def",
+            "minutes_played": 73
+          },
+          {
+            "player_id": 921253,
+            "name": "Ronald Araujo",
+            "line": "def",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 1473534,
+            "name": "Jérémy Jacquet",
+            "line": "def",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 1195281,
+            "name": "Miloš Kerkez",
+            "line": "def",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 846005,
+            "name": "Dominik Szoboszlai",
+            "line": "mid",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 1436258,
+            "name": "Trey Nyoni",
+            "line": "mid",
+            "minutes_played": 73
+          }
+        ],
+        "attack_starters_mins": [
+          {
+            "player_id": 1553105,
+            "name": "Víctor Muñoz",
+            "line": "att",
+            "minutes_played": 42
+          },
+          {
+            "player_id": 1152455,
+            "name": "Florian Wirtz",
+            "line": "att",
+            "minutes_played": 90
+          },
+          {
+            "player_id": 1297165,
+            "name": "Bradley Barcola",
+            "line": "att",
+            "minutes_played": 86
+          },
+          {
+            "player_id": 690107,
+            "name": "Alexander Isak",
+            "line": "att",
+            "minutes_played": 86
+          }
+        ]
+      }
+    },
+    "season_splits": {
+      "home": {
+        "n": 6,
+        "wdl": "2 - 2 - 2",
+        "win_pct": "33 %",
+        "points_total": 8,
+        "points_per_match": 1.33,
+        "goals": "8 : 6",
+        "avg_gf": 1.33,
+        "avg_ga": 1.0,
+        "btts": "17 %",
+        "cs": "50 %",
+        "fts": "50 %",
+        "h1_goals": "4 : 2",
+        "h1_gf_avg": 0.67,
+        "h1_ga_avg": 0.33,
+        "h1_any": "67 %",
+        "h1_sc_conc": "33 % / 33 %",
+        "h2_goals": "4 : 4",
+        "h2_gf_avg": 0.67,
+        "h2_ga_avg": 0.67,
+        "h2_any": "50 %",
+        "h2_sc_conc": "33 % / 33 %",
+        "gf_dist": {
+          "0": "50 %",
+          "1": "0 %",
+          "2": "33 %",
+          "3": "0 %",
+          "4+": "17 %"
+        },
+        "ga_dist": {
+          "0": "50 %",
+          "1": "17 %",
+          "2": "17 %",
+          "3+": "17 %"
+        },
+        "corners_avg_for_against": [
+          6.5,
+          5.0
+        ],
+        "big_chances_avg_for_against": [
+          2.67,
+          2.0
+        ],
+        "yellows_avg": 1.83,
+        "reds_total": 1,
+        "fouls_avg": 14.83
+      },
+      "away": {
+        "n": 5,
+        "wdl": "4 - 1 - 0",
+        "win_pct": "80 %",
+        "points_total": 13,
+        "points_per_match": 2.6,
+        "goals": "10 : 4",
+        "avg_gf": 2.0,
+        "avg_ga": 0.8,
+        "btts": "60 %",
+        "cs": "40 %",
+        "fts": "0 %",
+        "h1_goals": "3 : 2",
+        "h1_gf_avg": 0.6,
+        "h1_ga_avg": 0.4,
+        "h1_any": "80 %",
+        "h1_sc_conc": "40 % / 40 %",
+        "h2_goals": "7 : 2",
+        "h2_gf_avg": 1.4,
+        "h2_ga_avg": 0.4,
+        "h2_any": "80 %",
+        "h2_sc_conc": "80 % / 40 %",
+        "gf_dist": {
+          "0": "0 %",
+          "1": "20 %",
+          "2": "60 %",
+          "3": "20 %",
+          "4+": "0 %"
+        },
+        "ga_dist": {
+          "0": "40 %",
+          "1": "40 %",
+          "2": "20 %",
+          "3+": "0 %"
+        },
+        "corners_avg_for_against": [
+          5.6,
+          3.2
+        ],
+        "big_chances_avg_for_against": [
+          2.0,
+          2.2
+        ],
+        "yellows_avg": 3.0,
+        "reds_total": 0,
+        "fouls_avg": 14.4
+      },
+      "total": {
+        "n": 11,
+        "wdl": "6 - 3 - 2",
+        "win_pct": "55 %",
+        "points_total": 21,
+        "points_per_match": 1.91,
+        "goals": "18 : 10",
+        "avg_gf": 1.64,
+        "avg_ga": 0.91,
+        "btts": "36 %",
+        "cs": "45 %",
+        "fts": "27 %",
+        "h1_goals": "7 : 4",
+        "h1_gf_avg": 0.64,
+        "h1_ga_avg": 0.36,
+        "h1_any": "73 %",
+        "h1_sc_conc": "36 % / 36 %",
+        "h2_goals": "11 : 6",
+        "h2_gf_avg": 1.0,
+        "h2_ga_avg": 0.55,
+        "h2_any": "64 %",
+        "h2_sc_conc": "55 % / 36 %",
+        "gf_dist": {
+          "0": "27 %",
+          "1": "9 %",
+          "2": "45 %",
+          "3": "9 %",
+          "4+": "9 %"
+        },
+        "ga_dist": {
+          "0": "45 %",
+          "1": "27 %",
+          "2": "18 %",
+          "3+": "9 %"
+        },
+        "corners_avg_for_against": [
+          6.09,
+          4.18
+        ],
+        "big_chances_avg_for_against": [
+          2.36,
+          2.09
+        ],
+        "yellows_avg": 2.36,
+        "reds_total": 1,
+        "fouls_avg": 14.64
+      }
+    },
+    "causal_facts_auto": [
+      {
+        "team": "Liverpool (Ext.)",
+        "num": "5",
+        "fact": "matchs (ext.) de suite en marquant",
+        "why": "Pourquoi : adv. récents : AFC Bournemouth, Brentford, Crystal Palace ; 2.0 gr. occ. créées/m vs 2.2 subies/m ; 2 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Liverpool (Ext.)",
+        "num": "4/5",
+        "fact": "matchs (ext.) avec but en 1re mi-temps (3 M : 2 E)",
+        "why": "Pourquoi : adv. récents : AFC Bournemouth, Brentford, Crystal Palace ; 2.0 gr. occ. créées/m vs 2.2 subies/m ; 2 carton(s) rouge(s) inclus ; croiser avec gardien et onze H-1."
+      },
+      {
+        "team": "Liverpool (Ext.)",
+        "num": "7/10",
+        "fact": "buts marqués (ext.) en 2e mi-temps (3 en 1re MT)",
+        "why": "Pourquoi : montée de pression après la pause et impact du banc ; attention aux 2 but(s) encaissé(s) en 1re MT."
+      },
+      {
+        "team": "Liverpool",
+        "num": "7.8",
+        "fact": "corners obtenus/m sur 6 matchs (4.0 concédés/m)",
+        "why": "Pourquoi : attaque par les ailes ou bloc bas subissant des centres (Piste 15)."
+      }
+    ],
+    "venue_halftime_scores_history": [
+      {
+        "match_id": "5795371",
+        "utc_time": "2026-08-23T15:30:00.000Z",
+        "opponent": "Newcastle United",
+        "ht_score": "0 - 1",
+        "ft_score": "2 - 2"
+      },
+      {
+        "match_id": "5795441",
+        "utc_time": "2026-09-04T19:00:00.000Z",
+        "opponent": "Ipswich Town",
+        "ht_score": "2 - 0",
+        "ft_score": "2 - 0"
+      },
+      {
+        "match_id": "5795455",
+        "utc_time": "2026-09-20T13:00:00.000Z",
+        "opponent": "AFC Bournemouth",
+        "ht_score": "0 - 0",
+        "ft_score": "1 - 0"
+      },
+      {
+        "match_id": "5795476",
+        "utc_time": "2026-10-17T14:00:00.000Z",
+        "opponent": "Brentford",
+        "ht_score": "0 - 1",
+        "ft_score": "2 - 1"
+      },
+      {
+        "match_id": "5795507",
+        "utc_time": "2026-11-08T14:00:00.000Z",
+        "opponent": "Crystal Palace",
+        "ht_score": "1 - 0",
+        "ft_score": "3 - 1"
+      }
+    ],
+    "last_5_league_matches": [
+      {
+        "tag": "M-1",
+        "match_id": "5795521",
+        "utc_time": "2026-11-22T16:30:00.000Z",
+        "is_home": true,
+        "opponent": "Manchester United",
+        "ht_score": "2 - 0",
+        "ft_score": "4 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "3-4-2-1",
+        "xg_for": 4.35,
+        "xg_against": 0.65,
+        "xgot_for": 3.68,
+        "xgot_against": 0.32,
+        "big_chances_for": 9,
+        "big_chances_against": 0,
+        "shots_total_for_against": [
+          28,
+          10
+        ],
+        "shots_on_target_for_against": [
+          11,
+          3
+        ],
+        "shots_blocked_for_against": [
+          10,
+          2
+        ],
+        "corners_for_against": [
+          15,
+          5
+        ],
+        "red_cards_for_against": [
+          0,
+          1
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Alisson Becker",
+          "saves": 4,
+          "goals_prevented": 0.32
+        },
+        "minute_events_summary": [
+          "8' Rouge Adv.: Leny Yoro",
+          "10' But Équipe: Dominik Szoboszlai",
+          "13' But Équipe: Florian Wirtz",
+          "66' But Équipe: Rio Ngumoha",
+          "82' But Équipe: Víctor Muñoz"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-2",
+        "match_id": "5795507",
+        "utc_time": "2026-11-08T14:00:00.000Z",
+        "is_home": false,
+        "opponent": "Crystal Palace",
+        "ht_score": "1 - 0",
+        "ft_score": "3 - 1",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "3-4-2-1",
+        "xg_for": 2.65,
+        "xg_against": 2.6,
+        "xgot_for": 2.17,
+        "xgot_against": 2.54,
+        "big_chances_for": 5,
+        "big_chances_against": 5,
+        "shots_total_for_against": [
+          20,
+          19
+        ],
+        "shots_on_target_for_against": [
+          8,
+          7
+        ],
+        "shots_blocked_for_against": [
+          4,
+          5
+        ],
+        "corners_for_against": [
+          7,
+          4
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          1
+        ],
+        "goalkeeper": {
+          "name": "Alisson Becker",
+          "saves": 6,
+          "goals_prevented": 1.54
+        },
+        "minute_events_summary": [
+          "40' But Équipe: Alexis Mac Allister",
+          "54' But Équipe: Florian Wirtz",
+          "89' But Équipe: Alexander Isak",
+          "90 + 5' But Adv.: Edward Nketiah (Pen.)"
+        ],
+        "suspect_flag": true
+      },
+      {
+        "tag": "M-3",
+        "match_id": "5795501",
+        "utc_time": "2026-11-01T16:30:00.000Z",
+        "is_home": true,
+        "opponent": "Arsenal",
+        "ht_score": "0 - 1",
+        "ft_score": "0 - 1",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 1.05,
+        "xg_against": 0.98,
+        "xgot_for": 0.0,
+        "xgot_against": 1.44,
+        "big_chances_for": 1,
+        "big_chances_against": 2,
+        "shots_total_for_against": [
+          17,
+          10
+        ],
+        "shots_on_target_for_against": [
+          0,
+          3
+        ],
+        "shots_blocked_for_against": [
+          9,
+          3
+        ],
+        "corners_for_against": [
+          7,
+          4
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Alisson Becker",
+          "saves": 2,
+          "goals_prevented": 0.44
+        },
+        "minute_events_summary": [
+          "16' But Adv.: Kai Havertz"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-4",
+        "match_id": "5795492",
+        "utc_time": "2026-10-25T14:00:00.000Z",
+        "is_home": true,
+        "opponent": "Brighton & Hove Albion",
+        "ht_score": "2 - 0",
+        "ft_score": "2 - 0",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 1.2,
+        "xg_against": 1.32,
+        "xgot_for": 1.25,
+        "xgot_against": 0.09,
+        "big_chances_for": 1,
+        "big_chances_against": 1,
+        "shots_total_for_against": [
+          13,
+          17
+        ],
+        "shots_on_target_for_against": [
+          4,
+          1
+        ],
+        "shots_blocked_for_against": [
+          3,
+          7
+        ],
+        "corners_for_against": [
+          4,
+          2
+        ],
+        "red_cards_for_against": [
+          0,
+          0
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Alisson Becker",
+          "saves": 1,
+          "goals_prevented": 0.09
+        },
+        "minute_events_summary": [
+          "17' But Équipe: Pascal Groß (CSC)",
+          "21' But Équipe: Alexander Isak"
+        ],
+        "suspect_flag": false
+      },
+      {
+        "tag": "M-5",
+        "match_id": "5795476",
+        "utc_time": "2026-10-17T14:00:00.000Z",
+        "is_home": false,
+        "opponent": "Brentford",
+        "ht_score": "0 - 1",
+        "ft_score": "2 - 1",
+        "formation_team": "4-2-3-1",
+        "formation_opp": "4-2-3-1",
+        "xg_for": 1.64,
+        "xg_against": 0.88,
+        "xgot_for": 1.23,
+        "xgot_against": 1.17,
+        "big_chances_for": 1,
+        "big_chances_against": 2,
+        "shots_total_for_against": [
+          21,
+          10
+        ],
+        "shots_on_target_for_against": [
+          5,
+          2
+        ],
+        "shots_blocked_for_against": [
+          4,
+          4
+        ],
+        "corners_for_against": [
+          9,
+          3
+        ],
+        "red_cards_for_against": [
+          0,
+          2
+        ],
+        "penalties_for_against": [
+          0,
+          0
+        ],
+        "goalkeeper": {
+          "name": "Alisson Becker",
+          "saves": 1,
+          "goals_prevented": 0.17
+        },
+        "minute_events_summary": [
+          "44' But Adv.: Keane Lewis-Potter",
+          "45 + 8' Rouge Adv.: Yehor Yarmoliuk",
+          "62' But Équipe: Víctor Muñoz",
+          "70' But Équipe: Alexander Isak",
+          "90 + 2' Rouge Adv.: Vitaly Janelt"
+        ],
+        "suspect_flag": true
+      }
+    ],
+    "pressure_summary_last_5_6": {
+      "matches_analyzed": 6,
+      "matches": [
+        {
+          "match_id": "5795472",
+          "venue": "Dom.",
+          "opponent": "Manchester City",
+          "score": "0 - 3",
+          "h1_team_vs_opp": [
+            28.2,
+            22.5
+          ],
+          "h2_team_vs_opp": [
+            26.5,
+            55.1
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 32.0,
+              "opp_pressure": 0.0,
+              "intensity": 27.4
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 21.7,
+              "opp_pressure": 22.4,
+              "intensity": 34.6
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 30.9,
+              "opp_pressure": 45.3,
+              "intensity": 57.1
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 50.8,
+              "opp_pressure": 34.5,
+              "intensity": 64.4
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 18.5,
+              "opp_pressure": 66.0,
+              "intensity": 71.1
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 10.3,
+              "opp_pressure": 64.8,
+              "intensity": 63.3
+            }
+          ],
+          "red_cards": {
+            "home_min": 62,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795476",
+          "venue": "Ext.",
+          "opponent": "Brentford",
+          "score": "2 - 1",
+          "h1_team_vs_opp": [
+            34.8,
+            26.7
+          ],
+          "h2_team_vs_opp": [
+            58.5,
+            24.0
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 28.4,
+              "opp_pressure": 13.5,
+              "intensity": 33.2
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 48.7,
+              "opp_pressure": 25.0,
+              "intensity": 57.3
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 27.2,
+              "opp_pressure": 41.7,
+              "intensity": 54.1
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 63.6,
+              "opp_pressure": 29.6,
+              "intensity": 67.9
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 86.8,
+              "opp_pressure": 9.8,
+              "intensity": 83.4
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 25.1,
+              "opp_pressure": 32.5,
+              "intensity": 44.0
+            }
+          ],
+          "red_cards": {
+            "home_min": 45,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795492",
+          "venue": "Dom.",
+          "opponent": "Brighton & Hove Albion",
+          "score": "2 - 0",
+          "h1_team_vs_opp": [
+            42.5,
+            30.9
+          ],
+          "h2_team_vs_opp": [
+            26.2,
+            46.9
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 24.0,
+              "opp_pressure": 16.3,
+              "intensity": 33.4
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 63.2,
+              "opp_pressure": 34.3,
+              "intensity": 75.2
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 40.3,
+              "opp_pressure": 42.2,
+              "intensity": 61.9
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 39.2,
+              "opp_pressure": 46.8,
+              "intensity": 68.6
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 22.5,
+              "opp_pressure": 47.3,
+              "intensity": 54.7
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 17.0,
+              "opp_pressure": 46.7,
+              "intensity": 49.9
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795501",
+          "venue": "Dom.",
+          "opponent": "Arsenal",
+          "score": "0 - 1",
+          "h1_team_vs_opp": [
+            35.3,
+            23.1
+          ],
+          "h2_team_vs_opp": [
+            42.7,
+            22.4
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 1.7,
+              "opp_pressure": 14.7,
+              "intensity": 13.5
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 34.8,
+              "opp_pressure": 51.9,
+              "intensity": 64.7
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 69.2,
+              "opp_pressure": 2.7,
+              "intensity": 63.3
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 49.5,
+              "opp_pressure": 12.8,
+              "intensity": 49.4
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 21.7,
+              "opp_pressure": 36.9,
+              "intensity": 45.8
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 56.8,
+              "opp_pressure": 17.4,
+              "intensity": 58.1
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795507",
+          "venue": "Ext.",
+          "opponent": "Crystal Palace",
+          "score": "3 - 1",
+          "h1_team_vs_opp": [
+            46.7,
+            32.7
+          ],
+          "h2_team_vs_opp": [
+            29.0,
+            43.2
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 54.2,
+              "opp_pressure": 17.1,
+              "intensity": 57.3
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 29.8,
+              "opp_pressure": 31.4,
+              "intensity": 47.0
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 56.0,
+              "opp_pressure": 49.6,
+              "intensity": 71.3
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 43.8,
+              "opp_pressure": 36.2,
+              "intensity": 59.0
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 10.2,
+              "opp_pressure": 38.0,
+              "intensity": 40.8
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 33.1,
+              "opp_pressure": 55.5,
+              "intensity": 66.5
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": null
+          }
+        },
+        {
+          "match_id": "5795521",
+          "venue": "Dom.",
+          "opponent": "Manchester United",
+          "score": "4 - 0",
+          "h1_team_vs_opp": [
+            68.5,
+            12.1
+          ],
+          "h2_team_vs_opp": [
+            74.5,
+            14.0
+          ],
+          "blocks_15m": [
+            {
+              "block": "1–15'",
+              "team_pressure": 62.3,
+              "opp_pressure": 13.9,
+              "intensity": 60.8
+            },
+            {
+              "block": "16–30'",
+              "team_pressure": 71.6,
+              "opp_pressure": 5.7,
+              "intensity": 68.2
+            },
+            {
+              "block": "31–45'",
+              "team_pressure": 71.5,
+              "opp_pressure": 16.7,
+              "intensity": 71.8
+            },
+            {
+              "block": "46–60'",
+              "team_pressure": 70.6,
+              "opp_pressure": 16.7,
+              "intensity": 70.5
+            },
+            {
+              "block": "61–75'",
+              "team_pressure": 77.2,
+              "opp_pressure": 2.1,
+              "intensity": 73.4
+            },
+            {
+              "block": "76–90+'",
+              "team_pressure": 75.6,
+              "opp_pressure": 23.2,
+              "intensity": 75.6
+            }
+          ],
+          "red_cards": {
+            "home_min": null,
+            "away_min": 8
+          }
+        }
+      ],
+      "piste_19_post_score_behavior": {
+        "after_conceding_first": [
+          "vs Manchester City (0-3, 1er but encaissé 65')",
+          "vs Brentford (2-1, 1er but encaissé 44')",
+          "vs Arsenal (0-1, 1er but encaissé 16')"
+        ],
+        "when_leading_by_2_plus": [
+          "vs Brighton & Hove Albion (menant +2 à la 21', final 2-0)",
+          "vs Crystal Palace (menant +2 à la 54', final 3-1)",
+          "vs Manchester United (menant +2 à la 13', final 4-0)"
+        ]
+      }
+    },
+    "game_phase_breakdown_season": {
+      "matches_with_shotmap": 11,
+      "attack": {
+        "open_play_and_fastbreak": {
+          "goals": 14,
+          "shots": 137,
+          "xg": 14.32,
+          "xgot": 13.45,
+          "goal_share_pct": 77.8
+        },
+        "set_pieces": {
+          "goals": 2,
+          "shots": 50,
+          "xg": 5.08,
+          "xgot": 3.41,
+          "goal_share_pct": 11.1
+        },
+        "penalties": {
+          "goals": 1,
+          "shots": 1,
+          "xg": 0.79,
+          "xgot": 0.99,
+          "goal_share_pct": 5.6
+        },
+        "own_goals": {
+          "goals": 1,
+          "goal_share_pct": 5.6
+        }
+      },
+      "defense": {
+        "open_play_and_fastbreak": {
+          "goals": 8,
+          "shots": 107,
+          "xg": 10.39,
+          "xgot": 9.48,
+          "goal_share_pct": 80.0
+        },
+        "set_pieces": {
+          "goals": 0,
+          "shots": 30,
+          "xg": 1.85,
+          "xgot": 0.75,
+          "goal_share_pct": 0.0
+        },
+        "penalties": {
+          "goals": 2,
+          "shots": 2,
+          "xg": 1.58,
+          "xgot": 1.65,
+          "goal_share_pct": 20.0
+        },
+        "own_goals": {
+          "goals": 0,
+          "goal_share_pct": 0.0
+        }
+      },
+      "unknown_situations": [],
+      "goals_accounting_check": {
+        "gf_records": 18,
+        "gf_shotmap": 18,
+        "ga_records": 10,
+        "ga_shotmap": 10,
+        "exact_match": true
+      }
+    },
+    "piste_21b_shooting_form": {
+      "window": "last_5_league",
+      "per_match": [
+        {
+          "tag": "M-1",
+          "match_id": "5795521",
+          "opponent": "Manchester United",
+          "shots": 28,
+          "on_target": 21,
+          "xg_pre_shot": 4.35,
+          "xgot_post_shot": 3.68,
+          "goals": 4,
+          "shot_quality_delta": -0.66,
+          "conversion_delta": 0.32
+        },
+        {
+          "tag": "M-2",
+          "match_id": "5795507",
+          "opponent": "Crystal Palace",
+          "shots": 20,
+          "on_target": 12,
+          "xg_pre_shot": 2.65,
+          "xgot_post_shot": 2.17,
+          "goals": 3,
+          "shot_quality_delta": -0.47,
+          "conversion_delta": 0.83
+        },
+        {
+          "tag": "M-3",
+          "match_id": "5795501",
+          "opponent": "Arsenal",
+          "shots": 17,
+          "on_target": 9,
+          "xg_pre_shot": 1.05,
+          "xgot_post_shot": 0.0,
+          "goals": 0,
+          "shot_quality_delta": -1.05,
+          "conversion_delta": 0.0
+        },
+        {
+          "tag": "M-4",
+          "match_id": "5795492",
+          "opponent": "Brighton & Hove Albion",
+          "shots": 13,
+          "on_target": 7,
+          "xg_pre_shot": 1.2,
+          "xgot_post_shot": 1.25,
+          "goals": 1,
+          "shot_quality_delta": 0.05,
+          "conversion_delta": -0.25
+        },
+        {
+          "tag": "M-5",
+          "match_id": "5795476",
+          "opponent": "Brentford",
+          "shots": 21,
+          "on_target": 9,
+          "xg_pre_shot": 1.64,
+          "xgot_post_shot": 1.23,
+          "goals": 2,
+          "shot_quality_delta": -0.41,
+          "conversion_delta": 0.77
+        }
+      ],
+      "aggregate": {
+        "shots": 99,
+        "on_target": 58,
+        "xg_pre_shot": 10.88,
+        "xgot_post_shot": 8.34,
+        "goals": 10,
+        "shot_quality_delta": -2.55,
+        "conversion_delta": 1.66
+      },
+      "top_clinical_shooters": [
+        {
+          "player_id": 1553105,
+          "name": "Víctor Muñoz",
+          "shots": 5,
+          "on_target": 4,
+          "xg": 0.75,
+          "xgot": 1.22,
+          "goals": 2,
+          "delta_xgot_minus_xg": 0.47,
+          "delta_goals_minus_xg": 1.25
+        },
+        {
+          "player_id": 1152455,
+          "name": "Florian Wirtz",
+          "shots": 11,
+          "on_target": 9,
+          "xg": 1.09,
+          "xgot": 1.26,
+          "goals": 2,
+          "delta_xgot_minus_xg": 0.17,
+          "delta_goals_minus_xg": 0.91
+        },
+        {
+          "player_id": 846005,
+          "name": "Dominik Szoboszlai",
+          "shots": 9,
+          "on_target": 5,
+          "xg": 0.46,
+          "xgot": 0.88,
+          "goals": 1,
+          "delta_xgot_minus_xg": 0.42,
+          "delta_goals_minus_xg": 0.54
+        }
+      ],
+      "top_wasteful_shooters": [
+        {
+          "player_id": 1297165,
+          "name": "Bradley Barcola",
+          "shots": 12,
+          "on_target": 3,
+          "xg": 1.82,
+          "xgot": 0.0,
+          "goals": 0,
+          "delta_xgot_minus_xg": -1.82,
+          "delta_goals_minus_xg": -1.82
+        },
+        {
+          "player_id": 921253,
+          "name": "Ronald Araujo",
+          "shots": 5,
+          "on_target": 4,
+          "xg": 1.05,
+          "xgot": 0.49,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.56,
+          "delta_goals_minus_xg": -1.05
+        },
+        {
+          "player_id": 806552,
+          "name": "Cody Gakpo",
+          "shots": 7,
+          "on_target": 5,
+          "xg": 0.6,
+          "xgot": 0.29,
+          "goals": 0,
+          "delta_xgot_minus_xg": -0.31,
+          "delta_goals_minus_xg": -0.6
+        }
+      ]
+    },
+    "tactical_and_1v1_duels_last_3": {
+      "formation_frequent": "4-2-3-1",
+      "key_attackers_creators": [
+        {
+          "player_id": 1152455,
+          "name": "Florian Wirtz",
+          "position": "mid",
+          "mins": 261,
+          "chances_created": 11,
+          "xa": 1.28,
+          "successful_dribbles": 3,
+          "was_fouled": 3,
+          "dispossessed": 3,
+          "dribbled_past": 4,
+          "ground_duels_won": 7,
+          "fouls_committed": 6,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 846005,
+          "name": "Dominik Szoboszlai",
+          "position": "mid",
+          "mins": 191,
+          "chances_created": 10,
+          "xa": 0.69,
+          "successful_dribbles": 2,
+          "was_fouled": 1,
+          "dispossessed": 2,
+          "dribbled_past": 2,
+          "ground_duels_won": 4,
+          "fouls_committed": 1,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1597668,
+          "name": "Rio Ngumoha",
+          "position": "att",
+          "mins": 115,
+          "chances_created": 4,
+          "xa": 1.14,
+          "successful_dribbles": 5,
+          "was_fouled": 2,
+          "dispossessed": 1,
+          "dribbled_past": 1,
+          "ground_duels_won": 8,
+          "fouls_committed": 2,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 690107,
+          "name": "Alexander Isak",
+          "position": "att",
+          "mins": 264,
+          "chances_created": 1,
+          "xa": 0.19,
+          "successful_dribbles": 4,
+          "was_fouled": 5,
+          "dispossessed": 2,
+          "dribbled_past": 2,
+          "ground_duels_won": 11,
+          "fouls_committed": 3,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1297165,
+          "name": "Bradley Barcola",
+          "position": "att",
+          "mins": 231,
+          "chances_created": 5,
+          "xa": 0.8,
+          "successful_dribbles": 4,
+          "was_fouled": 1,
+          "dispossessed": 4,
+          "dribbled_past": 2,
+          "ground_duels_won": 11,
+          "fouls_committed": 5,
+          "yellow_cards": 3,
+          "red_cards": 0
+        }
+      ],
+      "key_defenders_pivots": [
+        {
+          "player_id": 1473534,
+          "name": "Jérémy Jacquet",
+          "position": "def",
+          "mins": 270,
+          "chances_created": 4,
+          "xa": 0.11,
+          "successful_dribbles": 0,
+          "was_fouled": 3,
+          "dispossessed": 2,
+          "dribbled_past": 1,
+          "ground_duels_won": 12,
+          "fouls_committed": 4,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1152455,
+          "name": "Florian Wirtz",
+          "position": "mid",
+          "mins": 261,
+          "chances_created": 11,
+          "xa": 1.28,
+          "successful_dribbles": 3,
+          "was_fouled": 3,
+          "dispossessed": 3,
+          "dribbled_past": 4,
+          "ground_duels_won": 7,
+          "fouls_committed": 6,
+          "yellow_cards": 0,
+          "red_cards": 0
+        },
+        {
+          "player_id": 1195281,
+          "name": "Miloš Kerkez",
+          "position": "def",
+          "mins": 261,
+          "chances_created": 3,
+          "xa": 0.26,
+          "successful_dribbles": 1,
+          "was_fouled": 5,
+          "dispossessed": 1,
+          "dribbled_past": 2,
+          "ground_duels_won": 10,
+          "fouls_committed": 5,
+          "yellow_cards": 1,
+          "red_cards": 0
+        },
+        {
+          "player_id": 831489,
+          "name": "Alexis Mac Allister",
+          "position": "mid",
+          "mins": 252,
+          "chances_created": 3,
+          "xa": 0.25,
+          "successful_dribbles": 3,
+          "was_fouled": 2,
+          "dispossessed": 0,
+          "dribbled_past": 0,
+          "ground_duels_won": 10,
+          "fouls_committed": 5,
+          "yellow_cards": 2,
+          "red_cards": 0
+        },
+        {
+          "player_id": 921253,
+          "name": "Ronald Araujo",
+          "position": "def",
+          "mins": 255,
+          "chances_created": 0,
+          "xa": 0.26,
+          "successful_dribbles": 1,
+          "was_fouled": 2,
+          "dispossessed": 0,
+          "dribbled_past": 0,
+          "ground_duels_won": 6,
+          "fouls_committed": 6,
+          "yellow_cards": 1,
+          "red_cards": 0
+        }
+      ],
+      "crosses_and_wing_share": {
+        "avg_crosses_per_match": 25.7,
+        "cross_accuracy_pct": 20.8
+      }
+    },
+    "defensive_anchors_season_audit": {
+      "total_league_matches": 11,
+      "anchors": [
+        {
+          "player_id": 319784,
+          "name": "Alisson Becker",
+          "role": "GK",
+          "starts_in_comp": 11,
+          "mins_in_comp": 990,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 209405,
+          "name": "Virgil van Dijk",
+          "role": "DEF",
+          "starts_in_comp": 11,
+          "mins_in_comp": 990,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1473534,
+          "name": "Jérémy Jacquet",
+          "role": "DEF",
+          "starts_in_comp": 11,
+          "mins_in_comp": 955,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1152455,
+          "name": "Florian Wirtz",
+          "role": "MID",
+          "starts_in_comp": 11,
+          "mins_in_comp": 885,
+          "starts_share_pct": 100.0,
+          "available_today": true
+        },
+        {
+          "player_id": 1195281,
+          "name": "Miloš Kerkez",
+          "role": "DEF",
+          "starts_in_comp": 10,
+          "mins_in_comp": 870,
+          "starts_share_pct": 90.9,
+          "available_today": true
+        },
+        {
+          "player_id": 831489,
+          "name": "Alexis Mac Allister",
+          "role": "MID",
+          "starts_in_comp": 9,
+          "mins_in_comp": 773,
+          "starts_share_pct": 81.8,
+          "available_today": true
+        },
+        {
+          "player_id": 921253,
+          "name": "Ronald Araujo",
+          "role": "DEF",
+          "starts_in_comp": 9,
+          "mins_in_comp": 717,
+          "starts_share_pct": 81.8,
+          "available_today": true
+        },
+        {
+          "player_id": 846005,
+          "name": "Dominik Szoboszlai",
+          "role": "MID",
+          "starts_in_comp": 8,
+          "mins_in_comp": 632,
+          "starts_share_pct": 72.7,
+          "available_today": true
+        },
+        {
+          "player_id": 956683,
+          "name": "Ryan Gravenberch",
+          "role": "MID",
+          "starts_in_comp": 4,
+          "mins_in_comp": 290,
+          "starts_share_pct": 36.4,
+          "available_today": false
+        }
+      ]
+    },
+    "squad_and_availability": {
+      "top_season_producers": [
+        {
+          "player_id": 690107,
+          "name": "Alexander Isak",
+          "role": "att",
+          "goals": 7,
+          "assists": 0,
+          "rating": 7.46,
+          "starts": 10,
+          "mins": 835,
+          "available_today": true
+        },
+        {
+          "player_id": 1152455,
+          "name": "Florian Wirtz",
+          "role": "mid",
+          "goals": 2,
+          "assists": 4,
+          "rating": 7.61,
+          "starts": 11,
+          "mins": 885,
+          "available_today": true
+        },
+        {
+          "player_id": 1297165,
+          "name": "Bradley Barcola",
+          "role": "att",
+          "goals": 0,
+          "assists": 4,
+          "rating": 7.22,
+          "starts": 8,
+          "mins": 656,
+          "available_today": true
+        },
+        {
+          "player_id": 806552,
+          "name": "Cody Gakpo",
+          "role": "att",
+          "goals": 1,
+          "assists": 3,
+          "rating": 7.35,
+          "starts": 7,
+          "mins": 604,
+          "available_today": false
+        },
+        {
+          "player_id": 846005,
+          "name": "Dominik Szoboszlai",
+          "role": "mid",
+          "goals": 2,
+          "assists": 1,
+          "rating": 7.51,
+          "starts": 8,
+          "mins": 664,
+          "available_today": true
+        },
+        {
+          "player_id": 1553105,
+          "name": "Víctor Muñoz",
+          "role": "att",
+          "goals": 3,
+          "assists": 0,
+          "rating": 7.01,
+          "starts": 5,
+          "mins": 476,
+          "available_today": false
+        },
+        {
+          "player_id": 831489,
+          "name": "Alexis Mac Allister",
+          "role": "mid",
+          "goals": 1,
+          "assists": 0,
+          "rating": 7.35,
+          "starts": 9,
+          "mins": 830,
+          "available_today": true
+        },
+        {
+          "player_id": 209405,
+          "name": "Virgil van Dijk",
+          "role": "def",
+          "goals": 0,
+          "assists": 0,
+          "rating": 7.48,
+          "starts": 11,
+          "mins": 990,
+          "available_today": true
+        }
+      ],
+      "unavailable_fotmob": [
+        {
+          "player_id": 1113690,
+          "name": "Conor Bradley",
+          "type": "injury",
+          "expected_return": "Back in training",
+          "season_rating": null,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 1609209,
+          "name": "Giovanni Leoni",
+          "type": "injury",
+          "expected_return": "Back in training",
+          "season_rating": null,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 956683,
+          "name": "Ryan Gravenberch",
+          "type": "injury",
+          "expected_return": "Doubtful",
+          "season_rating": 6.81,
+          "starts_in_comp": 4
+        },
+        {
+          "player_id": 806552,
+          "name": "Cody Gakpo",
+          "type": "injury",
+          "expected_return": "Late November 2026",
+          "season_rating": 7.35,
+          "starts_in_comp": 7
+        },
+        {
+          "player_id": 1197030,
+          "name": "Hugo Ekitiké",
+          "type": "injury",
+          "expected_return": "Early January 2027",
+          "season_rating": null,
+          "starts_in_comp": 0
+        },
+        {
+          "player_id": 1553105,
+          "name": "Víctor Muñoz",
+          "type": "injury",
+          "expected_return": "Doubtful",
+          "season_rating": 7,
+          "starts_in_comp": 5
+        }
+      ],
+      "predicted_or_official_lineup": {
+        "lineup_type": "predicted",
+        "formation": "4-2-3-1",
+        "starters": [
+          {
+            "player_id": 319784,
+            "name": "Alisson Becker",
+            "position_id": 11,
+            "shirt_number": "1"
+          },
+          {
+            "player_id": 921253,
+            "name": "Ronald Araujo",
+            "position_id": 32,
+            "shirt_number": "33"
+          },
+          {
+            "player_id": 1473534,
+            "name": "Jérémy Jacquet",
+            "position_id": 34,
+            "shirt_number": "5"
+          },
+          {
+            "player_id": 209405,
+            "name": "Virgil van Dijk",
+            "position_id": 36,
+            "shirt_number": "4"
+          },
+          {
+            "player_id": 1195281,
+            "name": "Miloš Kerkez",
+            "position_id": 38,
+            "shirt_number": "6"
+          },
+          {
+            "player_id": 831489,
+            "name": "Alexis Mac Allister",
+            "position_id": 64,
+            "shirt_number": "10"
+          },
+          {
+            "player_id": 846005,
+            "name": "Dominik Szoboszlai",
+            "position_id": 66,
+            "shirt_number": "8"
+          },
+          {
+            "player_id": 1297165,
+            "name": "Bradley Barcola",
+            "position_id": 83,
+            "shirt_number": "29"
+          },
+          {
+            "player_id": 1152455,
+            "name": "Florian Wirtz",
+            "position_id": 85,
+            "shirt_number": "7"
+          },
+          {
+            "player_id": 1597668,
+            "name": "Rio Ngumoha",
+            "position_id": 87,
+            "shirt_number": "73"
+          },
+          {
+            "player_id": 690107,
+            "name": "Alexander Isak",
+            "position_id": 115,
+            "shirt_number": "9"
+          }
+        ],
+        "bench": []
+      },
+      "piste_20_workload_flags": [
+        {
+          "player_id": 209405,
+          "name": "Virgil van Dijk",
+          "last_3_league_mins": 270,
+          "season_mins": 990
+        },
+        {
+          "player_id": 319784,
+          "name": "Alisson Becker",
+          "last_3_league_mins": 270,
+          "season_mins": 990
+        },
+        {
+          "player_id": 690107,
+          "name": "Alexander Isak",
+          "last_3_league_mins": 264,
+          "season_mins": 835
+        },
+        {
+          "player_id": 1152455,
+          "name": "Florian Wirtz",
+          "last_3_league_mins": 261,
+          "season_mins": 885
+        },
+        {
+          "player_id": 1195281,
+          "name": "Miloš Kerkez",
+          "last_3_league_mins": 261,
+          "season_mins": 915
+        },
+        {
+          "player_id": 1473534,
+          "name": "Jérémy Jacquet",
+          "last_3_league_mins": 270,
+          "season_mins": 955
+        }
+      ],
+      "piste_21a_disciplinary_risks": [
+        {
+          "player_id": 1473534,
+          "name": "Jérémy Jacquet",
+          "last_3_fouls": 4,
+          "last_3_yellows": 0,
+          "last_3_dribbled_past": 1,
+          "referee_yellows_per_match": 3.43
+        },
+        {
+          "player_id": 1152455,
+          "name": "Florian Wirtz",
+          "last_3_fouls": 6,
+          "last_3_yellows": 0,
+          "last_3_dribbled_past": 4,
+          "referee_yellows_per_match": 3.43
+        },
+        {
+          "player_id": 1195281,
+          "name": "Miloš Kerkez",
+          "last_3_fouls": 5,
+          "last_3_yellows": 1,
+          "last_3_dribbled_past": 2,
+          "referee_yellows_per_match": 3.43
+        },
+        {
+          "player_id": 831489,
+          "name": "Alexis Mac Allister",
+          "last_3_fouls": 5,
+          "last_3_yellows": 2,
+          "last_3_dribbled_past": 0,
+          "referee_yellows_per_match": 3.43
+        },
+        {
+          "player_id": 921253,
+          "name": "Ronald Araujo",
+          "last_3_fouls": 6,
+          "last_3_yellows": 1,
+          "last_3_dribbled_past": 0,
+          "referee_yellows_per_match": 3.43
+        }
+      ]
+    },
+    "local_press": {
+      "status": "OK",
+      "city": "Liverpool",
+      "articles": [
+        {
+          "media_source": "The Mirror",
+          "published_at_raw": "Sun, 29 Nov 2026 00:00:00 GMT",
+          "published_at_utc": "2026-11-29T00:00:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "7 players could miss Liverpool vs Everton after Andoni Iraola gives 'difficult' update",
+          "summary": "Everton host Liverpool in the Merseyside Derby on Sunday with Andoni Iraola's side aiming for four straight wins while the Toffees need to bounce back after a thrashing by Brentford ...",
+          "quotes": "« The important thing is when he comes back he comes with no pain so he can play as free as possible. » | « Tarky will be a miss because of his leadership and a lot of things he brings to the side, » | « So, we’ll miss him, but it’s the one position where we have got some cover – we’re not short there. » | « Cody is definitely not [available], » | « He did it in the last game against Germany... Normally I don't like to say timelines with injuries because every injury is different and some of them go quicker than others, but it wasn't a big injury. »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 677,
+          "text": "Andoni Iraola has more injury concerns than Everton (Image: Carl Recine/Getty Images)\nLiverpool will be without a clutch of players for the Merseyside Derby when they take on Everton on Sunday afternoon.\nThe Reds come into the derby in good form having followed up their 4-0 thrashing of Manchester United with a 3-0 win over Club Brugge in the Champions League in midweek. Liverpool will be big favourites, having won the last three derbies. Everton, meanwhile, have just one win from the last 10 derbies.\nEverton come into the match on the back of a 4-0 thrashing at the hands of Brentford on Monday and will need to be at their best to stop the in-form attacking trio of Alexander Isak, Bradley Barcola and Florian Wirtz.\nThe home side's chances may be helped by Liverpool's injury problems. The Reds will certainly be without Cody Gakpo , who picked up an injury on international duty. \"Cody is definitely not [available],\" Iraola confirmed on Friday. \"So we have to wait a little bit until the process goes on and he heals. This kind of injury is normally about two to three weeks.\nFOLLOW OUR LIVERPOOL FB PAGE! Latest Reds news and more on our dedicated Facebook page\nGet our comprehensive football coverage, with news, updates, opinions, analysis and everything that matters to you, straight to your inbox.\n\"He did it in the last game against Germany... Normally I don't like to say timelines with injuries because every injury is different and some of them go quicker than others, but it wasn't a big injury.\"\nThere was better news for Liverpool fans on Victor Munoz , who was forced off in the 3-0 win over Club Brugge in midweek, but could feature. “With Victor, I think the good news is that after assessing him, there is no disruption in the knee, everything is fine,\" Iraola said in his pre-match press conference.\n\"But he has a big knock. It’s a big knock. He hasn’t trained today but he wants to try tomorrow. We’ll see how the bruise is. But I cannot tell you right now.\"\nMake sure you don't miss the best Liverpool coverage by making the Daily Mirror one of your Google preferred sources .\nVictor Munoz picked up an injury against Club Brugge (Image: ANP via Getty Images)\nRyan Gravenberch is ruled out for Liverpool. “It’s going to be difficult [for Gravenberch]. I cannot say no because these kinds of injuries are difficult. They don’t look like a big thing but you have the pain, it doesn’t go. Sometimes it’s better, you don’t know why. The next day, you come and it’s worse. He is dealing with this situation, we are trying to help him.\n“The important thing is when he comes back he comes with no pain so he can play as free as possible.”\nLiverpool also have three long-term absentees, in Giovanni Leoni , Hugo Ekitike and Conor Bradley meaning six potentially unavailable players for the Reds in total.\nJames Tarkowski is suspended after being sent off vs Brentford (Image: Jacques Feeney/Getty Images)\nIn contrast, Everton don't have any reported injury worries, with just one player unavailable, albeit a significant one, with captain James Tarkowski suspended after being sent off in the 4-0 defeat by Brentford on Monday night.\n“Tarky will be a miss because of his leadership and a lot of things he brings to the side,” said David Moyes . “So, we’ll miss him, but it’s the one position where we have got some cover – we’re not short there.”\nMoyes wasn't keen to give away any other team news in his press conference. “We’ve got bits and pieces going on, which I’m sure everybody else has as well,\" he said cryptically.\nJoin our WhatsApp community and receive your daily dose of Mirror Football content. We also treat our community members to special offers, promotions, and adverts from us and our partners. If you don't like our community, you can check out any time you like. If you're curious, you can read our Privacy Notice.",
+          "url": "https://www.mirror.co.uk/sport/football/news/liverpool-everton-injury-news-gakpo-37925856",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Football Insider",
+          "published_at_raw": "Sat, 28 Nov 2026 23:10:00 GMT",
+          "published_at_utc": "2026-11-28T23:10:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Sources: Alexander Isak to block Liverpool from accepting offer for teammate",
+          "summary": "Liverpool are prepared to turn down any offers for Lewis Koumas in the January transfer window, sources have told Football Insider. The 21-year-old has establis ...",
+          "quotes": "« So I think Lewis Koumas will get more opportunities in this Liverpool side, and I don't think that a loan is in the thinking for Liverpool currently. »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 590,
+          "text": "Transfer Correspondent AUTHORITY Former Sky Sports and ESPN FC correspondent who specialises in global recruitment, contract negotiations, and high-velocity transfer breaking news. FOCUS Exclusive reporting, domestic and international transfer markets, and elite-level insights. THE INSIGHT Pete utilises a Global Network of Industry Sources to deliver verified, first-to-market reporting. His “Deep-Lens” analysis connects the dots between boardroom strategy and pitch-level recruitment, providing a level of transfer clarity that goes beyond surface-level rumours.\nLiverpool are prepared to turn down any offers for Lewis Koumas in the January transfer window, sources have told Football Insider.\nThe 21-year-old has established himself as a regular in Andoni Iraola's side this term, having impressed during pre-season, and is seen as a valuable asset by the Spaniard.\nDespite having scored just one goal across 16 appearances this season, a number of clubs are believed to be keeping a close eye on the forward's situation with a loan deal in mind.\nHowever, as I revealed on the latest edition of Football Insider's Transfer Insider podcast , Liverpool will not entertain offers for Koumas amid concerns about Alexander Isak .\nThe Sweden international's fitness record means he cannot be relied upon to lead the line every week, and having a capable backup is going to be a necessity this season.\nDespite Hugo Ekitike nearing a return from injury in the new year, Koumas will still have a role to play under Iraola, and an exit from Liverpool has now been ruled out.\nFootball Insider revealed on 27 November that Premier League clubs are plotting a move to sign Koumas on loan in January after his strong start to the season so far.\nA number of clubs, including some in the Premier League, have been impressed by what they have seen and could look to tempt him away in search of regular minutes.\nHowever, amid ongoing concerns about Isak's fitness, there are no plans to let Koumas leave and instead he is expected to play an important role in the coming weeks.\nSpeaking on the Transfer Insider podcast , I explained: \"I don't see how Liverpool could be willing to let him go out on loan in the January transfer window.\n\"He's providing back up to Isak right now while Ekitike is out injured. I still feel he will have a role to play for Liverpool between now and the rest of season.\n\"There's a busy period of games coming up now and I'm sure Liverpool won't be looking to take any risks with Isak's fitness because he's had injury problems in the past.\n\"So I think Lewis Koumas will get more opportunities in this Liverpool side, and I don't think that a loan is in the thinking for Liverpool currently.\"\nLiverpool's concerns about Isak have come amid doubts about his fitness, with a string of muscular issues clouding his availability since his move to Anfield last summer.\nThe striker has missed 35 games for club and country since the start of last season, and suffered a thigh injury earlier this term, leaving the Reds with doubts over his reliability.\nFormer Tottenham scout Bryan King told Football Insider in September that Isak will likely always be affected by the injury which saw him sidelined for three monhts last season.\nIsak suffered a broken fibula in December after a late challenge by Tottenham's Micky van de Ven, and there are fears it could lead to longer-term problems.\nIsak has suffered countless injury problems throughout his career, including issues with his hamstring, ankle, groin, knee and thigh, and Liverpool remain on alert.",
+          "url": "https://www.footballinsider247.com/liverpool/sources-alexander-isak-to-block-liverpool-from-accepting-offer-for-teammate",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Daily Express",
+          "published_at_raw": "Sat, 28 Nov 2026 22:01:00 GMT",
+          "published_at_utc": "2026-11-28T22:01:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Szoboszlai dropped and three changes - The Liverpool team Iraola must pick vs Everton",
+          "summary": "Captain Virgil van Dijk undoubtedly returns to the team here, with Jeremie Frimpong making way. The skipper's fellow Dutchman started at right-back in Europe but drops out of the XI entirely at ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 680,
+          "text": "Liverpool are starting to find their groove in attack under Andoni Iraola , and can make another statement with a fourth consecutive win when they take on Everton in the 249th Merseyside derby today. After comfortably beating Club Brugge in the Champions League, the Reds make the short journey to the Hill Dickinson Stadium to face their closest geographical rivals. Everton are still reeling from a 4-0 battering at the hands of Brentford on Monday but have generally started the season well after a disappointing summer transfer window.\nBut Liverpool have the best away record in the Premier League as the only team yet to suffer defeat on the road.\nAnd Iraola's charges have also scored three goals in each of their last three matches: wins over Crystal Palace, Manchester United and Club Brugge.\nThey will hope to blow the Toffees away with their firepower too as they bid to continue climbing the table. Express Sport picks the Liverpool XI Iraola should go with...\nYou agree you are 18 or over. We use your sign-up to provide content in ways you've consented to and to improve our understanding of you. This may include adverts from us and third parties based on our knowledge of you. You can unsubscribe at any time. More Info .\nWho else? Only David Raya and Bart Verbruggen (both seven) have more clean sheets than Alisson’s five. The Brazilian has also made 29 saves, which is eight more than Raya. That shows how important Liverpool's No.1 has been to those shut-outs.\nThis will be his first match at the Hill Dickinson Stadium after Giorgi Mamardashvili played last year's away derby. The Georgian went off injured, with third-choice Freddie Woodman seeing out the final half hour without conceding.\nMake sure you don't miss the biggest sports news and strongest opinion by making the Daily Express one of your Google preferred sources\nCaptain Virgil van Dijk undoubtedly returns to the team here, with Jeremie Frimpong making way. The skipper's fellow Dutchman started at right-back in Europe but drops out of the XI entirely at Everton.\nThat will mean Ronald Araujo moving back to the full-back role. Araujo's size and physicality will be vital at set pieces at both ends of the pitch. Milos Kerkez was impressive defensively in midweek but will need to improve his deliveries from wide areas in this one.\nHere's where the most controversial call comes. Alexis Mac Allister only played the last 18 minutes in Bruges, replacing Trey Nyoni. But the teenager was very impressive once again and is Liverpool's best metronome in midfield.\nAgainst an Everton team likely to cede possession to the visitors, Nyoni's ability to break the lines with his passing could be key. Him and Mac Allister as a two-man pivot is also Liverpool's safest pairing defensively thanks to their excellent positioning.\nDominik Szoboszlai has superior running power to recover when caught out of position, but he simply doesn't have the same nous for thwarting opposition attacks as his two team-mates. He can leave big gaps when he bursts forward to press.\nBenching Szoboszlai after a goal and two assists in his last three starts is a tricky one just days after he captained the in Brugees, but having him to call upon from the bench will be handy.\nParticularly given Szoboszlai could come on at right wing if necessary, with Cody Gakpo and Victor Munoz both unavailable due to knocks. Wirtz can take set-pieces in his absence.\nFlorian Wirtz is in the best form of his Liverpool career with three goals and two assists in his last three. He's an automatic starter in the No.10 spot.\nAnd the absences of Gakpo and Munoz mean that Bradley Barcola, Rio Ngumoha and Alexander Isak are all certain starters too.\nBarcola needs to improve his output but is a constant menace and his pace will be important in any counter-attacks and also pinning the home side's defence back. Ngumoha's 1v1 ability in open play will also be key to occupying Everton defenders and opening up spaces for Wirtz, Isak and Barcola.\nIsak",
+          "url": "https://www.express.co.uk/sport/football/2269723/Liverpool-team-vs-Everton-Dominik-Szoboszlai",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "Liverpool Echo",
+          "published_at_raw": "Sat, 28 Nov 2026 22:00:00 GMT",
+          "published_at_utc": "2026-11-28T22:00:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Liverpool latest: Iraola eyes huge January deal with Prem rivals as transfer agreement struck",
+          "summary": "Liverpool are making firm transfer plans and have already reached out to a Premier League rival with a new defender seemingly on the agenda for Andoni Iraola ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 438,
+          "text": "Liverpool are planning ahead in the transfer market (Image: Carl Recine, Getty Images)\nLiverpool are wasting no time in setting out their plans in the transfer market. The Reds have already agreed a deal ahead of January 2028, while the Anfield club also have their eye on a Premier League rival.\nAndoni Iraola will remain firmly focused on Sunday's Merseyside derby as the Spaniard makes the trip to Everton for the first time as Liverpool boss. The Reds have emerged victorious in their previous three encounters with the Toffees and suffered just one defeat in their last 10 meetings with their local rivals.\nWhile Iraola will be desperate for three points ahead of a rapid turnaround for the Reds' midweek fixture against Sunderland, the Anfield hierarchy are planning for the future. The January transfer window opens in just a few weeks' time, with Liverpool already looking beyond that for prospective additions.\nTake advantage of our Black Friday offer and get full access to our Liverpool FC Premium content for less than 50p a week\nLewis Hall is a man in demand (Image: Stu Forster/Getty Images)\nLiverpool have lodged an enquiry with Newcastle regarding Lewis Hall. TeamTalk reports that the Reds are keen to stay updated on the England international's situation.\nThe Magpies continue to insist that the full-back is not for sale after a summer where Manchester United were persistently linked to the 22-year-old. Nevertheless, a price tag has surfaced that might encourage them to enter discussions or deter them.\nA world record transfer fee would be necessary to get Newcastle to contemplate negotiations over the England international. A bid exceeding £66million, which would set a new benchmark for a full-back, could potentially trigger some progress, the report suggests.\nMake sure you never miss the latest Liverpool FC news and opinion by making Liverpool Echo one of your Google preferred sources .\nThe Reds are understood to harbour doubts about Milos Kerkez's progression. The Hungary international's unreliable form has prompted the club to consider alternative long-term solutions.\nHall is emerging as an appealing target owing to his homegrown credentials and Premier League experience.\nLiverpool have negotiated the option to sign Sidy Barhama Ndiaye once he reaches 19, according to the Athletic . The Senegalese prodigy spent time on trial at Liverpool's academy 18 months ago and now has a route towards a permanent switch.\nThe Reds hold first right of refusal for the 16-year-old in January 2028, beating several European competitors. Premier League clubs cannot recruit players from abroad until they reach 18.\nNdiaye will be eligible to complete a transfer from his birthday on 31st December 2027.",
+          "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-transfers-andoni-iraola-newcastle-34980931",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "The Mirror",
+          "published_at_raw": "Sat, 28 Nov 2026 21:00:00 GMT",
+          "published_at_utc": "2026-11-28T21:00:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Liverpool news: Agreement reached as Newcastle 'ask for world-record transfer fee'",
+          "summary": "Liverpool face Everton on Sunday, but have an eye on the future with their transfer plans becoming clear ahead of the January window ...",
+          "quotes": null,
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 469,
+          "text": "Liverpool are preparing their transfer plans (Image: 2026 Robbie Jay Barratt - AMA)\nLiverpool head to Everton for Andoni Iraola's first Merseyside derby this afternoon, looking to build upon their dominant Premier League win over Manchester United . The Reds have won their last three matches against the Toffees and have only tasted defeat once in their last 10 games against their rivals.\nWhile Iraola's attention will firmly be on three points before a quick turnaround for the Reds' clash with Sunderland during the week, the Anfield hierarchy will be looking to the future. The January transfer window is just a matter of weeks away and Liverpool are looking even further ahead than that for future arrivals.\nWith that said, Mirror Football takes a look at some of the latest news around Anfield.\nMake sure you don't miss the best Liverpool coverage by making the Daily Mirror one of your Google preferred sources .\nLiverpool have negotiated the option to sign Sidy Barhama Ndiaye once he turns 19, per the Athletic . The Senegalese wonderkid spent time on trial with Liverpool's academy 18 months ago and now has a pathway for a permanent move.\nThe Reds have first right of refusal for the 16-year-old in January 2028, pipping a number of European rivals. Premier League sides are unable to sign players from overseas until they turn 18. Ndiaye will be permitted to complete a transfer from his birthday on December 31st 2027.\nGet our comprehensive football coverage, with news, updates, opinions, analysis and everything that matters to you, straight to your inbox.\nLiverpool have made an enquiry with Newcastle over Lewis Hall. TeamTalk reports that the Reds want to remain informed over the former Chelsea ace's future.\nThe Magpies remain adamant that the full-back is not for sale after the summer Manchester United persistently linked to the 22-year-old. However, a figure has emerged that could bring them to the negotiating table.\nLewis Hall is a wanted man (Image: Stu Forster/Getty Images)\nA world record fee would be required to ensure Newcastle engaged in a conversation over the England international. An offer in excess of £66million, a record fee for a full-back, could prompt some movement, according to the report.\nThe Reds are claimed to remain unconvinced over Milos Kerkez's development. The Hungary international's inconsistency has led the club to weigh up alternative long-term options.\nHall is proving an attractive prospect due to his homegrown status and Premier League pedigree.\nJoin our LFC WhatsApp community and get all the latest LFC news, views, transfer gossip and more, as it happens We also treat our community members to special offers, promotions, and adverts from us and our partners. If you don't like our community, you can check out any time you like. If you're curious, you can read our Privacy Notice.",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/liverpool-news-transfer-lewis-hall-37925434",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "CaughtOffside",
+          "published_at_raw": "Sat, 28 Nov 2026 16:00:00 GMT",
+          "published_at_utc": "2026-11-28T16:00:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Liverpool could hijack Man United's move for £66m-rated Premier League defender",
+          "summary": "Liverpool have entered the race for left-back Lewis Hall who is also on the radar of their Premier League rivals Man United.",
+          "quotes": "« a6262e2e95bed527965729de091d5bcb »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 397,
+          "text": "Manchester United could face a significant challenge in their pursuit of Newcastle United left-back Lewis Hall, with Liverpool reportedly entering the race for the England international.\nThe Red Devils are assessing their options to strengthen the left side of their defence, and Hall has emerged as an attractive long-term target following his development at St James’ Park.\nHowever, Liverpool’s interest and Newcastle’s reported financial demands could make a potential transfer extremely difficult for United.\nAccording to TEAMtalk , Liverpool have made enquiries regarding Hall’s availability as they consider strengthening their left-back position.\nThe Merseyside club reportedly have concerns over Milos Kerkez’s development following his £40 million arrival from Bournemouth in 2025.\nManchester United remain interested in Hall, with Mauricio Pochettino keen to strengthen his defensive options following their recent 4-0 defeat against Liverpool at Anfield.\nHowever, Newcastle have no intention of selling the England international and would reportedly require a world-record fee for a left-back, exceeding £66 million, to even consider negotiations.\nAs reported by CaughtOffside , Hall signed a new contract with Newcastle in September, committing his future to the Magpies until 2031.\nA January transfer appears highly unlikely, with a potential bidding war more likely to develop next summer.\nHall would undoubtedly be an excellent addition to United’s squad.\nThe 22-year-old possesses impressive technical ability, defensive awareness and attacking instincts, while his Premier League experience makes him a relatively low-risk signing from a sporting perspective.\nHis age and homegrown status further increase his appeal, particularly as United look to build a competitive squad for the long term.\nHowever, spending more than £66 million on a left-back would represent a considerable financial commitment for a club that needs reinforcements in several positions.\nUnited have also been linked with Barcelona defender Alejandro Balde, who could represent a more financially attractive alternative if he becomes available.\nWhile beating Liverpool to Hall’s signature would be a significant statement of intent, United must avoid becoming involved in an unnecessarily expensive bidding war.\nHall is an outstanding talent, but the Red Devils cannot allow their admiration for the England international to compromise their wider rebuilding plans.\nArsenal, Liverpool and Man United learn €80m-plus asking price for Dortmund sensation\nWelcome to our Live Comments section, where new comments will appear automatically\nYour email address will not be published. Required fields are marked *\nComment * document.getElementById(\"comment\").setAttribute( \"id\", \"a6262e2e95bed527965729de091d5bcb\" );document.getElementById(\"ed52b693a0\").setAttribute( \"id\", \"comment\" );",
+          "url": "https://www.caughtoffside.com/2026/11/29/liverpool-hijack-man-uniteds-move-premier-league-defender/",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        },
+        {
+          "media_source": "CaughtOffside",
+          "published_at_raw": "Sat, 28 Nov 2026 16:00:00 GMT",
+          "published_at_utc": "2026-11-28T16:00:00Z",
+          "is_strictly_pre_kickoff": true,
+          "title": "Liverpool considering shock midfielder sale amid struggles under Andoni Iraola",
+          "summary": "Liverpool could be looking to offload midfielder Ryan Gravenberch in 2027 after his drop in form under manager Andoni Iraola.",
+          "quotes": "« a9c85391a7ed2984c74d1236c7ab19da »",
+          "article_fetch_status": "FULL_TEXT",
+          "word_count": 448,
+          "text": "Liverpool could reportedly consider selling Ryan Gravenberch in 2027 amid suggestions that the club regret handing the Netherlands international a lucrative contract.\nThe midfielder established himself as an important player at Anfield after joining from Bayern Munich in 2023, but fresh speculation surrounding his long-term future has raised questions about Liverpool’s midfield plans.\nSelling Gravenberch would represent a significant change of direction for the Merseyside club, particularly given his previous importance to the team.\nSpeaking to Football Insider , former Everton chief executive Keith Wyness suggested that Liverpool could offload Gravenberch as early as January, with a potential return to the Bundesliga on the cards.\nThe 24-year-old signed a contract extension in March 2026, committing his future to the Reds until 2032. However, his situation has changed considerably since Andoni Iraola’s arrival.\nGravenberch has started just four Premier League matches this season, with Alexis Mac Allister, Dominik Szoboszlai and emerging youngster Trey Nyoni providing competition for places.\nWyness believes the Dutchman’s substantial wages could encourage Liverpool to consider offers for him in 2027.\nMeanwhile, CaughtOffside reported earlier this month that Gravenberch’s representatives are exploring potential exit opportunities despite his recent contract extension.\nHowever, Liverpool have yet to publicly indicate that they intend to sell the midfielder.\nIt is remarkable how quickly Gravenberch’s situation at Anfield has changed.\nThe Dutchman was instrumental in Liverpool’s Premier League title triumph during the 2024/25 campaign under Arne Slot, demonstrating his ability to operate effectively in a deeper midfield role.\nAt just 24, Gravenberch still has his best years ahead of him. His physical presence, progressive ball-carrying ability and composure under pressure remain valuable attributes.\nWhile Iraola’s tactical demands may differ from those of his predecessor, Liverpool should give Gravenberch sufficient time to adapt before making a definitive decision.\nThe emergence of Nyoni is encouraging, but selling an established international midfielder would potentially weaken Liverpool’s squad depth.\nUnless Gravenberch actively pushes for an exit or Liverpool receive a substantial transfer offer, retaining him would arguably be the more sensible decision.\nThe Reds must avoid making a premature decision that they could regret even more than the reported contract extension itself.\nMajor boost for Liverpool in their efforts to keep key star as Euro giants explore other options\nWelcome to our Live Comments section, where new comments will appear automatically\nProblem with Gravenbach is that his only good season was as a deep lying midfielder in front of the back four. Since then he has moved forward and not so impressive but also competing against Mcalister and Dom who are both much better.\nYour email address will not be published. Required fields are marked *\nComment * document.getElementById(\"comment\").setAttribute( \"id\", \"a9c85391a7ed2984c74d1236c7ab19da\" );document.getElementById(\"ed52b693a0\").setAttribute( \"id\", \"comment\" );",
+          "url": "https://www.caughtoffside.com/2026/11/29/liverpool-considering-shock-midfielder-sale-andoni-iraola/",
+          "redacted_odds_count": 0,
+          "secondary_audit_passed": true
+        }
+      ]
+    }
+  },
+  "score_distribution_compass": {
+    "inputs_used": {
+      "home_venue_rates": {
+        "name": "Everton",
+        "h1_gf": 0.4,
+        "h1_ga": 0.0,
+        "h2_gf": 1.2,
+        "h2_ga": 1.0,
+        "h1_xg_for": 0.498,
+        "h1_xg_against": 0.756,
+        "h2_xg_for": 0.744,
+        "h2_xg_against": 0.598,
+        "h1_xgot_for": 0.44,
+        "h1_xgot_against": 0.306,
+        "h2_xgot_for": 0.942,
+        "h2_xgot_against": 0.746
+      },
+      "away_venue_rates": {
+        "name": "Liverpool",
+        "h1_gf": 0.6,
+        "h1_ga": 0.4,
+        "h2_gf": 1.4,
+        "h2_ga": 0.4,
+        "h1_xg_for": 0.774,
+        "h1_xg_against": 0.506,
+        "h2_xg_for": 1.146,
+        "h2_xg_against": 0.816,
+        "h1_xgot_for": 0.644,
+        "h1_xgot_against": 0.708,
+        "h2_xgot_for": 1.22,
+        "h2_xgot_against": 0.664
+      }
+    },
+    "baseline_neutral": {
+      "home_name": "Everton",
+      "away_name": "Liverpool",
+      "scenario_label": "Neutre (données pures)",
+      "exp_h1": [
+        0.4,
+        0.31
+      ],
+      "exp_h2": [
+        0.8,
+        1.2
+      ],
+      "exp_ft": [
+        1.2,
+        1.51
+      ],
+      "home_h1_probs": {
+        "0": 0.6781007606924425,
+        "1": 0.2558870795065828,
+        "2": 0.05552266819482465,
+        "3+": 0.010489491606150075
+      },
+      "away_h1_probs": {
+        "0": 0.7385928778653796,
+        "1": 0.21879005459939566,
+        "2": 0.03726643787132554,
+        "3+": 0.00535062966389919
+      },
+      "home_ft_probs": {
+        "0": 0.31854741154110383,
+        "1": 0.3477404357793725,
+        "2": 0.20539580271968957,
+        "3+": 0.12831634995983407
+      },
+      "away_ft_probs": {
+        "0": 0.24501446993801806,
+        "1": 0.32174679476502815,
+        "2": 0.23187164555966702,
+        "3+": 0.20136708973728676
+      },
+      "h1_top_scores": [
+        [
+          "0 - 0",
+          0.5008403923225342
+        ],
+        [
+          "1 - 0",
+          0.1889963744613342
+        ],
+        [
+          "0 - 1",
+          0.14836170245579122
+        ],
+        [
+          "1 - 1",
+          0.055985548096525145
+        ],
+        [
+          "2 - 0",
+          0.04100864728878012
+        ],
+        [
+          "0 - 2",
+          0.025270399868843496
+        ]
+      ],
+      "ft_top_scores": [
+        [
+          "1 - 1",
+          0.11188437062220723
+        ],
+        [
+          "0 - 1",
+          0.1024916086440465
+        ],
+        [
+          "1 - 0",
+          0.08520143854849838
+        ],
+        [
+          "1 - 2",
+          0.0806311470717988
+        ],
+        [
+          "0 - 0",
+          0.07804872518887125
+        ],
+        [
+          "0 - 2",
+          0.0738621125028082
+        ]
+      ],
+      "h1_1x2": [
+        0.2525930294419597,
+        0.5589391497588767,
+        0.18846782079916358
+      ],
+      "ft_1x2": [
+        0.30975797689253515,
+        0.24986248485030402,
+        0.44037953825716086
+      ],
+      "h1_over_1_5": 0.1618015307603404,
+      "h1_home_2_plus": 0.06601215980097472,
+      "h1_away_2_plus": 0.04261706753522473,
+      "h1_zero_zero": 0.5008403923225342,
+      "ft_btts": 0.5144868437097494,
+      "ft_over_2_5": 0.49818680076271,
+      "markdown": "### Boussole de distribution — Everton vs Liverpool (Neutre (données pures))\n- **1re mi-temps** : attendu `0.40 - 0.31` · `0 - 0` `50 %` · `2+` buts match `16 %` · `Everton 2+` `7 %` · `Liverpool 2+` `4 %`\n  - Scores MT les plus probables : `0 - 0` (50 %), `1 - 0` (19 %), `0 - 1` (15 %), `1 - 1` (6 %), `2 - 0` (4 %)\n- **Match complet** : attendu `1.20 - 1.51` · Issue (`1 / N / 2`) : `31 %` / `25 %` / `44 %` · Les deux marquent `51 %` · `3+` buts `50 %`\n  - Scores finaux les plus probables : `1 - 1` (11 %), `0 - 1` (10 %), `1 - 0` (9 %), `1 - 2` (8 %), `0 - 0` (8 %)"
+    },
+    "baseline_blended_xg_xgot": {
+      "summary": {
+        "home_name": "Everton",
+        "away_name": "Liverpool",
+        "scenario_label": "Neutre (données pures)",
+        "exp_h1": [
+          0.47,
+          0.47
+        ],
+        "exp_h2": [
+          0.79,
+          1.06
+        ],
+        "exp_ft": [
+          1.26,
+          1.53
+        ],
+        "home_h1_probs": {
+          "0": 0.6377086567776545,
+          "1": 0.2774227282081123,
+          "2": 0.06939522829486716,
+          "3+": 0.015473386719366032
+        },
+        "away_h1_probs": {
+          "0": 0.6323106238982703,
+          "1": 0.2800955875928113,
+          "2": 0.07134275900749514,
+          "3+": 0.01625102950142325
+        },
+        "home_ft_probs": {
+          "0": 0.30102103089510107,
+          "1": 0.344671570181527,
+          "2": 0.21297869105508271,
+          "3+": 0.14132870786828924
+        },
+        "away_ft_probs": {
+          "0": 0.2368002396653784,
+          "1": 0.32115149813909577,
+          "2": 0.23607183567225326,
+          "3+": 0.2059764265232726
+        },
+        "h1_top_scores": [
+          [
+            "0 - 0",
+            0.4032299586324067
+          ],
+          [
+            "0 - 1",
+            0.17861938093315957
+          ],
+          [
+            "1 - 0",
+            0.17541733835683176
+          ],
+          [
+            "1 - 1",
+            0.077704882069052
+          ],
+          [
+            "0 - 2",
+            0.045495895017481636
+          ],
+          [
+            "2 - 0",
+            0.04387934009869036
+          ]
+        ],
+        "ft_top_scores": [
+          [
+            "1 - 1",
+            0.1106917911297519
+          ],
+          [
+            "0 - 1",
+            0.09667335504333674
+          ],
+          [
+            "1 - 0",
+            0.08161831042482788
+          ],
+          [
+            "1 - 2",
+            0.08136725027679094
+          ],
+          [
+            "0 - 0",
+            0.07128185226027921
+          ],
+          [
+            "0 - 2",
+            0.07106258733936058
+          ]
+        ],
+        "h1_1x2": [
+          0.2539893892222695,
+          0.4860694667545032,
+          0.2599411440232274
+        ],
+        "ft_1x2": [
+          0.31934446177562303,
+          0.2459998808152888,
+          0.43465565740908835
+        ],
+        "h1_over_1_5": 0.24273332207760204,
+        "h1_home_2_plus": 0.08486861501423319,
+        "h1_away_2_plus": 0.08759378850891839,
+        "h1_zero_zero": 0.4032299586324067,
+        "ft_btts": 0.5334605816997998,
+        "ft_over_2_5": 0.5182386987169816
+      },
+      "markdown": "### Boussole de distribution — Everton vs Liverpool (Neutre (données pures))\n- **1re mi-temps** : attendu `0.47 - 0.47` · `0 - 0` `40 %` · `2+` buts match `24 %` · `Everton 2+` `8 %` · `Liverpool 2+` `9 %`\n  - Scores MT les plus probables : `0 - 0` (40 %), `0 - 1` (18 %), `1 - 0` (18 %), `1 - 1` (8 %), `0 - 2` (5 %)\n- **Match complet** : attendu `1.26 - 1.53` · Issue (`1 / N / 2`) : `32 %` / `25 %` / `43 %` · Les deux marquent `53 %` · `3+` buts `52 %`\n  - Scores finaux les plus probables : `1 - 1` (11 %), `0 - 1` (10 %), `1 - 0` (8 %), `1 - 2` (8 %), `0 - 0` (7 %)"
+    }
+  },
+  "visual_artifacts": {
+    "01_faits_et_tendances": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/02_everton_vs_liverpool_01_faits_et_tendances.png",
+    "02_stats_domicile": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/02_everton_vs_liverpool_02_stats_domicile.png",
+    "03_stats_exterieur": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/02_everton_vs_liverpool_03_stats_exterieur.png",
+    "pression_dom": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/02_everton_vs_liverpool_pression_dom_8668.png",
+    "pression_ext": "evaluations/dimanche_2026_11_29_avant_15h_prematch_v3/planches/02_everton_vs_liverpool_pression_ext_8650.png"
+  }
+}
