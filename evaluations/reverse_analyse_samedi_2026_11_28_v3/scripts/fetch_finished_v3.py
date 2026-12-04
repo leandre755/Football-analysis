@@ -3,7 +3,9 @@ import sys
 import urllib.request
 from pathlib import Path
 
-OUT_DIR = Path(r"c:\Users\OmniM\Code\Football-analysis\evaluations\reverse_analyse_samedi_2026_11_28_v3\data_postmatch")
+OUT_DIR = Path(
+    r"c:\Users\OmniM\Code\Football-analysis\evaluations\reverse_analyse_samedi_2026_11_28_v3\data_postmatch"
+)
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 HEADERS = {
@@ -11,10 +13,12 @@ HEADERS = {
     "Accept": "application/json",
 }
 
+
 def get_json(url: str) -> dict:
     req = urllib.request.Request(url, headers=HEADERS)
     with urllib.request.urlopen(req, timeout=25) as resp:
         return json.loads(resp.read().decode("utf-8"))
+
 
 # Our 25 matches mapped by (num, home_substr, away_substr)
 MATCHES = [
@@ -76,21 +80,27 @@ for num, hs, as_ in MATCHES:
         print(f"  #{num} {hs} vs {as_} -> NOT FOUND")
         continue
     status_tag = "FINISHED" if info["finished"] else ("LIVE" if info["started"] else "UPCOMING")
-    print(f"  #{num} [{status_tag}] id={info['id']} | {info['home']} vs {info['away']} | {info['scoreStr']} | utc={info['utcTime']}")
+    print(
+        f"  #{num} [{status_tag}] id={info['id']} | {info['home']} vs {info['away']} | {info['scoreStr']} | utc={info['utcTime']}"
+    )
     if info["finished"] and num != "09":
         finished_nums.append(num)
 
 print(f"\nNewly finished matches to reverse-analyze: {len(finished_nums)} -> {finished_nums}")
 
 # Save index
-(OUT_DIR / "index.json").write_text(json.dumps(found, ensure_ascii=False, indent=2), encoding="utf-8")
+(OUT_DIR / "index.json").write_text(
+    json.dumps(found, ensure_ascii=False, indent=2), encoding="utf-8"
+)
 
 # Fetch matchDetails for each newly finished match
 for num in finished_nums:
     mid = found[num]["id"]
     try:
         details = get_json(f"https://www.fotmob.com/api/data/matchDetails?matchId={mid}")
-        (OUT_DIR / f"{num}_{mid}.json").write_text(json.dumps(details, ensure_ascii=False), encoding="utf-8")
+        (OUT_DIR / f"{num}_{mid}.json").write_text(
+            json.dumps(details, ensure_ascii=False), encoding="utf-8"
+        )
         print(f"  Saved details for #{num} (id={mid})")
     except Exception as e:
         print(f"  ERROR fetching #{num} (id={mid}): {e}")

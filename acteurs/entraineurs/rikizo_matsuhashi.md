@@ -1,0 +1,14 @@
+# Rikizo Matsuhashi — Entraîneur
+
+- **Contexte actuel** : FC Tokyo, J. League *(mis à jour le `2026-12-04`)*
+
+## Traits durables observés
+- **`4-4-2`** sur tous les matchs lus.
+- **Onze stable** : `Kim`, `Scholz`, `Inamura`, `Ko`, `Nagakura` jouent presque tout.
+- **Premier changement vers la `63e`** ; ses remplaçants ont marqué `11` buts, contre `1` pour les remplaçants adverses.
+
+## Tendances temporaires (à re-vérifier avant chaque match)
+- **Sort souvent `Nakagawa` avant la `70e`** (`59e`, `64e`, `66e`, `70e`), puis `43e` (blessure) le `29/11/2026`.
+
+## Journal des matchs marquants
+- **`25/11/2026` — FC Tokyo `2 - 2` Hiroshima** : entrées de `Ishihara` et `Nakagawa` à la `68e`, deux buts ensuite, puis égalisation encaissée à la `89e`.

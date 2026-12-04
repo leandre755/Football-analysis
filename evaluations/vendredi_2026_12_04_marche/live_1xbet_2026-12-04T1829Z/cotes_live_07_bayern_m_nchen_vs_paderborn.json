@@ -1,0 +1,112 @@
+{
+  "source": "1xBet (Branch B)",
+  "query": "Bayern München vs Paderborn | 2026-12-04",
+  "entity_type": "match_odds",
+  "status": "NOT_FOUND",
+  "fetched_at_utc": "2026-12-04T18:31:01Z",
+  "provenance_url": "https://1xbet.com/service-api/LineFeed/Get1x2_VZip?sports=1&count=250&lng=fr&mode=4",
+  "collection_mode": "LIVE",
+  "sheets": [
+    {
+      "name": "Resume_1X2_et_DC",
+      "columns": [
+        "marche",
+        "issue",
+        "cote",
+        "p_implicite_brute",
+        "overround",
+        "p_marche_nette"
+      ],
+      "rows": [
+        [
+          "1X2",
+          "1",
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "1X2",
+          "N",
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "1X2",
+          "2",
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Double Chance",
+          "1X",
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Double Chance",
+          "12",
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Double Chance",
+          "X2",
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "notes": null
+    },
+    {
+      "name": "Over_Under_Lignes",
+      "columns": [
+        "ligne",
+        "cote_over",
+        "cote_under",
+        "overround_paire",
+        "p_nette_over",
+        "p_nette_under"
+      ],
+      "rows": [],
+      "notes": null
+    },
+    {
+      "name": "BTTS_et_Handicaps",
+      "columns": [
+        "marche",
+        "ligne",
+        "cote_option_1",
+        "cote_option_2",
+        "overround_paire",
+        "p_nette_1",
+        "p_nette_2"
+      ],
+      "rows": [],
+      "notes": null
+    },
+    {
+      "name": "Toutes_Options_Brutes",
+      "columns": [
+        "marche",
+        "selection",
+        "ligne",
+        "cote"
+      ],
+      "rows": [],
+      "notes": null
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,19 @@
+# Al Ahli — Équipe
+
+- **Contexte actuel** : Saudi Pro League (`Marino Pušić`), `4e` avec `27` points au `04/12/2026` *(mis à jour le `2026-12-04`)*
+
+## Traits durables observés
+- **Penalties** : `8` réussis sur `9` cette saison (au `28/11/2026`, `evaluations/vendredi_2026_12_04_prematch_v1/28_al_ahli_vs_al_faisaly.md`).
+- **Attaque surtout par la gauche** (`46 %` du dernier tiers) ; premier circuit `Ibañez` – `Yaslam`.
+
+## Tendances temporaires (à re-vérifier avant chaque match)
+- **Domicile parfait** : `6` victoires sur `6`, `22 : 4`, toujours au moins `3` buts marqués, jamais `0 - 0` à la pause (au `28/11/2026`).
+- **Encaisse souvent le premier but de la première mi-temps** (`8` fois sur `13`), puis renverse.
+- **Quand il mène à la pause** : `4` victoires, `2` nuls en deuxième mi-temps (`10 : 1`), mais il recule (`1.5` corner obtenu contre `1.8` concédé après la pause).
+- **Trois joueurs à un carton d'une suspension** pour le derby du `11/12` : `Atangana Edoa`, `Al Johani`, `Balobaid` (`Yahoo`, `africasoccer`, `ysscores`, `29`–`30/11`). `Saleh Abu Al-Shamat` (épaule) a repris en partie l'entraînement (`GOAL`, `01/12`). Asie contre Shabab Al-Ahli Dubaï le `08/12`.
+- **Ne fait pas tourner autour de l'Asie** : titulaires habituels le `20/11` et le `28/11`, autour du match d'Asie du `23/11`.
+
+## Journal des matchs marquants
+- **`30/10/2026` — Al Shabab `6 - 1` Al Ahli** : gardien `Al Sanbi` expulsé à la `22e`.
+- **`20/11/2026` — Al Ahli `3 - 1` Al Nassr** : mené par `Ronaldo` (`14e`), qui rate ensuite un penalty (`18e`).
+- **`28/11/2026` — Al Ahli `3 - 1` Al-Taawoun** : mené à la `39e`, renverse ; `10` corners à `4`.

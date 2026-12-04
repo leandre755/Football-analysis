@@ -6,3 +6,16 @@ __pycache__/
 outputs/
 .scrapling_cache/
 archives/evaluations_moteur_1_v1_2/_raw_cache/
+
+# Images: local only
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.bmp
+*.svg
+*.ico
+*.tif
+*.tiff
+*.heic

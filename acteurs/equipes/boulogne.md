@@ -1,0 +1,13 @@
+# Boulogne — Équipe
+
+- **Contexte actuel** : Ligue 2 (`Fabien Dagneaux`), `14e` avec `13` points au `04/12/2026` *(mis à jour le `2026-12-04`)*
+
+## Traits durables observés
+- **Bloc à cinq, matchs fermés** : jamais plus de `3` buts dans un de ses `13` premiers matchs, jamais `3` buts encaissés, `7` nuls (dont `4` en `6` réceptions), `6` fois `0 - 0` à la pause
+- **Attaque peu efficace** : `11` buts en `13` matchs ; jeu orienté à droite (`46 %`) (`evaluations/vendredi_2026_12_04_prematch_v1/12_boulogne_vs_pau.md`).
+
+## Tendances temporaires (à re-vérifier avant chaque match)
+- Gardien `Nna Noukeu` moins décisif depuis un mois (`−0.80`, `−0.80`, `+0.29`, `−0.23`) (au `20/11/2026`)
+
+## Journal des matchs marquants
+- **`06/11/2026` — Boulogne `3 - 0` Annecy** : victoire plus large que le jeu (`1.28` contre `0.56`).

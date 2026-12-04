@@ -1,10 +1,13 @@
 import json
 from pathlib import Path
 
-BASE = Path(r"c:\Users\OmniM\Code\Football-analysis\evaluations\reverse_analyse_samedi_2026_11_28_v3\data_postmatch")
+BASE = Path(
+    r"c:\Users\OmniM\Code\Football-analysis\evaluations\reverse_analyse_samedi_2026_11_28_v3\data_postmatch"
+)
 INDEX = json.loads((BASE / "index.json").read_text(encoding="utf-8"))
 
 TARGET_NUMS = ["13", "16", "17", "18", "19", "01", "02", "28", "29", "30", "31", "10"]
+
 
 def get_stat_val(periods_dict, period_key, keys):
     p = periods_dict.get(period_key, {})
@@ -14,6 +17,7 @@ def get_stat_val(periods_dict, period_key, keys):
             if k in keys:
                 return item.get("stats")
     return None
+
 
 def parse_match(num: str) -> dict:
     info = INDEX[num]
@@ -44,8 +48,15 @@ def parse_match(num: str) -> dict:
         if t == "Goal":
             assist = ev.get("assistStr") or ev.get("assistInput") or ""
             og = " (CSC)" if ev.get("ownGoal") else ""
-            pen = " (pen)" if ev.get("isPenalty") or "Penalty" in str(ev.get("goalDescription", "")) else ""
-            goals.append(f"{tm}' {side.upper()} {player}{og}{pen} [{ev.get('newScore')}]" + (f" (ast: {assist})" if assist else ""))
+            pen = (
+                " (pen)"
+                if ev.get("isPenalty") or "Penalty" in str(ev.get("goalDescription", ""))
+                else ""
+            )
+            goals.append(
+                f"{tm}' {side.upper()} {player}{og}{pen} [{ev.get('newScore')}]"
+                + (f" (ast: {assist})" if assist else "")
+            )
         elif t == "Card":
             card_type = ev.get("card", "")
             if "Red" in card_type or "YellowRed" in card_type:
@@ -106,7 +117,7 @@ def parse_match(num: str) -> dict:
         for p in starters:
             name = p.get("name", "")
             pos = p.get("positionId")
-            rating = (p.get("performance", {}).get("rating"))
+            rating = p.get("performance", {}).get("rating")
             if pos == 11 or p.get("usualPlayingPositionId") == 0:
                 gk = {"name": name, "rating": rating}
             if rating is not None:
@@ -150,6 +161,7 @@ def parse_match(num: str) -> dict:
         "shots_2h_count": {"home": len(h_shots_2h), "away": len(a_shots_2h)},
     }
 
+
 results = {}
 lines = []
 for num in TARGET_NUMS:
@@ -158,22 +170,38 @@ for num in TARGET_NUMS:
     s1 = r["stats"]["FirstHalf"]
     s2 = r["stats"]["SecondHalf"]
     sa = r["stats"]["All"]
-    lines.append(f"=== #{num} {r['home']} {r['score_ft']} {r['away']} (MT: {r['score_ht']}) | {r['league']} | {r['formations']} ===")
+    lines.append(
+        f"=== #{num} {r['home']} {r['score_ft']} {r['away']} (MT: {r['score_ht']}) | {r['league']} | {r['formations']} ==="
+    )
     lines.append(f"  Goals: {' ; '.join(r['goals']) if r['goals'] else 'NONE'}")
     if r["red_cards"]:
         lines.append(f"  RED CARDS: {' ; '.join(r['red_cards'])}")
     if r["missed_pens"]:
         lines.append(f"  MISSED PENS: {' ; '.join(r['missed_pens'])}")
-    lines.append(f"  Yellows: H={r['yellow_counts']['home']} / A={r['yellow_counts']['away']} | Fouls: {sa['fouls']} | Corners: 1H={s1['corners']} 2H={s2['corners']} All={sa['corners']}")
+    lines.append(
+        f"  Yellows: H={r['yellow_counts']['home']} / A={r['yellow_counts']['away']} | Fouls: {sa['fouls']} | Corners: 1H={s1['corners']} 2H={s2['corners']} All={sa['corners']}"
+    )
     lines.append(f"  Poss: 1H={s1['possession']} 2H={s2['possession']} All={sa['possession']}")
-    lines.append(f"  xG: 1H={s1['xg']} 2H={s2['xg']} All={sa['xg']} | Open={sa['xg_open']} SP={sa['xg_sp']} xGOT={sa['xgot']}")
-    lines.append(f"  BigCh: 1H={s1['big_chances']} 2H={s2['big_chances']} All={sa['big_chances']} (missed={sa['big_chances_missed']})")
-    lines.append(f"  Shots: 1H={s1['shots']} (onT={s1['shots_on_target']}) | 2H={s2['shots']} (onT={s2['shots_on_target']}) | All={sa['shots']} (inBox={sa['shots_inside_box']}, onT={sa['shots_on_target']}, blk={sa['blocked_shots']}) | Saves={sa['gk_saves']}")
-    lines.append(f"  Home GK={r['home_players']['gk']} | Top={r['home_players']['top3']} | Bot={r['home_players']['bottom2']}")
-    lines.append(f"  Away GK={r['away_players']['gk']} | Top={r['away_players']['top3']} | Bot={r['away_players']['bottom2']}")
+    lines.append(
+        f"  xG: 1H={s1['xg']} 2H={s2['xg']} All={sa['xg']} | Open={sa['xg_open']} SP={sa['xg_sp']} xGOT={sa['xgot']}"
+    )
+    lines.append(
+        f"  BigCh: 1H={s1['big_chances']} 2H={s2['big_chances']} All={sa['big_chances']} (missed={sa['big_chances_missed']})"
+    )
+    lines.append(
+        f"  Shots: 1H={s1['shots']} (onT={s1['shots_on_target']}) | 2H={s2['shots']} (onT={s2['shots_on_target']}) | All={sa['shots']} (inBox={sa['shots_inside_box']}, onT={sa['shots_on_target']}, blk={sa['blocked_shots']}) | Saves={sa['gk_saves']}"
+    )
+    lines.append(
+        f"  Home GK={r['home_players']['gk']} | Top={r['home_players']['top3']} | Bot={r['home_players']['bottom2']}"
+    )
+    lines.append(
+        f"  Away GK={r['away_players']['gk']} | Top={r['away_players']['top3']} | Bot={r['away_players']['bottom2']}"
+    )
     lines.append("")
 
-(BASE / "parsed_12_matches.json").write_text(json.dumps(results, ensure_ascii=False, indent=2), encoding="utf-8")
+(BASE / "parsed_12_matches.json").write_text(
+    json.dumps(results, ensure_ascii=False, indent=2), encoding="utf-8"
+)
 summary_txt = "\n".join(lines)
 (BASE / "parsed_12_matches.txt").write_text(summary_txt, encoding="utf-8")
 print(summary_txt)

@@ -1,0 +1,715 @@
+[
+  {
+    "competition_liste": "Championship",
+    "statut": "championnat",
+    "domicile_saisi": "Sheffield United",
+    "exterieur_saisi": "West Ham United",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 8657,
+      "nom": "Sheffield United"
+    },
+    "exterieur": {
+      "id": 8654,
+      "nom": "West Ham"
+    },
+    "match": {
+      "id_match": 5836978,
+      "utc": "2026-12-04T20:00:00.000Z",
+      "competition_fotmob": "Championship",
+      "url_page": "/matches/west-ham-united-vs-sheffield-united/2h7v29",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "FA Cup",
+    "statut": "coupe_experimentale",
+    "domicile_saisi": "Wimborne Town",
+    "exterieur_saisi": "Bradford City",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 282358,
+      "nom": "Wimborne Town"
+    },
+    "exterieur": {
+      "id": 8484,
+      "nom": "Bradford"
+    },
+    "match": {
+      "id_match": 6615132,
+      "utc": "2026-12-04T19:30:00.000Z",
+      "competition_fotmob": "FA Cup",
+      "url_page": "/matches/bradford-city-vs-wimborne-town/jfh5yf7",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "FA Cup",
+    "statut": "coupe_experimentale",
+    "domicile_saisi": "Wycombe Wanderers",
+    "exterieur_saisi": "MK Dons",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 8676,
+      "nom": "Wycombe Wanderers"
+    },
+    "exterieur": {
+      "id": 8645,
+      "nom": "MK Dons"
+    },
+    "match": {
+      "id_match": 6615135,
+      "utc": "2026-12-04T19:45:00.000Z",
+      "competition_fotmob": "FA Cup",
+      "url_page": "/matches/milton-keynes-dons-vs-wycombe-wanderers/2hbkox",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "LaLiga",
+    "statut": "championnat",
+    "domicile_saisi": "Alavés",
+    "exterieur_saisi": "Espanyol",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 9866,
+      "nom": "Deportivo Alavés"
+    },
+    "exterieur": {
+      "id": 8558,
+      "nom": "Espanyol"
+    },
+    "match": {
+      "id_match": 5868151,
+      "utc": "2026-12-04T20:00:00.000Z",
+      "competition_fotmob": "LaLiga",
+      "url_page": "/matches/espanyol-vs-deportivo-alaves/2t24yu",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Serie A",
+    "statut": "championnat",
+    "domicile_saisi": "Bologna",
+    "exterieur_saisi": "Roma",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 9857,
+      "nom": "Bologna"
+    },
+    "exterieur": {
+      "id": 8686,
+      "nom": "Roma"
+    },
+    "match": {
+      "id_match": 5749771,
+      "utc": "2026-12-04T19:45:00.000Z",
+      "competition_fotmob": "Serie A",
+      "url_page": "/matches/roma-vs-bologna/2uda6h",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Serie B",
+    "statut": "championnat",
+    "domicile_saisi": "Pisa",
+    "exterieur_saisi": "Sampdoria",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 6479,
+      "nom": "Pisa"
+    },
+    "exterieur": {
+      "id": 9882,
+      "nom": "Sampdoria"
+    },
+    "match": {
+      "id_match": 5967187,
+      "utc": "2026-12-04T19:30:00.000Z",
+      "competition_fotmob": "Serie B",
+      "url_page": "/matches/pisa-vs-sampdoria/27p2fr",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Bundesliga",
+    "statut": "championnat",
+    "domicile_saisi": "Bayern Munich",
+    "exterieur_saisi": "Paderborn",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 9823,
+      "nom": "Bayern München"
+    },
+    "exterieur": {
+      "id": 8460,
+      "nom": "Paderborn"
+    },
+    "match": {
+      "id_match": 5881244,
+      "utc": "2026-12-04T19:30:00.000Z",
+      "competition_fotmob": "Bundesliga",
+      "url_page": "/matches/paderborn-vs-bayern-munchen/2rio35",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "2. Bundesliga",
+    "statut": "championnat",
+    "domicile_saisi": "Arminia Bielefeld",
+    "exterieur_saisi": "Dynamo Dresden",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 9912,
+      "nom": "Arminia Bielefeld"
+    },
+    "exterieur": {
+      "id": 8480,
+      "nom": "Dynamo Dresden"
+    },
+    "match": {
+      "id_match": 5881744,
+      "utc": "2026-12-04T17:30:00.000Z",
+      "competition_fotmob": "2. Bundesliga",
+      "url_page": "/matches/dynamo-dresden-vs-arminia-bielefeld/2spih0",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "2. Bundesliga",
+    "statut": "championnat",
+    "domicile_saisi": "Energie Cottbus",
+    "exterieur_saisi": "Osnabrück",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 8398,
+      "nom": "Energie Cottbus"
+    },
+    "exterieur": {
+      "id": 9775,
+      "nom": "VfL Osnabrück"
+    },
+    "match": {
+      "id_match": 5881745,
+      "utc": "2026-12-04T17:30:00.000Z",
+      "competition_fotmob": "2. Bundesliga",
+      "url_page": "/matches/energie-cottbus-vs-vfl-osnabruck/2qbovm",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Ligue 1",
+    "statut": "championnat",
+    "domicile_saisi": "Toulouse",
+    "exterieur_saisi": "Paris Saint-Germain",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 9941,
+      "nom": "Toulouse"
+    },
+    "exterieur": {
+      "id": 9847,
+      "nom": "PSG"
+    },
+    "match": {
+      "id_match": 5803016,
+      "utc": "2026-12-04T19:45:00.000Z",
+      "competition_fotmob": "Ligue 1",
+      "url_page": "/matches/paris-saint-germain-vs-toulouse/38kq0z",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Ligue 2",
+    "statut": "championnat",
+    "domicile_saisi": "Annecy",
+    "exterieur_saisi": "Laval",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 293352,
+      "nom": "Annecy FC"
+    },
+    "exterieur": {
+      "id": 7853,
+      "nom": "Laval"
+    },
+    "match": {
+      "id_match": 5803326,
+      "utc": "2026-12-04T19:00:00.000Z",
+      "competition_fotmob": "Ligue 2",
+      "url_page": "/matches/laval-vs-annecy-fc/ku7lbv8",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Ligue 2",
+    "statut": "championnat",
+    "domicile_saisi": "Boulogne",
+    "exterieur_saisi": "Pau",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 4170,
+      "nom": "Boulogne"
+    },
+    "exterieur": {
+      "id": 6355,
+      "nom": "Pau"
+    },
+    "match": {
+      "id_match": 5803327,
+      "utc": "2026-12-04T19:00:00.000Z",
+      "competition_fotmob": "Ligue 2",
+      "url_page": "/matches/boulogne-vs-pau/wzeh2",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Ligue 2",
+    "statut": "championnat",
+    "domicile_saisi": "Clermont",
+    "exterieur_saisi": "Metz",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 8311,
+      "nom": "Clermont Foot"
+    },
+    "exterieur": {
+      "id": 8550,
+      "nom": "Metz"
+    },
+    "match": {
+      "id_match": 5803328,
+      "utc": "2026-12-04T19:00:00.000Z",
+      "competition_fotmob": "Ligue 2",
+      "url_page": "/matches/clermont-foot-vs-metz/2cn261",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Ligue 2",
+    "statut": "championnat",
+    "domicile_saisi": "Dijon",
+    "exterieur_saisi": "Sochaux",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 9836,
+      "nom": "Dijon"
+    },
+    "exterieur": {
+      "id": 9874,
+      "nom": "Sochaux"
+    },
+    "match": {
+      "id_match": 5803329,
+      "utc": "2026-12-04T19:00:00.000Z",
+      "competition_fotmob": "Ligue 2",
+      "url_page": "/matches/dijon-vs-sochaux/37npcj",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Ligue 2",
+    "statut": "championnat",
+    "domicile_saisi": "Grenoble",
+    "exterieur_saisi": "Guingamp",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 9855,
+      "nom": "Grenoble"
+    },
+    "exterieur": {
+      "id": 9747,
+      "nom": "Guingamp"
+    },
+    "match": {
+      "id_match": 5803331,
+      "utc": "2026-12-04T19:00:00.000Z",
+      "competition_fotmob": "Ligue 2",
+      "url_page": "/matches/guingamp-vs-grenoble/36e7ai",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Ligue 2",
+    "statut": "championnat",
+    "domicile_saisi": "Montpellier",
+    "exterieur_saisi": "Nantes",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 10249,
+      "nom": "Montpellier"
+    },
+    "exterieur": {
+      "id": 9830,
+      "nom": "Nantes"
+    },
+    "match": {
+      "id_match": 5803332,
+      "utc": "2026-12-04T19:00:00.000Z",
+      "competition_fotmob": "Ligue 2",
+      "url_page": "/matches/nantes-vs-montpellier/3c11v2",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Liga Portugal",
+    "statut": "championnat",
+    "domicile_saisi": "Sporting CP",
+    "exterieur_saisi": "Marítimo",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 9768,
+      "nom": "Sporting CP"
+    },
+    "exterieur": {
+      "id": 10212,
+      "nom": "Marítimo"
+    },
+    "match": {
+      "id_match": 5887698,
+      "utc": "2026-12-04T20:15:00.000Z",
+      "competition_fotmob": "Liga Portugal",
+      "url_page": "/matches/sporting-cp-vs-maritimo/3aujqu",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Eredivisie",
+    "statut": "championnat",
+    "domicile_saisi": "Telstar",
+    "exterieur_saisi": "Groningen",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 6414,
+      "nom": "Telstar"
+    },
+    "exterieur": {
+      "id": 8674,
+      "nom": "FC Groningen"
+    },
+    "match": {
+      "id_match": 5781826,
+      "utc": "2026-12-04T19:00:00.000Z",
+      "competition_fotmob": "Eredivisie",
+      "url_page": "/matches/telstar-vs-fc-groningen/1vrzkq",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Süper Lig",
+    "statut": "championnat",
+    "domicile_saisi": "Galatasaray",
+    "exterieur_saisi": "Rizespor",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 8637,
+      "nom": "Galatasaray"
+    },
+    "exterieur": {
+      "id": 2166,
+      "nom": "Rizespor"
+    },
+    "match": {
+      "id_match": 5904827,
+      "utc": "2026-12-04T17:00:00.000Z",
+      "competition_fotmob": "Süper Lig",
+      "url_page": "/matches/rizespor-vs-galatasaray/yqzu3",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Bundesliga autrichienne",
+    "statut": "championnat",
+    "domicile_saisi": "Altach",
+    "exterieur_saisi": "Salzburg",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 10008,
+      "nom": "Altach"
+    },
+    "exterieur": {
+      "id": 10013,
+      "nom": "Salzburg"
+    },
+    "match": {
+      "id_match": 5846035,
+      "utc": "2026-12-04T18:30:00.000Z",
+      "competition_fotmob": "Bundesliga",
+      "url_page": "/matches/altach-vs-salzburg/3bc4ok",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Eliteserien",
+    "statut": "championnat",
+    "domicile_saisi": "Molde",
+    "exterieur_saisi": "Viking",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 9917,
+      "nom": "Molde"
+    },
+    "exterieur": {
+      "id": 8478,
+      "nom": "Viking"
+    },
+    "match": {
+      "id_match": 5105067,
+      "utc": "2026-12-04T18:00:00.000Z",
+      "competition_fotmob": "Eliteserien",
+      "url_page": "/matches/viking-vs-molde/2sqp1z",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Ekstraklasa",
+    "statut": "championnat",
+    "domicile_saisi": "Wieczysta Kraków",
+    "exterieur_saisi": "Korona Kielce",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 1286895,
+      "nom": "Wieczysta Kraków"
+    },
+    "exterieur": {
+      "id": 8245,
+      "nom": "Korona Kielce"
+    },
+    "match": {
+      "id_match": 5804064,
+      "utc": "2026-12-04T17:00:00.000Z",
+      "competition_fotmob": "Ekstraklasa",
+      "url_page": "/matches/korona-kielce-vs-wieczysta-krakow/apah13db",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Ekstraklasa",
+    "statut": "championnat",
+    "domicile_saisi": "Zagłębie Lubin",
+    "exterieur_saisi": "Wisła Kraków",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 8021,
+      "nom": "Zagłębie Lubin"
+    },
+    "exterieur": {
+      "id": 10265,
+      "nom": "Wisła Kraków"
+    },
+    "match": {
+      "id_match": 5804066,
+      "utc": "2026-12-04T19:30:00.000Z",
+      "competition_fotmob": "Ekstraklasa",
+      "url_page": "/matches/zagebie-lubin-vs-wisa-krakow/2rjt0u",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Premier League russe",
+    "statut": "championnat",
+    "domicile_saisi": "Dinamo Makhachkala",
+    "exterieur_saisi": "Krylia Sovetov",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 1068353,
+      "nom": "Dynamo Makhachkala"
+    },
+    "exterieur": {
+      "id": 8709,
+      "nom": "Krylya Sovetov"
+    },
+    "match": {
+      "id_match": 5847249,
+      "utc": "2026-12-04T16:30:00.000Z",
+      "competition_fotmob": "Premier League",
+      "url_page": "/matches/krylya-sovetov-samara-vs-dynamo-makhachkala/7egnyz3u",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Liga MX",
+    "statut": "championnat",
+    "domicile_saisi": "Monterrey",
+    "exterieur_saisi": "Guadalajara",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 7849,
+      "nom": "Monterrey"
+    },
+    "exterieur": {
+      "id": 7807,
+      "nom": "Chivas"
+    },
+    "match": {
+      "id_match": 1000022860,
+      "utc": "2026-12-04T03:00:00.000Z",
+      "competition_fotmob": "Liga MX",
+      "url_page": "/matches/chivas-vs-monterrey/20z49p",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Saudi Pro League",
+    "statut": "championnat",
+    "domicile_saisi": "NEOM",
+    "exterieur_saisi": "Al Kholood",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 1699505,
+      "nom": "Neom SC"
+    },
+    "exterieur": {
+      "id": 1523706,
+      "nom": "Al Kholood"
+    },
+    "match": {
+      "id_match": 1000021485,
+      "utc": "2026-12-04T12:40:00.000Z",
+      "competition_fotmob": "Saudi Pro League",
+      "url_page": "/matches/al-kholood-vs-neom-sc/1uacbox7n",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Saudi Pro League",
+    "statut": "championnat",
+    "domicile_saisi": "Al Khaleej",
+    "exterieur_saisi": "Al Ittihad",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 550433,
+      "nom": "Al Khaleej"
+    },
+    "exterieur": {
+      "id": 8577,
+      "nom": "Al Ittihad"
+    },
+    "match": {
+      "id_match": 1000021480,
+      "utc": "2026-12-04T12:55:00.000Z",
+      "competition_fotmob": "Saudi Pro League",
+      "url_page": "/matches/al-ittihad-vs-al-khaleej/1zs124yc",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Saudi Pro League",
+    "statut": "championnat",
+    "domicile_saisi": "Al Ahli",
+    "exterieur_saisi": "Al Faisaly",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 2530,
+      "nom": "Al Ahli"
+    },
+    "exterieur": {
+      "id": 205687,
+      "nom": "Al-Faisaly"
+    },
+    "match": {
+      "id_match": 1000021477,
+      "utc": "2026-12-04T15:15:00.000Z",
+      "competition_fotmob": "Saudi Pro League",
+      "url_page": "/matches/al-ahli-vs-al-faisaly/9yi31mv",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Saudi Pro League",
+    "statut": "championnat",
+    "domicile_saisi": "Al Nassr",
+    "exterieur_saisi": "Al Qadsiah",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 101918,
+      "nom": "Al Nassr FC"
+    },
+    "exterieur": {
+      "id": 101919,
+      "nom": "Al Qadsiah"
+    },
+    "match": {
+      "id_match": 1000021481,
+      "utc": "2026-12-04T17:30:00.000Z",
+      "competition_fotmob": "Saudi Pro League",
+      "url_page": "/matches/al-nassr-fc-vs-al-qadsiah/9jkvloi",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "J1 League",
+    "statut": "championnat",
+    "domicile_saisi": "FC Tokyo",
+    "exterieur_saisi": "Kawasaki Frontale",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 4399,
+      "nom": "FC Tokyo"
+    },
+    "exterieur": {
+      "id": 6304,
+      "nom": "Kawasaki Frontale"
+    },
+    "match": {
+      "id_match": 5803685,
+      "utc": "2026-12-04T09:30:00.000Z",
+      "competition_fotmob": "J. League",
+      "url_page": "/matches/fc-tokyo-vs-kawasaki-frontale/y3wag",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  },
+  {
+    "competition_liste": "Premier Soccer League",
+    "statut": "ajout_verifie_hors_liste",
+    "domicile_saisi": "Marumo Gallants",
+    "exterieur_saisi": "Chippa United",
+    "statut_resolution": "RESOLU",
+    "domicile": {
+      "id": 352390,
+      "nom": "Marumo Gallants"
+    },
+    "exterieur": {
+      "id": 316438,
+      "nom": "Chippa United"
+    },
+    "match": {
+      "id_match": 5955133,
+      "utc": "2026-12-04T17:30:00.000Z",
+      "competition_fotmob": "Premier Soccer League",
+      "url_page": "/matches/chippa-united-vs-marumo-gallants/2ur11h7g",
+      "non_commence": true
+    },
+    "croisement_equipe_exterieur": true
+  }
+]

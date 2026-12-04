@@ -7,7 +7,7 @@
 - **Exposition ponctuelle à domicile** : encaisse `2` buts lors de `50 %` de ses réceptions (`4 - 2`, `0 - 2`, `3 - 2`).
 
 ## Tendances temporaires (à re-vérifier avant chaque match)
-- **Absences ciblées (`03/12/2026`)** : `Yassine Bounou` (présent aux CAF Awards à Lagos) et `Crysencio Summerville` (blessé `2` à `3` semaines) manquent avant Al Diriyah (`ysscores.com` `02/12/2026`).
+- **Absences ciblées (`03/12/2026`)** : `Crysencio Summerville` (`2` à `3` semaines), `Nawaf Al-Habashi` et `Saïmon Bouabré` annoncés blessés ; `Rúben Neves` revient de suspension (`ysscores.com` `02/12/2026`). **Correction** : `Yassine Bounou` est resté à Riyad avec le groupe selon `Simone Inzaghi` (`GOAL`, `ysscores.com` `02/12/2026`) ; titularisation à confirmer.
 
 ## Journal des matchs marquants
 - **`28/11/2026` — Al-Ettifaq `1 - 3` Al Hilal (`1 - 1` MT)** : `6e` victoire consécutive en championnat.

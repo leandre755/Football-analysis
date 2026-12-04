@@ -13,3 +13,4 @@
 ## Journal des matchs marquants
 - **`28/11/2026` — Wycombe Wanderers – Bradford City (`M-1`)** : Réduite à `10` dès la `38e` minute (expulsion d'`Anders Hagelskjær`), l'équipe arrache l'égalisation dans le temps additionnel (`90+5e`).
 - **`01/12/2026 (Post-match)` — Barnsley `2 - 2` Wycombe Wanderers (`MT 1-0`)** : `17e` match sur `17` en marquant (`9/9` dehors) grâce à l'entrée dès la `45e` de `Malik Mothersille` (buts d'`Onyedinma 49e` et `Mothersille 65e`), mais confirme sa perméabilité en fin de déplacement (`85e`) après `52` minutes à `10` trois jours plus tôt et sans `Jack Grimmer`.
+- **`04/12/2026 (avant-match)` — Wycombe Wanderers – Milton Keynes Dons (FA Cup)** : le dernier onze connu est celui de League One du `01/12`; la collecte ne confirme ni les titulaires ni le gardien de coupe.

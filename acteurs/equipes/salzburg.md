@@ -1,0 +1,16 @@
+# Salzburg — Équipe
+
+- **Contexte actuel** : Bundesliga autrichienne et Europa League (`Danny Röhl`), `2e` avec `31` points au `04/12/2026` *(mis à jour le `2026-12-04`)*
+
+## Traits durables observés
+- **Jamais mené à la pause** en `14` matchs de championnat, `3` buts encaissés avant la pause (`evaluations/vendredi_2026_12_04_prematch_v1/20_altach_vs_salzburg.md`).
+- **`0` but sur corner** marqué (`43` tirs) mais `5` encaissés sur `11`.
+
+## Tendances temporaires (à re-vérifier avant chaque match)
+- **Sept blessés au `04/12/2026`** : `Tabaković` (`8` buts), `Lindstrøm`, `Boma`, `Schmid`, `Kitano`, `Mellberg`, `Omoregie`.
+- **Gardien `Zawieschitzky` moins sûr** : `−0.38`, `−1.58`, `−0.47`, puis `+0.89`.
+- **`2` matchs sans victoire** (`0 - 1` à Austria Vienne, `1 - 1` contre LASK).
+
+## Journal des matchs marquants
+- **`22/11/2026` — Austria Vienne `1 - 0` Salzburg** : penalty de `Konaté` raté, seule défaite de la saison.
+- **`25/10/2026` — LASK `1 - 3` Salzburg** : triplé de `Tabaković`.

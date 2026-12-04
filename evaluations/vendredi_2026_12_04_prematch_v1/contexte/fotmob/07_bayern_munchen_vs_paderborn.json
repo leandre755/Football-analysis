@@ -1,0 +1,408 @@
+{
+  "match_id": 5881244,
+  "url_page": "/matches/paderborn-vs-bayern-munchen/2rio35",
+  "kickoff_utc": "2026-12-04T19:30:00.000Z",
+  "collecte_utc": "2026-12-03T12:03:59Z",
+  "type_lineup_fotmob": "predicted",
+  "source_lineup_fotmob": "enetpulse",
+  "composition_probable": {
+    "domicile": {
+      "equipe": "Bayern München",
+      "formation": "4-2-3-1",
+      "entraineur": "Vincent Kompany",
+      "titulaires": [
+        {
+          "nom": "Jonas Urbig",
+          "numero": "40",
+          "position_id": 11
+        },
+        {
+          "nom": "Sacha Boey",
+          "numero": "23",
+          "position_id": 32
+        },
+        {
+          "nom": "Min-Jae Kim",
+          "numero": "3",
+          "position_id": 34
+        },
+        {
+          "nom": "Jonathan Tah",
+          "numero": "4",
+          "position_id": 36
+        },
+        {
+          "nom": "Josip Stanišić",
+          "numero": "44",
+          "position_id": 38
+        },
+        {
+          "nom": "Aleksandar Pavlović",
+          "numero": "45",
+          "position_id": 64
+        },
+        {
+          "nom": "Tom Bischof",
+          "numero": "8",
+          "position_id": 66
+        },
+        {
+          "nom": "Michael Olise",
+          "numero": "17",
+          "position_id": 83
+        },
+        {
+          "nom": "Lennart Karl",
+          "numero": "42",
+          "position_id": 85
+        },
+        {
+          "nom": "Luis Díaz",
+          "numero": "14",
+          "position_id": 87
+        },
+        {
+          "nom": "Noah Codjo-Evora",
+          "numero": "36",
+          "position_id": 115
+        }
+      ],
+      "remplacants": [],
+      "indisponibles": [
+        {
+          "id": 658554,
+          "age": 28,
+          "name": "Dayot Upamecano",
+          "countryName": "France",
+          "countryCode": "FRA",
+          "marketValue": 67330550,
+          "unavailability": {
+            "injuryId": 14,
+            "type": "injury",
+            "expectedReturn": "Doubtful"
+          },
+          "firstName": "Dayot",
+          "lastName": "Upamecano",
+          "nationalTeamId": 6723
+        },
+        {
+          "id": 194165,
+          "age": 33,
+          "name": "Harry Kane",
+          "countryName": "England",
+          "countryCode": "ENG",
+          "marketValue": 34900488,
+          "unavailability": {
+            "injuryId": 30,
+            "type": "injury",
+            "expectedReturn": "Early March 2027"
+          },
+          "firstName": "Harry",
+          "lastName": "Kane",
+          "nationalTeamId": 8491
+        },
+        {
+          "id": 1180288,
+          "age": 25,
+          "name": "Ismael Saibari",
+          "countryName": "Morocco",
+          "countryCode": "MAR",
+          "marketValue": 59957818,
+          "unavailability": {
+            "injuryId": 30,
+            "type": "injury",
+            "expectedReturn": "Early February 2027"
+          },
+          "firstName": "Ismael",
+          "lastName": "Saibari",
+          "nationalTeamId": 6262
+        },
+        {
+          "id": 27299,
+          "age": 40,
+          "name": "Manuel Neuer",
+          "positionId": 1000,
+          "countryName": "Germany",
+          "countryCode": "GER",
+          "marketValue": 2130314,
+          "unavailability": {
+            "injuryId": 21,
+            "type": "injury",
+            "expectedReturn": "Early January 2027"
+          },
+          "firstName": "Manuel",
+          "lastName": "Neuer",
+          "nationalTeamId": 8570
+        },
+        {
+          "id": 751202,
+          "age": 26,
+          "name": "Alphonso Davies",
+          "positionId": 1000,
+          "countryName": "Canada",
+          "countryCode": "CAN",
+          "marketValue": 44430000,
+          "unavailability": {
+            "injuryId": 115,
+            "type": "injury",
+            "expectedReturn": "About 1-2 weeks"
+          },
+          "firstName": "Alphonso",
+          "lastName": "Davies",
+          "nationalTeamId": 5810
+        },
+        {
+          "id": 526827,
+          "age": 29,
+          "name": "Konrad Laimer",
+          "positionId": 1000,
+          "countryName": "Austria",
+          "countryCode": "AUT",
+          "marketValue": 34743791,
+          "unavailability": {
+            "injuryId": 30,
+            "type": "injury",
+            "expectedReturn": "Early March 2027"
+          },
+          "firstName": "Konrad",
+          "lastName": "Laimer",
+          "nationalTeamId": 8255
+        },
+        {
+          "id": 1156141,
+          "age": 23,
+          "name": "Jamal Musiala",
+          "positionId": 1000,
+          "countryName": "Germany",
+          "countryCode": "GER",
+          "marketValue": 86855695,
+          "unavailability": {
+            "injuryId": 69,
+            "type": "injury",
+            "expectedReturn": "Early January 2027"
+          },
+          "firstName": "Jamal",
+          "lastName": "Musiala",
+          "nationalTeamId": 8570
+        },
+        {
+          "id": 460632,
+          "age": 31,
+          "name": "Joshua Kimmich",
+          "positionId": 1100,
+          "countryName": "Germany",
+          "countryCode": "GER",
+          "marketValue": 36345914,
+          "unavailability": {
+            "type": "suspension",
+            "expectedReturn": "Mid December 2026",
+            "expectedReturnDate": "2026-12-18T20:30:00Z"
+          },
+          "firstName": "Joshua",
+          "lastName": "Kimmich",
+          "nationalTeamId": 8570
+        },
+        {
+          "id": 385437,
+          "age": 31,
+          "name": "Serge Gnabry",
+          "positionId": 1000,
+          "countryName": "Germany",
+          "countryCode": "GER",
+          "marketValue": 13157019,
+          "unavailability": {
+            "injuryId": 42,
+            "type": "injury",
+            "expectedReturn": "Back in training"
+          },
+          "firstName": "Serge",
+          "lastName": "Gnabry",
+          "nationalTeamId": 8570
+        }
+      ]
+    },
+    "exterieur": {
+      "equipe": "Paderborn",
+      "formation": "3-4-2-1",
+      "entraineur": "Ralf Kettemann",
+      "titulaires": [
+        {
+          "nom": "Nahuel Noll",
+          "numero": "15",
+          "position_id": 11
+        },
+        {
+          "nom": "Jano ter Horst",
+          "numero": "21",
+          "position_id": 33
+        },
+        {
+          "nom": "Tjark Scheller",
+          "numero": "25",
+          "position_id": 35
+        },
+        {
+          "nom": "Mattes Hansen",
+          "numero": "22",
+          "position_id": 37
+        },
+        {
+          "nom": "Laurin Curda",
+          "numero": "17",
+          "position_id": 62
+        },
+        {
+          "nom": "Santiago Castañeda",
+          "numero": "5",
+          "position_id": 64
+        },
+        {
+          "nom": "Tom Baack",
+          "numero": "6",
+          "position_id": 66
+        },
+        {
+          "nom": "Raphael Obermair",
+          "numero": "23",
+          "position_id": 68
+        },
+        {
+          "nom": "Ruben Müller",
+          "numero": "2",
+          "position_id": 84
+        },
+        {
+          "nom": "Stefano Marino",
+          "numero": "30",
+          "position_id": 86
+        },
+        {
+          "nom": "Steffen Tigges",
+          "numero": "27",
+          "position_id": 105
+        }
+      ],
+      "remplacants": [],
+      "indisponibles": [
+        {
+          "id": 1367587,
+          "age": 21,
+          "name": "Laurin Ulrich",
+          "countryName": "Germany",
+          "countryCode": "GER",
+          "marketValue": 5038801,
+          "unavailability": {
+            "injuryId": 80,
+            "type": "injury",
+            "expectedReturn": "Doubtful"
+          },
+          "firstName": "Laurin",
+          "lastName": "Ulrich",
+          "nationalTeamId": 8570
+        },
+        {
+          "id": 840947,
+          "age": 28,
+          "name": "Sebastian Klaas",
+          "countryName": "Germany",
+          "countryCode": "GER",
+          "marketValue": 396121,
+          "unavailability": {
+            "injuryId": 47,
+            "type": "injury",
+            "expectedReturn": "Doubtful"
+          },
+          "firstName": "Sebastian",
+          "lastName": "Klaas",
+          "nationalTeamId": 8570
+        },
+        {
+          "id": 970587,
+          "age": 27,
+          "name": "Marcel Hoffmeier",
+          "positionId": 1000,
+          "countryName": "Germany",
+          "countryCode": "GER",
+          "marketValue": 709130,
+          "unavailability": {
+            "injuryId": 87,
+            "type": "injury",
+            "expectedReturn": "A few weeks"
+          },
+          "firstName": "Marcel",
+          "lastName": "Hoffmeier",
+          "nationalTeamId": 8570
+        },
+        {
+          "id": 1473681,
+          "age": 26,
+          "name": "Nyamekye Awortwie-Grant",
+          "positionId": 1000,
+          "countryName": "Germany",
+          "countryCode": "GER",
+          "marketValue": 376152,
+          "unavailability": {
+            "injuryId": 14,
+            "type": "injury",
+            "expectedReturn": "Doubtful"
+          },
+          "firstName": "Nyamekye",
+          "lastName": "Awortwie-Grant",
+          "nationalTeamId": 8570
+        },
+        {
+          "id": 978381,
+          "age": 28,
+          "name": "Timur Gayret",
+          "positionId": 1000,
+          "countryName": "Germany",
+          "countryCode": "GER",
+          "marketValue": 548547,
+          "unavailability": {
+            "injuryId": 76,
+            "type": "injury",
+            "expectedReturn": "Early January 2027"
+          },
+          "firstName": "Timur",
+          "lastName": "Gayret",
+          "nationalTeamId": 8570
+        },
+        {
+          "id": 950822,
+          "age": 25,
+          "name": "Oliver Batista Meier",
+          "positionId": 1000,
+          "countryName": "Germany",
+          "countryCode": "GER",
+          "marketValue": 1081033,
+          "unavailability": {
+            "injuryId": 30,
+            "type": "injury",
+            "expectedReturn": "Early December 2026"
+          },
+          "firstName": "Oliver Batista",
+          "lastName": "Meier",
+          "nationalTeamId": 8570
+        }
+      ]
+    }
+  },
+  "derniere_composition_connue": null,
+  "composition_confirmee": null,
+  "meteo_fotmob": {
+    "temperature": -1,
+    "windSpeed": 1,
+    "windDirectionCardinal": "E",
+    "iconCode": 26,
+    "relativeHumidity": 91,
+    "precipChance": 21,
+    "precipitation": 0,
+    "snow": 0,
+    "cloudCover": 90,
+    "description": "Cloudy",
+    "apiUsed": "forecast",
+    "lastUpdated": "2026-12-03T02:00:11Z",
+    "localizedKey": "weather_condition_cloudy",
+    "defaultTitle": "Cloudy"
+  }
+}

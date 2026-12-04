@@ -1,0 +1,409 @@
+{
+  "match_id": 5105067,
+  "url_page": "/matches/viking-vs-molde/2sqp1z",
+  "kickoff_utc": "2026-12-04T18:00:00.000Z",
+  "collecte_utc": "2026-12-03T12:13:03Z",
+  "type_lineup_fotmob": "lastStarting11",
+  "source_lineup_fotmob": "lastStartingLineups",
+  "composition_probable": null,
+  "derniere_composition_connue": {
+    "domicile": {
+      "equipe": "Molde",
+      "formation": "4-4-2",
+      "entraineur": "Sindre Tjelmeland",
+      "titulaires": [
+        {
+          "nom": "Mads Myklebust",
+          "numero": "32",
+          "position_id": 11
+        },
+        {
+          "nom": "Halldor Stenevik",
+          "numero": "18",
+          "position_id": 32
+        },
+        {
+          "nom": "Sivert Hansen",
+          "numero": "4",
+          "position_id": 34
+        },
+        {
+          "nom": "Fredrik Kristensen Dahl",
+          "numero": "27",
+          "position_id": 36
+        },
+        {
+          "nom": "Mathias Fjørtoft Løvik",
+          "numero": "8",
+          "position_id": 38
+        },
+        {
+          "nom": "Eirik Hestad",
+          "numero": "5",
+          "position_id": 72
+        },
+        {
+          "nom": "Niklas Ødegård",
+          "numero": "6",
+          "position_id": 74
+        },
+        {
+          "nom": "Sondre Milian Granaas",
+          "numero": "23",
+          "position_id": 76
+        },
+        {
+          "nom": "Emil Breivik",
+          "numero": "10",
+          "position_id": 78
+        },
+        {
+          "nom": "Sander Hestetun Kilen",
+          "numero": "16",
+          "position_id": 104
+        },
+        {
+          "nom": "Oskar Spiten-Nysæter",
+          "numero": "21",
+          "position_id": 106
+        }
+      ],
+      "remplacants": [
+        {
+          "nom": "Peder Hoel Lervik",
+          "numero": "12",
+          "position_id": null
+        },
+        {
+          "nom": "Birk Risa",
+          "numero": "33",
+          "position_id": null
+        },
+        {
+          "nom": "Viktor Bender",
+          "numero": "28",
+          "position_id": null
+        },
+        {
+          "nom": "Daniel Daga",
+          "numero": "30",
+          "position_id": null
+        },
+        {
+          "nom": "Mats Møller Dæhli",
+          "numero": "17",
+          "position_id": null
+        },
+        {
+          "nom": "Caleb Zady Sery",
+          "numero": "11",
+          "position_id": null
+        },
+        {
+          "nom": "Jalal Abdullai",
+          "numero": "9",
+          "position_id": null
+        },
+        {
+          "nom": "Kristian Hemmingsen Lonebu",
+          "numero": "20",
+          "position_id": null
+        },
+        {
+          "nom": "Trent Koné-Doherty",
+          "numero": "24",
+          "position_id": null
+        }
+      ],
+      "indisponibles": [
+        {
+          "id": 1509545,
+          "age": 21,
+          "name": "Jalal Abdullai",
+          "countryName": "Ghana",
+          "countryCode": "GHA",
+          "marketValue": 5220979,
+          "unavailability": {
+            "type": "suspension",
+            "expectedReturn": "Early December 2026",
+            "expectedReturnDate": "2026-12-04T19:00:00Z"
+          },
+          "performance": {
+            "seasonGoals": 3,
+            "seasonAssists": 3,
+            "seasonRating": 6.75
+          },
+          "firstName": "Jalal",
+          "lastName": "Abdullai",
+          "nationalTeamId": 6714
+        },
+        {
+          "id": 1500344,
+          "age": 21,
+          "name": "Sander Hestetun Kilen",
+          "countryName": "Norway",
+          "countryCode": "NOR",
+          "marketValue": 1558944,
+          "unavailability": {
+            "type": "suspension",
+            "expectedReturn": "Early December 2026",
+            "expectedReturnDate": "2026-12-04T19:00:00Z"
+          },
+          "performance": {
+            "seasonGoals": 7,
+            "seasonAssists": 4,
+            "seasonRating": 7.03
+          },
+          "firstName": "Sander Hestetun",
+          "lastName": "Kilen",
+          "nationalTeamId": 8492
+        },
+        {
+          "id": 945616,
+          "age": 27,
+          "name": "Mads Kikkenborg",
+          "positionId": 1000,
+          "countryName": "Denmark",
+          "countryCode": "DEN",
+          "marketValue": 298653,
+          "unavailability": {
+            "injuryId": 73,
+            "type": "injury",
+            "expectedReturn": "Out for season"
+          },
+          "performance": {
+            "seasonAssists": 1,
+            "seasonRating": 6.75
+          },
+          "firstName": "Mads",
+          "lastName": "Kikkenborg",
+          "nationalTeamId": 8238
+        },
+        {
+          "id": 457164,
+          "age": 30,
+          "name": "Vebjørn Hoff",
+          "positionId": 1000,
+          "countryName": "Norway",
+          "countryCode": "NOR",
+          "marketValue": 194076,
+          "unavailability": {
+            "injuryId": 14,
+            "type": "injury",
+            "expectedReturn": "Out for season"
+          },
+          "performance": {
+            "seasonGoals": 1,
+            "seasonRating": 6.85
+          },
+          "firstName": "Vebjørn",
+          "lastName": "Hoff",
+          "nationalTeamId": 8492
+        },
+        {
+          "id": 1680293,
+          "age": 21,
+          "name": "Seydina Diop",
+          "positionId": 1000,
+          "countryName": "Senegal",
+          "countryCode": "SEN",
+          "marketValue": 995840,
+          "unavailability": {
+            "injuryId": 47,
+            "type": "injury",
+            "expectedReturn": "Out for season"
+          },
+          "performance": {
+            "seasonGoals": 1,
+            "seasonRating": 7.2
+          },
+          "firstName": "Seydina",
+          "lastName": "Diop",
+          "nationalTeamId": 6395
+        }
+      ]
+    },
+    "exterieur": {
+      "equipe": "Viking",
+      "formation": "4-3-3",
+      "entraineur": "Morten Jensen",
+      "titulaires": [
+        {
+          "nom": "Arild Østbø",
+          "numero": "1",
+          "position_id": 11
+        },
+        {
+          "nom": "Henrik Heggheim",
+          "numero": "5",
+          "position_id": 32
+        },
+        {
+          "nom": "Gianni Stensness",
+          "numero": "6",
+          "position_id": 34
+        },
+        {
+          "nom": "Henrik Falchener",
+          "numero": "25",
+          "position_id": 36
+        },
+        {
+          "nom": "Vetle Auklend",
+          "numero": "24",
+          "position_id": 38
+        },
+        {
+          "nom": "Henrik Rørvik Bjørdal",
+          "numero": "16",
+          "position_id": 73
+        },
+        {
+          "nom": "Tobias Moi",
+          "numero": "29",
+          "position_id": 75
+        },
+        {
+          "nom": "Kristoffer Askildsen",
+          "numero": "7",
+          "position_id": 77
+        },
+        {
+          "nom": "Peter Christiansen",
+          "numero": "20",
+          "position_id": 103
+        },
+        {
+          "nom": "Erik Botheim",
+          "numero": "22",
+          "position_id": 105
+        },
+        {
+          "nom": "Zlatko Tripić",
+          "numero": "10",
+          "position_id": 107
+        }
+      ],
+      "remplacants": [
+        {
+          "nom": "Lubomír Belko",
+          "numero": "30",
+          "position_id": null
+        },
+        {
+          "nom": "Herman Haugen",
+          "numero": "2",
+          "position_id": null
+        },
+        {
+          "nom": "Jesper Daland",
+          "numero": "27",
+          "position_id": null
+        },
+        {
+          "nom": "Amin Ćosić",
+          "numero": "19",
+          "position_id": null
+        },
+        {
+          "nom": "Joe Bell",
+          "numero": "8",
+          "position_id": null
+        },
+        {
+          "nom": "Simen Kvia-Egeskog",
+          "numero": "26",
+          "position_id": null
+        },
+        {
+          "nom": "Niklas Fuglestad",
+          "numero": "23",
+          "position_id": null
+        },
+        {
+          "nom": "Romano Postema",
+          "numero": "11",
+          "position_id": null
+        },
+        {
+          "nom": "Veton Berisha",
+          "numero": "14",
+          "position_id": null
+        }
+      ],
+      "indisponibles": [
+        {
+          "id": 694964,
+          "age": 28,
+          "name": "Nicholas D'Agostino",
+          "countryName": "Australia",
+          "countryCode": "AUS",
+          "marketValue": 442579,
+          "unavailability": {
+            "injuryId": 14,
+            "type": "injury",
+            "expectedReturn": "Early December 2026"
+          },
+          "firstName": "Nicholas",
+          "lastName": "D'Agostino",
+          "nationalTeamId": 6716
+        },
+        {
+          "id": 633595,
+          "age": 28,
+          "name": "Martin Roseth",
+          "positionId": 1000,
+          "countryName": "Norway",
+          "countryCode": "NOR",
+          "marketValue": 626217,
+          "unavailability": {
+            "injuryId": 14,
+            "type": "injury",
+            "expectedReturn": "Early December 2026"
+          },
+          "firstName": "Martin",
+          "lastName": "Roseth",
+          "nationalTeamId": 8492
+        },
+        {
+          "id": 538580,
+          "age": 32,
+          "name": "Sondre Bjørshol",
+          "positionId": 1000,
+          "countryName": "Norway",
+          "countryCode": "NOR",
+          "marketValue": 311799,
+          "unavailability": {
+            "injuryId": 14,
+            "type": "injury",
+            "expectedReturn": "Early December 2026"
+          },
+          "performance": {
+            "seasonGoals": 1,
+            "seasonRating": 6.91
+          },
+          "firstName": "Sondre",
+          "lastName": "Bjørshol",
+          "nationalTeamId": 8492
+        }
+      ]
+    }
+  },
+  "composition_confirmee": null,
+  "meteo_fotmob": {
+    "temperature": 4,
+    "windSpeed": 3,
+    "windDirectionCardinal": "N",
+    "iconCode": 26,
+    "relativeHumidity": 74,
+    "precipChance": 5,
+    "precipitation": 0,
+    "snow": 0,
+    "cloudCover": 83,
+    "description": "Cloudy",
+    "apiUsed": "forecast",
+    "lastUpdated": "2026-12-03T06:00:20Z",
+    "localizedKey": "weather_condition_cloudy",
+    "defaultTitle": "Cloudy"
+  }
+}

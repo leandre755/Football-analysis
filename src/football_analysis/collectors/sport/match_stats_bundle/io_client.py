@@ -46,7 +46,9 @@ def build_default_headers(url: str) -> dict[str, str]:
     if "performfeeds.com" in url:
         hdrs.update({"Referer": "https://pub.fotmob.com/", "Origin": "https://pub.fotmob.com"})
     elif "sofascore.com" in url and not _is_google_sandbox():
-        hdrs.update({"Referer": "https://www.sofascore.com/", "Origin": "https://www.sofascore.com"})
+        hdrs.update(
+            {"Referer": "https://www.sofascore.com/", "Origin": "https://www.sofascore.com"}
+        )
     return hdrs
 
 

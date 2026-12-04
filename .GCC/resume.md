@@ -1,18 +1,28 @@
-# Session Handoff — `2026-12-03` (`Run 61` : Pré-match `v3` du Jeudi `03/12/2026` — `5` matchs)
+# Session Handoff
 
-## 1. Deliverables & Touched Files
-- **Fiches pré-match `v3` (`4` championnats + `2` coupes expérimentales hors coupon)** : `evaluations/jeudi_2026_12_03_prematch_v3/` (`01_tottenham_hotspur_vs_fulham.md`, `02_al_shabab_vs_al_ettifaq.md`, `03_al_taawoun_vs_abha.md`, `04_al_hilal_vs_al_diriyah.md`, `coupes_experimentales/{C01_juventus_vs_sassuolo,C02_lyngby_vs_nordsjaelland}.md`, `SYNTHESE_PREMATCH_JEUDI_03_12_V3.md`).
-- **Visuels & données** : `30` planches (`planches/`), réseaux de passes (`planches/passing_networks/`), `30` PNG+MD `players_to_watch/`, boussoles `2` passes + corners (`data_prematch/boussoles_*.md`), presse locale (`data_prematch/local_press/`), météo Open-Meteo et packs `match_stats_bundle` (`data_prematch/bundles/` pour `01`, `02`, `03`, `C01`, `C02`).
-- **Capitalisation `acteurs/`** : `equipes/{tottenham_hotspur,fulham,al_hilal,juventus,sassuolo,lyngby,nordsjaelland}.md`, `joueurs/{oscar_bobb,antonin_kinsky}.md`, `entraineurs/roberto_daversa.md`, `arbitres/paul_tierney.md`.
+## 🎯 Functional Outcome & Task Reality
+- **Requested Task**: analyses Branche A des `31` matchs du vendredi `04/12/2026`, dans l’ordre des coups d’envoi ; aucun coupon demandé. Le mainteneur demande de terminer cette session et de poursuivre dans une nouvelle.
+- **Functional Status**: PARTIAL — le contrôle des fichiers confirme `29/31` numéros d’analyse présents. `#02` Wimborne – Bradford et `#03` Wycombe – MK Dons manquent. Deux fichiers existent pour `#21` Molde – Viking (`21_molde_vs_viking.md` et `21_molde_vs_viking_gemini.md`) ; préserver les deux. `#17` et `#23` sont présents.
+- **Behavioral Proof**: listing du dossier de campagne : `#01`, `#04`–`#31` présents ; `#02` et `#03` absents ; doublon `#21`. C’est un contrôle de présence, pas une validation du contenu des fiches.
 
-## 2. Verification & Raw Outputs
-- **Audit indépendant `Verrou 3`** (`research` subagent `b7d8d6d6-0a30-4b28-a047-064af967f9ea`) : **`PASS`** après correction de `3` écarts (`5` V / `0` N / `1` D Tottenham dans `01`, `7.37` attendus Al-Ettifaq dans `02`, volet `2. Duels 1-contre-1 sur les ailes` ajouté dans `02..04` et `C01` ; `0` acronyme, `0` cote).
+## ⚡ Technical Diffs / Atomic Modifications
+- **Campagne**: `evaluations/vendredi_2026_12_04_prematch_v1/` contient les données et fiches numérotées ; le détail du contrôle est dans `Run 79` de `.GCC/branches/test.md`.
+- **Clôture**: `.GCC/main.md`, `.GCC/branches/plan_vendredi_2026_12_04.md`, `.GCC/branches/test.md` et ce fichier de reprise mis à jour.
+- **Deleted**: aucun.
 
-## 3. Blockers & Pending
-- `/NERURAL-BET` reste gelé. Attente des compositions `H-1` (`16 h 30` UTC pour `#04`, `19 h 00` UTC pour `#01`).
+## 🛠️ Static Codebase Health
+- **Verification Command Run**: listing PowerShell des fichiers `.md` numérotés dans le dossier de campagne.
+- **Linter/Compiler Status**: aucun code source modifié ; aucun test logiciel lancé. Le listing ne démontre pas la conformité des analyses.
 
-## 4. Immediate Next Actions
-1. Effectuer la repasse `H-1` sur `#04 Al Hilal – Al Diriyah` (`16 h 30` UTC) et `#01 Tottenham – Fulham` (`19 h 00` UTC).
-2. Passer en `Branche B` si demandé après `H-1`, puis reverse-analyser après les matchs.
+## 🚧 Unfinished Work & Technical Failures
+- **Blocker / Failure Explanation**: rédiger `#02` et `#03`, vérifier les retours des relectures indépendantes déjà demandées (état non contrôlé à la clôture), terminer les audits des acteurs et produire la synthèse. La campagne n’est pas terminée.
+- **Défauts connus**: fichiers erronés du pack `#25` ; appels incorrects dans `one_shot_match.py` ; téléchargement historique par slug ; plantage du collecteur protégé quand `content["stats"]` est `None` ; géolocalisations erronées déjà signalées. Aucun de ces défauts n’a été modifié ici.
+- **Limites**: aucune cote ni conseil de pari en Branche A ; ne pas ouvrir `evaluations/vendredi_2026_12_04_marche/`. Ne pas modifier `AGENTS.md`, `.GCC/PROTOCOL.md`, `match_stats_bundle/` ou `/NERURAL-BET`.
 
-`[Gemini 4 Hydrogen (Medium) — Antigravity]`
+## 👉 Handover Directives for the Next Agent
+1. **Target File**: `.GCC/branches/plan_vendredi_2026_12_04.md`, puis les données brutes de la campagne ; vérifier les retours de relecture en attente.
+2. **Immediate Action**: rédiger et relire indépendamment `#02` et `#03` ; garder intactes les deux versions de `#21` ; poursuivre ensuite les audits et la synthèse.
+3. **Verification Command**: relister les fiches numérotées, puis comparer chacune à ses dossiers bruts et au format complet de `methode/03_synthese_et_rendu.md`. La présence seule ne suffit pas.
+
+`[GPT-6 — Codex]`
+

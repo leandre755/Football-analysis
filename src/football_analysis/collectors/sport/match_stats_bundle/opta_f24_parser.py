@@ -201,7 +201,16 @@ def enrich_with_opta_f24(
     shot_xg_by_id = {int(s["id"]): float(s.get("expectedGoals", 0.0) or 0.0) for s in shots_list}
 
     p_acc: dict[str, dict[str, float | int]] = defaultdict(
-        lambda: {"xag": 0.0, "sca": 0, "gca": 0, "xt": 0.0, "prgp": 0, "prgc": 0, "xgc": 0.0, "xgb": 0.0}  # noqa: E501
+        lambda: {
+            "xag": 0.0,
+            "sca": 0,
+            "gca": 0,
+            "xt": 0.0,
+            "prgp": 0,
+            "prgc": 0,
+            "xgc": 0.0,
+            "xgb": 0.0,
+        }  # noqa: E501
     )
     c_acc = {
         s: {c: {"xt": 0.0, "prgp": 0, "cross": 0} for c in ("Gauche", "Axe", "Droite")}

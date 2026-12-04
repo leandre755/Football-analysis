@@ -165,8 +165,16 @@ def _init_team_counters(home_team: str, away_team: str) -> dict[str, dict[str, A
     """Initialise les compteurs collectifs et de couloirs pour les deux équipes."""
     return {
         t: {
-            "goals_ht": 0, "goals_ft": 0, "open_play_g": 0, "set_piece_g": 0, "pen_g": 0,
-            "red": 0, "ft_passes": 0, "att_passes_60": 0, "def_act_60": 0, "crosses_box": 0,
+            "goals_ht": 0,
+            "goals_ft": 0,
+            "open_play_g": 0,
+            "set_piece_g": 0,
+            "pen_g": 0,
+            "red": 0,
+            "ft_passes": 0,
+            "att_passes_60": 0,
+            "def_act_60": 0,
+            "crosses_box": 0,
             "corridor_att": {"Gauche": 0, "Axe": 0, "Droite": 0},
             "corridor_xt": {"Gauche": 0.0, "Axe": 0.0, "Droite": 0.0},
             "corridor_prgp": {"Gauche": 0, "Axe": 0, "Droite": 0},
@@ -230,6 +238,14 @@ def parse_single_match_events(
                     players[pl]["xg_buildup"] += tot_xg
 
     return finalize_match_rows(
-        match_id, date_utc, competition, provenance,
-        home_team, away_team, players, t_cnt, max_min, ranks,
+        match_id,
+        date_utc,
+        competition,
+        provenance,
+        home_team,
+        away_team,
+        players,
+        t_cnt,
+        max_min,
+        ranks,
     )

@@ -1,0 +1,13 @@
+# Sochaux — Équipe
+
+- **Contexte actuel** : Ligue 2 (`Vincent Hognon`), `17e` avec `11` points au `04/12/2026` *(mis à jour le `2026-12-04`)*
+
+## Traits durables observés
+- **Muet avant la pause à l'extérieur** : `0` but avant la pause en `7` déplacements, `3` sur toute la saison ; `0 - 0` à la pause dans `4` déplacements sur `7`
+- **Réagit après la pause grâce à son banc** : ses remplaçants ont marqué `5` buts sur la saison, contre `0` pour les remplaçants adverses (`evaluations/vendredi_2026_12_04_prematch_v1/14_dijon_vs_sochaux.md`).
+
+## Tendances temporaires (à re-vérifier avant chaque match)
+- **Cinq défaites de suite** (au `23/11/2026`) ; gardien `Jeannin` en difficulté (`−1.80` contre Dunkerque) ; qualifié pour les `32es` de la Coupe de France (Paris FC, `19-20/12`)
+
+## Journal des matchs marquants
+- **`23/11/2026` — Sochaux `2 - 3` Dunkerque** : trois buts encaissés entre la `40e` et la `58e`.

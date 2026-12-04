@@ -1,0 +1,16 @@
+# FC Tokyo — Équipe
+
+- **Contexte actuel** : J. League (`Rikizo Matsuhashi`) *(mis à jour le `2026-12-04`)*
+
+## Traits durables observés
+- **Accélère après la pause à domicile** : `17` buts sur `19` en deuxième mi-temps sur `9` réceptions (`evaluations/vendredi_2026_12_04_prematch_v1/30_fc_tokyo_vs_kawasaki_frontale.md`).
+- **Banc efficace** : ses remplaçants ont marqué `11` buts, contre `1` pour les remplaçants adverses (au `29/11/2026`).
+- **Attaque surtout à gauche** : `42 %` du dernier tiers (`6` matchs).
+
+## Tendances temporaires (à re-vérifier avant chaque match)
+- **`16` matchs de suite sans défaite** au `29/11/2026`, mais deux matchs plus difficiles (`2 - 2` Hiroshima, `1 - 1` Yokohama F.M.).
+- **`Nakagawa` blessé** à la `43e` le `29/11` ; `Bangunagande` absent (cuisse).
+
+## Journal des matchs marquants
+- **`08/08/2026` — FC Tokyo `1 - 5` Machida** : seule défaite à domicile, rouge à la `37e`.
+- **`25/10/2026` — FC Tokyo `6 - 0` Mito** : `5` buts après la pause.

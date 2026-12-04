@@ -14,9 +14,7 @@ from football_analysis.collectors.sport.fotmob_parser import (
 )
 
 _FOTMOB_BASE = "https://www.fotmob.com"
-_NEXT_DATA_RE = re.compile(
-    r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.DOTALL
-)
+_NEXT_DATA_RE = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.DOTALL)
 _TIMEOUT_SEC = 15
 _MAX_FORM_MATCHES = 6
 

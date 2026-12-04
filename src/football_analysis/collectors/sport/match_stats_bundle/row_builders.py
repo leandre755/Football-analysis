@@ -9,15 +9,40 @@ from models import CorridorMatchRow, GoalkeeperMatchRow, PlayerMatchRow, TeamMat
 def init_player_dict(p_name: str, t_name: str, pos_exact: str, status: str) -> dict[str, Any]:
     """Initialise les compteurs d'un joueur pour un match."""
     return {
-        "player": p_name, "team": t_name, "titulaire_ou_banc": status,
-        "enter_min": 0 if status == "Titulaire" else None, "exit_min": None,
-        "poste_exact": pos_exact, "is_gk": pos_exact == "gardien",
-        "xg": 0.0, "npxg": 0.0, "psxg_xgot": 0.0, "buts": 0, "xa": 0.0, "xag": 0.0,
-        "passes_decisives": 0, "key_passes": 0, "sca": 0, "gca": 0, "xt": 0.0,
-        "passes_progressives": 0, "courses_progressives": 0, "xg_chain": 0.0, "xg_buildup": 0.0,
-        "tacles_interceptions": 0, "recuperations": 0, "aerial_won": 0, "aerial_lost": 0,
-        "fautes_commises": 0, "fautes_subies": 0, "cartons_jaunes": 0, "cartons_rouges": 0,
-        "psxg_faced": 0.0, "goals_conceded": 0, "crosses_stopped": 0, "opa": 0,
+        "player": p_name,
+        "team": t_name,
+        "titulaire_ou_banc": status,
+        "enter_min": 0 if status == "Titulaire" else None,
+        "exit_min": None,
+        "poste_exact": pos_exact,
+        "is_gk": pos_exact == "gardien",
+        "xg": 0.0,
+        "npxg": 0.0,
+        "psxg_xgot": 0.0,
+        "buts": 0,
+        "xa": 0.0,
+        "xag": 0.0,
+        "passes_decisives": 0,
+        "key_passes": 0,
+        "sca": 0,
+        "gca": 0,
+        "xt": 0.0,
+        "passes_progressives": 0,
+        "courses_progressives": 0,
+        "xg_chain": 0.0,
+        "xg_buildup": 0.0,
+        "tacles_interceptions": 0,
+        "recuperations": 0,
+        "aerial_won": 0,
+        "aerial_lost": 0,
+        "fautes_commises": 0,
+        "fautes_subies": 0,
+        "cartons_jaunes": 0,
+        "cartons_rouges": 0,
+        "psxg_faced": 0.0,
+        "goals_conceded": 0,
+        "crosses_stopped": 0,
+        "opa": 0,
     }
 
 
@@ -76,15 +101,36 @@ def _build_player_and_gk_rows(
         aer_pct = safe_ratio_pct(pd["aerial_won"], pd["aerial_won"] + pd["aerial_lost"])
         p_rows.append(
             PlayerMatchRow(
-                match_id, date_utc, competition, pd["team"], p_name, pd["titulaire_ou_banc"],
-                mins, pd["poste_exact"], round(pd["xg"], 3), round(pd["npxg"], 3),
-                round(pd["psxg_xgot"], 3), pd["buts"], round(pd["xa"], 3), round(pd["xag"], 3),
-                pd["passes_decisives"], pd["key_passes"], pd["sca"], pd["gca"],
-                round(pd["xt"], 3), pd["passes_progressives"], pd["courses_progressives"],
-                round(pd["xg_chain"], 3), round(pd["xg_buildup"], 3),
-                pd["tacles_interceptions"], pd["recuperations"], aer_pct,
-                pd["fautes_commises"], pd["fautes_subies"],
-                pd["cartons_jaunes"], pd["cartons_rouges"],
+                match_id,
+                date_utc,
+                competition,
+                pd["team"],
+                p_name,
+                pd["titulaire_ou_banc"],
+                mins,
+                pd["poste_exact"],
+                round(pd["xg"], 3),
+                round(pd["npxg"], 3),
+                round(pd["psxg_xgot"], 3),
+                pd["buts"],
+                round(pd["xa"], 3),
+                round(pd["xag"], 3),
+                pd["passes_decisives"],
+                pd["key_passes"],
+                pd["sca"],
+                pd["gca"],
+                round(pd["xt"], 3),
+                pd["passes_progressives"],
+                pd["courses_progressives"],
+                round(pd["xg_chain"], 3),
+                round(pd["xg_buildup"], 3),
+                pd["tacles_interceptions"],
+                pd["recuperations"],
+                aer_pct,
+                pd["fautes_commises"],
+                pd["fautes_subies"],
+                pd["cartons_jaunes"],
+                pd["cartons_rouges"],
             )
         )
         if pd["is_gk"]:
@@ -92,8 +138,14 @@ def _build_player_and_gk_rows(
             c_pct = safe_ratio_pct(pd["crosses_stopped"], t_cnt[opp]["crosses_box"])
             gk_rows.append(
                 GoalkeeperMatchRow(
-                    match_id, date_utc, pd["team"], p_name, mins,
-                    round(pd["psxg_faced"] - pd["goals_conceded"], 3), c_pct, pd["opa"],
+                    match_id,
+                    date_utc,
+                    pd["team"],
+                    p_name,
+                    mins,
+                    round(pd["psxg_faced"] - pd["goals_conceded"], 3),
+                    c_pct,
+                    pd["opa"],
                 )
             )
     return p_rows, gk_rows
@@ -127,15 +179,31 @@ def _build_team_and_corridor_rows(
         ht_sc = f"{t_cnt[t_name]['goals_ht']}-{t_cnt[opp_name]['goals_ht']}"
         t_rows.append(
             TeamMatchRow(
-                match_id, date_utc, competition, t_name, side_label, opp_name,
-                (ranks or {}).get(opp_name), ht_sc,
-                f"{g_for}-{g_ag}", pts, t_cnt[t_name]["open_play_g"], t_cnt[t_name]["set_piece_g"],
-                t_cnt[t_name]["pen_g"], t_cnt[t_name]["red"], round(sum(p["xg"] for p in tp), 2),
-                round(sum(p["xg"] for p in op), 2), round(sum(p["npxg"] for p in tp), 2),
-                ppda_v, safe_ratio_pct(t_cnt[t_name]["ft_passes"], tot_ft),
-                round(sum(p["xt"] for p in tp), 2), sum(p["passes_progressives"] for p in tp),
-                sum(p["sca"] for p in tp), sum(p["gca"] for p in tp),
-                safe_ratio_pct(aw_s, at_s), provenance,
+                match_id,
+                date_utc,
+                competition,
+                t_name,
+                side_label,
+                opp_name,
+                (ranks or {}).get(opp_name),
+                ht_sc,
+                f"{g_for}-{g_ag}",
+                pts,
+                t_cnt[t_name]["open_play_g"],
+                t_cnt[t_name]["set_piece_g"],
+                t_cnt[t_name]["pen_g"],
+                t_cnt[t_name]["red"],
+                round(sum(p["xg"] for p in tp), 2),
+                round(sum(p["xg"] for p in op), 2),
+                round(sum(p["npxg"] for p in tp), 2),
+                ppda_v,
+                safe_ratio_pct(t_cnt[t_name]["ft_passes"], tot_ft),
+                round(sum(p["xt"] for p in tp), 2),
+                sum(p["passes_progressives"] for p in tp),
+                sum(p["sca"] for p in tp),
+                sum(p["gca"] for p in tp),
+                safe_ratio_pct(aw_s, at_s),
+                provenance,
             )
         )
         tot_att = sum(t_cnt[t_name]["corridor_att"].values())
@@ -143,11 +211,17 @@ def _build_team_and_corridor_rows(
             opp_c = "Droite" if corr == "Gauche" else ("Gauche" if corr == "Droite" else "Axe")
             c_rows.append(
                 CorridorMatchRow(
-                    match_id, date_utc, competition, t_name, opp_name, corr,
+                    match_id,
+                    date_utc,
+                    competition,
+                    t_name,
+                    opp_name,
+                    corr,
                     safe_ratio_pct(t_cnt[t_name]["corridor_att"][corr], tot_att),
                     round(t_cnt[t_name]["corridor_xt"][corr], 3),
                     round(t_cnt[opp_name]["corridor_xt"][opp_c], 3),
-                    t_cnt[t_name]["corridor_prgp"][corr], t_cnt[t_name]["corridor_cross"][corr],
+                    t_cnt[t_name]["corridor_prgp"][corr],
+                    t_cnt[t_name]["corridor_cross"][corr],
                 )
             )
     return t_rows, c_rows

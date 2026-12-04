@@ -124,13 +124,36 @@ def _parse_sofascore_players(
             tkl_int = int(st.get("totalTackle", 0) or 0) + int(st.get("interceptionWon", 0) or 0)
             p_rows.append(
                 PlayerMatchRow(
-                    match_id, date_utc, comp_name, eq_name, p_name, status, mins,
-                    SOFA_POS_MAP.get(raw_pos, raw_pos), xg_v, npxg_v, xgot_v,
-                    int(st.get("goals", 0) or 0), xa_v, None, int(st.get("goalAssist", 0) or 0),
-                    int(st.get("keyPass", 0) or 0), None, None, None, None, prgc_v, None, None,
-                    tkl_int, int(st.get("ballRecovery", 0) or 0), safe_ratio_pct(aw, aw + al),
-                    int(st.get("fouls", 0) or 0), int(st.get("wasFouled", 0) or 0),
-                    player_cards[p_name]["yellow"], player_cards[p_name]["red"],
+                    match_id,
+                    date_utc,
+                    comp_name,
+                    eq_name,
+                    p_name,
+                    status,
+                    mins,
+                    SOFA_POS_MAP.get(raw_pos, raw_pos),
+                    xg_v,
+                    npxg_v,
+                    xgot_v,
+                    int(st.get("goals", 0) or 0),
+                    xa_v,
+                    None,
+                    int(st.get("goalAssist", 0) or 0),
+                    int(st.get("keyPass", 0) or 0),
+                    None,
+                    None,
+                    None,
+                    None,
+                    prgc_v,
+                    None,
+                    None,
+                    tkl_int,
+                    int(st.get("ballRecovery", 0) or 0),
+                    safe_ratio_pct(aw, aw + al),
+                    int(st.get("fouls", 0) or 0),
+                    int(st.get("wasFouled", 0) or 0),
+                    player_cards[p_name]["yellow"],
+                    player_cards[p_name]["red"],
                 )
             )
             if raw_pos == "G":
@@ -139,9 +162,14 @@ def _parse_sofascore_players(
                 gp = st.get("goalsPrevented", st.get("keeperSaveValue"))
                 gk_rows.append(
                     GoalkeeperMatchRow(
-                        match_id, date_utc, eq_name, p_name, mins,
+                        match_id,
+                        date_utc,
+                        eq_name,
+                        p_name,
+                        mins,
                         round(float(gp), 3) if gp is not None else None,
-                        safe_ratio_pct(cl, cl + mc), int(st.get("totalKeeperSweeper", 0) or 0),
+                        safe_ratio_pct(cl, cl + mc),
+                        int(st.get("totalKeeperSweeper", 0) or 0),
                     )
                 )
     return p_rows, gk_rows, t_tot
@@ -171,8 +199,14 @@ def parse_sofascore_bundle(
     inc_sum, p_cards = _extract_incidents_summary(bundle.get("incidents", {}).get("incidents", []))
     p_shots, corr_shots = _extract_shotmap_agg(bundle.get("shotmap", {}).get("shotmap", []))
     p_rows, gk_rows, t_tot = _parse_sofascore_players(
-        match_id, date_utc, comp_name, home_team, away_team,
-        bundle.get("lineups", {}), p_shots, p_cards,
+        match_id,
+        date_utc,
+        comp_name,
+        home_team,
+        away_team,
+        bundle.get("lineups", {}),
+        p_shots,
+        p_cards,
     )
     hs, as_ = ev.get("homeScore", {}), ev.get("awayScore", {})
     ft_h = _parse_leading_int(t_st.get("finalThirdPhaseStatistic", ("0", "0"))[0])
@@ -196,21 +230,48 @@ def parse_sofascore_bundle(
         inc_s = inc_sum[side]
         t_rows.append(
             TeamMatchRow(
-                match_id, date_utc, comp_name, eq, dom_ext, opp, (ranks or {}).get(opp),
+                match_id,
+                date_utc,
+                comp_name,
+                eq,
+                dom_ext,
+                opp,
+                (ranks or {}).get(opp),
                 f"{ght}-{gaht}" if (ght is not None and gaht is not None) else None,
-                f"{gf}-{ga}" if has_sc else None, pts,
-                inc_s["open"], inc_s["cpa"], inc_s["pen"], inc_s["red"],
-                xg_v, xga_v, round(float(t_tot[side]["npxg"]), 2), None,
-                safe_ratio_pct(ft_p, ft_h + ft_a), None, None, None, None,
-                safe_ratio_pct(aw, aw + al), prov,
+                f"{gf}-{ga}" if has_sc else None,
+                pts,
+                inc_s["open"],
+                inc_s["cpa"],
+                inc_s["pen"],
+                inc_s["red"],
+                xg_v,
+                xga_v,
+                round(float(t_tot[side]["npxg"]), 2),
+                None,
+                safe_ratio_pct(ft_p, ft_h + ft_a),
+                None,
+                None,
+                None,
+                None,
+                safe_ratio_pct(aw, aw + al),
+                prov,
             )
         )
         tot_sh = sum(corr_shots[side].values())
         for corr in ("Gauche", "Axe", "Droite"):
             c_rows.append(
                 CorridorMatchRow(
-                    match_id, date_utc, comp_name, eq, opp, corr,
-                    safe_ratio_pct(corr_shots[side][corr], tot_sh), None, None, None, None,
+                    match_id,
+                    date_utc,
+                    comp_name,
+                    eq,
+                    opp,
+                    corr,
+                    safe_ratio_pct(corr_shots[side][corr], tot_sh),
+                    None,
+                    None,
+                    None,
+                    None,
                 )
             )
     return t_rows, p_rows, gk_rows, c_rows

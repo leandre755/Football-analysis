@@ -325,20 +325,44 @@ engine = MatchIndexEngine(
 home_team = TeamStats(
     name="Stade Brestois 29",
     league="Ligue 1",
-    all_p=11, all_gf=19, all_ga=12, all_pts=18,
-    home_p=5, home_gf=10, home_ga=6, home_pts=7,
-    away_p=6, away_gf=9, away_ga=6, away_pts=11,
-    form_p=6, form_gf=12, form_ga=4, form_pts=13,
+    all_p=11,
+    all_gf=19,
+    all_ga=12,
+    all_pts=18,
+    home_p=5,
+    home_gf=10,
+    home_ga=6,
+    home_pts=7,
+    away_p=6,
+    away_gf=9,
+    away_ga=6,
+    away_pts=11,
+    form_p=6,
+    form_gf=12,
+    form_ga=4,
+    form_pts=13,
     form_str="WWWLD",
 )
 
 away_team = TeamStats(
     name="Paris FC",
     league="Ligue 1",
-    all_p=11, all_gf=21, all_ga=10, all_pts=23,
-    home_p=6, home_gf=16, home_ga=5, home_pts=16,
-    away_p=5, away_gf=5, away_ga=5, away_pts=7,
-    form_p=6, form_gf=13, form_ga=7, form_pts=12,
+    all_p=11,
+    all_gf=21,
+    all_ga=10,
+    all_pts=23,
+    home_p=6,
+    home_gf=16,
+    home_ga=5,
+    home_pts=16,
+    away_p=5,
+    away_gf=5,
+    away_ga=5,
+    away_pts=7,
+    form_p=6,
+    form_gf=13,
+    form_ga=7,
+    form_pts=12,
     form_str="WWWLW",
 )
 
@@ -353,10 +377,16 @@ prediction = engine.compute_prediction(
 print(f"Valide (>=6M) : {prediction.is_valid}")
 print(f"Force Terrain : Dom={prediction.power_home:+.2f} | Ext={prediction.power_away:+.2f}")
 print(f"Dynamique 6M  : {prediction.form_diff:+.2f}")
-print(f"Buts Attendus : {prediction.expected_goals_home:.2f} : {prediction.expected_goals_away:.2f}")
+print(
+    f"Buts Attendus : {prediction.expected_goals_home:.2f} : {prediction.expected_goals_away:.2f}"
+)
 print(f"INDEX         : {prediction.index:+.2f} (2 x {prediction.expected_goal_diff:+.2f})")
-print(f"Probabilités  : 1={prediction.prob_home}% | X={prediction.prob_draw}% | 2={prediction.prob_away}%")
-print(f"Score & Tip   : {prediction.predicted_score_home}:{prediction.predicted_score_away} -> Tip '{prediction.tip}'")
+print(
+    f"Probabilités  : 1={prediction.prob_home}% | X={prediction.prob_draw}% | 2={prediction.prob_away}%"
+)
+print(
+    f"Score & Tip   : {prediction.predicted_score_home}:{prediction.predicted_score_away} -> Tip '{prediction.tip}'"
+)
 if prediction.value_bet:
     print(f"Value Bet     : Issue '{prediction.value_bet}' (Edge +{prediction.value_edge}%)")
 ```
@@ -397,6 +427,7 @@ from typing import Optional, Tuple
 @dataclass
 class TeamStats:
     """Statistiques complètes d'une équipe (Total, Domicile/Extérieur, et Forme 6 matchs)."""
+
     name: str
     league: str
     # Bilan global sur la saison
@@ -425,6 +456,7 @@ class TeamStats:
 @dataclass
 class MatchPrediction:
     """Résultat complet généré par le moteur d'index prédictif."""
+
     home_team: str
     away_team: str
     league: str
@@ -474,9 +506,9 @@ class MatchIndexEngine:
         x = max(-6.5, min(6.5, index))
 
         # Courbes cubiques de projection des probabilités selon la valeur de l'INDEX
-        p1_raw = -0.1106 * (x ** 3) + 0.4768 * (x ** 2) + 11.3845 * x + 35.9907
-        px_raw = -0.0175 * (x ** 3) - 0.9314 * (x ** 2) - 0.1838 * x + 27.1726
-        p2_raw = 0.1281 * (x ** 3) + 0.4546 * (x ** 2) - 11.2006 * x + 36.8367
+        p1_raw = -0.1106 * (x**3) + 0.4768 * (x**2) + 11.3845 * x + 35.9907
+        px_raw = -0.0175 * (x**3) - 0.9314 * (x**2) - 0.1838 * x + 27.1726
+        p2_raw = 0.1281 * (x**3) + 0.4546 * (x**2) - 11.2006 * x + 36.8367
 
         # Bornage de sécurité pour les valeurs extrêmes (|INDEX| > 5.0)
         p1_clamped = max(2.0, min(92.0, p1_raw))
@@ -518,12 +550,7 @@ class MatchIndexEngine:
         l'INDEX (= 2 * différence de buts attendue), le score exact et les probabilités.
         """
         # Règle de validité statistique : au moins 6 matchs joués dont 3 à domicile et 3 à l'extérieur
-        is_valid = (
-            home.all_p >= 6
-            and away.all_p >= 6
-            and home.home_p >= 3
-            and away.away_p >= 3
-        )
+        is_valid = home.all_p >= 6 and away.all_p >= 6 and home.home_p >= 3 and away.away_p >= 3
 
         # 1. Taux offensifs et défensifs par match (Domicile / Extérieur)
         h_gf_venue = home.home_gf / max(1, home.home_p)

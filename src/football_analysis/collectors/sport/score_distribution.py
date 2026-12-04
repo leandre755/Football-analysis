@@ -16,6 +16,9 @@ from football_analysis.collectors.sport.first_half_profile import (
     FirstHalfProfile,
     derive_first_half_profile,
 )
+from football_analysis.collectors.sport.score_distribution_visual import (
+    render_score_distribution_png,
+)
 
 if TYPE_CHECKING:
     from football_analysis.collectors.sport.prematch_stats_extractor import MatchRecord
@@ -30,6 +33,7 @@ __all__ = [
     "derive_first_half_profile",
     "derive_halftime_feedback",
     "format_distribution_markdown",
+    "render_score_distribution_png",
 ]
 
 _MAX_HALF_GOALS = 6

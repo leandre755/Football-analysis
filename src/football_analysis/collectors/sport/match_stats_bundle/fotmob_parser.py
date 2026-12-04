@@ -7,15 +7,35 @@ from metrics_engine import resolve_exact_position, safe_ratio_pct
 from models import CorridorMatchRow, GoalkeeperMatchRow, PlayerMatchRow, TeamMatchRow
 
 FOTMOB_POS_ID_MAP: dict[int, str] = {
-    11: "Goalkeeper", 32: "Right Back", 33: "Right Center Back", 34: "Right Center Back",
-    35: "Center Back", 36: "Left Center Back", 37: "Left Center Back", 38: "Left Back",
-    51: "Right Wing Back", 59: "Left Wing Back", 62: "Right Midfield",
-    64: "Right Defensive Midfield", 65: "Center Defensive Midfield",
-    66: "Left Defensive Midfield", 68: "Left Midfield", 72: "Right Midfield",
-    74: "Right Center Midfield", 75: "Center Midfield", 76: "Left Center Midfield",
-    78: "Left Midfield", 82: "Right Wing", 83: "Right Attacking Midfield",
-    85: "Center Attacking Midfield", 87: "Left Attacking Midfield", 88: "Left Wing",
-    103: "Right Wing", 105: "Secondary Striker", 107: "Left Wing", 115: "Center Forward",
+    11: "Goalkeeper",
+    32: "Right Back",
+    33: "Right Center Back",
+    34: "Right Center Back",
+    35: "Center Back",
+    36: "Left Center Back",
+    37: "Left Center Back",
+    38: "Left Back",
+    51: "Right Wing Back",
+    59: "Left Wing Back",
+    62: "Right Midfield",
+    64: "Right Defensive Midfield",
+    65: "Center Defensive Midfield",
+    66: "Left Defensive Midfield",
+    68: "Left Midfield",
+    72: "Right Midfield",
+    74: "Right Center Midfield",
+    75: "Center Midfield",
+    76: "Left Center Midfield",
+    78: "Left Midfield",
+    82: "Right Wing",
+    83: "Right Attacking Midfield",
+    85: "Center Attacking Midfield",
+    87: "Left Attacking Midfield",
+    88: "Left Wing",
+    103: "Right Wing",
+    105: "Secondary Striker",
+    107: "Left Wing",
+    115: "Center Forward",
 }
 
 
@@ -137,15 +157,36 @@ def _parse_fotmob_players(
         )
         p_rows.append(
             PlayerMatchRow(
-                match_id, date_utc, comp_name, eq_name, p_name, status, mins, pos_ex,
-                xg_v, npxg_v, xgot_v, int(flat.get("goals", {}).get("value", 0) or 0),
-                xa_v, None, int(flat.get("assists", {}).get("value", 0) or 0),
+                match_id,
+                date_utc,
+                comp_name,
+                eq_name,
+                p_name,
+                status,
+                mins,
+                pos_ex,
+                xg_v,
+                npxg_v,
+                xgot_v,
+                int(flat.get("goals", {}).get("value", 0) or 0),
+                xa_v,
+                None,
+                int(flat.get("assists", {}).get("value", 0) or 0),
                 int(flat.get("chances_created", {}).get("value", 0) or 0),
-                None, None, None, None, None, None, None, tkl_int,
-                int(flat.get("recoveries", {}).get("value", 0) or 0), safe_ratio_pct(aw, at),
+                None,
+                None,
+                None,
+                None,
+                None,
+                None,
+                None,
+                tkl_int,
+                int(flat.get("recoveries", {}).get("value", 0) or 0),
+                safe_ratio_pct(aw, at),
                 int(flat.get("fouls", {}).get("value", 0) or 0),
                 int(flat.get("was_fouled", {}).get("value", 0) or 0),
-                p_cards[p_name]["yellow"], p_cards[p_name]["red"],
+                p_cards[p_name]["yellow"],
+                p_cards[p_name]["red"],
             )
         )
         if p_obj.get("isGoalkeeper"):
@@ -159,9 +200,14 @@ def _parse_fotmob_players(
             )
             gk_rows.append(
                 GoalkeeperMatchRow(
-                    match_id, date_utc, eq_name, p_name, mins,
+                    match_id,
+                    date_utc,
+                    eq_name,
+                    p_name,
+                    mins,
                     round(float(gp), 3) if gp is not None else None,
-                    float(stopped), int(flat.get("keeper_sweeper", {}).get("value", 0) or 0),
+                    float(stopped),
+                    int(flat.get("keeper_sweeper", {}).get("value", 0) or 0),
                 )
             )
     for gk in gk_rows:
@@ -229,12 +275,31 @@ def parse_fotmob_match_props(
         aer_pct = safe_ratio_pct(int(agg[side]["aw"]), int(agg[side]["at"]))
         t_rows.append(
             TeamMatchRow(
-                match_id, date_utc, comp_name, eq, dom_ext, opp, (ranks or {}).get(opp), mt_s,
-                f"{gf}-{ga}" if has_sc else None, pts,
-                inc_s["open"], inc_s["cpa"], inc_s["pen"], inc_s["red"],
-                xg_v, xga_v, npxg_v, round(opp_h / def_a, 2) if def_a > 0 else None,
-                safe_ratio_pct(int(agg[side]["ft_p"]), tot_ft), None, None, None, None,
-                aer_pct, f"FotMob SSR ({source_url})",
+                match_id,
+                date_utc,
+                comp_name,
+                eq,
+                dom_ext,
+                opp,
+                (ranks or {}).get(opp),
+                mt_s,
+                f"{gf}-{ga}" if has_sc else None,
+                pts,
+                inc_s["open"],
+                inc_s["cpa"],
+                inc_s["pen"],
+                inc_s["red"],
+                xg_v,
+                xga_v,
+                npxg_v,
+                round(opp_h / def_a, 2) if def_a > 0 else None,
+                safe_ratio_pct(int(agg[side]["ft_p"]), tot_ft),
+                None,
+                None,
+                None,
+                None,
+                aer_pct,
+                f"FotMob SSR ({source_url})",
             )
         )
         z_tot = att_zones.get(side, {}).get("total", {})
@@ -242,8 +307,17 @@ def parse_fotmob_match_props(
             zv = z_tot.get(z_k)
             c_rows.append(
                 CorridorMatchRow(
-                    match_id, date_utc, comp_name, eq, opp, corr,
-                    float(zv) if zv is not None else None, None, None, None, None,
+                    match_id,
+                    date_utc,
+                    comp_name,
+                    eq,
+                    opp,
+                    corr,
+                    float(zv) if zv is not None else None,
+                    None,
+                    None,
+                    None,
+                    None,
                 )
             )
     return t_rows, p_rows, gk_rows, c_rows

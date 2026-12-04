@@ -1,0 +1,12 @@
+# Mateusz Jenda — Arbitre
+
+- **Contexte actuel** : Ekstraklasa (Varsovie) ; désigné pour Wieczysta – Korona le `04/12/2026` (`KKSLECH.com`, `29/11`) *(mis à jour le `2026-12-04`)*
+
+## Traits durables observés
+- Aucun trait durable confirmé à ce jour dans nos fiches.
+
+## Tendances temporaires (à re-vérifier avant chaque match)
+- **Seuils de cartons et de penalties** : `null` (aucune donnée dans nos fichiers au `04/12/2026`).
+
+## Journal des matchs marquants
+- **`04/12/2026` — Wieczysta – Korona** : désigné.

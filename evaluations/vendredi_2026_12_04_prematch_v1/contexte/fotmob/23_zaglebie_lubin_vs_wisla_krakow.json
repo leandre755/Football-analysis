@@ -1,0 +1,394 @@
+{
+  "match_id": 5804066,
+  "url_page": "/matches/zagebie-lubin-vs-wisa-krakow/2rjt0u",
+  "kickoff_utc": "2026-12-04T19:30:00.000Z",
+  "collecte_utc": "2026-12-03T12:14:14Z",
+  "type_lineup_fotmob": "lastStarting11",
+  "source_lineup_fotmob": "lastStartingLineups",
+  "composition_probable": null,
+  "derniere_composition_connue": {
+    "domicile": {
+      "equipe": "Zagłębie Lubin",
+      "formation": "5-4-1",
+      "entraineur": "Leszek Ojrzynski",
+      "titulaires": [
+        {
+          "nom": "Zlatan Alomerović",
+          "numero": "33",
+          "position_id": 11
+        },
+        {
+          "nom": "Igor Orlikowski",
+          "numero": "31",
+          "position_id": 33
+        },
+        {
+          "nom": "Aleks Ławniczak",
+          "numero": "5",
+          "position_id": 35
+        },
+        {
+          "nom": "Filip Kocaba",
+          "numero": "39",
+          "position_id": 37
+        },
+        {
+          "nom": "Josip Ćorluka",
+          "numero": "16",
+          "position_id": 51
+        },
+        {
+          "nom": "David Čolina",
+          "numero": "6",
+          "position_id": 59
+        },
+        {
+          "nom": "Sebastian Kerk",
+          "numero": "37",
+          "position_id": 72
+        },
+        {
+          "nom": "Jakub Kolan",
+          "numero": "26",
+          "position_id": 74
+        },
+        {
+          "nom": "Damian Dąbrowski",
+          "numero": "8",
+          "position_id": 76
+        },
+        {
+          "nom": "Jakub Sypek",
+          "numero": "7",
+          "position_id": 78
+        },
+        {
+          "nom": "Levente Szabó",
+          "numero": "17",
+          "position_id": 115
+        }
+      ],
+      "remplacants": [
+        {
+          "nom": "Dominik Hładun",
+          "numero": "30",
+          "position_id": null
+        },
+        {
+          "nom": "Damian Michalski",
+          "numero": "4",
+          "position_id": null
+        },
+        {
+          "nom": "Mateusz Grzybek",
+          "numero": "13",
+          "position_id": null
+        },
+        {
+          "nom": "Roman Yakuba",
+          "numero": "3",
+          "position_id": null
+        },
+        {
+          "nom": "Cyprian Popielec",
+          "numero": "99",
+          "position_id": null
+        },
+        {
+          "nom": "Jakub Ligocki",
+          "numero": "84",
+          "position_id": null
+        },
+        {
+          "nom": "Mihael Mlinarić",
+          "numero": "88",
+          "position_id": null
+        },
+        {
+          "nom": "Patryk Dziekonski",
+          "numero": "32",
+          "position_id": null
+        },
+        {
+          "nom": "Szymon Lyczko",
+          "numero": "19",
+          "position_id": null
+        },
+        {
+          "nom": "Arkadiusz Woźniak",
+          "numero": "11",
+          "position_id": null
+        },
+        {
+          "nom": "Filip Szymczak",
+          "numero": "18",
+          "position_id": null
+        },
+        {
+          "nom": "Michail Kosidis",
+          "numero": "9",
+          "position_id": null
+        }
+      ],
+      "indisponibles": [
+        {
+          "id": 1580955,
+          "age": 20,
+          "name": "Marcel Reguła",
+          "countryName": "Poland",
+          "countryCode": "POL",
+          "marketValue": 9012990,
+          "unavailability": {
+            "injuryId": 14,
+            "type": "injury",
+            "expectedReturn": "Early January 2027"
+          },
+          "performance": {
+            "seasonGoals": 5,
+            "seasonRating": 7.31
+          },
+          "firstName": "Marcel",
+          "lastName": "Reguła",
+          "nationalTeamId": 8568
+        },
+        {
+          "id": 288328,
+          "age": 33,
+          "name": "Michał Nalepa",
+          "countryName": "Poland",
+          "countryCode": "POL",
+          "marketValue": 148546,
+          "unavailability": {
+            "injuryId": 87,
+            "type": "injury",
+            "expectedReturn": "Doubtful"
+          },
+          "performance": {
+            "seasonGoals": 1,
+            "seasonAssists": 2,
+            "seasonRating": 6.99
+          },
+          "firstName": "Michał",
+          "lastName": "Nalepa",
+          "nationalTeamId": 8568
+        },
+        {
+          "id": 1844573,
+          "age": 20,
+          "name": "Pawel Kosmalski",
+          "countryName": "Poland",
+          "countryCode": "POL",
+          "unavailability": {
+            "injuryId": 87,
+            "type": "injury",
+            "expectedReturn": "Doubtful"
+          },
+          "firstName": "Pawel",
+          "lastName": "Kosmalski",
+          "nationalTeamId": 8568
+        },
+        {
+          "id": 15361,
+          "age": 39,
+          "name": "Jasmin Burić",
+          "countryName": "Bosnia and Herzegovina",
+          "countryCode": "BIH",
+          "marketValue": 154387,
+          "unavailability": {
+            "injuryId": 87,
+            "type": "injury",
+            "expectedReturn": "Doubtful"
+          },
+          "performance": {
+            "seasonRating": 5.88
+          },
+          "firstName": "Jasmin",
+          "lastName": "Burić",
+          "nationalTeamId": 10106
+        }
+      ]
+    },
+    "exterieur": {
+      "equipe": "Wisła Kraków",
+      "formation": "4-2-3-1",
+      "entraineur": "Mariusz Jop",
+      "titulaires": [
+        {
+          "nom": "Marcel Łubik",
+          "numero": "1",
+          "position_id": 11
+        },
+        {
+          "nom": "Raoul Giger",
+          "numero": "34",
+          "position_id": 32
+        },
+        {
+          "nom": "Alan Uryga",
+          "numero": "6",
+          "position_id": 34
+        },
+        {
+          "nom": "Darijo Grujčić",
+          "numero": "29",
+          "position_id": 36
+        },
+        {
+          "nom": "Jakub Krzyżanowski",
+          "numero": "52",
+          "position_id": 38
+        },
+        {
+          "nom": "Kacper Duda",
+          "numero": "41",
+          "position_id": 64
+        },
+        {
+          "nom": "Marc Carbó",
+          "numero": "8",
+          "position_id": 66
+        },
+        {
+          "nom": "Frederico Duarte",
+          "numero": "10",
+          "position_id": 83
+        },
+        {
+          "nom": "Julius Ertlthaler",
+          "numero": "7",
+          "position_id": 85
+        },
+        {
+          "nom": "Marko Božić",
+          "numero": "17",
+          "position_id": 87
+        },
+        {
+          "nom": "Ángel Rodado",
+          "numero": "9",
+          "position_id": 115
+        }
+      ],
+      "remplacants": [
+        {
+          "nom": "Bartosz Neugebauer",
+          "numero": "93",
+          "position_id": null
+        },
+        {
+          "nom": "Patryk Letkiewicz",
+          "numero": "28",
+          "position_id": null
+        },
+        {
+          "nom": "Mariusz Kutwa",
+          "numero": "50",
+          "position_id": null
+        },
+        {
+          "nom": "Maxence Maisonneuve",
+          "numero": "13",
+          "position_id": null
+        },
+        {
+          "nom": "Rafał Mikulec",
+          "numero": "4",
+          "position_id": null
+        },
+        {
+          "nom": "Wiktor Biedrzycki",
+          "numero": "97",
+          "position_id": null
+        },
+        {
+          "nom": "Maciej Kuziemka",
+          "numero": "51",
+          "position_id": null
+        },
+        {
+          "nom": "Víctor Meseguer",
+          "numero": "23",
+          "position_id": null
+        },
+        {
+          "nom": "Thody Élie Youan",
+          "numero": "27",
+          "position_id": null
+        }
+      ],
+      "indisponibles": [
+        {
+          "id": 866510,
+          "age": 31,
+          "name": "James Igbekeme",
+          "countryName": "Nigeria",
+          "countryCode": "NGA",
+          "marketValue": 168433,
+          "unavailability": {
+            "injuryId": 121,
+            "type": "injury",
+            "expectedReturn": "Doubtful"
+          },
+          "performance": {
+            "seasonRating": 6.99
+          },
+          "firstName": "James",
+          "lastName": "Igbekeme",
+          "nationalTeamId": 6346
+        },
+        {
+          "id": 601785,
+          "age": 28,
+          "name": "Jérémy Guillemenot",
+          "countryName": "Switzerland",
+          "countryCode": "SUI",
+          "marketValue": 424487,
+          "unavailability": {
+            "injuryId": 121,
+            "type": "injury",
+            "expectedReturn": "Doubtful"
+          },
+          "performance": {
+            "seasonGoals": 1,
+            "seasonRating": 7.22
+          },
+          "firstName": "Jérémy",
+          "lastName": "Guillemenot",
+          "nationalTeamId": 6717
+        },
+        {
+          "id": 1657870,
+          "age": 22,
+          "name": "Karol Tokarczyk",
+          "countryName": "Poland",
+          "countryCode": "POL",
+          "unavailability": {
+            "injuryId": 30,
+            "type": "injury",
+            "expectedReturn": "Doubtful"
+          },
+          "firstName": "Karol",
+          "lastName": "Tokarczyk",
+          "nationalTeamId": 8568
+        }
+      ]
+    }
+  },
+  "composition_confirmee": null,
+  "meteo_fotmob": {
+    "temperature": 0,
+    "windSpeed": 2,
+    "windDirectionCardinal": "WNW",
+    "iconCode": 26,
+    "relativeHumidity": 96,
+    "precipChance": 22,
+    "precipitation": 0,
+    "snow": 0,
+    "cloudCover": 90,
+    "description": "Cloudy",
+    "apiUsed": "forecast",
+    "lastUpdated": "2026-12-03T08:00:41Z",
+    "localizedKey": "weather_condition_cloudy",
+    "defaultTitle": "Cloudy"
+  }
+}

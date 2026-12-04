@@ -1,0 +1,340 @@
+{
+  "match_id": 5904827,
+  "url_page": "/matches/rizespor-vs-galatasaray/yqzu3",
+  "kickoff_utc": "2026-12-04T17:00:00.000Z",
+  "collecte_utc": "2026-12-03T12:11:51Z",
+  "type_lineup_fotmob": "lastStarting11",
+  "source_lineup_fotmob": "lastStartingLineups",
+  "composition_probable": null,
+  "derniere_composition_connue": {
+    "domicile": {
+      "equipe": "Galatasaray",
+      "formation": "4-2-3-1",
+      "entraineur": "Irfan Saraloglu",
+      "titulaires": [
+        {
+          "nom": "Uğurcan Çakır",
+          "numero": "1",
+          "position_id": 11
+        },
+        {
+          "nom": "Wilfried Singo",
+          "numero": "90",
+          "position_id": 32
+        },
+        {
+          "nom": "Davinson Sánchez",
+          "numero": "6",
+          "position_id": 34
+        },
+        {
+          "nom": "Abdülkerim Bardakci",
+          "numero": "42",
+          "position_id": 36
+        },
+        {
+          "nom": "Ismail Jakobs",
+          "numero": "4",
+          "position_id": 38
+        },
+        {
+          "nom": "Lucas Torreira",
+          "numero": "34",
+          "position_id": 64
+        },
+        {
+          "nom": "Mario Lemina",
+          "numero": "99",
+          "position_id": 66
+        },
+        {
+          "nom": "Yunus Akgün",
+          "numero": "11",
+          "position_id": 83
+        },
+        {
+          "nom": "Aleksey Batrakov",
+          "numero": "83",
+          "position_id": 85
+        },
+        {
+          "nom": "Eren Elmalı",
+          "numero": "17",
+          "position_id": 87
+        },
+        {
+          "nom": "Barış Alper Yılmaz",
+          "numero": "53",
+          "position_id": 115
+        }
+      ],
+      "remplacants": [
+        {
+          "nom": "Günay Güvenç",
+          "numero": "19",
+          "position_id": null
+        },
+        {
+          "nom": "Kazımcan Karataş",
+          "numero": "88",
+          "position_id": null
+        },
+        {
+          "nom": "Kaan Ayhan",
+          "numero": "23",
+          "position_id": null
+        },
+        {
+          "nom": "El Chadaille Bitshiabu",
+          "numero": "3",
+          "position_id": null
+        },
+        {
+          "nom": "Lesley Ugochukwu",
+          "numero": "18",
+          "position_id": null
+        },
+        {
+          "nom": "Renato Nhaga",
+          "numero": "74",
+          "position_id": null
+        },
+        {
+          "nom": "İlkay Gündoğan",
+          "numero": "20",
+          "position_id": null
+        },
+        {
+          "nom": "Gabriel Sara",
+          "numero": "8",
+          "position_id": null
+        },
+        {
+          "nom": "Deniz Gül",
+          "numero": "21",
+          "position_id": null
+        },
+        {
+          "nom": "Leroy Sané",
+          "numero": "10",
+          "position_id": null
+        }
+      ],
+      "indisponibles": [
+        {
+          "id": 583601,
+          "age": 29,
+          "name": "Roland Sallai",
+          "countryName": "Hungary",
+          "countryCode": "HUN",
+          "marketValue": 11330589,
+          "unavailability": {
+            "injuryId": 69,
+            "type": "injury",
+            "expectedReturn": "Mid December 2026"
+          },
+          "firstName": "Roland",
+          "lastName": "Sallai",
+          "nationalTeamId": 8565
+        },
+        {
+          "id": 848844,
+          "age": 27,
+          "name": "Rafael Leão",
+          "countryName": "Portugal",
+          "countryCode": "POR",
+          "marketValue": 40056239,
+          "unavailability": {
+            "injuryId": 42,
+            "type": "injury",
+            "expectedReturn": "Late December 2026"
+          },
+          "firstName": "Rafael",
+          "lastName": "Leão",
+          "nationalTeamId": 8361
+        },
+        {
+          "id": 687681,
+          "age": 27,
+          "name": "Victor Osimhen",
+          "countryName": "Nigeria",
+          "countryCode": "NGA",
+          "marketValue": 66317235,
+          "unavailability": {
+            "injuryId": 14,
+            "type": "injury",
+            "expectedReturn": "Back in training"
+          },
+          "firstName": "Victor",
+          "lastName": "Osimhen",
+          "nationalTeamId": 6346
+        }
+      ]
+    },
+    "exterieur": {
+      "equipe": "Rizespor",
+      "formation": "4-2-3-1",
+      "entraineur": null,
+      "titulaires": [
+        {
+          "nom": "Efe Doğan",
+          "numero": "97",
+          "position_id": 11
+        },
+        {
+          "nom": "Yakup Ayan",
+          "numero": "94",
+          "position_id": 32
+        },
+        {
+          "nom": "Tayyip Talha Sanuç",
+          "numero": "5",
+          "position_id": 34
+        },
+        {
+          "nom": "Modibo Sagnan",
+          "numero": "93",
+          "position_id": 36
+        },
+        {
+          "nom": "Umut Erdem",
+          "numero": "19",
+          "position_id": 38
+        },
+        {
+          "nom": "Moussa Diakité",
+          "numero": "6",
+          "position_id": 64
+        },
+        {
+          "nom": "Emirhan Yılmaz",
+          "numero": "47",
+          "position_id": 66
+        },
+        {
+          "nom": "Iustin Doicaru",
+          "numero": "79",
+          "position_id": 83
+        },
+        {
+          "nom": "Dal Varešanović",
+          "numero": "8",
+          "position_id": 85
+        },
+        {
+          "nom": "Emrecan Bulut",
+          "numero": "99",
+          "position_id": 87
+        },
+        {
+          "nom": "Gennaro Borrelli",
+          "numero": "29",
+          "position_id": 115
+        }
+      ],
+      "remplacants": [
+        {
+          "nom": "Zafer Görgen",
+          "numero": "30",
+          "position_id": null
+        },
+        {
+          "nom": "Siaka Bakayoko",
+          "numero": "21",
+          "position_id": null
+        },
+        {
+          "nom": "Zakaria Ariss",
+          "numero": "17",
+          "position_id": null
+        },
+        {
+          "nom": "Mithat Pala",
+          "numero": "54",
+          "position_id": null
+        },
+        {
+          "nom": "Taylan Antalyalı",
+          "numero": "14",
+          "position_id": null
+        },
+        {
+          "nom": "Ibrahim Olawoyin",
+          "numero": "10",
+          "position_id": null
+        },
+        {
+          "nom": "Mustafa Tosun",
+          "numero": "80",
+          "position_id": null
+        },
+        {
+          "nom": "Adedire Awokoya Mebude",
+          "numero": "11",
+          "position_id": null
+        },
+        {
+          "nom": "Ahmed Kutucu",
+          "numero": "23",
+          "position_id": null
+        },
+        {
+          "nom": "Berkay Kuk",
+          "numero": "41",
+          "position_id": null
+        }
+      ],
+      "indisponibles": [
+        {
+          "id": 890266,
+          "age": 26,
+          "name": "Valentin Mihăilă",
+          "countryName": "Romania",
+          "countryCode": "ROU",
+          "marketValue": 2263918,
+          "unavailability": {
+            "injuryId": 101,
+            "type": "injury",
+            "expectedReturn": "Doubtful"
+          },
+          "firstName": "Valentin",
+          "lastName": "Mihăilă",
+          "nationalTeamId": 9730
+        },
+        {
+          "id": 940086,
+          "age": 25,
+          "name": "Can Bozdoğan",
+          "countryName": "Germany",
+          "countryCode": "GER",
+          "marketValue": 1518317,
+          "unavailability": {
+            "injuryId": 14,
+            "type": "injury",
+            "expectedReturn": "Mid December 2026"
+          },
+          "firstName": "Can",
+          "lastName": "Bozdoğan",
+          "nationalTeamId": 8570
+        }
+      ]
+    }
+  },
+  "composition_confirmee": null,
+  "meteo_fotmob": {
+    "temperature": 6,
+    "windSpeed": 5,
+    "windDirectionCardinal": "N",
+    "iconCode": 11,
+    "relativeHumidity": 85,
+    "precipChance": 56,
+    "precipitation": 0.24,
+    "snow": 0,
+    "cloudCover": 100,
+    "description": "Light Rain",
+    "apiUsed": "forecast",
+    "lastUpdated": "2026-12-03T05:00:27Z",
+    "localizedKey": "weather_condition_light_rain",
+    "defaultTitle": "Light Rain"
+  }
+}

@@ -12,6 +12,7 @@
 - **Planches visuelles et fiches obligatoires inspectées avant rédaction** :
   - Statistiques et faits : [`Faits et tendances`](planches/01_tottenham_vs_fulham_01_faits_et_tendances.png) · [`Statistiques Tottenham (domicile)`](planches/01_tottenham_vs_fulham_02_stats_domicile.png) · [`Statistiques Fulham (extérieur)`](planches/01_tottenham_vs_fulham_03_stats_exterieur.png)
   - Courbes de pression : [`Pression Tottenham`](planches/01_tottenham_vs_fulham_04_pression_domicile.png) · [`Pression Fulham`](planches/01_tottenham_vs_fulham_05_pression_exterieur.png)
+  - Boussole des scores & Indice de niveau : [`Boussole des scores`](planches/01_tottenham_vs_fulham_06_boussole_scores.png) · [`Indice d'écart de niveau`](planches/01_tottenham_vs_fulham_07_indice_niveau.png)
   - Réseaux de passes (`6` matchs) : [`Tottenham`](planches/passing_networks/tottenham_hotspur/moyenne_6_matchs.png) · [`Fulham`](planches/passing_networks/fulham/moyenne_6_matchs.png)
   - Joueurs à surveiller (`5` visuels) : [`Top notes`](players_to_watch/01_tottenham_vs_fulham/1_top_rated.png) · [`Dynamique`](players_to_watch/01_tottenham_vs_fulham/2_trending.png) · [`Surperformance`](players_to_watch/01_tottenham_vs_fulham/3_overperformers.png) · [`Sous-performance`](players_to_watch/01_tottenham_vs_fulham/4_underperformers.png) · [`Créateurs`](players_to_watch/01_tottenham_vs_fulham/5_chance_creators.png)
   - Pack tactique : [`Pack 5 onglets`](data_prematch/bundles/01_tottenham_vs_fulham.md)
@@ -110,7 +111,9 @@
 3. **Confrontation avec la boussole statistique (`2` passes)** :
    - *Passe `1` (neutre)* : `0.48 - 0.26` MT (`N` `54 %`, `0 - 0` `49 %`), `1.35 - 0.89` Fin (`1 - 0` `14 %`, `1 - 1` `12 %`, `0 - 0` `12 %`, `3+` buts `39 %`).
    - *Passe `2` (ajustée : `Équilibré` vs `Verrou frais`)* : `0.55 - 0.25` MT (`N` `54 %`, `0 - 0` `48 %`), `1.41 - 0.90` Fin (`1 - 0` `13 %`, `0 - 0` `12 %`, `1 - 1` `11 %`, `2 - 0` `9 %`, `3+` buts `40 %`).
-   - *Lecture critique* : la boussole place **tous les scores fermés (`1 - 0`, `0 - 0`, `1 - 1`, `0 - 1`, `2 - 0`) en tête** (`60 %` sous `2.5` buts). Avec les blessures offensives majeures des deux côtés (absentes des moyennes passées de la boussole), le match tire encore davantage vers **`<= 2` buts**.
+   - *Lecture critique* : la boussole place **tous les scores fermés (`1 - 0`, `0 - 0`, `1 - 1`, `0 - 1`, `2 - 0`) en tête** (`60 %` sous `2.5` buts). En parallèle, l'indice d'écart de niveau (`vitibet.com`, identique au modèle calibré `55/32/13`) donne **`+0.70`** pour Tottenham (`1.20 - 0.85` buts attendus, `44 % / 27 % / 29 %`, force terrain `+0.67`, écart de forme `+1.33`), confirmant un léger ascendant local à conditions constantes mais dans un match serré à faible volume de buts, d'autant plus que les deux équipes perdent leurs ailiers titulaires.
+
+   - *Visuels liés* : [`Boussole des scores`](planches/01_tottenham_vs_fulham_06_boussole_scores.png) · [`Indice d'écart de niveau`](planches/01_tottenham_vs_fulham_07_indice_niveau.png)
 4. **Double notation (`/ 10`)** :
    - **Note A — `Lisibilité du score et de l'issue` : `6.5 / 10`** (`1 - 0` vs `2 - 0` vs `0 - 0` reste ouvert).
    - **Note B — `Fiabilité de la prédiction causale (Moins de 2.5 buts dans le match)` : `7.5 / 10` — `Lisible sous réserve (validation H-1)`** :

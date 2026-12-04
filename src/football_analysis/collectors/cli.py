@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+from pathlib import Path
 from typing import Any
 
 from football_analysis.collectors.core.models import WorkbookReport
@@ -13,6 +14,10 @@ from football_analysis.collectors.sport.club_environment import scrape_club_envi
 from football_analysis.collectors.sport.fbref import scrape_fbref
 from football_analysis.collectors.sport.fotmob import scrape_fotmob
 from football_analysis.collectors.sport.local_press import scrape_local_press
+from football_analysis.collectors.sport.one_shot_match import (
+    collect_match_one_shot,
+    generate_boussole_and_index_visuals,
+)
 from football_analysis.collectors.sport.statsbomb import scrape_statsbomb
 from football_analysis.collectors.sport.the_athletic import scrape_the_athletic
 from football_analysis.collectors.sport.transfermarkt import scrape_transfermarkt
@@ -60,6 +65,30 @@ def _build_parser() -> argparse.ArgumentParser:
     p_odd.add_argument("--date", default=None)
     p_odd.add_argument("--local-file", default=None)
     p_odd.add_argument("--out", required=True)
+
+    p_mv = sub.add_parser("match-visuals")
+    p_mv.add_argument("--home-id", type=int, required=True)
+    p_mv.add_argument("--away-id", type=int, required=True)
+    p_mv.add_argument("--cutoff-utc", required=True)
+    p_mv.add_argument("--out-dir", type=Path, required=True)
+    p_mv.add_argument("--prefix", required=True)
+    p_mv.add_argument("--competition", default=None)
+    p_mv.add_argument("--cache-dir", type=Path, default=None)
+    p_mv.add_argument("--no-vitibet", action="store_true")
+
+    p_os = sub.add_parser("one-shot")
+    p_os.add_argument("--home-id", type=int, required=True)
+    p_os.add_argument("--away-id", type=int, required=True)
+    p_os.add_argument("--cutoff-utc", required=True)
+    p_os.add_argument("--out-dir", type=Path, required=True)
+    p_os.add_argument("--prefix", required=True)
+    p_os.add_argument("--competition", default=None)
+    p_os.add_argument("--league-slug", default="premier-league")
+    p_os.add_argument("--match-date", default=None)
+    p_os.add_argument("--cache-dir", type=Path, default=None)
+    p_os.add_argument("--no-vitibet", action="store_true")
+    p_os.add_argument("--skip-press", action="store_true")
+    p_os.add_argument("--skip-networks", action="store_true")
 
     for sub_p in sub.choices.values():
         sub_p.add_argument("--strict-live", action="store_true")
@@ -124,6 +153,36 @@ def main(argv: list[str] | None = None) -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     args = _build_parser().parse_args(argv)
+    if args.command == "match-visuals":
+        res = generate_boussole_and_index_visuals(
+            args.home_id,
+            args.away_id,
+            args.cutoff_utc,
+            args.out_dir,
+            args.prefix,
+            competition_name=args.competition,
+            cache_dir=args.cache_dir,
+            use_vitibet=not args.no_vitibet,
+        )
+        print(json.dumps(res, ensure_ascii=False, indent=2))
+        return 0
+    if args.command == "one-shot":
+        res = collect_match_one_shot(
+            args.home_id,
+            args.away_id,
+            args.cutoff_utc,
+            args.out_dir,
+            args.prefix,
+            competition_name=args.competition,
+            league_slug=args.league_slug,
+            match_date=args.match_date,
+            cache_dir=args.cache_dir,
+            use_vitibet=not args.no_vitibet,
+            skip_press=args.skip_press,
+            skip_networks=args.skip_networks,
+        )
+        print(json.dumps(res, ensure_ascii=False, indent=2))
+        return 0
     report = _dispatch(args)
     payload: dict[str, Any] = {
         "source": report.source,

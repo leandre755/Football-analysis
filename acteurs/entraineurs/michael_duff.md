@@ -15,3 +15,4 @@
 
 ## Journal des matchs marquants
 - **`28/11/2026` — Wycombe Wanderers – Bradford City (`M-1`)** : Match nul concédé à la `90+5e` malgré la supériorité numérique.
+- **`04/12/2026 (avant-match)` — Wimborne Town – Bradford City (FA Cup)** : la collecte de coupe ne donne pas la composition ni les choix de gardien ; aucune habitude de rotation de Duff en coupe ne peut être déduite de cette affiche.

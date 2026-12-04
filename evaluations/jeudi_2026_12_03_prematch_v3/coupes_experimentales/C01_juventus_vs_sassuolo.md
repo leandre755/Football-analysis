@@ -14,6 +14,7 @@
 - **Planches visuelles et fiches obligatoires inspectées avant rédaction** :
   - Statistiques et faits (`Serie A`) : [`Faits et tendances`](../planches/C01_juventus_vs_sassuolo_01_faits_et_tendances.png) · [`Statistiques Juventus (domicile)`](../planches/C01_juventus_vs_sassuolo_02_stats_domicile.png) · [`Statistiques Sassuolo (extérieur)`](../planches/C01_juventus_vs_sassuolo_03_stats_exterieur.png)
   - Courbes de pression : [`Pression Juventus`](../planches/C01_juventus_vs_sassuolo_04_pression_domicile.png) · [`Pression Sassuolo`](../planches/C01_juventus_vs_sassuolo_05_pression_exterieur.png)
+  - Boussole des scores & Indice de niveau (`Serie A`) : [`Boussole des scores`](../planches/C01_juventus_vs_sassuolo_06_boussole_scores.png) · [`Indice d'écart de niveau`](../planches/C01_juventus_vs_sassuolo_07_indice_niveau.png)
   - Réseaux de passes (`6` matchs) : [`Juventus`](../planches/passing_networks/juventus/moyenne_6_matchs.png) · [`Sassuolo`](../planches/passing_networks/sassuolo/moyenne_6_matchs.png)
   - Joueurs à surveiller (`5` visuels) : [`Top notes`](../players_to_watch/C01_juventus_vs_sassuolo/1_top_rated.png) · [`Dynamique`](../players_to_watch/C01_juventus_vs_sassuolo/2_trending.png) · [`Surperformance`](../players_to_watch/C01_juventus_vs_sassuolo/3_overperformers.png) · [`Sous-performance`](../players_to_watch/C01_juventus_vs_sassuolo/4_underperformers.png) · [`Créateurs`](../players_to_watch/C01_juventus_vs_sassuolo/5_chance_creators.png)
   - Pack tactique : [`Pack 5 onglets`](../data_prematch/bundles/C01_juventus_vs_sassuolo.md)
@@ -93,6 +94,9 @@
    - *Passe `1` (neutre)* : `0.57 - 0.42` MT (`0 - 0` `39 %`, `N` `47 %`), `1.96 - 0.88` Fin (`61 % / 21 % / 17 %`, `1 - 0` `12 %`, `2 - 0` `11 %`).
    - *Passe `2` (ajustée)* : `0.61 - 0.42` MT (`0 - 0` `38 %`, `N` `47 %`), `1.95 - 0.90` Fin (`62 % / 18 % / 20 %`, **`2 - 0` `12 %`**, `1 - 0` `12 %`, **`X / V1` à `29 %` en `MT / Fin` et `1re / 2e MT`**).
    - *Boussole Corners* : **`7.52 - 3.90`** (`77 %` Juventus, `V1 / V1` à `56 %`).
+   - *Indice d'écart de niveau (`Serie A`, modèle calibré `55/32/13`, absent de `vitibet.com`)* : **`+2.28`** en faveur de la Juventus (`2.10 - 0.96`, `63 % / 22 % / 15 %`, force terrain `+2.67`, forme `+2.67`), à pondérer ensuite à `H-1` selon la catégorie de composition alignée en coupe (`Piste 26`).
+
+   - *Visuels liés* : [`Boussole des scores`](../planches/C01_juventus_vs_sassuolo_06_boussole_scores.png) · [`Indice d'écart de niveau`](../planches/C01_juventus_vs_sassuolo_07_indice_niveau.png)
 4. **Double notation (`/ 10`) — *(Match de coupe hors coupon)*** :
    - **Note A (`Lisibilité du score et de l'issue`)** : **`6.5 / 10`**
    - **Note B (`Fiabilité de la prédiction causale — Juventus l'emporte ou fort volume de corners Juventus`)** : **`6.5 / 10` — `Piégeux / partagé (et strictement hors coupon sous Pistes 26–28)`** (`1.5 + 1.0 + 1.5 + 1.5 + 1.0`) — rotation coupe et gardien n°1/n°2 inconnus avant `H-1`, plus effet `2e` match de `D'Aversa` à Sassuolo.

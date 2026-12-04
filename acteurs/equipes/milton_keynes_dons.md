@@ -13,3 +13,4 @@
 ## Journal des matchs marquants
 - **`28/11/2026` — Milton Keynes Dons – Notts County (`M-1`)** : `11` titulaires reconduits (`2e` match d'affilée avec le même onze), création offensive tombée à `0,08` but attendu cadré face à un bloc adverse réduit à `10`.
 - **`01/12/2026 (Post-match)` — Bradford City `1 - 1` Milton Keynes Dons (`MT 1-1`)** : `Craig MacGillivray` marque contre son camp (`20e`) puis `Aaron Collins` égalise (`45'+6'`) ; `Paul Warne` lance `5` remplaçants entre la `15e` et la `61e` minute (`Wiles`, `Stacey`, `Barlaser`, `Jones`, `Nelson`) pour neutraliser la fatigue et dominer aux tirs (`14` à `8`, `7 - 8` aux corners).
+- **`04/12/2026 (avant-match)` — Wycombe Wanderers – Milton Keynes Dons (FA Cup)** : le dernier onze connu est celui de League One du `01/12`; la collecte ne confirme ni les titulaires ni le gardien de coupe.

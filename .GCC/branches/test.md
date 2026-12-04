@@ -1056,3 +1056,263 @@
   - Pass 1: 2 écarts factuels (`4-1-1` -> `5-0-1` Tottenham dans 01 ; `6.42` -> `7.37` attendus Al-Ettifaq dans 02) + omission volet `2. Duels 1-contre-1 sur les ailes` dans 02, 03, 04, C01.
   - Pass 2 (post-fixes): PASS sur les 5 critères (exactitude 1-pour-1 vs facts/boussoles/phases_and_rest, Verrous 1 & 2, Cause n°11, complétude canonique, 0 acronyme, 0 cote).
   ```
+
+
+### Run 62: Générateurs PNG `boussole_scores` & `indice_niveau` (`MatchIndexEngine`) + Intégration sur les `6` fiches (`03/12/2026`)
+- **Date**: `2026-12-03` (`07:51 UTC`)
+- **Target**: `src/football_analysis/collectors/sport/{score_distribution.py,score_distribution_visual.py,match_index_visual.py}`, `tests/unit/test_score_and_index_visuals.py`, `methode/03_synthese_et_rendu.md`, `evaluations/jeudi_2026_12_03_prematch_v3/{01..04,coupes_experimentales/C01,C02}`
+- **Status**: **PASS** (`ruff format --check`, `ruff check`, `pytest tests/unit -q` : `48 passed in 11.59s`, et audit indépendant `Verrou 3` `b7d8d6d6-0a30-4b28-a047-064af967f9ea` : `PASS` sur les `4` critères).
+- **Output / Evidence**:
+  ```text
+  ruff format --check (4 fichiers touchés) : 4 files already formatted
+  ruff check (4 fichiers touchés)          : All checks passed!
+  pytest tests/unit -q                     : 48 passed in 11.59s
+  MatchIndexEngine (6 matchs du 03/12) :
+    - 01_tottenham_vs_fulham      : INDEX=+1.29 | G=1.39-0.74 | 1/N/2=(51, 26, 23)
+    - 02_al_shabab_vs_al_ettifaq  : INDEX=+0.94 | G=1.77-1.30 | 1/N/2=(47, 26, 27)
+    - 03_al_taawoun_vs_abha       : INDEX=+0.36 | G=1.19-1.01 | 1/N/2=(40, 27, 33)
+    - 04_al_hilal_vs_al_diriyah   : INDEX=+2.54 | G=2.21-0.94 | 1/N/2=(66, 21, 13)
+    - C01_juventus_vs_sassuolo    : INDEX=+2.95 | G=2.35-0.88 | 1/N/2=(71, 18, 11)
+    - C02_lyngby_vs_nordsjaelland : INDEX=-1.12 | G=1.69-2.25 | 1/N/2=(24, 26, 50)
+  Verrou 3 (b7d8d6d6) : PASS (12 PNG présents 110 016–190 787 B, 6 fiches + 03_synthese_et_rendu.md synchronisés, 0 cote, 0 acronyme).
+  ```
+`[Gemini 4 Hydrogen (Medium) — Antigravity]`
+
+
+### Run 63: Scraper direct `vitibet.com` (`curl -4` $O(N)$) + Repli calibré `55% / 32% / 13%` (`03/12/2026`)
+- **Date**: `2026-12-03` (`08:52 UTC`)
+- **Target**: `src/football_analysis/collectors/sport/match_index_visual.py`, `evaluations/jeudi_2026_12_03_prematch_v3/{01..04,coupes_experimentales/C01,C02}`
+- **Status**: **PASS**
+- **Output / Evidence**:
+  ```text
+  vitibet.com (direct) : 61 matchs récupérés en Double-Aveugle (0 cote, 0 conseil) :
+    - 01_tottenham_vs_fulham      : [vitibet.com (direct)] INDEX=+0.70 | G=1.20-0.85 | 1/N/2=(44, 27, 29)
+    - 02_al_shabab_vs_al_ettifaq  : [vitibet.com (direct)] INDEX=+1.31 | 1/N/2=(52, 24, 24) (repli 55/32/13: +0.21)
+    - 03_al_taawoun_vs_abha       : [Modèle calibré (55/32/13)] INDEX=+0.09 | G=1.11-1.07 | 1/N/2=(37, 27, 36)
+    - 04_al_hilal_vs_al_diriyah   : [vitibet.com (direct)] INDEX=+4.66 | 1/N/2=(86, 9, 5) (repli 55/32/13: +1.77)
+    - C01_juventus_vs_sassuolo    : [Modèle calibré (55/32/13)] INDEX=+2.28 | G=2.10-0.96 | 1/N/2=(63, 22, 15)
+    - C02_lyngby_vs_nordsjaelland : [Modèle calibré (55/32/13)] INDEX=-1.23 | G=1.54-2.15 | 1/N/2=(23, 26, 51)
+  ```
+`[Gemini 4 Hydrogen (Medium) — Antigravity]`
+
+
+### Run 64: Unification `MatchIndexEngine` (`55/32/13`) + CLI `match-visuals` & `one-shot` (`03/12/2026`)
+- **Date**: `2026-12-03` (`08:56 UTC`)
+- **Target**: `src/football_analysis/collectors/{cli.py,sport/match_index_engine.py,sport/match_index_visual.py,sport/one_shot_match.py}`, `tests/unit/test_cli_one_shot.py`
+- **Status**: **PASS**
+- **Output / Evidence**:
+  ```text
+  ruff format + ruff check (5 fichiers) : All checks passed!
+  CLI match-visuals (Tottenham 8586 vs Fulham 9879) :
+    index_source = "vitibet.com (direct)", index_val = 0.7, g_home = 1.2, g_away = 0.85, probs_1x2 = [44, 27, 29]
+  ```
+`[Gemini 4 Hydrogen (Medium) — Antigravity]`
+
+### Run 65: Vérification des fiches du jeudi 03/12 et décision coupon
+- **Date**: 2026-12-03
+- **Target**: evaluations/jeudi_2026_12_03_h1, evaluations/jeudi_2026_12_03_marche
+- **Status**: relecture 2 : F1-F4, F6, F7, F9, F10 résolus ; F5 déclaré non réparable ; F8 retiré ensuite ; ajout #03 relu (0 chiffre faux, 3 remarques corrigées ; dernière correction de texte non relue)
+- **Output / Evidence**:
+  ```text
+  Al Hilal 3+ buts : 5 derniers 3/5 (fiche 4/5), domicile 3/6 ; Al Diriyah ext 4/6
+  Tottenham <=2 buts : 5/6 derniers, 4/6 domicile ; Fulham ext 5/6
+  1xBet 10:23 UTC : #01 Under 2.5 1.97 ; #04 Over 2.5 1.307
+  Note B #04 7.5 -> 6.0 ; #01 7.5 -> 7.0 provisoire ; 0 coupon combiné
+  Relecture Sonnet : 10 points, 0 chiffre/cote faux. F5 non réparable : cotes lues avant les notes.
+  Défaut préexistant : fiches 01 à 04, C01 et C02 sans signature finale (non modifiées car scellées).
+  ```
+`[Claude Opus 5.5 — Claude Code]`
+
+### Run 66: Collecte du vendredi `04/12/2026` par pages publiques (kit de collecte + zip) — correctifs, tests et contrôle du cache
+- **Date**: 2026-12-03 (`11:46` UTC)
+- **Target**: `evaluations/vendredi_2026_12_04_prematch_v1/kit_collecte/` (`scripts/01`–`04`, `README.md`), `evaluations/vendredi_2026_12_04_prematch_v1/kit_collecte_vendredi_2026_12_04.zip`
+- **Status**: **PASS** pour la collecte et le contrôle des comptes (`31` matchs) ; **PARTIEL** pour la couverture des sources (presse, météo, compositions, arbitres non collectées)
+- **Output / Evidence**:
+  ```text
+  Étape 3 corrigée (venv du dépôt, --date 2026-12-04) : ligues 36, statut OK 36/36, jour 29 (hors 2026-12-04 : 0), nuit J+1 0 (hors 2026-12-05 00h–02h : 0), pages indisponibles : []
+  Fenêtre J+1 (expression du script) : 2026-11-30 -> 2026-12-01 ; 2026-12-04 -> 2026-12-05 ; 2026-12-31 -> 2027-01-01
+  Route de recherche api/data/search/suggest : status 200, taille 8415
+  Liste vs contrôle : 31 RESOLU ; rencontres contrôlées absentes de la liste : [] ; liste absente du contrôle : 2 (FA Cup, hors registre de contrôle)
+  Cache : 62 équipes distinctes (RESOLU), pages équipe manquantes 0 ; match_*.json 734 ; team_*.json 62
+  Étape 4 corrigée, test synthétique (rang 1 NON_TROUVE, rang 2 Wimborne Town - Bradford, cache copié) : [02] 02_wimborne_town_vs_bradford : OK ; ok=1/1 ; 2 PNG produits ; code_retour 0
+  visuels_bilan.json (31 entrées) : code_retour 0 = 31/31 ; probs_1x2 somme 100 = 31/31 ; index_source « Modèle calibré (55/32/13) » = 31/31 ; 12 champs dans resultat, dont les 7 cités par le README
+  Zip reconstruit : 7 entrées, antislash 0 ; extrait dans un dossier neuf : fichiers identiques au disque 7/7
+  ```
+- **Défauts corrigés et re-testés**:
+  1. `scripts/03_controler_ligues.py` : fenêtre J+1 codée en dur (`2026-12-05`) → dérivée de `--date`. Testé : 36/36 ligues et arithmétique ci-dessus.
+  2. `scripts/04_visuels_match.py` : numérotation `NN` sur les seules lignes résolues → numéro = rang dans `resolution.json`, comme annoncé par le README. Testé : `[02]` sur le test à deux lignes. L'ancien code aurait écrit `01` (déduit du code, non rejoué).
+  3. `README.md` : affirmait que le kit n'utilise pas `api/data/*`, alors que l'étape 1 utilise `api/data/search/suggest` → corrigé, avec le cas `EQUIPE_DOMICILE_INTROUVABLE`.
+  4. `README.md` : `UnicodeEncodeError` observé sur `ł` quand la sortie est redirigée (Python 3.12, console cp1252) → documenté (`python -X utf8`).
+  5. `README.md` : `probs_1x2` et les autres champs sont dans `resultat`, pas à la racine de chaque entrée → précisé.
+- **Action destructive (signalée)**: `evaluations/vendredi_2026_12_04_prematch_v1/data_prematch/` supprimé (797 fichiers : 63 pages équipe et 734 pages match, cache de la première exploration). Vérification faite avant : le cache du kit contient les 734 pages match et les 62 pages équipe requises. En revanche, le contenu de ce dossier n'a pas été ouvert ni comparé avant suppression, ce que la règle du projet demande. Une page équipe supplémentaire (63e, non requise) est perdue. Le dossier se régénère avec le kit (étapes 1 et 2, environ 17 min).
+- **Lint, formatage et re-tests après correctifs** : `ruff format` (4 fichiers réécrits, BOM retiré) puis `ruff check` : 27 E501 → 8 après formatage → 0 après découpe manuelle (`All checks passed!`) ; `ruff format --check` : 5/5 ; `ast.parse` : 5/5 ; `--help` : exit 0 pour les 4 scripts. Relancés après formatage : étape 3 (`controle_ligues.json` identique à la passe précédente), étape 4 synthétique (`[02] 02_wimborne_town_vs_bradford : OK`, `ok=1/1`), étape 2 sur le cache existant (`eligibilite.json` identique, 31 entrées). Non relancée sur le réseau : étape 1 (formatage et commentaires seulement). Zip reconstruit après ces corrections : 7 entrées, `7/7` fichiers identiques au disque.
+- **Défauts notés, non corrigés**:
+  - `scripts/02_telecharger_historique.py` : une page JSON interrompue pendant l'écriture serait considérée comme présente et ignorée au relancement. Risque faible.
+  - Le Python système (3.15, WindowsApps) n'a pas `scrapling` ; le venv du dépôt (3.12) l'a. Les tests ont utilisé ce venv.
+  - `api/data/*` en `401` : observé lors des runs précédents de cette session, non rejoué dans ce run. Cause inconnue.
+`[Haiku 5.5 — Claude Code]`
+
+### Run 67: Contexte pré-match du vendredi `04/12/2026` (météo, presse, compositions) — étapes 5 et 6 du kit
+- **Date**: 2026-12-03 (`11:59` à `12:27` UTC)
+- **Target**: `evaluations/vendredi_2026_12_04_prematch_v1/kit_collecte/scripts/05_contexte_match.py`, `scripts/06_synthese_contexte.py`, `README.md`, zip ; sorties dans `evaluations/vendredi_2026_12_04_prematch_v1/contexte/`
+- **Status**: **PARTIEL** : `31/31` fichiers pour les trois sources ; `4` lieux géocodés faux écartés de la synthèse ; cotes résiduelles dans la presse, non nettoyées. Aucune analyse (Branche A) ni cote (Branche B).
+- **Output / Evidence**:
+  ```text
+  Météo, premier passage : ok=30/31 ; [31] 31_marumo_gallants_vs_chippa_united : ECHEC, avertissement « Club ou stade introuvable via Nominatim. »
+  Diagnostic en lecture seule (mêmes fonctions du dépôt) : Marumo Gallants -> Royal Bafokeng Stadium, Phokeng (coordonnées trouvées) ; échec passager
+  Relance --etapes meteo --numeros 31 : [31] meteo : OK ; manifeste fusionné : 31 entrées, 31 OK, numéros 1..31
+  Relance --numeros 6 12 13 : 31/31 ; Pisa -> « Pisa » (corrigé), Boulogne -> Boulogne-sur-Mer (corrigé), Clermont -> Ohio (États-Unis) au 1er passage puis Clermont-Ferrand (45,816 ; 3,122) à la relance 13 seule
+  Relance --numeros 11 27 28 29 : toujours Avignon, At Tubi, Dubai, Karbala (lieux faux)
+  Presse (manifeste_presse) : ok=31/31 ; avertissements de masquage sur 9 matchs (#01, #02, #05, #17, #20, #22, #23, #26, #31)
+  FotMob (manifeste_fotmob) : ok=31/31 ; lineupType : predicted 4, lastStarting11 26, aucun 1 (#02 FA Cup)
+  Synthèse (06) : matchs=31, 31 lignes de tableau
+  Cotes résiduelles (grep des textes de presse) : 44 mots de cote ; 7 avec un nombre décimal à moins de 25 caractères, dans 5 matchs (#01 « odds of min 1.5 », #02 « cuota de 1.25 » x2, #05 tableau « 1.44 4.50 5.50 », #18 « odd van 2.15 » x2 ; #17 « 25.11 » = date, faux positif)
+  Lint kit (ruff check, ruff format --check, dossier scripts, 7 fichiers) : All checks passed! ; 7 files already formatted
+  Zip : 9 entrées ; extraction dans un dossier neuf : fichiers identiques au disque 9/9
+  ```
+- **Défauts trouvés et corrigés**:
+  1. `05` : aucun moyen de relancer un seul match → option `--numeros` ajoutée, avec fusion du manifeste (les autres entrées sont conservées). Testé : `31/31` après relance du seul match `#31`.
+  2. `06` : l'en-tête « Collecte » affichait l'heure de la synthèse, pas celle de la collecte → libellé corrigé. Testé.
+  3. `06` : `4` lieux géocodés faux (Annecy FC -> Avignon ; Al Khaleej -> Abu Dhabi puis At Tubi ; Al Ahli -> Dubai ; Al Nassr FC -> Karbala), répétés après relance → météo Open-Meteo écartée via `LIEUX_NON_VERIFIES` ; le lieu reste affiché, avec l'avertissement. Testé : lignes `#11`, `#27`, `#28`, `#29` affichent « non disponible (lieu géocodé ...) ».
+  4. `06` : compteur `signaux_cotes_visibles` ajouté (par match, en-tête de la synthèse) pour rendre visible la fuite de cotes. Testé : `7` signaux dans `5` matchs.
+  5. `06` : docstring et ligne longue corrigées (`E501`). Lint propre.
+  6. `README.md` : sections 1, 3 (étapes 5 et 6), 4 (règles de lecture), 6 (géocodage, presse, ECHEC isolé) et 7 réécrites ; durées mesurées ajoutées.
+  7. Zip reconstruit trois fois ; la version finale est la dernière, vérifiée `9/9` après le dernier changement de `06`.
+- **Défauts notés, non corrigés** :
+  - **Géocodage du dépôt** (`src/football_analysis/collectors/sport/geo_resolver.py`, `club_environment.py`) : pas de contrôle du pays ; résultats non déterministes (Pisa, Boulogne, Clermont) ; `4` lieux faux répétés. Le dépôt n'est pas modifié (hors périmètre du kit) ; corriger demande des coordonnées de stade vérifiées, décision du mainteneur.
+  - **Nettoyage des cotes** (`core/odds_sanitizer.sanitize_sport_text`) : laisse passer des cotes en espagnol (« cuota de 1.25 »), en néerlandais (« odd van 2.15 ») et une liste de cotes à côté d'un marqueur `[REDACTED_MARKET_DATA]` non nettoyé (Bologna). Presse exclue de la Branche A jusqu'à nettoyage.
+  - `signaux_cotes_visibles` est approximatif : faux positif `25.11` (date), rate les tableaux de nombres sans mot de cote.
+  - `05`, `resume_cli` : un `ECHEC` sans erreur technique écrit `erreur = null` ; le motif n'est que dans `avertissements`. Lisible, mais non uniforme.
+  - Monterrey : météo Open-Meteo `null` (coup d'envoi le `03/12` en heure locale, feuille du `04/12` absente) ; météo FotMob `20 °C` sert de repère.
+  - Compositions : `#02` (FA Cup) sans composition ; `#03` (FA Cup) seulement le dernier onze connu.
+- **Limites de vérification** : presse non relue article par article ; le compteur de cotes est approximatif ; les `4` lieux faux sont identifiés par ville et pays, leurs coordonnées réelles ne sont pas vérifiées ; le caractère non déterministe du géocodage n'a été observé que sur 2 à 3 passages par club.
+`[Haiku 5.5 — Claude Code]`
+
+## [2026-12-03 14:45 UTC] Run 68 - Controle des compositions officielles des deux matchs de `14 h` (Saudi Pro League, `14e` journee) + acteurs + Verrou 3
+- **Perimetre** : `#02` Al Shabab - Al-Ettifaq (`14 h 40` UTC) et `#03` Al-Taawoun - Abha (`14 h 45` UTC). Aucune nouvelle analyse, aucune cote.
+- **Requete executee** (lecture seule, pages publiques FotMob) : `/match/1000021483` et `/match/1000021484`, bloc `content.lineup`.
+  ```
+  14:39:24 UTC  lineupType: lastStarting11  source: lastStartingLineups   (onze du match precedent)
+  14:39:33 UTC  bascule en cours : deux onzes differents d'un releve a l'autre
+  14:39:58 UTC  lineupType: standard      source: optaSdapi             (onze officiel)
+  ```
+- **Resultat brut** :
+  - Al Shabab `4-4-2` : Diaw ; Al Hawsawi, Al Shwirekh, Al Bulayhi, Al Anazi ; Podence, Brownhill, Adli, Carrasco ; Roger Martinez, Ricardo Mathias. Banc : Partey, Al Mahasnah, Al Thani, Makki, Sultan, Al Asmari, Al Nashri, Hammami, Matuq.
+  - Al-Ettifaq `4-4-1-1` : Rodak ; Khateeb, Pedro Henrique, Hendry, Al Otaibi ; Kante, Duda ; Medran, Khalid Al Ghannam ; Celina ; Sultan Harun. Banc : Wafi Sharif, Al Harbi, Tambakti, Sibyani, Shammari, Hawsawi, Al Madani, Al Salem, Al Ghamdi.
+  - Al-Taawoun `5-4-1` : Mailson ; Mahnashi, Belaid, Al Mufarrij, Al Hurayri, El Bahraoui ; Al Kuwaykibi, Faris Al Ghamdi, El Mahdioui, Bajrami ; Hamdallah. Banc : Al Jadani, Al Saluli, Sharahili, Al Haleel, Al Saedi, Al Tulayhi, Guiagon, Petkov, Al Arini.
+  - Abha `4-5-1` : Leon ; Al Dossary, Hindi, Diallo, Al Shamrani ; Gory, Al Fahad, Rosier, Borrell, N'Koudou ; Batshuayi. Banc : Al Bouq, Al Johani, Al Subiani, Feras Al Ghamdi, Al Yuhaybi, Dawran, Fekir, Al Qahtani, Darisi.
+- **Ecarts avec les fiches (Verrou 3, relecture independante)** :
+  1. `#02` : `3-4-1-2` annonce, `4-4-1-1` reel (quatre derriere, double pivot, un seul attaquant) -> section tactique pistons/deux attaquants invalide.
+  2. `#02` : `Partey` sur le banc, non cite par la fiche qui conclut « effectifs presque au complet ».
+  3. `#03` : `Diallo` et `Al Shamrani` titulaires alors que la fiche les donne absents ; `Fekir` remplacant -> `Ligne 6` inversee.
+  4. `#03` : `5-4-1` vs `4-5-1` et non `4-4-2` vs `4-3-3` ; `Pirija` toujours en poste.
+  5. Erreur dans la note de `10 h 23` UTC : « Hindi manque » est faux (`Hindi` est un defenseur d'Abha, titulaire). Bandeau d'erratum ajoute.
+- **Verdicts** : `#02` reste `6,5 / 10` (interdit de coupon) ; `#03` reste `5,0 / 10` (`PASSE TON TOUR`), mais pour une autre raison (deux blocs bas, `0-0` structurel).
+- **Livrables** : `evaluations/jeudi_2026_12_03_h1/COMPOSITIONS_OFFICIELLES_14H.md` ; `acteurs/equipes/{al_shabab,al_ettifaq,al_taawoun,abha}.md` ; `acteurs/entraineurs/{thomas_letsch,arthur_papas,vuk_rasovic,teo_pirija}.md` ; `acteurs/joueurs/{thomas_partey,abderrazak_hamdallah,michy_batshuayi,nabil_fekir}.md`.
+- **Defaut de methode corrige** : `methode/03_synthese_et_rendu.md` (regle des `4` paliers) precise desormais que sur les competitions a couverture reduite le onze officiel n'arrive qu'au coup d'envoi, que `lastStarting11` n'est jamais une composition, et qu'un match `7,0-7,5 / 10` n'y est pas validable en `H-1`.
+- **Limites** : arbitre `null` sur les deux matchs ; aucun moyen de verifier si les `6` deplacements precedents d'Al-Ettifaq etaient joues a deux attaquants ; compo officielle disponible seulement a `14:39:58`, soit moins d'une minute avant le coup d'envoi.
+`[DeepSeek V4.1 Flash Free — OpenCode]`
+
+### Run 69: principe « Le scénario d'abord » (la version en 6 étapes a été retirée)
+- **Date**: 2026-12-03
+- **Target**: methode/01, 03, 05, 06, 07
+- **Status**: test à froid Sonnet : les 6 étapes s'appliquent aux 4 cas ; corrigés : ordre des cotes inapplicable, plafond 6,5, seuil 6.0, conditions du coupon, libellé de la cause 15. Corrections non relues. Puis version en 6 étapes remplacée par un principe général ; 02, 04 et 07 réécrits ; relecture Sonnet : 0 lien cassé, aucune preuve perdue, dernières règles automatiques (Pistes 5, 26, 29 et régime 4) réécrites ; ces dernières phrases non relues
+`[Claude Opus 5.5 — Claude Code]`
+
+- **Run 70** : pack Google Tasks du vendredi 04/12/2026 rangé sans analyse. data_prematch/, planches/, players_to_watch/, manifeste, JSON des matchs et contexte -> evaluations/vendredi_2026_12_04_prematch_v1/ ; marche/ (cotes, Branche B) -> evaluations/vendredi_2026_12_04_marche/. 1495 fichiers, 0 écart de SHA-256, 0 collision. Zip source laissé intact. Le contexte du pack (cotes résiduelles de presse sur 5 matchs, géocodage d'Annecy faux) reste à nettoyer avant analyse. [Claude Sonnet 5.5 — Antigravity]
+
+
+- **Run 71** : nettoyage des cotes dans la presse du vendredi 04/12/2026. 20 articles retirés de data_prematch/local_press/ et 22 de contexte/presse/ (titres de pronostics, cotes, bonus de pari) ; journal dans data_prematch/local_press/_QUARANTAINE_COTES.md. Contrôle après coup : 0 signal de cote (mot de cote + décimal), synthèse régénérée : 0 signal dans 0 match. Limite : critère par mots-clés, un article de pari sans ces mots passerait. Annecy (géocodage faux) non corrigé. [Claude Sonnet 5.5 — Antigravity]
+
+### Run 72: bilan rapide Tottenham - Fulham
+- **Date**: 2026-12-03
+- **Output / Evidence**: 1-1 (Muniz 21e, Bergvall 60e) ; buts attendus 0.44-0.83 ; tirs 12-9, cadrés 1-4 ; moins de 2.5 juste, victoire Tottenham fausse ; composition relevée à 21 h 18 UTC au lieu de 18 h 45. Reverse-analyse complète et acteurs/ à faire.
+`[Claude Opus 5.5 — Claude Code]`
+
+### Run 73: Piste 35 (lecture d'entraîneur)
+- **Date**: 2026-12-03
+- **Status**: relecture Sonnet : chiffres justes ; date, citation, source et cas Leeds corrigés ; corrections non relues
+`[Claude Opus 5.5 — Claude Code]`
+
+### Run 74: relecture stricte (Sonnet 5.5)
+- **Date**: 2026-12-03
+- **Output / Evidence**: chiffres du cas Tottenham recalculés ; corrigés : cas Solanke, source Tonali/van de Ven, heure de contrôle (06), listes de pistes (03), fiches acteurs, numéros de Run, 7 caractères NUL rétablis en 0. Non retenu : règle 7,0-7,5 sans composition, qui découle du seuil existant. Corrections non relues.
+`[Claude Opus 5.5 — Claude Code]`
+
+### Run 75: vendredi 04/12/2026 — réparation du cache et premières fiches Branche A
+- **Date**: 2026-12-03 / 2026-12-04
+- **Constat**: 246 pages sur 734 du cache d'historique étaient fausses (le lien par nom de match redirigeait vers un autre match de la même paire ; 202 étaient des matchs non joués). Les 29 championnats étaient touchés. Match #25 : le visiteur du pack était le mauvais Guadalajara (161782 au lieu de 7807).
+- **Réparation**: rechargement par `/match/<id>` avec contrôle `general.matchId == id`. Audit final : `734` pages, `0` fausse, `0` échec. Copies des pages fausses : `evaluations/vendredi_2026_12_04_prematch_v1/cache/_pages_fausses/` (246 fichiers).
+- **Images**: planches 06/07 refaites pour les 31 matchs (`ok=31/31`) ; 60 sur 62 diffèrent des anciennes, les 2 identiques sont les coupes #02 et #03 (pas d'historique). Anciennes images : `planches/_fausses_2026_12_03/`. Les 7 planches #25 refaites à la main.
+- **Contrôle des fichiers `facts_*`**: 802 lignes de match comparées aux calendriers des équipes, 0 écart hors #25.
+- **Fiches écrites (avant coup d'envoi)**: `25_monterrey_vs_chivas.md` (Note B 7,0, hors coupon, Piste 28), `30_fc_tokyo_vs_kawasaki_frontale.md` (Note B 7,0), `26_neom_sc_vs_al_kholood.md` (6,5, hors coupon), `27_al_khaleej_vs_al_ittihad.md` (6,5, hors coupon).
+- **Restent faux dans le pack #25**: `facts_25`, `boussoles_25`, bundle (Monterrey seul), `players_to_watch/25` (Monterrey seul), presse locale #25 (mauvais club). La fiche s'appuie sur `data_prematch/dossiers/25_*.md` recalculé.
+- **Défauts du dépôt signalés (non corrigés)**: `src/football_analysis/collectors/sport/one_shot_match.py` (~l.111) appelle `extract_corner_facts(h_name, a_name, h_recs, a_recs)` et `format_distribution_markdown(neutral, adjusted)` avec de mauvais arguments quand `md_out` est fourni ; `kit_collecte/scripts/02_telecharger_historique.py` télécharge par nom de match (cause de la corruption).
+- **Relecture Verrou 3**: lancée (Sonnet), interrompue par la limite d'usage, relancée le 04/12 à 05 h 03 UTC. Résultat à consigner.
+`[Claude Opus 5.5 — Claude Code]`
+
+## Run 76: vendredi 04/12/2026 — relecture Verrou 3 n°1 appliquée, fiches #28 et #24
+- **Relecture n°1 (modèle sonnet, lecture seule)** : chiffres de fond justes sur `#30`, `#26`, `#27`, `#25`. Défauts trouvés et corrigés :
+  - `#30` : presse japonaise non conservée → résumé daté et lié dans `data_prematch/local_press/30_presse_web_japon_2026_12_03.md` (lecture web du `03/12` `23 h 29` UTC) ; `Dani Gómez` ajouté (`5` buts en `171` min, titulaire le `25/11`) ; changement de stade signalé (MUFG Stadium `68 089` places, contre Ajinomoto `48 955` pour les `9` matchs à domicile) ; contradiction `Yamamoto`/`Kawahara` expliquée ; formule du banc corrigée ; `5` visuels joueurs dans la conclusion ; pistes `22`, `24`, `25`, `30`, `31`, `33`, `35` ajoutées, pistes non déclenchées listées.
+  - `#26` : presse `ysscores` `27/11` (`Benrahma` blessure musculaire) et `02/12` (`Benrahma` prêt, `Lacazette` ménagé, défaite contre Al-Duhail) intégrée ; « `5` sur `6` » → « `4` sur `6` » (`h1_sc_conc` `67 %`) ; `Koné` absent `5` matchs ; `Utkus` pondéré (`1.31` contre `3.17` buts attendus concédés par match) ; phrase `Oleksiak` réécrite ; palier `Piégeux / partagé` nommé.
+  - `#27` : « `5` fois sur `6` » → « `4` fois sur `6` » ; preuve de non-rotation : onze `Zamin.uz` du `23/11` identique à l'onze du `27/11` (vérifié dans le dossier) ; `Bergwijn` malade (`ysscores`, `27/11`) ; vent sans effet inventé ; Ligne 6 sans « annoncé » ; palier nommé ; piste inventée « 19 bis » retirée.
+  - `#25` (joué) : défauts gardés en registre, non réécrits (indice `−0.49` absent des sources, arbitre non `null` dans le cache, blessés surévalués).
+- **#28 Al Ahli – Al-Faisaly** : chiffres recontrôlés sur le dossier (corners, buts attendus, `h2_when_lead 6m 4-2-0 10:1`, `h1_first_goal 5:8` pour Al Ahli, `2:7` pour Al-Faisaly) ; attribution corrigée (`ysscores` `30/11` pour les trois joueurs d'Al Ahli) ; précédent de non-rotation (`20/11` et `28/11` autour de l'Asie du `23/11`).
+- **#24 Dynamo Makhachkala – Krylya Sovetov** : dossier généré ; absents FotMob (`Alarcón`, `Apshatsev` suspendus, `Sandrachuk`, `Voronin` blessés ; `Vityugov`, `Chesnokov` suspendus) ; recherche web sans résultat ; prédiction « Dynamo Makhachkala ne mène pas à la pause » (`0/7` à domicile), Note B `7.5`.
+- **Collecteur protégé** : `football_match_stats_scraper.py --mode team --team "Al Ittihad" --all-competitions` plante : `fotmob_parser.py` l.238, `AttributeError: 'NoneType' object has no attribute 'get'` (`content["stats"]` vide). Code non modifié.
+- **Liens** : `0` lien cassé sur `#24`, `#26`, `#27`, `#28`, `#30`.
+- **Relecture n°2** : lancée sur `#30`, `#26`, `#27`, `#28` ; résultat en attente.
+`[Claude Opus 5.5 — Claude Code]`
+
+
+### Run 77: vendredi 04/12/2026 — suivi live #30 FC Tokyo – Kawasaki & fiche #21 Molde – Viking (version Gemini)
+- **Date**: 2026-12-04
+- **Live #30 FC Tokyo – Kawasaki (`47e`, `1 - 0`)** : but `Nagakura` (`45e`, `0.97` xG) ; `Nakagawa` et `Yamamoto` absents des feuilles officielles ; `2e` MT attendue sur `2 - 0` / `2 - 1` (`Au moins 2 buts` en bonne voie).
+- **Fiche #21 Molde – Viking** : rédigée dans `21_molde_vs_viking_gemini.md` (sans écraser `21_molde_vs_viking.md` rédigée en parallèle par `Claude Opus 5.5 — Claude Code`), avec `8` fiches acteurs créées (`molde`, `viking`, `sindre_tjelmeland`, `morten_jensen`, `arild_ostbo`, `zlatko_tripic`, `kristian_hemmingsen_lonebu`, `espen_eskas`).
+- **Verrou 3 (`79efd398-31eb-4221-9d2a-b0882684f63f`)** : tous les chiffres de fond validés ; `3` écarts mineurs signalés (liens Boussole/Indice en `## 4`, fenêtre `6` matchs sur les couloirs, mention explicite des pistes `21a/22/30/33`) et intégralement corrigés dans `21_molde_vs_viking_gemini.md`. Contrôle des liens : `0` lien cassé (`BROKEN_LINKS: []`).
+`[Gemini 4 Hydrogen (Medium) — Antigravity]`
+
+
+### Run 78: vendredi 04/12/2026 — intégration `Cause n°16` (statistiques comme indications causées, réécriture `H-1`, vraies variations en synthèse)
+- **Date**: 2026-12-04
+- **Fichiers modifiés**: `methode/01_philosophie_et_fonctionnement.md` (`§1 bis`), `methode/03_synthese_et_rendu.md` (`Garde-fou`, `§2.1`, `§2 bis.3`, `Verrou 3 pt 4`), `methode/07_index_erreurs_predictions.md` (`Cause n°16` tableau + détail), `evaluations/vendredi_2026_12_04_prematch_v1/21_molde_vs_viking_gemini.md` (`§5.1`), `.GCC/main.md`.
+- **Relecture indépendante (`652ccab3-31a8-4cd3-be6a-757f74af7e3a`)** : Critères 2 (`Cause n°16` et liens `#30`), 3 (`0` sigle banni / `0` cote), 4 (`21_molde_vs_viking_gemini.md` `§5.1`) validés `PASS` ; deux ajouts signalés (`01_philosophie_et_fonctionnement.md` point 4 sur les variations en synthèse, et précision sur `Myklebust` en `§5.1` de `#21`) corrigés dans la foulée.
+`[Gemini 4 Hydrogen (High) — Antigravity]`
+
+### Run 79: passation de session — campagne Branche A du vendredi 04/12/2026
+- **Date**: 2026-12-04
+- **Demande**: le mainteneur demande d’arrêter ici et de poursuivre dans une nouvelle session.
+- **Contrôle exécuté**: listing PowerShell des fichiers `.md` numérotés de `evaluations/vendredi_2026_12_04_prematch_v1/` : `#01`, `#04`–`#31` présents ; `#02` et `#03` absents ; deux fichiers pour `#21`. Le calendrier et les fichiers non numérotés sont exclus du comptage.
+- **Limite de preuve**: contrôle de présence seulement ; le contenu des fiches n’a pas été relu intégralement lors de cette clôture. `29/31` numéros présents.
+- **État transmis**: campagne incomplète. Les demandes de relecture antérieures ne sont pas vérifiées comme reçues ici. Aucun code source modifié ni test logiciel lancé.
+- **Suite**: rédiger `#02` et `#03`, vérifier les relectures, finir les contrôles acteurs et la synthèse. Plan actif jusqu’à confirmation écrite du mainteneur.
+`[GPT-6 — Codex]`
+
+### Run 80: reprise du vendredi — rédaction des coupes, audit de campagne et liens
+- **Date / heure** : `2026-12-04`, `17:35 UTC`.
+- **Fiches ajoutées** : `02_wimborne_town_vs_bradford.md` et `03_wycombe_wanderers_vs_mk_dons.md`, chacune avec `7` lignes séparées, statut de coupe expérimental, pistes `26–28`, boussole et limites des données.
+- **Synthèse ajoutée** : `SYNTHESE_PREMATCH_31_MATCHS_VENDREDI_04_12_2026.md` (`31` lignes de match ; fiche #21 signalée divergente et exclue du coupon).
+- **Audit structurel exécuté** (Python du runtime Codex ; 31 affiches du calendrier comparées aux fichiers numérotés) :
+```text
+{'matches': 31, 'sheets': 32, 'missing': [], 'line_counts': [], 'structure': [], 'broken_links': [], 'edited_after_kickoff': [], 'signatures': []}
+```
+- **Défauts observés puis corrigés** : liens de planches/dossiers avec noms accentués ou tronqués dans `#04`, `#05`, `#07`, `#17`, `#23`; identifiants des réseaux de passes de Bayern/Paderborn dans `#07` pointant sur des matchs différents. Les liens sont à nouveau contrôlés sur le chemin exact.
+- **Limites factuelles des coupes** : #02 ne contient qu’un match de coupe par club ; son chemin d’URL FotMob inverse l’ordre des équipes, alors que l’identifiant et les champs équipe du résumé reprennent l’ordre du calendrier. Dans #02 et #03, la ventilation par phase fournit des zéros malgré des buts présents aux scores ; elle est traitée comme indisponible. Pour #03, `lastStarting11` date du championnat du `01/12` et ne confirme pas la composition de coupe.
+- **Mémoires d’acteurs mises à jour** : `equipes/` (Bradford, Wimborne, Wycombe, MK Dons), `joueurs/craig_macgillivray.md`, `entraineurs/` (Duff, Hounsell, Warne) et `arbitres/` (Harrison Blair, Kirsty Dowle), avec limites et dates, sans cotes.
+- **Revue Verrou 3** : demandée à un réviseur indépendant ; retour encore en attente à l’heure de cette entrée.
+- **Branche B** : non ouverte ; aucun résultat de marché ni aucune cote collectés. Il reste à contrôler les onze officiels H-1, appliquer les corrections éventuelles, obtenir la revue finale et sceller la Branche A.
+
+[GPT-6 — Codex]
+
+### Run 81: séparation des libellés d’incertitude et des décisions de marché
+- **Date / heure** : `2026-12-04`, `17:49 UTC`.
+- **Constat de revue indépendant** : la première synthèse mélangeait les notes sportives avec les critères de sélection du coupon ; #02 et #03 reprenaient la formule `PASSE TON TOUR` et l’admissibilité au coupon.
+- **Corrections** : retrait de ces formulations dans les deux fiches et remplacement par une description de lisibilité/fiabilité faible ; synthèse remplacée par un tableau de lectures sportives, sans seuil ni statut marché ; synchronisation de `methode/03_synthese_et_rendu.md` pour réserver cette formule aux documents de Branche B et décrire l’absence de scénario assez lisible dans la fiche pure.
+- **Revue ciblée indépendante après correction** : `PASS` sur la synthèse, les formulations #02/#03 et les limites visibles des échantillons ; recoupement brut des scores de coupe `Wimborne 2-0 Crawley`, `Bradford 7-0 Marine`, `Wycombe 2-0 Accrington`, `MK Dons 2-1 Swindon`.
+- **Correction de synthèse après vérification** (`17:54 UTC`) : #03 nommait `les deux équipes marquent` dans sa Note B, mais la synthèse disait qu’aucun scénario causal n’était retenu. La conclusion/TL;DR et la ligne de synthèse reprennent maintenant cette hypothèse comme fragile (`4.0/10`). Le réviseur a recoupé la boussole locale (`47 %`) et l’unique match de coupe de Wycombe (`2-0` contre Accrington, sans but encaissé) et confirmé que la limite est explicitée.
+- **Contrôle de cohérence synthèse / fiches** : `31` lignes ; `0` Note B incohérente ; `0` occurrence de `PASSE TON TOUR`, « admissible au coupon », cote, pari ou bookmaker dans la synthèse ; `0` de ces formulations dans les fiches #02/#03 (hors mention réglementaire « coupe expérimentale, hors coupon » en tête).
+- **Revue complète Verrou 3** : en cours sur les `31` analyses et la synthèse ; exactitude exhaustive des faits des autres fiches encore non vérifiée à cette heure.
+- **Branche B** : toujours non ouverte ; aucune cote consultée.
+
+[GPT-6 — Codex]
+

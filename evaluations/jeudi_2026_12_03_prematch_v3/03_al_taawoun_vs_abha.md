@@ -12,6 +12,7 @@
 - **Planches visuelles et fiches obligatoires inspectées avant rédaction** :
   - Statistiques et faits : [`Faits et tendances`](planches/03_al_taawoun_vs_abha_01_faits_et_tendances.png) · [`Statistiques Al-Taawoun (domicile)`](planches/03_al_taawoun_vs_abha_02_stats_domicile.png) · [`Statistiques Abha (extérieur)`](planches/03_al_taawoun_vs_abha_03_stats_exterieur.png)
   - Courbes de pression : [`Pression Al-Taawoun`](planches/03_al_taawoun_vs_abha_04_pression_domicile.png) · [`Pression Abha`](planches/03_al_taawoun_vs_abha_05_pression_exterieur.png)
+  - Boussole des scores & Indice de niveau : [`Boussole des scores`](planches/03_al_taawoun_vs_abha_06_boussole_scores.png) · [`Indice d'écart de niveau`](planches/03_al_taawoun_vs_abha_07_indice_niveau.png)
   - Réseaux de passes (`6` matchs) : [`Al-Taawoun`](planches/passing_networks/al_taawoun/moyenne_6_matchs.png) · [`Abha`](planches/passing_networks/abha/moyenne_6_matchs.png)
   - Joueurs à surveiller (`5` visuels) : [`Top notes`](players_to_watch/03_al_taawoun_vs_abha/1_top_rated.png) · [`Dynamique`](players_to_watch/03_al_taawoun_vs_abha/2_trending.png) · [`Surperformance`](players_to_watch/03_al_taawoun_vs_abha/3_overperformers.png) · [`Sous-performance`](players_to_watch/03_al_taawoun_vs_abha/4_underperformers.png) · [`Créateurs`](players_to_watch/03_al_taawoun_vs_abha/5_chance_creators.png)
   - Pack tactique : [`Pack 5 onglets`](data_prematch/bundles/03_al_taawoun_vs_abha.md)
@@ -89,10 +90,12 @@
 3. **Confrontation avec la boussole statistique (`2` passes)** :
    - *Passe `1` (neutre)* : `0.63 - 0.47` MT (`0 - 0` `35 %`), `1.36 - 1.20` Fin (`41 % / 26 % / 33 %`, `1 - 1` `12 %`, `1 - 0` `11 %`, `0 - 1` `10 %`, `0 - 0` `9 %`).
    - *Passe `2` (ajustée)* : `0.66 - 0.49` MT (`0 - 0` `33 %`, `N` `43 %`), `1.43 - 1.25` Fin (`40 % / 29 % / 31 %`, **`0 - 0` `12 %`**, `1 - 1` `11 %`, `1 - 0` `10 %`).
-   - *Lecture critique* : dispersion maximale (`40 / 29 / 31` et `12 %` au mieux sur un score), `Rythme Faible`.
+   - *Lecture critique* : dispersion maximale (`40 / 29 / 31` et `12 %` au mieux sur un score), `Rythme Faible`. L'indice d'écart de niveau (modèle calibré `55/32/13`, match absent de `vitibet.com`) tranche dans le même sens avec un **écart quasi nul de `+0.09`** (`1.11 - 1.07` buts attendus, `37 % / 27 % / 36 %`) : Al-Taawoun ne garde qu'un léger avantage terrain (`+0.33`) annulé par sa forme récente inférieure (`-0.33`). Même en mesurant objectivement le niveau sans s'arrêter au `0` victoire, l'écart réel reste quasi nul.
+
+   - *Visuels liés* : [`Boussole des scores`](planches/03_al_taawoun_vs_abha_06_boussole_scores.png) · [`Indice d'écart de niveau`](planches/03_al_taawoun_vs_abha_07_indice_niveau.png)
 4. **Double notation (`/ 10`)** :
    - **Note A (`Lisibilité du score et de l'issue`)** : **`5.0 / 10`**
-   - **Note B (`Fiabilité de la prédiction causale`)** : **`5.0 / 10` → `PASSE TON TOUR`** (`1.0 + 1.0 + 1.0 + 0.5 + 1.5`) — deux équipes à `0` victoire sur la saison, arbitre `null`, incertitude sur la transition de coach à Abha (`Ben Zekri`), et conflit frontal entre l'inefficacité d'Al-Taawoun (`83 %` sans marquer chez lui) et la fragilité défensive d'Abha (`4` absents dont `Diallo`).
+   - **Note B (`Fiabilité de la prédiction causale`)** : **`5.0 / 10` → `PASSE TON TOUR`** (`1.0 + 1.0 + 1.0 + 0.5 + 1.5`) — l'indice d'écart de niveau confirme l'absence de marge réelle (`+0.09`, `1.11 - 1.07`, `37 / 27 / 36`), à quoi s'ajoutent l'arbitre `null`, la transition de coach à Abha (`Ben Zekri`), et le conflit frontal entre la panne offensive d'Al-Taawoun chez lui (`83 %` muet) et les `4` absences défensives d'Abha (`Diallo`).
 
 ---
 

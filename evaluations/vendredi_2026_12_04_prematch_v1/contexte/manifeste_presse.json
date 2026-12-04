@@ -1,0 +1,516 @@
+[
+  {
+    "n": 1,
+    "prefixe": "01_sheffield_united_vs_west_ham",
+    "competition": "Championship",
+    "kickoff_utc": "2026-12-04T20:00:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 11,
+      "Presse_Locale_Club2": 12,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [
+      "Double-Aveugle : 2 occurrence(s) de cote/pari masquée(s)."
+    ],
+    "erreur": null,
+    "fichier": "presse/01_sheffield_united_vs_west_ham.xlsx"
+  },
+  {
+    "n": 2,
+    "prefixe": "02_wimborne_town_vs_bradford",
+    "competition": "FA Cup",
+    "kickoff_utc": "2026-12-04T19:30:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 12,
+      "Presse_Locale_Club2": 12,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [
+      "Double-Aveugle : 1 occurrence(s) de cote/pari masquée(s)."
+    ],
+    "erreur": null,
+    "fichier": "presse/02_wimborne_town_vs_bradford.xlsx"
+  },
+  {
+    "n": 3,
+    "prefixe": "03_wycombe_wanderers_vs_mk_dons",
+    "competition": "FA Cup",
+    "kickoff_utc": "2026-12-04T19:45:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 10,
+      "Presse_Locale_Club2": 9,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [],
+    "erreur": null,
+    "fichier": "presse/03_wycombe_wanderers_vs_mk_dons.xlsx"
+  },
+  {
+    "n": 4,
+    "prefixe": "04_deportivo_alaves_vs_espanyol",
+    "competition": "LaLiga",
+    "kickoff_utc": "2026-12-04T20:00:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 12,
+      "Presse_Locale_Club2": 10,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [],
+    "erreur": null,
+    "fichier": "presse/04_deportivo_alaves_vs_espanyol.xlsx"
+  },
+  {
+    "n": 5,
+    "prefixe": "05_bologna_vs_roma",
+    "competition": "Serie A",
+    "kickoff_utc": "2026-12-04T19:45:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 8,
+      "Presse_Locale_Club2": 12,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [
+      "Double-Aveugle : 1 occurrence(s) de cote/pari masquée(s)."
+    ],
+    "erreur": null,
+    "fichier": "presse/05_bologna_vs_roma.xlsx"
+  },
+  {
+    "n": 6,
+    "prefixe": "06_pisa_vs_sampdoria",
+    "competition": "Serie B",
+    "kickoff_utc": "2026-12-04T19:30:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 10,
+      "Presse_Locale_Club2": 12,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [],
+    "erreur": null,
+    "fichier": "presse/06_pisa_vs_sampdoria.xlsx"
+  },
+  {
+    "n": 7,
+    "prefixe": "07_bayern_munchen_vs_paderborn",
+    "competition": "Bundesliga",
+    "kickoff_utc": "2026-12-04T19:30:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 12,
+      "Presse_Locale_Club2": 10,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [],
+    "erreur": null,
+    "fichier": "presse/07_bayern_munchen_vs_paderborn.xlsx"
+  },
+  {
+    "n": 8,
+    "prefixe": "08_arminia_bielefeld_vs_dynamo_dresden",
+    "competition": "2. Bundesliga",
+    "kickoff_utc": "2026-12-04T17:30:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 12,
+      "Presse_Locale_Club2": 12,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [],
+    "erreur": null,
+    "fichier": "presse/08_arminia_bielefeld_vs_dynamo_dresden.xlsx"
+  },
+  {
+    "n": 9,
+    "prefixe": "09_energie_cottbus_vs_vfl_osnabruck",
+    "competition": "2. Bundesliga",
+    "kickoff_utc": "2026-12-04T17:30:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 9,
+      "Presse_Locale_Club2": 10,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [],
+    "erreur": null,
+    "fichier": "presse/09_energie_cottbus_vs_vfl_osnabruck.xlsx"
+  },
+  {
+    "n": 10,
+    "prefixe": "10_toulouse_vs_psg",
+    "competition": "Ligue 1",
+    "kickoff_utc": "2026-12-04T19:45:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 12,
+      "Presse_Locale_Club2": 12,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [],
+    "erreur": null,
+    "fichier": "presse/10_toulouse_vs_psg.xlsx"
+  },
+  {
+    "n": 11,
+    "prefixe": "11_annecy_fc_vs_laval",
+    "competition": "Ligue 2",
+    "kickoff_utc": "2026-12-04T19:00:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 10,
+      "Presse_Locale_Club2": 9,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [],
+    "erreur": null,
+    "fichier": "presse/11_annecy_fc_vs_laval.xlsx"
+  },
+  {
+    "n": 12,
+    "prefixe": "12_boulogne_vs_pau",
+    "competition": "Ligue 2",
+    "kickoff_utc": "2026-12-04T19:00:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 12,
+      "Presse_Locale_Club2": 12,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [],
+    "erreur": null,
+    "fichier": "presse/12_boulogne_vs_pau.xlsx"
+  },
+  {
+    "n": 13,
+    "prefixe": "13_clermont_foot_vs_metz",
+    "competition": "Ligue 2",
+    "kickoff_utc": "2026-12-04T19:00:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 12,
+      "Presse_Locale_Club2": 12,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [],
+    "erreur": null,
+    "fichier": "presse/13_clermont_foot_vs_metz.xlsx"
+  },
+  {
+    "n": 14,
+    "prefixe": "14_dijon_vs_sochaux",
+    "competition": "Ligue 2",
+    "kickoff_utc": "2026-12-04T19:00:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 10,
+      "Presse_Locale_Club2": 9,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [],
+    "erreur": null,
+    "fichier": "presse/14_dijon_vs_sochaux.xlsx"
+  },
+  {
+    "n": 15,
+    "prefixe": "15_grenoble_vs_guingamp",
+    "competition": "Ligue 2",
+    "kickoff_utc": "2026-12-04T19:00:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 12,
+      "Presse_Locale_Club2": 12,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [],
+    "erreur": null,
+    "fichier": "presse/15_grenoble_vs_guingamp.xlsx"
+  },
+  {
+    "n": 16,
+    "prefixe": "16_montpellier_vs_nantes",
+    "competition": "Ligue 2",
+    "kickoff_utc": "2026-12-04T19:00:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 12,
+      "Presse_Locale_Club2": 12,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [],
+    "erreur": null,
+    "fichier": "presse/16_montpellier_vs_nantes.xlsx"
+  },
+  {
+    "n": 17,
+    "prefixe": "17_sporting_cp_vs_maritimo",
+    "competition": "Liga Portugal",
+    "kickoff_utc": "2026-12-04T20:15:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 12,
+      "Presse_Locale_Club2": 12,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [
+      "Double-Aveugle : 10 occurrence(s) de cote/pari masquée(s)."
+    ],
+    "erreur": null,
+    "fichier": "presse/17_sporting_cp_vs_maritimo.xlsx"
+  },
+  {
+    "n": 18,
+    "prefixe": "18_telstar_vs_fc_groningen",
+    "competition": "Eredivisie",
+    "kickoff_utc": "2026-12-04T19:00:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 12,
+      "Presse_Locale_Club2": 10,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [],
+    "erreur": null,
+    "fichier": "presse/18_telstar_vs_fc_groningen.xlsx"
+  },
+  {
+    "n": 19,
+    "prefixe": "19_galatasaray_vs_rizespor",
+    "competition": "Süper Lig",
+    "kickoff_utc": "2026-12-04T17:00:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 12,
+      "Presse_Locale_Club2": 12,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [],
+    "erreur": null,
+    "fichier": "presse/19_galatasaray_vs_rizespor.xlsx"
+  },
+  {
+    "n": 20,
+    "prefixe": "20_altach_vs_salzburg",
+    "competition": "Bundesliga",
+    "kickoff_utc": "2026-12-04T18:30:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 10,
+      "Presse_Locale_Club2": 11,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [
+      "Double-Aveugle : 5 occurrence(s) de cote/pari masquée(s)."
+    ],
+    "erreur": null,
+    "fichier": "presse/20_altach_vs_salzburg.xlsx"
+  },
+  {
+    "n": 21,
+    "prefixe": "21_molde_vs_viking",
+    "competition": "Eliteserien",
+    "kickoff_utc": "2026-12-04T18:00:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 8,
+      "Presse_Locale_Club2": 12,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [],
+    "erreur": null,
+    "fichier": "presse/21_molde_vs_viking.xlsx"
+  },
+  {
+    "n": 22,
+    "prefixe": "22_wieczysta_krakow_vs_korona_kielce",
+    "competition": "Ekstraklasa",
+    "kickoff_utc": "2026-12-04T17:00:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 12,
+      "Presse_Locale_Club2": 12,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [
+      "Double-Aveugle : 4 occurrence(s) de cote/pari masquée(s)."
+    ],
+    "erreur": null,
+    "fichier": "presse/22_wieczysta_krakow_vs_korona_kielce.xlsx"
+  },
+  {
+    "n": 23,
+    "prefixe": "23_zaglebie_lubin_vs_wisla_krakow",
+    "competition": "Ekstraklasa",
+    "kickoff_utc": "2026-12-04T19:30:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 12,
+      "Presse_Locale_Club2": 12,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [
+      "Double-Aveugle : 3 occurrence(s) de cote/pari masquée(s)."
+    ],
+    "erreur": null,
+    "fichier": "presse/23_zaglebie_lubin_vs_wisla_krakow.xlsx"
+  },
+  {
+    "n": 24,
+    "prefixe": "24_dynamo_makhachkala_vs_krylya_sovetov",
+    "competition": "Premier League",
+    "kickoff_utc": "2026-12-04T16:30:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 10,
+      "Presse_Locale_Club2": 9,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [],
+    "erreur": null,
+    "fichier": "presse/24_dynamo_makhachkala_vs_krylya_sovetov.xlsx"
+  },
+  {
+    "n": 25,
+    "prefixe": "25_monterrey_vs_chivas",
+    "competition": "Liga MX",
+    "kickoff_utc": "2026-12-04T03:00:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 12,
+      "Presse_Locale_Club2": 11,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [],
+    "erreur": null,
+    "fichier": "presse/25_monterrey_vs_chivas.xlsx"
+  },
+  {
+    "n": 26,
+    "prefixe": "26_neom_sc_vs_al_kholood",
+    "competition": "Saudi Pro League",
+    "kickoff_utc": "2026-12-04T12:40:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 12,
+      "Presse_Locale_Club2": 12,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [
+      "Double-Aveugle : 1 occurrence(s) de cote/pari masquée(s)."
+    ],
+    "erreur": null,
+    "fichier": "presse/26_neom_sc_vs_al_kholood.xlsx"
+  },
+  {
+    "n": 27,
+    "prefixe": "27_al_khaleej_vs_al_ittihad",
+    "competition": "Saudi Pro League",
+    "kickoff_utc": "2026-12-04T12:55:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 9,
+      "Presse_Locale_Club2": 11,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [],
+    "erreur": null,
+    "fichier": "presse/27_al_khaleej_vs_al_ittihad.xlsx"
+  },
+  {
+    "n": 28,
+    "prefixe": "28_al_ahli_vs_al_faisaly",
+    "competition": "Saudi Pro League",
+    "kickoff_utc": "2026-12-04T15:15:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 12,
+      "Presse_Locale_Club2": 12,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [],
+    "erreur": null,
+    "fichier": "presse/28_al_ahli_vs_al_faisaly.xlsx"
+  },
+  {
+    "n": 29,
+    "prefixe": "29_al_nassr_fc_vs_al_qadsiah",
+    "competition": "Saudi Pro League",
+    "kickoff_utc": "2026-12-04T17:30:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 12,
+      "Presse_Locale_Club2": 10,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [],
+    "erreur": null,
+    "fichier": "presse/29_al_nassr_fc_vs_al_qadsiah.xlsx"
+  },
+  {
+    "n": 30,
+    "prefixe": "30_fc_tokyo_vs_kawasaki_frontale",
+    "competition": "J. League",
+    "kickoff_utc": "2026-12-04T09:30:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 9,
+      "Presse_Locale_Club2": 12,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [],
+    "erreur": null,
+    "fichier": "presse/30_fc_tokyo_vs_kawasaki_frontale.xlsx"
+  },
+  {
+    "n": 31,
+    "prefixe": "31_marumo_gallants_vs_chippa_united",
+    "competition": "Premier Soccer League",
+    "kickoff_utc": "2026-12-04T17:30:00.000Z",
+    "statut": "OK",
+    "code_retour": 0,
+    "feuilles": {
+      "Presse_Locale_Club1": 11,
+      "Presse_Locale_Club2": 12,
+      "Comparatif_Miroir": 1
+    },
+    "avertissements": [
+      "Double-Aveugle : 33 occurrence(s) de cote/pari masquée(s)."
+    ],
+    "erreur": null,
+    "fichier": "presse/31_marumo_gallants_vs_chippa_united.xlsx"
+  }
+]

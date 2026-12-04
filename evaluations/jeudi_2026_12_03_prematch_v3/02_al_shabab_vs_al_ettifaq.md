@@ -12,6 +12,7 @@
 - **Planches visuelles et fiches obligatoires inspectées avant rédaction** :
   - Statistiques et faits : [`Faits et tendances`](planches/02_al_shabab_vs_al_ettifaq_01_faits_et_tendances.png) · [`Statistiques Al Shabab (domicile)`](planches/02_al_shabab_vs_al_ettifaq_02_stats_domicile.png) · [`Statistiques Al-Ettifaq (extérieur)`](planches/02_al_shabab_vs_al_ettifaq_03_stats_exterieur.png)
   - Courbes de pression : [`Pression Al Shabab`](planches/02_al_shabab_vs_al_ettifaq_04_pression_domicile.png) · [`Pression Al-Ettifaq`](planches/02_al_shabab_vs_al_ettifaq_05_pression_exterieur.png)
+  - Boussole des scores & Indice de niveau : [`Boussole des scores`](planches/02_al_shabab_vs_al_ettifaq_06_boussole_scores.png) · [`Indice d'écart de niveau`](planches/02_al_shabab_vs_al_ettifaq_07_indice_niveau.png)
   - Réseaux de passes (`6` matchs) : [`Al Shabab`](planches/passing_networks/al_shabab/moyenne_6_matchs.png) · [`Al-Ettifaq`](planches/passing_networks/al_ettifaq/moyenne_6_matchs.png)
   - Joueurs à surveiller (`5` visuels) : [`Top notes`](players_to_watch/02_al_shabab_vs_al_ettifaq/1_top_rated.png) · [`Dynamique`](players_to_watch/02_al_shabab_vs_al_ettifaq/2_trending.png) · [`Surperformance`](players_to_watch/02_al_shabab_vs_al_ettifaq/3_overperformers.png) · [`Sous-performance`](players_to_watch/02_al_shabab_vs_al_ettifaq/4_underperformers.png) · [`Créateurs`](players_to_watch/02_al_shabab_vs_al_ettifaq/5_chance_creators.png)
   - Pack tactique : [`Pack 5 onglets`](data_prematch/bundles/02_al_shabab_vs_al_ettifaq.md)
@@ -92,7 +93,9 @@
 3. **Confrontation avec la boussole statistique (`2` passes)** :
    - *Passe `1` (neutre)* : `0.95 - 0.50` MT (`V1` `44 %`, `0 - 0` `25 %`), `1.51 - 1.57` Fin (`37 % / 23 % / 39 %`, **Les deux marquent `59 %`**, `3+` buts `58 %`).
    - *Passe `2` (ajustée : `Sprinter d'entame` vs `Verrou frais`)* : `1.12 - 0.55` MT (**`V1` `49 %`**, `1 - 0` `21 %`), `1.75 - 1.55` Fin (`43 % / 21 % / 36 %`, **Les deux marquent `59 %`**, `3+` buts `62 %`).
-   - *Lecture critique* : la boussole confirme exactement l'inversion entre la `1re` MT (`49 %` Al Shabab) et le match complet très partagé (`43 % / 21 % / 36 %`) avec **`59 %` de buts des deux côtés** et **`V1 / V2` ou `V1 / X` en `1re / 2e MT`**.
+   - *Lecture critique* : la boussole confirme exactement l'inversion entre la `1re` MT (`49 %` Al Shabab) et le match complet très partagé (`43 % / 21 % / 36 %`) avec **`59 %` de buts des deux côtés** et **`V1 / V2` ou `V1 / X` en `1re / 2e MT`**. L'indice d'écart de niveau (`vitibet.com` à **`+1.31`**, `52 % / 24 % / 24 %`, contre `+0.21` au modèle calibré `55/32/13` avec force terrain `-0.43` mais écart de forme `+2.00`) illustre bien la tension entre l'élan récent d'Al Shabab et la solidité extérieure d'Al-Ettifaq, d'où un duel ouvert et piégeux.
+
+   - *Visuels liés* : [`Boussole des scores`](planches/02_al_shabab_vs_al_ettifaq_06_boussole_scores.png) · [`Indice d'écart de niveau`](planches/02_al_shabab_vs_al_ettifaq_07_indice_niveau.png)
 4. **Double notation (`/ 10`)** :
    - **Note A (`Lisibilité du score et de l'issue`)** : **`5.5 / 10`** (duel `7e` vs `8e` très serré entre deux dynamiques opposées selon la mi-temps).
    - **Note B (`Fiabilité de la prédiction causale — Al Shabab marque dès la 1re MT / Les deux équipes marquent`)** : **`6.5 / 10` — `Piégeux / partagé (interdit de coupon)`** :

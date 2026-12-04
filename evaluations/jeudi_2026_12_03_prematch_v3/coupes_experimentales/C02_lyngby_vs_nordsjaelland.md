@@ -14,6 +14,7 @@
 - **Planches visuelles et fiches obligatoires inspectées avant rédaction** :
   - Statistiques et faits (`Superligaen`) : [`Faits et tendances`](../planches/C02_lyngby_vs_nordsjaelland_01_faits_et_tendances.png) · [`Statistiques Lyngby (domicile)`](../planches/C02_lyngby_vs_nordsjaelland_02_stats_domicile.png) · [`Statistiques Nordsjælland (extérieur)`](../planches/C02_lyngby_vs_nordsjaelland_03_stats_exterieur.png)
   - Courbes de pression : [`Pression Lyngby`](../planches/C02_lyngby_vs_nordsjaelland_04_pression_domicile.png) · [`Pression Nordsjælland`](../planches/C02_lyngby_vs_nordsjaelland_05_pression_exterieur.png)
+  - Boussole des scores & Indice de niveau (`Superligaen`) : [`Boussole des scores`](../planches/C02_lyngby_vs_nordsjaelland_06_boussole_scores.png) · [`Indice d'écart de niveau`](../planches/C02_lyngby_vs_nordsjaelland_07_indice_niveau.png)
   - Joueurs à surveiller (`5` visuels) : [`Top notes`](../players_to_watch/C02_lyngby_vs_nordsjaelland/1_top_rated.png) · [`Dynamique`](../players_to_watch/C02_lyngby_vs_nordsjaelland/2_trending.png) · [`Surperformance`](../players_to_watch/C02_lyngby_vs_nordsjaelland/3_overperformers.png) · [`Sous-performance`](../players_to_watch/C02_lyngby_vs_nordsjaelland/4_underperformers.png) · [`Créateurs`](../players_to_watch/C02_lyngby_vs_nordsjaelland/5_chance_creators.png)
   - Pack tactique : [`Pack 5 onglets`](../data_prematch/bundles/C02_lyngby_vs_nordsjaelland.md)
 - **Garantie Double-Aveugle** : analyse sportive pure (`0` cote, `0` référence au marché, `0` conseil de pari).
@@ -90,6 +91,9 @@
 3. **Confrontation avec la boussole statistique (`2` passes)** :
    - *Passe `1` (neutre)* : `0.81 - 0.56` MT (`0 - 0` `27 %`), `1.67 - 1.92` Fin (`35 % / 21 % / 44 %`, `Les deux marquent` `66 %`, `3+` buts `68 %`).
    - *Passe `2` (ajustée)* : `0.82 - 0.73` MT (`0 - 0` `19 %`), `1.66 - 2.09` Fin (`33 % / 21 % / 46 %`, **`Les deux marquent` `69 %`**, **`3+` buts `70 %`**, `1 - 2` `8 %`, `1 - 1` `8 %`).
+   - *Indice d'écart de niveau (`Superligaen`, modèle calibré `55/32/13`, absent de `vitibet.com`)* : **`-1.23`** côté Nordsjælland (`1.54 - 2.15`, `23 % / 26 % / 51 %`, force terrain `-0.85`, forme `-2.00`), confirmant un avantage visiteur net mais dans un match riche en buts des deux côtés.
+
+   - *Visuels liés* : [`Boussole des scores`](../planches/C02_lyngby_vs_nordsjaelland_06_boussole_scores.png) · [`Indice d'écart de niveau`](../planches/C02_lyngby_vs_nordsjaelland_07_indice_niveau.png)
 4. **Double notation (`/ 10`) — *(Match de coupe hors coupon)*** :
    - **Note A (`Lisibilité du score et de l'issue`)** : **`6.0 / 10`** (match aller à `73` h pour Nordsjælland).
    - **Note B (`Fiabilité de la prédiction causale — Les deux équipes marquent / Au moins 3 buts`)** : **`7.0 / 10` — *(strictement hors coupon sous Pistes 26–28)*** (`1.5 + 1.0 + 1.5 + 1.5 + 1.5`).

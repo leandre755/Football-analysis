@@ -1,0 +1,360 @@
+{
+  "match_id": 1000022860,
+  "url_page": "/matches/chivas-vs-monterrey/20z49p",
+  "kickoff_utc": "2026-12-04T03:00:00.000Z",
+  "collecte_utc": "2026-12-03T12:15:28Z",
+  "type_lineup_fotmob": "lastStarting11",
+  "source_lineup_fotmob": "lastStartingLineups",
+  "composition_probable": null,
+  "derniere_composition_connue": {
+    "domicile": {
+      "equipe": "Monterrey",
+      "formation": "4-2-3-1",
+      "entraineur": "Matías Almeyda",
+      "titulaires": [
+        {
+          "nom": "Luis Cárdenas",
+          "numero": "22",
+          "position_id": 11
+        },
+        {
+          "nom": "Orbelín Pineda",
+          "numero": "25",
+          "position_id": 32
+        },
+        {
+          "nom": "Víctor Guzmán",
+          "numero": "4",
+          "position_id": 34
+        },
+        {
+          "nom": "Jorge Rodríguez",
+          "numero": "30",
+          "position_id": 36
+        },
+        {
+          "nom": "Gerardo Arteaga",
+          "numero": "3",
+          "position_id": 38
+        },
+        {
+          "nom": "Óliver Torres",
+          "numero": "8",
+          "position_id": 64
+        },
+        {
+          "nom": "Fidel Ambríz",
+          "numero": "5",
+          "position_id": 66
+        },
+        {
+          "nom": "Lucas Ocampos",
+          "numero": "7",
+          "position_id": 83
+        },
+        {
+          "nom": "Luca Orellano",
+          "numero": "10",
+          "position_id": 85
+        },
+        {
+          "nom": "Jesús Corona",
+          "numero": "17",
+          "position_id": 87
+        },
+        {
+          "nom": "Roberto de la Rosa",
+          "numero": "27",
+          "position_id": 115
+        }
+      ],
+      "remplacants": [
+        {
+          "nom": "César Ramos",
+          "numero": "31",
+          "position_id": null
+        },
+        {
+          "nom": "Luis Reyes",
+          "numero": "21",
+          "position_id": null
+        },
+        {
+          "nom": "Alonso Aceves",
+          "numero": "19",
+          "position_id": null
+        },
+        {
+          "nom": "Carlos Salcedo",
+          "numero": "13",
+          "position_id": null
+        },
+        {
+          "nom": "Stefan Medina",
+          "numero": "33",
+          "position_id": null
+        },
+        {
+          "nom": "Paxon Ruffin",
+          "numero": "244",
+          "position_id": null
+        },
+        {
+          "nom": "César Garza",
+          "numero": "18",
+          "position_id": null
+        },
+        {
+          "nom": "Iker Fimbres",
+          "numero": "11",
+          "position_id": null
+        },
+        {
+          "nom": "Omar Gálvez",
+          "numero": "200",
+          "position_id": null
+        },
+        {
+          "nom": "Uroš Djurdjevic",
+          "numero": "32",
+          "position_id": null
+        }
+      ],
+      "indisponibles": [
+        {
+          "id": 1128493,
+          "age": 24,
+          "name": "Víctor Guzmán",
+          "countryName": "Mexico",
+          "countryCode": "MEX",
+          "marketValue": 5610788,
+          "unavailability": {
+            "injuryId": 121,
+            "type": "injury",
+            "expectedReturn": "Doubtful"
+          },
+          "performance": {
+            "seasonRating": 7.2
+          },
+          "firstName": "Víctor",
+          "lastName": "Guzmán",
+          "nationalTeamId": 6710
+        },
+        {
+          "id": 559986,
+          "age": 30,
+          "name": "Orbelín Pineda",
+          "countryName": "Mexico",
+          "countryCode": "MEX",
+          "marketValue": 3267190,
+          "unavailability": {
+            "injuryId": 121,
+            "type": "injury",
+            "expectedReturn": "Doubtful"
+          },
+          "performance": {
+            "seasonGoals": 1,
+            "seasonAssists": 3,
+            "seasonRating": 7.28
+          },
+          "firstName": "Orbelín",
+          "lastName": "Pineda",
+          "nationalTeamId": 6710
+        },
+        {
+          "id": 737974,
+          "age": 29,
+          "name": "Hugo Cuypers",
+          "countryName": "Belgium",
+          "countryCode": "BEL",
+          "marketValue": 10359485,
+          "unavailability": {
+            "injuryId": 74,
+            "type": "injury",
+            "expectedReturn": "Doubtful"
+          },
+          "performance": {
+            "seasonGoals": 6,
+            "seasonAssists": 1,
+            "seasonRating": 7.08
+          },
+          "firstName": "Hugo",
+          "lastName": "Cuypers",
+          "nationalTeamId": 8263
+        },
+        {
+          "id": 743534,
+          "age": 28,
+          "name": "Diego Rossi",
+          "countryName": "Uruguay",
+          "countryCode": "URU",
+          "marketValue": 6820073,
+          "unavailability": {
+            "injuryId": 121,
+            "type": "injury",
+            "expectedReturn": "Doubtful"
+          },
+          "performance": {
+            "seasonGoals": 6,
+            "seasonAssists": 3,
+            "seasonRating": 7.09
+          },
+          "firstName": "Diego",
+          "lastName": "Rossi",
+          "nationalTeamId": 5796
+        },
+        {
+          "id": 184662,
+          "age": 35,
+          "name": "Esteban Andrada",
+          "countryName": "Argentina",
+          "countryCode": "ARG",
+          "marketValue": 347076,
+          "unavailability": {
+            "injuryId": 14,
+            "type": "injury",
+            "expectedReturn": "Early January 2027"
+          },
+          "performance": {
+            "seasonRating": 6.67
+          },
+          "firstName": "Esteban",
+          "lastName": "Andrada",
+          "nationalTeamId": 6706
+        }
+      ]
+    },
+    "exterieur": {
+      "equipe": "Chivas",
+      "formation": "3-4-1-2",
+      "entraineur": "Gabriel Milito",
+      "titulaires": [
+        {
+          "nom": "Raúl Rangel",
+          "numero": "1",
+          "position_id": 11
+        },
+        {
+          "nom": "Daniel Aguirre",
+          "numero": "23",
+          "position_id": 33
+        },
+        {
+          "nom": "Diego Campillo",
+          "numero": "3",
+          "position_id": 35
+        },
+        {
+          "nom": "Luis Romo",
+          "numero": "7",
+          "position_id": 37
+        },
+        {
+          "nom": "Roberto Alvarado",
+          "numero": "25",
+          "position_id": 62
+        },
+        {
+          "nom": "Omar Govea",
+          "numero": "6",
+          "position_id": 64
+        },
+        {
+          "nom": "Rubén González",
+          "numero": "28",
+          "position_id": 66
+        },
+        {
+          "nom": "Bryan González",
+          "numero": "5",
+          "position_id": 68
+        },
+        {
+          "nom": "Santiago Sandoval",
+          "numero": "30",
+          "position_id": 85
+        },
+        {
+          "nom": "Ricardo Marín",
+          "numero": "17",
+          "position_id": 104
+        },
+        {
+          "nom": "Ángel Sepúlveda",
+          "numero": "9",
+          "position_id": 106
+        }
+      ],
+      "remplacants": [
+        {
+          "nom": "Óscar Whalley",
+          "numero": "13",
+          "position_id": null
+        },
+        {
+          "nom": "Richard Ledezma",
+          "numero": "37",
+          "position_id": null
+        },
+        {
+          "nom": "Luis Gabriel Rey",
+          "numero": "16",
+          "position_id": null
+        },
+        {
+          "nom": "Miguel Gómez",
+          "numero": "24",
+          "position_id": null
+        },
+        {
+          "nom": "José Castillo Pérez",
+          "numero": "2",
+          "position_id": null
+        },
+        {
+          "nom": "Brian Gutiérrez",
+          "numero": "11",
+          "position_id": null
+        },
+        {
+          "nom": "Hugo Camberos",
+          "numero": "14",
+          "position_id": null
+        },
+        {
+          "nom": "Kevin Castañeda",
+          "numero": "19",
+          "position_id": null
+        },
+        {
+          "nom": "Jesús Hernández",
+          "numero": "57",
+          "position_id": null
+        },
+        {
+          "nom": "Efraín Álvarez",
+          "numero": "10",
+          "position_id": null
+        }
+      ],
+      "indisponibles": []
+    }
+  },
+  "composition_confirmee": null,
+  "meteo_fotmob": {
+    "temperature": 20,
+    "windSpeed": 1,
+    "windDirectionCardinal": "S",
+    "iconCode": 31,
+    "relativeHumidity": 71,
+    "precipChance": 2,
+    "precipitation": 0,
+    "snow": 0,
+    "cloudCover": 0,
+    "description": "Clear",
+    "apiUsed": "forecast",
+    "lastUpdated": "2026-12-03T03:00:30Z",
+    "localizedKey": "weather_condition_clear",
+    "defaultTitle": "Clear"
+  }
+}

@@ -20,6 +20,8 @@
 ### Règle 1 — Chaque pari reflète directement la prédiction causale de la fiche pure
 - Lire la synthèse **et** les fiches individuelles des matchs envisagés (principes actifs, pistes allumées, points de fragilité et estimation sur `10`).
 - **Ne jamais se limiter par habitude aux buts ou au vainqueur** : lorsque la prédiction causale d'une fiche porte sur un **volume de corners**, un **écart de corners**, des **cartons jaunes**, des **fautes**, un **handicap** ou un **but dans une mi-temps précise**, c'est **ce marché précis** qu'il faut privilégier dans le coupon — il est souvent plus probable sur le terrain et mieux coté qu'un simple résultat final.
+- **Dernière fiche valable** : la prédiction à suivre est celle de la dernière correction datée avant le coup d'envoi ([`03`](03_synthese_et_rendu.md), « Le scénario d'abord »), pas celle d'une fiche dépassée. L'ancien pari est retiré. Le nouveau peut entrer si sa propre `Note B` et le format le permettent. Ce n'est pas une substitution : la nouvelle prédiction vient d'une nouvelle analyse, écrite sans regarder les cotes (si elles ont déjà été vues, par un agent neuf).
+- **Retrait à `H-1`** : retirer un pari ne suffit pas à clore le match. Vérifier que la fiche a été corrigée, puis relever la cote de la nouvelle prédiction. Les coupes et les matchs sans données suffisantes restent interdits.
 - **Zéro substitution artificielle** : si la prédiction causale d'un match n'est pas proposée par le bookmaker (ou ne correspond pas au seuil de cote demandé pour le format visé), **on écarte le match** plutôt que d'inventer un pari sur un autre marché qui ne reflète pas le cœur de la fiche.
 
 ### Règle 2 — Choisir le pari qui couvre toutes les situations prévues par la fiche
@@ -62,4 +64,4 @@
    - Lien vers le visuel PNG du coupon.
 3. **Tableau de contrôle d'indépendance par axe** prouvant qu'aucun pari ni aucun axe de dépendance (buts/buts, issue/issue, corners/corners) n'est répété sur un même match entre les coupons principaux.
 4. **Section « Matchs volontairement écartés »** expliquant honnêtement pourquoi certaines affiches n'ont pas été retenues (cote sous le seuil, marché absent, match trop indécis).
-5. **Points de contrôle `1` heure avant coup d'envoi** : liste courte des compositions officielles et titulaires clés à vérifier avant de valider.
+5. **Points de contrôle dès la sortie des compositions** (l'heure dépend de la compétition, voir [`03`](03_synthese_et_rendu.md)) : liste courte des compositions officielles et titulaires clés à vérifier avant de valider. **Reprendre toutes les conditions écrites dans la fiche, sans en oublier** (le `02/12/2026`, le contrôle de `Pipe Gómez` manquait dans le coupon). Si l'une change, réanalyser le match selon [`03`](03_synthese_et_rendu.md).

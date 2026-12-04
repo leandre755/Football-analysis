@@ -12,6 +12,7 @@
 - **Planches visuelles et fiches obligatoires inspectées avant rédaction** :
   - Statistiques et faits : [`Faits et tendances`](planches/04_al_hilal_vs_al_diriyah_01_faits_et_tendances.png) · [`Statistiques Al Hilal (domicile)`](planches/04_al_hilal_vs_al_diriyah_02_stats_domicile.png) · [`Statistiques Al Diriyah (extérieur)`](planches/04_al_hilal_vs_al_diriyah_03_stats_exterieur.png)
   - Courbes de pression : [`Pression Al Hilal`](planches/04_al_hilal_vs_al_diriyah_04_pression_domicile.png) · [`Pression Al Diriyah`](planches/04_al_hilal_vs_al_diriyah_05_pression_exterieur.png)
+  - Boussole des scores & Indice de niveau : [`Boussole des scores`](planches/04_al_hilal_vs_al_diriyah_06_boussole_scores.png) · [`Indice d'écart de niveau`](planches/04_al_hilal_vs_al_diriyah_07_indice_niveau.png)
   - Réseaux de passes (`6` matchs) : [`Al Hilal`](planches/passing_networks/al_hilal/moyenne_6_matchs.png) · [`Al Diriyah`](planches/passing_networks/al_diriyah/moyenne_6_matchs.png)
   - Joueurs à surveiller (`5` visuels) : [`Top notes`](players_to_watch/04_al_hilal_vs_al_diriyah/1_top_rated.png) · [`Dynamique`](players_to_watch/04_al_hilal_vs_al_diriyah/2_trending.png) · [`Surperformance`](players_to_watch/04_al_hilal_vs_al_diriyah/3_overperformers.png) · [`Sous-performance`](players_to_watch/04_al_hilal_vs_al_diriyah/4_underperformers.png) · [`Créateurs`](players_to_watch/04_al_hilal_vs_al_diriyah/5_chance_creators.png)
 - **Garantie Double-Aveugle** : analyse sportive pure (`0` cote, `0` référence au marché, `0` conseil de pari).
@@ -91,7 +92,9 @@
 3. **Confrontation avec la boussole statistique (`2` passes)** :
    - *Passe `1` (neutre)* : `1.15 - 0.70` MT (`V1` `46 %`, `0 - 0` `18 %`, `2+` buts MT `54 %`), `2.02 - 1.29` Fin (`54 % / 21 % / 25 %`, `3+` buts **`63 %`**, Les deux marquent `60 %`).
    - *Passe `2` (ajustée : double `Sprinter d'entame`)* : `1.20 - 0.69` MT (`V1` `49 %`, **`0 - 0` `14 %`**, `2+` buts MT **`55 %`**), `2.06 - 1.35` Fin (`54 % / 19 % / 27 %`, **`3+` buts `65 %`**, Les deux marquent `61 %`).
-   - *Lecture critique* : la boussole confirme pleinement un match riche en buts (`65 %` à `3+` buts, `2.06 - 1.35` attendu) et très ouvert dès la `1re` mi-temps (`14 %` de `0 - 0` seulement).
+   - *Lecture critique* : la boussole confirme pleinement un match riche en buts (`65 %` à `3+` buts, `2.06 - 1.35` attendu) et très ouvert dès la `1re` mi-temps (`14 %` de `0 - 0` seulement). L'indice d'écart de niveau appuie nettement cette hiérarchie (**`+4.66` sur `vitibet.com`**, `86 % / 9 % / 5 %`, et **`+1.77`** au modèle calibré `55/32/13` avec `1.92 - 1.03`, force terrain `+1.17`, forme `+3.00`) ; seule la rupture liée à l'absence de `Yassine Bounou` maintient une porte ouverte au but d'Al Diriyah (`3 - 1`).
+
+   - *Visuels liés* : [`Boussole des scores`](planches/04_al_hilal_vs_al_diriyah_06_boussole_scores.png) · [`Indice d'écart de niveau`](planches/04_al_hilal_vs_al_diriyah_07_indice_niveau.png)
 4. **Double notation (`/ 10`)** :
    - **Note A (`Lisibilité du score et de l'issue`)** : **`7.0 / 10`** (Al Hilal net favori chez lui, mais l'absence de `Bounou` ouvre la porte au `3 - 1` comme au `2 - 1` / `3 - 0`).
    - **Note B (`Fiabilité de la prédiction causale — Au moins 3 buts dans le match`)** : **`7.5 / 10` — `Lisible sous réserve (validation H-1)`** :

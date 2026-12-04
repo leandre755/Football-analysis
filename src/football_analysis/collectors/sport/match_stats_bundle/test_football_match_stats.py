@@ -64,8 +64,16 @@ class TestFiveModesAndFiveSheets(unittest.TestCase):
             xlsx, md = pathlib.Path(tmp) / "m1.xlsx", pathlib.Path(tmp) / "m1.md"
             args = parser.parse_args(
                 [
-                    "--provider", "statsbomb", "--mode", "match", "--match-id", "3869685",
-                    "--out-xlsx", str(xlsx), "--out-md", str(md),
+                    "--provider",
+                    "statsbomb",
+                    "--mode",
+                    "match",
+                    "--match-id",
+                    "3869685",
+                    "--out-xlsx",
+                    str(xlsx),
+                    "--out-md",
+                    str(md),
                 ]
             )
             ds = run_from_args(args, client=self.client)
@@ -94,10 +102,24 @@ class TestFiveModesAndFiveSheets(unittest.TestCase):
             xlsx, md = pathlib.Path(tmp) / "m2.xlsx", pathlib.Path(tmp) / "m2.md"
             args = parser.parse_args(
                 [
-                    "--provider", "statsbomb", "--mode", "upcoming", "--home", "Argentina",
-                    "--away", "France", "--league", "FIFA World Cup 2022", "--last-n", "2",
-                    "--before", "2022-12-18T12:00:00Z",
-                    "--out-xlsx", str(xlsx), "--out-md", str(md),
+                    "--provider",
+                    "statsbomb",
+                    "--mode",
+                    "upcoming",
+                    "--home",
+                    "Argentina",
+                    "--away",
+                    "France",
+                    "--league",
+                    "FIFA World Cup 2022",
+                    "--last-n",
+                    "2",
+                    "--before",
+                    "2022-12-18T12:00:00Z",
+                    "--out-xlsx",
+                    str(xlsx),
+                    "--out-md",
+                    str(md),
                 ]
             )
             ds = run_from_args(args, client=self.client)
@@ -111,10 +133,22 @@ class TestFiveModesAndFiveSheets(unittest.TestCase):
             xlsx, md = pathlib.Path(tmp) / "m5.xlsx", pathlib.Path(tmp) / "m5.md"
             args = parser.parse_args(
                 [
-                    "--provider", "statsbomb", "--mode", "impact", "--team", "Argentina",
-                    "--player", "Di María", "--league", "FIFA World Cup 2022",
-                    "--before", "2022-12-19T00:00:00Z",
-                    "--out-xlsx", str(xlsx), "--out-md", str(md),
+                    "--provider",
+                    "statsbomb",
+                    "--mode",
+                    "impact",
+                    "--team",
+                    "Argentina",
+                    "--player",
+                    "Di María",
+                    "--league",
+                    "FIFA World Cup 2022",
+                    "--before",
+                    "2022-12-19T00:00:00Z",
+                    "--out-xlsx",
+                    str(xlsx),
+                    "--out-md",
+                    str(md),
                 ]
             )
             ds = run_from_args(args, client=self.client)
@@ -133,17 +167,37 @@ class TestFiveModesAndFiveSheets(unittest.TestCase):
             xlsx, md = pathlib.Path(tmp) / "pl2026.xlsx", pathlib.Path(tmp) / "pl2026.md"
             args = parser.parse_args(
                 [
-                    "--mode", "upcoming", "--home", "Newcastle United",
-                    "--away", "Manchester United", "--league", "Premier League",
-                    "--last-n", "2", "--before", "2026-12-02T20:15:00Z",
-                    "--out-xlsx", str(xlsx), "--out-md", str(md),
+                    "--mode",
+                    "upcoming",
+                    "--home",
+                    "Newcastle United",
+                    "--away",
+                    "Manchester United",
+                    "--league",
+                    "Premier League",
+                    "--last-n",
+                    "2",
+                    "--before",
+                    "2026-12-02T20:15:00Z",
+                    "--out-xlsx",
+                    str(xlsx),
+                    "--out-md",
+                    str(md),
                 ]
             )
             ds = run_from_args(args, client=self.client)
             self.assertEqual(len(ds.team_matches), 4)
             t_fields = (
-                "xg", "xga", "npxg", "ppda", "field_tilt_pct",
-                "xt", "passes_progressives", "sca", "gca", "duels_aeriens_pct",
+                "xg",
+                "xga",
+                "npxg",
+                "ppda",
+                "field_tilt_pct",
+                "xt",
+                "passes_progressives",
+                "sca",
+                "gca",
+                "duels_aeriens_pct",
             )
             for tr in ds.team_matches:
                 self.assertTrue(tr.date_utc.startswith("2026-"))
@@ -151,9 +205,21 @@ class TestFiveModesAndFiveSheets(unittest.TestCase):
                 for attr in t_fields:
                     self.assertIsNotNone(getattr(tr, attr), f"Team {attr} is None")
             p_fields = (
-                "xg", "npxg", "psxg_xgot", "xa", "xag", "key_passes", "sca", "gca",
-                "xt", "passes_progressives", "courses_progressives",
-                "xg_chain", "xg_buildup", "tacles_interceptions", "recuperations",
+                "xg",
+                "npxg",
+                "psxg_xgot",
+                "xa",
+                "xag",
+                "key_passes",
+                "sca",
+                "gca",
+                "xt",
+                "passes_progressives",
+                "courses_progressives",
+                "xg_chain",
+                "xg_buildup",
+                "tacles_interceptions",
+                "recuperations",
             )
             for pr in ds.player_matches:
                 for attr in p_fields:

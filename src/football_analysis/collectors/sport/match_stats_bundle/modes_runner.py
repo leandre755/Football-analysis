@@ -89,11 +89,13 @@ class ModesRunner:
         fixtures, ranks = extract_fotmob_team_payload(page_props)
         lq = (league or "").strip().lower()
         valid = [
-            f for f in fixtures
+            f
+            for f in fixtures
             if f.get("status", {}).get("finished")
             and is_strictly_before(extract_match_utc_string(f), before_iso)
             and (
-                all_competitions or not lq
+                all_competitions
+                or not lq
                 or lq in str(f.get("tournament", f.get("league", {})).get("name", "")).lower()
             )
         ]
@@ -101,15 +103,20 @@ class ModesRunner:
         return str(ent["name"]), valid, ranks
 
     def _ingest_fotmob_fixtures(
-        self, fixtures: list[dict[str, Any]], ranks: dict[str, int],
-        team_filter: str | None = None, player_filter: str | None = None,
+        self,
+        fixtures: list[dict[str, Any]],
+        ranks: dict[str, int],
+        team_filter: str | None = None,
+        player_filter: str | None = None,
     ) -> ParsedTables:
         acc: ParsedTables = ([], [], [], [])
         for f in fixtures[:MAX_MATCHES_SCAN]:
             raw_url = str(f.get("pageUrl", "")).split("#", maxsplit=1)[0]
             if raw_url:
                 parsed = self._parse_and_enrich_fotmob_match(raw_url, ranks)
-                for dst, src in zip(acc, _filter_tables(parsed, team_filter, player_filter) or (), strict=False):  # noqa: E501
+                for dst, src in zip(
+                    acc, _filter_tables(parsed, team_filter, player_filter) or (), strict=False
+                ):  # noqa: E501
                     dst.extend(src)
         return acc
 
@@ -123,8 +130,11 @@ class ModesRunner:
         return valid, ranks
 
     def _ingest_statsbomb_events(
-        self, matches_meta: list[dict[str, Any]], ranks_by_comp: dict[str, dict[str, int | None]],
-        team_filter: str | None = None, player_filter: str | None = None,
+        self,
+        matches_meta: list[dict[str, Any]],
+        ranks_by_comp: dict[str, dict[str, int | None]],
+        team_filter: str | None = None,
+        player_filter: str | None = None,
     ) -> ParsedTables:
         acc: ParsedTables = ([], [], [], [])
         for m in matches_meta[:MAX_MATCHES_SCAN]:
@@ -134,7 +144,9 @@ class ModesRunner:
             parsed = parse_single_match_events(
                 m_id, dt_utc, comp, f"StatsBomb Open Data ({url})", events, ranks_by_comp.get(comp)
             )
-            for dst, src in zip(acc, _filter_tables(parsed, team_filter, player_filter) or (), strict=False):  # noqa: E501
+            for dst, src in zip(
+                acc, _filter_tables(parsed, team_filter, player_filter) or (), strict=False
+            ):  # noqa: E501
                 dst.extend(src)
         return acc
 
@@ -209,8 +221,11 @@ class ModesRunner:
         return _pack_ds("upcoming", title, sub, (t_r, p_r, gk_r, c_r), imp)
 
     def run_team_mode(
-        self, team: str, league: str | None = None,
-        all_competitions: bool = False, before_iso: str | None = None,
+        self,
+        team: str,
+        league: str | None = None,
+        all_competitions: bool = False,
+        before_iso: str | None = None,
     ) -> AnalyticsDataset:
         if self.provider == "statsbomb":
             valid, ranks_by_c = self._load_sb_valid(league, all_competitions, before_iso)

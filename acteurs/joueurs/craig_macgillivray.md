@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`01/12/2026` — Bradford City – Milton Keynes Dons (`H-1`)** : Remplace `Will Dennis` (hors feuille) dans les buts à Valley Parade.
+- **`04/12/2026 (avant-match)` — Wycombe Wanderers – Milton Keynes Dons (FA Cup)** : le dossier affiche `Craig MacGillivray` dans le dernier onze connu du `01/12`, pas dans une composition annoncée pour la coupe. Sa titularisation du jour reste inconnue ; ne pas appliquer automatiquement son bilan antérieur au scénario.

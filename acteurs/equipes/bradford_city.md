@@ -14,3 +14,4 @@
 ## Journal des matchs marquants
 - **`28/11/2026` — Wycombe Wanderers – Bradford City (`M-1`)** : Incapable de tuer la rencontre en supériorité numérique après la `38e`, concédant l'égalisation à la `90+5e`.
 - **`01/12/2026 (Post-match)` — Bradford City `1 - 1` Milton Keynes Dons (`MT 1-1`)** : Privé d'`Antoni Sarcevic` hors feuille, ne tire que `8` fois (`3` cadrés) et ne marque que sur contre-son-camp de `Craig MacGillivray` (`20e`), mais maintient sa poussée sur les couloirs (`Ibou Touray` frais + `Josh Neufville`) pour obtenir **`8` corners** (`8 - 7`).
+- **`04/12/2026 (avant-match)` — Wimborne Town – Bradford City (FA Cup)** : le seul précédent de FA Cup présent dans le dossier est le `7-0` contre Marine (`07/11`). Les tirs, occasions et joueurs alignés pour ce match ne sont pas renseignés ; ce résultat isolé ne décrit pas la capacité de Bradford à reproduire l’écart.

@@ -1,0 +1,395 @@
+{
+  "prefix": "02_wimborne_town_vs_bradford",
+  "match_id": 6615132,
+  "home": "Wimborne Town",
+  "away": "Bradford City",
+  "home_id": 282358,
+  "away_id": 8484,
+  "competition": "FA Cup",
+  "kickoff_utc": "2026-12-04T19:30:00Z",
+  "is_finished": false,
+  "stadium_fotmob": {
+    "name": "The Wyatt Homes Stadium",
+    "city": "Wimborne, Dorset",
+    "country": "England",
+    "lat": 50.794766765,
+    "long": -1.965602534,
+    "capacity": 3250,
+    "surface": "grass"
+  },
+  "referee_fotmob": {
+    "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+    "text": "Harrison Blair",
+    "countryCode": "ENG",
+    "country": "England",
+    "id": 1001081572,
+    "leagueId": 109,
+    "leagueName": "League Two",
+    "stats": [
+      {
+        "type": "matches",
+        "value": 10,
+        "valueType": "total"
+      },
+      {
+        "type": "yellowCards",
+        "value": 3.1,
+        "valueType": "perMatch",
+        "average": 3.96,
+        "total": 31,
+        "averageType": "below",
+        "fillPercentage": 35.52,
+        "averagePercentage": 50
+      },
+      {
+        "type": "redCards",
+        "value": 0,
+        "valueType": "total"
+      },
+      {
+        "type": "unknown",
+        "value": 1,
+        "valueType": "total"
+      },
+      {
+        "type": "penalties",
+        "value": 1,
+        "valueType": "total"
+      },
+      {
+        "type": "fouls",
+        "value": 22.8,
+        "valueType": "perMatch",
+        "average": 23.39,
+        "total": 228,
+        "averageType": "average",
+        "fillPercentage": 46.02,
+        "averagePercentage": 50
+      }
+    ]
+  },
+  "lineup_fotmob": {
+    "homeTeam": {
+      "coach": null,
+      "formation": null,
+      "starters": [],
+      "subs": [],
+      "unavailable": []
+    },
+    "awayTeam": {
+      "coach": null,
+      "formation": null,
+      "starters": [],
+      "subs": [],
+      "unavailable": []
+    }
+  },
+  "geo_wiki": {
+    "display_name": "Cowgrove Road, Rowlands, Wimborne Minster, Dorset, England, BH21 1WR, United Kingdom",
+    "city": "Wimborne Minster",
+    "country": "United Kingdom",
+    "country_code": "gb",
+    "lat": 50.80166667,
+    "lon": -1.99666667
+  },
+  "weather": {
+    "time_utc": "2026-12-04T19:00",
+    "temp_c": 10.3,
+    "precip_mm": 0.0,
+    "wind_kmh": 7.6,
+    "gusts_kmh": 15.1
+  },
+  "fh_profile": {
+    "home_h1_mult": 1.0,
+    "away_h1_mult": 1.0,
+    "zero_lock_mult": 1.0,
+    "home_regime": "Échantillon court",
+    "away_regime": "Échantillon court"
+  },
+  "home_records": [
+    {
+      "match_id": "6469305",
+      "utc_time": "2026-11-08T15:00:00.000Z",
+      "is_home": true,
+      "opponent": "Crawley Town",
+      "gf": 2,
+      "ga": 0,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 4,
+      "corners_against": 4,
+      "yellow_for": 5,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 9,
+      "fouls_against": 12,
+      "big_chances_for": 1,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.15,
+      "h1_xg_against": 0.37,
+      "h2_xg_for": 0.78,
+      "h2_xg_against": 0.53,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 4,
+      "h1_shots_against": 4,
+      "h2_shots_for": 4,
+      "h2_shots_against": 8,
+      "h1_sot_for": 2,
+      "h1_sot_against": 1,
+      "h2_sot_for": 3,
+      "h2_sot_against": 1,
+      "h1_cor_for": 2,
+      "h1_cor_against": 2,
+      "h2_cor_for": 2,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 59,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    }
+  ],
+  "away_records": [
+    {
+      "match_id": "6469311",
+      "utc_time": "2026-11-07T15:00:00.000Z",
+      "is_home": true,
+      "opponent": "Marine",
+      "gf": 7,
+      "ga": 0,
+      "h1_gf": 4,
+      "h1_ga": 0,
+      "h2_gf": 3,
+      "h2_ga": 0,
+      "corners_for": null,
+      "corners_against": null,
+      "yellow_for": null,
+      "red_for": 0,
+      "red_against": 1,
+      "fouls_for": null,
+      "fouls_against": null,
+      "big_chances_for": null,
+      "big_chances_against": null,
+      "h1_xg_for": null,
+      "h1_xg_against": null,
+      "h2_xg_for": null,
+      "h2_xg_against": null,
+      "h1_bc_for": null,
+      "h1_bc_against": null,
+      "h2_bc_for": null,
+      "h2_bc_against": null,
+      "h1_shots_for": null,
+      "h1_shots_against": null,
+      "h2_shots_for": null,
+      "h2_shots_against": null,
+      "h1_sot_for": null,
+      "h1_sot_against": null,
+      "h2_sot_for": null,
+      "h2_sot_against": null,
+      "h1_cor_for": null,
+      "h1_cor_against": null,
+      "h2_cor_for": null,
+      "h2_cor_against": null,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 2,
+      "bench_ga": 0
+    }
+  ],
+  "phases_and_rest": {
+    "Wimborne Town": {
+      "rest_h": 148.5,
+      "last_any": "2026-11-28 (Southern Premier Division South)",
+      "for": {
+        "open": 2,
+        "set_piece": 0,
+        "penalty": 0,
+        "og": 0
+      },
+      "against": {
+        "open": 0,
+        "set_piece": 0,
+        "penalty": 0,
+        "og": 0
+      }
+    },
+    "Bradford City": {
+      "rest_h": 71.8,
+      "last_any": "2026-12-01 (League One)",
+      "for": {
+        "open": 0,
+        "set_piece": 0,
+        "penalty": 0,
+        "og": 0
+      },
+      "against": {
+        "open": 0,
+        "set_piece": 0,
+        "penalty": 0,
+        "og": 0
+      }
+    }
+  }
+}

@@ -125,10 +125,28 @@ def _extract_5_table_tuples(ds: AnalyticsDataset) -> tuple[list[tuple[Any, ...]]
     """Convertit les 5 listes de dataclasses en tuples ordonnés pour Excel et Markdown."""
     r1 = [
         (
-            _mid(r.match_id), r.date_utc, r.competition, f"{r.equipe} ({r.domicile_exterieur})",
-            r.adversaire, r.rang_adversaire, r.score_mt, r.score_fin, r.buts_jeu_courant,
-            r.buts_cpa, r.buts_penalty, r.cartons_rouges, r.xg, r.xga, r.npxg, r.ppda,
-            r.field_tilt_pct, r.xt, r.passes_progressives, r.sca, r.gca, r.duels_aeriens_pct,
+            _mid(r.match_id),
+            r.date_utc,
+            r.competition,
+            f"{r.equipe} ({r.domicile_exterieur})",
+            r.adversaire,
+            r.rang_adversaire,
+            r.score_mt,
+            r.score_fin,
+            r.buts_jeu_courant,
+            r.buts_cpa,
+            r.buts_penalty,
+            r.cartons_rouges,
+            r.xg,
+            r.xga,
+            r.npxg,
+            r.ppda,
+            r.field_tilt_pct,
+            r.xt,
+            r.passes_progressives,
+            r.sca,
+            r.gca,
+            r.duels_aeriens_pct,
             r.provenance,
         )
         for r in ds.team_matches
