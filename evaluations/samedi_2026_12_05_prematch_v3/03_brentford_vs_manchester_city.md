@@ -194,7 +194,7 @@ Sur `10` matchs dans ces conditions, les deux équipes marquent environ `7` fois
    - **`1re MT / 2e MT` séparées** : `V1 / V2`
    - **Lisibilité du rythme inter-mi-temps** : `Faible — bascule ouverte` (un but à la `45'` ou `50'` inverse les deux cases)
    - **Rythme corners (observation pure)** : total autour de `10.4`, City devant ; `MT / Fin` corners `V2 / V2` (`40 %`) ; `1re MT / 2e MT` corners `V2 / V2` (`28 %`).
-3. **Prédiction causale la plus probable** : **Condition et cause** : Brentford a marqué lors de **`7` réceptions sur `7`** et City lors de **`6` déplacements sur `6`**, les deux défenses concèdent de vraies occasions (`1.86` et `2.17` grosses occasions subies), Brentford perd son central `Collins` face à `Haaland` → **Conséquence** : **`Les deux équipes marquent`**.
+3. **Prédiction causale la plus probable** : **Condition et cause** : les deux attaques marquent à chaque match sur leur terrain du jour (Brentford `7` réceptions sur `7` avec `1.87` attendu créé chez lui, City `6` déplacements sur `6` avec `1.50` attendu créé dehors) parce que les deux défenses concèdent de vraies occasions (`1.86` et `2.17` grosses occasions subies par match), et Brentford perd son central `Collins` face à `Haaland` → **Conséquence** : **`Les deux équipes marquent`**.
 4. **Double notation (`/ 10`)** :
    - **Note A (`Lisibilité du score et de l'issue`)** : **`3.5 / 10`**
    - **Note B (`Chance que la prédiction passe`)** : **`6.5 / 10` — `Piégeux / partagé`** (`5.8` de départ + `0.7 + 0.3 + 0.2 − 0.2 − 0.2 = +0.8`, soit `6.6` arrondi à `6.5`)

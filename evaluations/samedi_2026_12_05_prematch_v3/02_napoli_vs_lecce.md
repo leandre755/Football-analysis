@@ -199,7 +199,7 @@ Sur `10` matchs dans ces conditions exactes, Naples marque après le repos envir
    - **`1re MT / 2e MT` séparées** : `X / V1`
    - **Lisibilité du rythme inter-mi-temps** : `Moyenne (sensible à un but tardif de 1re MT)`
    - **Rythme corners (observation pure)** : total autour de `10.6` ; `MT / Fin` corners `V1 / V1` (`35 %`) ; `1re MT / 2e MT` corners `V1 / V1` (`22 %`) avec une hausse napolitaine après le repos (`2.33` → `3.33`).
-3. **Prédiction causale la plus probable** : **Condition et cause** : Naples a marqué en `2e` mi-temps dans **`5` réceptions sur `6`** (`6 : 3` au total), Lecce encaisse `8` buts en `2e` MT sur `7` déplacements et s'effondre `1 : 7` quand elle est menée à la pause, avec une charnière sans `Veiga` ni `Tiago Gabriel` et un `Falcone` en déficit → **Conséquence** : **`Naples marque en 2e mi-temps`**.
+3. **Prédiction causale la plus probable** : **Condition et cause** : Naples monte après le repos en usant son banc offensif (`Politano`, `Lucca`) : il a marqué en `2e` mi-temps dans **`5` réceptions sur `6`** (`6 : 3` au total) ; Lecce tient son bloc en `1re` mais casse dès qu'elle court après le score (`8` buts encaissés en `2e` MT sur `7` déplacements, `1 : 7` quand elle est menée à la pause), avec une charnière sans `Veiga` ni `Tiago Gabriel` et un `Falcone` en déficit → **Conséquence** : **`Naples marque en 2e mi-temps`**.
 4. **Double notation (`/ 10`)** :
    - **Note A (`Lisibilité du score et de l'issue`)** : **`5.0 / 10`**
    - **Note B (`Chance que la prédiction passe`)** : **`7.5 / 10` — `Lisible sous réserve`** (`6.0` de départ + `1.0 + 0.5 + 0.3 + 0.2 − 0.5 = +1.5`)

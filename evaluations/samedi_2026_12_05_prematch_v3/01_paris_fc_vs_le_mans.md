@@ -199,7 +199,7 @@ Sur `10` matchs joués exactement dans ces conditions, les deux équipes marquen
    - **`1re MT / 2e MT` séparées** : `V1 / X`
    - **Lisibilité du rythme inter-mi-temps** : `Moyenne (sensible à un but tardif de 1re MT)`
    - **Rythme corners (observation pure)** : total autour de `7.8`, Paris FC devant ; `MT / Fin` corners `V1 / V1` (`45 %`) ; `1re MT / 2e MT` corners `V1 / V1` (`28 %`) ; attention à la chute des corners parisiens en `2e` MT s'il mène (`2.17` concédés par le Paris FC contre `1.67` obtenus).
-3. **Prédiction causale la plus probable** : **Condition et cause** : Le Mans n'a gardé aucune cage inviolée en `6` déplacements tout en marquant dans `5` (et le Paris FC encaisse dans la moitié de ses réceptions), avec un `0 : 4` manceau en `31'-45'` et un réveil `3 : 1` en `46'-60'` → **Conséquence** : **`Les deux équipes marquent`**, avec un scénario `2 - 1`.
+3. **Prédiction causale la plus probable** : **Condition et cause** : Le Mans joue très ouvert dehors (`3-1-4-2` à `3` centraux, `3.33` grosses occasions créées par déplacement) : aucune cage inviolée en `6` déplacements et des buts des deux côtés dans `5` ; Paris FC n'a encaissé chez lui que contre des adversaires entreprenants (Rennes, Monaco, Strasbourg), jamais contre les blocs repliés (Nice, Lyon, Angers), et Le Mans est de ce profil entreprenant, avec un `0 : 4` concédé en `31'-45'` et un réveil `3 : 1` en `46'-60'` → **Conséquence** : **`Les deux équipes marquent`**, avec un scénario `2 - 1`.
 4. **Double notation (`/ 10`)** :
    - **Note A (`Lisibilité du score et de l'issue`)** : **`4.5 / 10`**
    - **Note B (`Chance que la prédiction passe`)** : **`7.0 / 10` — `Lisible sous réserve`** (`6.0` de départ + `0.5 + 0.3 + 0.3 + 0.2 − 0.3 = +1.0`)

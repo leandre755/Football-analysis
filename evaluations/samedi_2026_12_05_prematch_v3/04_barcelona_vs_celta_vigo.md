@@ -196,7 +196,7 @@ Sur `10` matchs dans ces conditions, Barcelone marque avant la pause environ `7`
    - **`1re MT / 2e MT` séparées** : `V1 / V1`
    - **Lisibilité du rythme inter-mi-temps** : `Moyenne (sensible à un but tardif de 1re MT)`
    - **Rythme corners (observation pure)** : total autour de `10.7`, Barcelone largement devant ; `MT / Fin` corners `V1 / V1` (`65 %`) ; `1re MT / 2e MT` corners `V1 / V1` (`44 %`).
-3. **Prédiction causale la plus probable** : **Condition et cause** : Barcelone n'a **jamais** été `0 - 0` à la pause en `8` réceptions (`14 : 5` en `1re` MT, `1.75` but attendu par première période), avec `6.25` grosses occasions créées chez lui face à un `Radu` en déficit → **Conséquence** : **`Barcelone marque en 1re mi-temps`**.
+3. **Prédiction causale la plus probable** : **Condition et cause** : le pressing haut catalan (`6.25` grosses occasions créées par réception, `14 : 5` en `1re` MT, `1.75` but attendu par première période) ne laisse **jamais** une entame vierge : `0 - 0` à la pause en `8` réceptions ; le Celta, qui ferme dehors (`3` `0 - 0` à la pause sur `6`), dépend d'un `Radu` en déficit pour tenir → **Conséquence** : **`Barcelone marque en 1re mi-temps`**.
 4. **Double notation (`/ 10`)** :
    - **Note A (`Lisibilité du score et de l'issue`)** : **`5.0 / 10`**
    - **Note B (`Chance que la prédiction passe`)** : **`7.0 / 10` — `Lisible sous réserve`** (`6.0` de départ + `1.0 + 0.5 + 0.3 − 0.5 − 0.3 = +1.0`)

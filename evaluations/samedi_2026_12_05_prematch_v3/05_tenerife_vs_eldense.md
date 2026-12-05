@@ -195,7 +195,7 @@ Sur `10` matchs dans ces conditions, Tenerife marque avant la pause environ `7` 
    - **`1re MT / 2e MT` séparées** : `V1 / X`
    - **Lisibilité du rythme inter-mi-temps** : `Moyenne (sensible à un but tardif de 1re MT)`
    - **Rythme corners (observation pure)** : total autour de `9.7`, Tenerife légèrement devant ; `MT / Fin` corners `V1 / V1` (`32 %`) ; `1re MT / 2e MT` corners `V1 / V1` (`22 %`).
-3. **Prédiction causale la plus probable** : **Condition et cause** : Tenerife inscrit `7` buts en `1re` mi-temps sur `8` réceptions (`3 : 0` en `16'-30'` et `31'-45'`) pendant qu'Eldense encaisse `8` buts en `1re` mi-temps sur `8` déplacements et n'a marqué le premier but `0` fois dehors → **Conséquence** : **`Tenerife marque en 1re mi-temps`**.
+3. **Prédiction causale la plus probable** : **Condition et cause** : Tenerife presse haut d'entrée chez lui (`7` buts en `1re` mi-temps sur `8` réceptions, `3 : 0` en `16'-30'` et `31'-45'`) face à un Eldense remanié et fragile d'entame (`8` buts encaissés en `1re` mi-temps sur `8` déplacements, `0` premier but marqué dehors) → **Conséquence** : **`Tenerife marque en 1re mi-temps`**.
 4. **Double notation (`/ 10`)** :
    - **Note A (`Lisibilité du score et de l'issue`)** : **`5.0 / 10`**
    - **Note B (`Chance que la prédiction passe`)** : **`6.5 / 10` — `Piégeux / partagé`** (`5.0` de départ + `1.0 + 0.6 + 0.2 − 0.5 = +1.3`, soit `6.3` arrondi à `6.5`)

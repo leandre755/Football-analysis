@@ -196,7 +196,7 @@ Sur `10` matchs dans ces conditions, le `0 - 0` à la pause arrive environ `6` �
    - **`1re MT / 2e MT` séparées** : `X / V1`
    - **Lisibilité du rythme inter-mi-temps** : `Moyenne (sensible à un but tardif de 1re MT)`
    - **Rythme corners (observation pure)** : total autour de `7.9`, Braga largement devant ; `MT / Fin` corners `V1 / V1` (`65 %`) ; `1re MT / 2e MT` corners `V1 / V1` (`51 %`).
-3. **Prédiction causale la plus probable** : **Condition et cause** : Braga n'a encaissé `0` but en `1re` mi-temps sur `5` réceptions et marqué que `2` buts en `1re` MT, Arouca a `4` `0 - 0` à la pause sur `6` déplacements et défend avec un gardien à `+0.41` → **Conséquence** : **`0 - 0 à la mi-temps`**.
+3. **Prédiction causale la plus probable** : **Condition et cause** : Braga entame bas et prudent chez lui (`0` but encaissé en `1re` mi-temps sur `5` réceptions, `2` buts marqués seulement), Arouca verrouille (`4` `0 - 0` à la pause sur `6` déplacements) et s'appuie sur un `Arruabarrena` à `+0.41` : deux équipes en régime `Verrou frais` → **Conséquence** : **`0 - 0 à la mi-temps`**.
 4. **Double notation (`/ 10`)** :
    - **Note A (`Lisibilité du score et de l'issue`)** : **`4.0 / 10`**
    - **Note B (`Chance que la prédiction passe`)** : **`7.0 / 10` — `Lisible sous réserve`** (`5.0` de départ + `1.5 + 0.5 + 0.5 − 0.5 = +2.0`)
