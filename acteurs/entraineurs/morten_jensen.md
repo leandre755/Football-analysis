@@ -19,3 +19,4 @@
 
 ## Journal des matchs marquants
 - **`29/11/2026` — Viking `7 - 2` Vålerenga** : gère ses cadres à `+4` dès la pause (`Falchener` sorti à la `46e`, `Tripić` à la `87e`).
+- **`04/12/2026` — Molde `3 - 5` Viking (après match)** : `Viking` en `4-4-2` ; `7` des `8` titulaires annoncés sûrs par la fiche d'avant-match débutent (sur le banc : `Vetle Auklend`).

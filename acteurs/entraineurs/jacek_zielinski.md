@@ -13,3 +13,4 @@
 
 ## Journal des matchs marquants
 - **`04/12/2026` — Wieczysta – Korona** : affronte son ancien club, `3e` match à Wieczysta.
+- **`04/12/2026` — Wieczysta Kraków `2 - 3` Korona Kielce (après match)** : `Wieczysta Kraków` en `4-5-1` ; `6` des `7` titulaires annoncés sûrs par la fiche d'avant-match débutent (sur le banc : `Milić`).

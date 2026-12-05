@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`17/10/2026` — Metz `3 - 2` Sochaux** : premier succès.
+- **`04/12/2026` — Clermont Foot `0 - 3` Metz (après match)** : `Metz` en `5-4-1` ; `6` des `6` titulaires annoncés sûrs par la fiche d'avant-match débutent.

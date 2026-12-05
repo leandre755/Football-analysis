@@ -12,3 +12,4 @@
 
 ## Journal des matchs marquants
 - **`25/11/2026` — FC Tokyo `2 - 2` Hiroshima** : entrées de `Ishihara` et `Nakagawa` à la `68e`, deux buts ensuite, puis égalisation encaissée à la `89e`.
+- **`04/12/2026` — FC Tokyo `1 - 0` Kawasaki Frontale (après match)** : `FC Tokyo` en `4-4-2` ; `6` des `6` titulaires annoncés sûrs par la fiche d'avant-match débutent.

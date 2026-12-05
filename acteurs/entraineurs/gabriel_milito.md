@@ -12,3 +12,4 @@
 ## Journal des matchs marquants
 - **`27/11/2026` — Pachuca `2 - 1` Chivas** : match aller sans avant-centre, équipe inefficace.
 - **`30/11/2026` — Chivas `4 - 1` Pachuca** : deux pointes, bonne remontée.
+- **`04/12/2026` — Monterrey `0 - 0` Chivas (après match)** : `Chivas` en `3-4-2-1` ; `3` des `3` titulaires annoncés sûrs par la fiche d'avant-match débutent.

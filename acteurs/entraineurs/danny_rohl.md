@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`29/11/2026` — Salzburg `1 - 1` LASK** : trois jours après l'Europa League, onze habituel.
+- **`04/12/2026` — Altach `1 - 6` Salzburg (après match)** : `Salzburg` en `4-2-3-1` ; `5` des `5` titulaires annoncés sûrs par la fiche d'avant-match débutent.

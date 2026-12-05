@@ -9,4 +9,4 @@
 - But contre Clermont (`20/11`)
 
 ## Journal des matchs marquants
-- Aucun match marquant isolé à ce jour.
+- **`04/12/2026` — Annecy FC `3 - 3` Laval (après match)** : but à la `51e`.

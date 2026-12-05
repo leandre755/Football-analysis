@@ -12,3 +12,4 @@
 
 ## Journal des matchs marquants
 - **`02/12/2026` — conférence** : veut gagner sans regarder le classement d'Al Kholood ; veut mieux finir ses occasions.
+- **`04/12/2026` — Neom SC `1 - 3` Al Kholood (après match)** : `Neom SC` en `4-4-2` ; `2` des `2` titulaires annoncés sûrs par la fiche d'avant-match débutent.

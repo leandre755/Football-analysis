@@ -11,3 +11,4 @@
 ## Journal des matchs marquants
 - **`20/11/2026` — Athletic Club `0 - 1` Espanyol (`0 - 0` MT)** : maintient le bloc bas en `5-3-2`, accepte `9` corners adverses grâce à `Ángel Fortuño` (`9,1`, `6` arrêts) et pique après la pause.
 - **`07/11/2026` — Espanyol `0 - 0` Deportivo La Coruña (`0 - 0` MT)** : première sortie fermée sans occasion franche (`0` grosse occasion créée contre `2`).
+- **`04/12/2026` — Deportivo Alavés `2 - 2` Espanyol (après match)** : `Espanyol` en `3-5-2` ; `7` des `10` titulaires annoncés sûrs par la fiche d'avant-match débutent (sur le banc : `Leandro Cabrera`, `Quilindschy Hartman`, `Pol Lozano`).

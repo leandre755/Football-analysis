@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`04/12/2026` — Bayern – Paderborn**.
+- **`04/12/2026` — Bayern München `1 - 0` Paderborn (après match)** : jaunes `2 - 1`, fautes `6 - 7`, expulsions `0`, penalties tirés `0` (domicile - extérieur).

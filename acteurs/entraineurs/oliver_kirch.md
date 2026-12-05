@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`07/11/2026` — Kiel `1 - 2` Arminia** : `Young`, entré en jeu, marque le but de la victoire (`80e`).
+- **`04/12/2026` — Arminia Bielefeld `0 - 0` Dynamo Dresden (après match)** : `Arminia Bielefeld` en `3-4-3` ; `5` des `6` titulaires annoncés sûrs par la fiche d'avant-match débutent (pas sur la feuille de match : `Grodowski`).

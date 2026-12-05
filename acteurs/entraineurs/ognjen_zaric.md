@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`31/10/2026` — Altach `1 - 1` Ried** : égalisation de `Hrstić` (entré) à la `90+1`.
+- **`04/12/2026` — Altach `1 - 6` Salzburg (après match)** : `Altach` en `5-3-2` ; `8` des `8` titulaires annoncés sûrs par la fiche d'avant-match débutent.

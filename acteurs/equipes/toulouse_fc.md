@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`29/11/2026` — Toulouse `3 - 2` Rennes (`2 - 0` MT)** : Foudroie Rennes d'entrée (`2e` `Oppong` sur corner, `21e` `Tengstedt` sur penalty, `63e` `Jørgensen` en contre) pour mener `3 - 0`, puis s'arrête complètement de jouer (`2` tirs et `0` corner sur toute la `2e` mi-temps) et subit `18` tirs, **`8` corners à `0`** et deux buts d'`Estéban Lepaul` dans le temps additionnel (`90+5'` et `90+12'`).
+- **`04/12/2026` — Toulouse `0 - 2` Paris Saint-Germain (après match)** : pause `0 - 2`, en `4-4-2`, ballon `42 %` ; tirs `8 - 18`, cadrés `2 - 5`, buts attendus `0,71 - 1,38`, corners `5 - 8` (domicile - extérieur) ; buts : `15e` Mark McKenzie (contre son camp), `30e` Ferrán Torres. À retenir : presque aucune menace avant la pause (`0,06` but attendu), mené `0 - 2`.

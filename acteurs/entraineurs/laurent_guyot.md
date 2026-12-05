@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`20/11/2026` — Annecy `4 - 2` Clermont** : `Sahi` (meilleur buteur) laissé sur le banc, `Redmond` titulaire et buteur.
+- **`04/12/2026` — Annecy FC `3 - 3` Laval (après match)** : `Annecy FC` en `4-2-3-1` ; `6` des `6` titulaires annoncés sûrs par la fiche d'avant-match débutent.

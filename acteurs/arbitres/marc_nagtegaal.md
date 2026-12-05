@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`04/12/2026` — Telstar – Groningen**.
+- **`04/12/2026` — Telstar `1 - 1` FC Groningen (après match)** : jaunes `2 - 2`, fautes `13 - 21`, expulsions `0`, penalties tirés `0` (domicile - extérieur).

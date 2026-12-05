@@ -9,4 +9,4 @@
 - Ses remplaçants n'ont marqué aucun but sur la saison, contre `4` pour les remplaçants adverses (au `28/11/2026`)
 
 ## Journal des matchs marquants
-- Aucun match marquant isolé à ce jour.
+- **`04/12/2026` — Telstar `1 - 1` FC Groningen (après match)** : `Telstar` en `3-4-2-1` ; `6` des `6` titulaires annoncés sûrs par la fiche d'avant-match débutent.

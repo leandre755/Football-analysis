@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`04/12/2026` — Boulogne – Pau**.
+- **`04/12/2026` — Boulogne `4 - 3` Pau (après match)** : jaunes `1 - 2`, fautes `10 - 22`, expulsions `0`, penalties tirés `1` (domicile - extérieur).

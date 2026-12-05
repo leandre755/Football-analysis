@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`18/10/2026` — Al Fateh `2 - 3` Al Khaleej** : mené `2 - 0`, gagne avec trois buts après la `78e`.
+- **`04/12/2026` — Al Khaleej `2 - 2` Al Ittihad (après match)** : `Al Khaleej` en `4-2-3-1` ; `2` des `2` titulaires annoncés sûrs par la fiche d'avant-match débutent.

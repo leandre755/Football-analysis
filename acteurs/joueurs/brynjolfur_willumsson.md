@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - `25/10/2026`, NEC `2 - 2` Groningen : doublé (`11e`, `34e`).
+- **`04/12/2026` — Telstar `1 - 1` FC Groningen (après match)** : but à la `32e`.

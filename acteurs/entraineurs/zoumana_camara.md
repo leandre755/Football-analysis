@@ -9,4 +9,4 @@
 - À domicile, ses remplaçants n'ont marqué aucun but, contre `1` pour les remplaçants adverses (au `21/11/2026`)
 
 ## Journal des matchs marquants
-- Aucun match marquant isolé à ce jour.
+- **`04/12/2026` — Montpellier `1 - 1` Nantes (après match)** : `Montpellier` en `4-2-3-1` ; `5` des `5` titulaires annoncés sûrs par la fiche d'avant-match débutent.

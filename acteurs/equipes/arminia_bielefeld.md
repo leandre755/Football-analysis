@@ -12,3 +12,4 @@
 
 ## Journal des matchs marquants
 - **`29/11/2026` — Fürth `0 - 0` Arminia** : match pauvre (`0.53` but attendu), gardien adverse `+1.31`.
+- **`04/12/2026` — Arminia Bielefeld `0 - 0` Dynamo Dresden (après match)** : pause `0 - 0`, en `3-4-3`, ballon `40 %` ; tirs `14 - 3`, cadrés `2 - 1`, buts attendus `0,64 - 0,14`, corners `8 - 1` (domicile - extérieur) ; buts : aucun but.

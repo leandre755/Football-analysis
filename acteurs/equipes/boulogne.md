@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`06/11/2026` — Boulogne `3 - 0` Annecy** : victoire plus large que le jeu (`1.28` contre `0.56`).
+- **`04/12/2026` — Boulogne `4 - 3` Pau (après match)** : pause `3 - 2`, en `5-3-2`, ballon `61 %` ; tirs `14 - 8`, cadrés `6 - 3`, buts attendus `1,45 - 1,64`, corners `3 - 2` (domicile - extérieur) ; buts : `3e` Hacène Benali (penalty), `7e` Théo Epailly, `17e` Jérémy Sebas, `38e` Julien Boyer, `45e+2` Julien Boyer, `49e` Jérémy Sebas, `75e` Julien Boyer.

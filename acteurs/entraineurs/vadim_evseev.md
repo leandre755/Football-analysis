@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`22/11/2026` — Dynamo Makhachkala `1 - 1` Spartak** : égalisation à la `89e` par `Lesovoy`, entré en jeu.
+- **`04/12/2026` — Dynamo Makhachkala `1 - 2` Krylya Sovetov Samara (après match)** : `Dynamo Makhachkala` en `4-2-3-1` ; `4` des `4` titulaires annoncés sûrs par la fiche d'avant-match débutent.

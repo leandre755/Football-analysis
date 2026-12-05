@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`23/11/2026` — Nantes `1 - 0` Grenoble** : but et carton rouge de `Perrin`.
+- **`04/12/2026` — Montpellier `1 - 1` Nantes (après match)** : pause `0 - 1`, en `3-4-1-2`, ballon `32 %` ; tirs `17 - 8`, cadrés `8 - 3`, buts attendus `1,08 - 1,16`, corners `10 - 1` (domicile - extérieur) ; buts : `14e` Killian Corredor (penalty), `51e` Mamadou Camara.

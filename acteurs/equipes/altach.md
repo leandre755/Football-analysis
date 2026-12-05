@@ -13,3 +13,4 @@
 ## Journal des matchs marquants
 - **`27/11/2026` — Grazer AK `2 - 3` Altach** : victoire flatteuse (`1.43` contre `2.25` buts attendus).
 - **`18/10/2026` — Salzburg `3 - 0` Altach**.
+- **`04/12/2026` — Altach `1 - 6` Salzburg (après match)** : pause `1 - 4`, en `5-3-2`, ballon `49 %` ; tirs `8 - 22`, cadrés `4 - 12`, buts attendus `1,90 - 3,02`, corners `3 - 6` (domicile - extérieur) ; buts : `3e` Karim Konaté, `9e` Patrick Greil (penalty), `19e` Yorbe Vertessen, `23e` Bartosz Mazurek, `37e` Dejan Stojanović (contre son camp), `58e` Bartosz Mazurek, `89e` Nikolas Veratschnig (penalty).

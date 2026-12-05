@@ -9,4 +9,4 @@
 - Associations les plus fortes de Laval : avec `Sanna` (`17.2` passes par match) et `Houdayer` (`16.2`) (au `21/11/2026`)
 
 ## Journal des matchs marquants
-- Aucun match marquant isolé à ce jour.
+- **`04/12/2026` — Annecy FC `3 - 3` Laval (après match)** : but à la `67e`.

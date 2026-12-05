@@ -9,4 +9,4 @@
 - À l'extérieur, ses remplaçants ont marqué `3` buts, contre `0` pour les remplaçants adverses (au `06/11/2026`)
 
 ## Journal des matchs marquants
-- Aucun match marquant isolé à ce jour.
+- **`04/12/2026` — Dijon `0 - 0` Sochaux (après match)** : `Sochaux` en `4-2-3-1` ; `2` des `5` titulaires annoncés sûrs par la fiche d'avant-match débutent (sur le banc : `Mathieu Peybernes` ; pas sur la feuille de match : `Julien Masson`, `Dalangunypole Gomis`).

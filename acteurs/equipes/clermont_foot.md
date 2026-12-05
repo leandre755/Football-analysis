@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`16/10/2026` — Laval `3 - 3` Clermont** : seule fois devant à la pause, menait `3 - 0` et s'est fait rejoindre.
+- **`04/12/2026` — Clermont Foot `0 - 3` Metz (après match)** : pause `0 - 1`, en `4-1-4-1`, ballon `53 %` ; tirs `11 - 6`, cadrés `1 - 4`, buts attendus `0,93 - 2,26`, corners `3 - 4` (domicile - extérieur) ; buts : `30e` Pape Moussa Fall (penalty), `64e` Téji Savanier (penalty), `66e` Alpha Touré.

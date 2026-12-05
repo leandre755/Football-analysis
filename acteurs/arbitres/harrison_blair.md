@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`04/12/2026 (avant-match)` — Wimborne Town – Bradford City (FA Cup)** : la fiche d’affectation disponible ne présente pas de ventilation par type de faute ni de contexte de ses rencontres ; son effet sur les duels de cette affiche reste inconnu.
+- **`04/12/2026` — Wimborne Town `0 - 2` Bradford City (après match)** : jaunes `1 - 2`, fautes `10 - 11`, expulsions `0`, penalties tirés `0` (domicile - extérieur).

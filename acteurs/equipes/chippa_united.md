@@ -15,3 +15,4 @@
 ## Journal des matchs marquants
 - **`28/11/2026` — Chippa `1 - 0` Kaizer Chiefs** : but de `Matrose` (`33e`), `Nwabili` décisif.
 - **`12/09/2026` — Chippa `1 - 1` Mamelodi Sundowns** : égalisation encaissée à la `90+5`.
+- **`04/12/2026` — Marumo Gallants `1 - 0` Chippa United (après match)** : pause `0 - 0`, en `4-3-3`, ballon `45 %` ; tirs `15 - 5`, cadrés `4 - 2`, buts attendus `1,74 - 0,17`, corners `2 - 4` (domicile - extérieur) ; buts : `90e+1` Thabiso Kutumela (penalty).

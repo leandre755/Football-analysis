@@ -114,4 +114,4 @@ Avec les éléments actuels, je ne peux pas défendre un décompte honnête sur 
 3. **Lisibilité causale** : l’hypothèse exploratoire est que Bradford marque et peut gagner, mais le seul `7-0` disponible ne suffit pas à l’étayer (`Note B 4.0/10`).
 4. **Facteur qui ferait changer l’analyse** : feuilles officielles révélant les catégories de composition et le gardien titulaire ; elles imposeraient une réécriture complète.
 
-[GPT-6 — Codex]
+[GPT-6-Luna (High) — Codex]

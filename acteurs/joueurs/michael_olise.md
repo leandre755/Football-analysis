@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`31/10/2026`, Bayern `2 - 2` Dortmund** : `2.08` but attendu pour Bayern (au match).
+- **`04/12/2026` — Bayern München `1 - 0` Paderborn (après match)** : but à la `11e`.

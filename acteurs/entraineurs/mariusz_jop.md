@@ -9,4 +9,4 @@
 - Aucune dérive récente exploitable (au `04/12/2026`)
 
 ## Journal des matchs marquants
-- Aucun match marquant isolé à ce jour.
+- **`04/12/2026` — Zagłębie Lubin `1 - 0` Wisła Kraków (après match)** : `Wisła Kraków` en `4-5-1` ; `7` des `7` titulaires annoncés sûrs par la fiche d'avant-match débutent.

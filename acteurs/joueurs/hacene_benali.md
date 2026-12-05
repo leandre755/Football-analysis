@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - `23/10/2026`, Pau `2 - 1` Grenoble : but de l'égalisation (`77e`).
+- **`04/12/2026` — Boulogne `4 - 3` Pau (après match)** : but à la `3e` sur penalty.

@@ -13,3 +13,4 @@
 ## Journal des matchs marquants
 - **`24/10/2026` — Korona `1 - 0` GKS Katowice** : premier match, but de `Mena` (`70e`).
 - **`07/11/2026` — Korona `0 - 2` Radomiak** : `37` tirs, `20` corners contre `3`, gardien adverse à `+3.04`.
+- **`04/12/2026` — Wieczysta Kraków `2 - 3` Korona Kielce (après match)** : `Korona Kielce` en `4-2-3-1` ; `3` des `3` titulaires annoncés sûrs par la fiche d'avant-match débutent.

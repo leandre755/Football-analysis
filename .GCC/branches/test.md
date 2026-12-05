@@ -1316,3 +1316,71 @@
 
 [GPT-6 — Codex]
 
+### Run 82: guide des coupons sans baisse automatique (renuméroté : le numéro 75 était déjà pris par la campagne du vendredi)
+- **Date**: 2026-12-04
+- **Output / Evidence**: 06 : le guide ne note plus, il lit la note de la dernière fiche valable ; 7,0-7,5 jugés sur la note réanalysée. 03 : titre « plafond pré-H-1 » retiré. Recherche « plafonn|abaiss|retir|déclass » dans methode/ : aucune autre baisse automatique trouvée. **Erreur de ce constat** : la recherche était trop étroite ; la relecture Sonnet en a trouvé d'autres, corrigées au Run 83.
+`[Claude Opus 5.5 — Claude Code]`
+
+### Run 83: suppression des autres baisses, plafonds et exclusions automatiques de note
+- **Date**: 2026-12-04
+- **Origine**: relecture Sonnet du Run 82 ; chaque citation vérifiée ligne par ligne avant correction (`sed -n`).
+- **Modifications**:
+  - `02` Ligne 7, réflexe 3 : « Verrou bloquant » et « Interdiction n°1/n°2 », « Condition positive obligatoire `>= 7,5` » réécrits en trois questions que la fiche tranche sur le match (avance précoce ↔ corners, vent, frein du favori) ; mécanismes et exemples conservés ; aucune note plafonnée.
+  - `04` Piste 22 (contrôle à H-1) : « baisser la Note de lisibilité » → dire ce que l'instabilité change au scénario et noter ce scénario réécrit.
+  - `03` critère 5 : « plafonnée plus bas » → moins de points sur ce critère si le risque existe vraiment sur ce match.
+  - `03` fenêtre H-1 (c) : la note ne change pas ; seul l'accès au coupon du palier 7,0-7,5 est bloqué faute de onze officiel avant le coup d'envoi. Règle reflétée dans `06` (nouvelle puce ; les `>= 8,0` non concernés).
+  - `01` étape 7, titre §5 et règle 2, `03` ligne 17 : `PASSE TON TOUR` retiré des fiches de la Branche A (« Aucune prédiction causale suffisamment lisible », comme `03` §2 bis) ; « l'exclut d'office » supprimé.
+- **Contrôle**: script à assertions `count == 1` (`0` échec) ; recherche `plafon|baisse|automatiquement|d'office|exclut|Note B >= 7,5` dans `methode/0*.md` : les occurrences restantes décrivent le jeu (un plafond de buts, une équipe qui baisse sa vigilance), un seuil de coupon ou une règle déjà réécrite.
+- **Relecture Sonnet (Verrou 3)**: 4 défauts confirmés (citations vérifiées par `sed -n`) : `03:13` et `03:147` (verrou bloquant corners, rejet immédiat par le réviseur), `07:27` et `07:115-117` (interdictions strictes `>= 7,5`). Points de forme : `02:113`, `05:7`, `06:12`, casse en `03:87`, ambiguïté `06:26` sur les `>= 8,0`. Tous corrigés au Run 84.
+`[Claude Opus 5.5 — Claude Code]`
+
+### Run 84: correction des défauts de la relecture du Run 83
+- **Date**: 2026-12-04
+- **Modifications**: `03:13` → contrôle anti-contradiction renvoyant aux questions n°1-3 de `02` ; `03:147` → le réviseur vérifie les réponses aux questions et rejette une fiche muette ou contradictoire avec son scénario ; `07:27` et `07:115-117` → mêmes questions, sans interdiction ni plafond ; `02:113` → « fragiles comme scénario principal : la fiche dit pourquoi ils tiendraient, ou change de levier » ; `05:7` → « Aucune prédiction causale suffisamment lisible » ; `06:12` antécédent clarifié ; `06:26` → un `>= 8,0` s'appuie sur les absences confirmées et est réanalysé si l'une change le scénario ; `03:87` majuscule.
+- **Non modifié (examiné)**: écarts de seuils entre formats dans `06` (mini et petite à `>= 7,5`, grosse et grand volume à `>= 7,0`) : choix de format, pas une contradiction. Dates de réécriture gardées (usage du dépôt).
+- **Contrôle**: assertions `count == 1` (`0` échec) ; `0` octet NUL ; recherche `verrou bloquant|interdiction stricte|passe ton tour` dans `methode/` : `4` occurrences restantes, toutes hors notes (interdiction de compresser une fiche, de réutiliser une statistique sans mécanisme, de rédiger sans presse, récit historique en `07:109`).
+- **Contre-relecture Sonnet (Verrou 3)**: `0` défaut. Les `4` défauts et les `5` points de forme ont été vérifiés un à un avec citations. La recherche large dans `01`–`09` ne trouve aucune règle mécanique restante sur une note. Il reste deux points préexistants à discuter : les seuils `7,5`/`7,0` diffèrent selon le format (ce sont des conditions d'accès, pas des modifications de note), et le « `>= 7,5` minimum après `H-1` » de `06:47-48` ne vaut que pour les matchs contrôlables à `H-1`.
+`[Claude Opus 5.5 — Claude Code]`
+
+### Run 85: reverse-analyse des `31` matchs du vendredi 04/12/2026 et réécriture de la Note B
+- **Date**: 2026-12-04
+- **Origine**: demande du mainteneur (bilans après match, fiabilité des agents, note qui reflète l'irrégularité) ; choix « chance réelle » confirmé par carte. Branche `analysis/reverse-04-12-notation`, rien de commité.
+- **Livré**: `31` fiches + `SYNTHESE_REVERSE_ANALYSE_VENDREDI_04_12.md` + données brutes (`evaluations/reverse_analyse_vendredi_2026_12_04/`) ; Note B réécrite dans `methode/03` (4 lignes : point de départ mesuré, causes, irrégularité, apport) ; ordre domicile-extérieur des scores (`03` Verrou 2) ; contrôle par palier (`05`) ; Causes n°17 et n°18 et campagne 12 (`07`) ; `src/football_analysis/collectors/sport/reference_rates.py` + `tests/unit/test_reference_rates.py` ; faits datés dans `acteurs/` (135 fiches enrichies, 42 créées, 20 mentions vides retirées).
+- **Mesures**: prédiction principale `19/29` (habituel 64 %, note moyenne 7,48) ; cumul `104` : 8+ `13/21`, 7-7,5 `39/54`, 6-6,5 `26/29` ; séries sur `246` matchs : erreur 0,2205 contre 0,2058 pour la fréquence habituelle ; point de départ rejoué sur les `29` : erreur 0,242 contre 0,247 pour l'ancienne note, intervalle de l'écart [-0,054 ; +0,048] : **aucun gain démontré**.
+- **Contrôle**: `pytest tests/unit` `55` passés ; ruff propre sur les 2 fichiers ajoutés (`ruff check .` signale 28 erreurs préexistantes, hors de ces fichiers) ; `206` liens relatifs, `0` cassé.
+- **Intégrité des fiches d'avant-match**: 15 matchs après le commit `c0f2a44` (18:37Z) identiques à ce commit ; #02/#03 signature seule ; 6 non réécrites après leur coup d'envoi ; 8 (#09, #22, #25-#30) réécrites après, sans changement de note ni de prédiction dans le journal Codex.
+- **Non fait**: pistes et lignes non évaluées une à une (`05` §1) ; verdicts des campagnes antérieures non recontrôlés.
+`[Claude Sonnet 5.5 — Claude Code]`
+
+### Run 86: deux relectures indépendantes de la reverse-analyse du 04/12 et corrections
+- **Date**: 2026-12-05
+- **Relecture 1** (agent neuf, 31 pages FotMob) : les `31` verdicts tenaient (`19/29`) ; échecs sur faits rédigés, comptes de titulaires, champs mi-temps, méthode, mémoire des acteurs, robustesse de l'outil. Défauts vérifiés puis corrigés, sauf l'évaluation ligne par ligne et piste par piste (`05` §1), non faite. Une recherche du relecteur a touché un nom de fichier dans un dossier `*_marche`, sans en lire le contenu.
+- **Relecture 2** (agent neuf) : les 7 points contrôlés tiennent sur les chiffres ; 6 défauts de rédaction, corrigés puis confirmés un à un par le même relecteur, sans nouvelle erreur dans les passages relus.
+- **Corrige le Run 85**: titulaires annoncés sûrs `274/323` (39 absents sur le banc, 9 hors feuille, 1 blessé) ; `1re/2e MT` `3/29` ; acteurs : `137` fiches enrichies, `48` créées, `185` entrées après match, `20` mentions vides retirées ; `pytest tests/unit` `58` passés ; `207` liens, `0` cassé ; tableau de référence `1 789` matchs recalculé à l'identique, 2 lignes ajoutées.
+- **Non relu**: rejeu des `246` matchs ; verdicts des campagnes antérieures au 04/12 ; fiches #01, #03, #07, #11, #16, #22, #27, #28, #31 seulement parcourues à la relecture 2 (contrôlées à la relecture 1).
+- **Défaut préexistant repéré, non modifié**: `acteurs/joueurs/bartosz_frankowski.md` est un arbitre rangé chez les joueurs (nouvelle fiche créée dans `arbitres/`).
+`[Claude Sonnet 5.5 — Claude Code]`
+
+### Run 87: critères et pistes jugés un par un (04/12), relectures indépendantes et corrections
+- **Date**: 2026-12-05
+- **Livré**: section `6` sur les `29` fiches de championnat ; section `6` de la synthèse ; observations datées dans `methode/04` (Pistes 13, 17, 19, 22, 29, 34) et `07` ; `methode/03` (statut exact d'un absent, effet vérifiable de chaque piste) ; corrections dans `acteurs/` (joueurs dits « blessés » présents sur la feuille ou « incertains » ; arbitre de Molde - Viking).
+- **Mesures**: critères `114` = `60` justes / `28` à affiner / `26` trompeurs ; pistes `203` = `79` / `58` / `66`, `152` sans rien à juger ; pistes 13+19+29 : `30` trompeuses sur `67` contre `36` sur `136` ailleurs ; corners : équipe devant `12/20`, total à 2,5 près `14/29` ; `14` joueurs annoncés blessés présents sur `9` feuilles.
+- **Relectures (agents non auteurs)**: passe 1, deux relecteurs (matchs 01-15 ; 16-31 et synthèse) : verdicts rendus sur des conditions non réalisées, règles inégales d'un match à l'autre, annonces oubliées ou mal rapportées, `Długosz/Piazón` (fiche #22), arbitre du #21. Passe 2 par les mêmes : 1 fausseté (#29 rotation) et des écarts à la règle de l'arbitre. Confirmation : 1 phrase fausse (#14). Les 2 dernières formulations (#10, #14) ont été soumises à un relecteur neuf : #14 correcte, #10 fautive (ordre des cartons) puis réécrite et confirmée correcte par le même relecteur ; aucune modification des bilans depuis.
+- **Non retenu**: quelques arbitrages proposés comme discutables (10 P19, 14 P8, 05 P5, finition du 05, #12 P24).
+- **Contrôle**: `212` liens, `0` cassé ; `pytest tests/unit` `58` passés.
+- **Limites**: verdicts donnés après le résultat ; une seule soirée ; sections 1 à 5 des fiches non relues à nouveau ; effets des associations et des couloirs non mesurés.
+`[Claude Sonnet 5.5 — Claude Code]`
+
+### Run 88: Piste 22 alignée et règle des variantes de score
+- **Date**: 2026-12-05
+- **Modifications**: `methode/03` résumé de la `Piste 22` aligné sur `methode/04` ; modèle `En bref` : variantes écrites avec leur condition, aucune inventée ; `methode/07` (Cause n°18, deux lignes) et action `4` de la synthèse du 04/12 : l'ancienne consigne « `2` ou `3` scores » retirée.
+- **Constat**: les règles du mainteneur sur les statistiques (cause à expliquer, caducité, traits d'identité non immuables, réécriture à `H-1`) étaient déjà dans `methode/01` et `03` ; les `29` fiches de championnat du 04/12 listaient des variantes sans condition (fiches non modifiées).
+- **Contrôle**: relecteur non auteur : `Piste 22` correcte ; variantes : `1` manque puis `1` précision, appliqués dans ses propres termes ; ces dernières formulations vérifiées par `diff`, non relues à nouveau. `212` liens, `0` cassé.
+`[Claude Sonnet 5.5 — Claude Code]`
+
+### Run 89: statistiques de production et caractéristiques d'identité
+- **Date**: 2026-12-05
+- **Origine**: précision du mainteneur : les coups de pied arrêtés n'étaient qu'un exemple d'une famille, les caractéristiques d'identité et de style (jeu rude, fautes), distincte des statistiques de production (buts, scores, mi-temps).
+- **Modifications**: `methode/01`, `03`, `07` (trois endroits).
+- **Contrôle**: relecteur non auteur (interrompu par la limite d'usage puis repris) : les `3` changements fidèles ; `1` ancien résumé oublié (`07`, tableau, Cause n°16) et `1` tournure ambiguë, corrigés dans ses propres termes ; ces deux corrections vérifiées par recherche, non relues à nouveau.
+`[Claude Sonnet 5.5 — Claude Code]`

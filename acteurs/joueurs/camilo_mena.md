@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`24/10/2026` — Korona `1 - 0` GKS Katowice** : but de la victoire (`70e`).
+- **`04/12/2026` — Wieczysta Kraków `2 - 3` Korona Kielce (après match)** : but à la `71e` ; but à la `87e`.

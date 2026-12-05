@@ -13,3 +13,4 @@
 - **`Automne 2026` — Alavés `1 - 2` Atlético Madrid** : `11` tirs contrés et `10` corners concédés en restant dans le match jusqu'au bout.
 - **`Automne 2026` — FC Barcelone `6 - 1` Alavés** : unique naufrage de la saison, survenu le seul soir où Alavés a abandonné sa défense à cinq (`4-5-1`, `0 - 4` dès la pause).
 - **`28/11/2026` — Real Madrid – Alavés (`0 - 1` à la `44e`)** : `5-3-2` bas à `25 %` de possession, `3` tirs contrés et ouverture du score sur son unique tir cadré (`Toni Martínez`, `22e`).
+- **`04/12/2026` — Deportivo Alavés `2 - 2` Espanyol (après match)** : pause `1 - 1`, en `4-4-2`, ballon `44 %` ; tirs `19 - 15`, cadrés `5 - 4`, buts attendus `2,62 - 1,32`, corners `9 - 7` (domicile - extérieur) ; buts : `11e` Lucas Boyé (penalty), `43e` Clemens Riedel, `76e` Roberto Fernández, `90e+4` Toni Martínez (penalty). À retenir : ses deux buts viennent de penalties ; penalties retirés, moins d'occasions qu'`Espanyol` (`1,05` contre `1,32`).

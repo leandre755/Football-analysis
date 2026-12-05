@@ -8,9 +8,10 @@
 ## Tendances temporaires (à re-vérifier avant chaque match)
 - **Marque à chaque match à domicile** (`7/7`) mais **encaisse après la pause** dans `6` réceptions sur `7` (`10 : 9` en deuxième mi-temps, `7 : 1` avant la pause), au `21/11/2026`.
 - **Quand il mène à la pause chez lui**, il ne gagne la deuxième mi-temps que `1` fois sur `4`.
-- **Blessés au `04/12/2026`** : `Osimhen`, `Leão`, `Sallai` (FotMob). Sans eux : `2 - 1` contre Samsunspor, `1 - 1` à Beşiktaş.
+- **Annoncés blessés avant le `04/12/2026`** : `Osimhen`, `Leão`, `Sallai` (FotMob). Sans eux : `2 - 1` contre Samsunspor, `1 - 1` à Beşiktaş. **Après match** : `Sallai` est entré en jeu contre Rizespor (retour annoncé mi-décembre).
 - **Corners à domicile** : `8.0` obtenus, mais compte perdu lors des deux derniers matchs (`3 : 6`, `5 : 8`).
 
 ## Journal des matchs marquants
 - **`30/11/2026` — Beşiktaş `1 - 1` Galatasaray** : but de `Barış Alper Yılmaz` (`17e`), sans avant-centre de métier.
 - **`07/11/2026` — Galatasaray `4 - 3` Amed** : mène `3 - 0`, encaisse deux buts en trois minutes.
+- **`04/12/2026` — Galatasaray `3 - 2` Rizespor (après match)** : pause `2 - 0`, en `4-2-3-1`, ballon `56 %` ; tirs `14 - 13`, cadrés `5 - 7`, buts attendus `2,11 - 2,72`, corners `7 - 5` (domicile - extérieur) ; buts : `10e` Barış Alper Yılmaz, `27e` Barış Alper Yılmaz (penalty), `63e` Emrecan Bulut, `65e` Deniz Gül, `74e` Gennaro Borrelli.

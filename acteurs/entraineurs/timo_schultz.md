@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`28/11/2026` — Osnabrück `0 - 1` Hannover** : sans `Meißner`.
+- **`04/12/2026` — Energie Cottbus `2 - 1` VfL Osnabrück (après match)** : `VfL Osnabrück` en `3-4-2-1` ; `5` des `5` titulaires annoncés sûrs par la fiche d'avant-match débutent.

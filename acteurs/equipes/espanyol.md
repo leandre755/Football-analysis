@@ -12,3 +12,4 @@
 ## Journal des matchs marquants
 - **`20/11/2026` — Athletic Club `0 - 1` Espanyol (`0 - 0` MT)** : verrouille la pause, tient face à `9` corners adverses grâce à `Ángel Fortuño` (`9,1`, `6` arrêts) et l'emporte en `2e` période.
 - **`07/11/2026` — Espanyol `0 - 0` Deportivo La Coruña (`0 - 0` MT)** : `0` grosse occasion créée contre `2`.
+- **`04/12/2026` — Deportivo Alavés `2 - 2` Espanyol (après match)** : pause `1 - 1`, en `3-5-2`, ballon `56 %` ; tirs `19 - 15`, cadrés `5 - 4`, buts attendus `2,62 - 1,32`, corners `9 - 7` (domicile - extérieur) ; buts : `11e` Lucas Boyé (penalty), `43e` Clemens Riedel, `76e` Roberto Fernández, `90e+4` Toni Martínez (penalty). À retenir : marque deux fois à l'extérieur avec deux attaquants (`Milla`, `Roberto Fernández`).

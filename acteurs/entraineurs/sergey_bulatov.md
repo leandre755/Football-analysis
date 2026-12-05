@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`29/11/2026` — Krylya Sovetov `0 - 0` Dynamo Moscou** : retour de `Pesyakov` dans le but.
+- **`04/12/2026` — Dynamo Makhachkala `1 - 2` Krylya Sovetov Samara (après match)** : `Krylya Sovetov Samara` en `4-2-3-1` ; `5` des `5` titulaires annoncés sûrs par la fiche d'avant-match débutent.

@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`06/11/2026` — Montpellier `2 - 3` Metz** : `2 - 0` à la pause, dominé ensuite.
+- **`04/12/2026` — Clermont Foot `0 - 3` Metz (après match)** : pause `0 - 1`, en `5-4-1`, ballon `47 %` ; tirs `11 - 6`, cadrés `1 - 4`, buts attendus `0,93 - 2,26`, corners `3 - 4` (domicile - extérieur) ; buts : `30e` Pape Moussa Fall (penalty), `64e` Téji Savanier (penalty), `66e` Alpha Touré.

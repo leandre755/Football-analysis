@@ -9,4 +9,4 @@
 - À l'extérieur, ses remplaçants ont marqué `1` but, contre `0` pour les remplaçants adverses (au `28/11/2026`)
 
 ## Journal des matchs marquants
-- Aucun match marquant isolé à ce jour.
+- **`04/12/2026` — Telstar `1 - 1` FC Groningen (après match)** : `FC Groningen` en `4-2-3-1` ; `7` des `7` titulaires annoncés sûrs par la fiche d'avant-match débutent.

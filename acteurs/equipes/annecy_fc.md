@@ -14,3 +14,4 @@
 ## Journal des matchs marquants
 - **`20/11/2026` — Annecy `4 - 2` Clermont** : `2 - 0` à la pause, deux buts encaissés après la `75e`.
 - **`31/10/2026` — Annecy `0 - 3` Montpellier** : `2.46` buts attendus sans marquer, `Guyot` exclu à la `35e`.
+- **`04/12/2026` — Annecy FC `3 - 3` Laval (après match)** : pause `1 - 1`, en `4-2-3-1`, ballon `34 %` ; tirs `7 - 9`, cadrés `5 - 4`, buts attendus `1,06 - 1,69`, corners `3 - 5` (domicile - extérieur) ; buts : `34e` Antoine Larose, `43e` Aboubakary Kanté, `51e` Clément Billemaz, `67e` Esteban Mouton, `82e` Souleymane Fofana, `90e+4` Ethan Clavreul.

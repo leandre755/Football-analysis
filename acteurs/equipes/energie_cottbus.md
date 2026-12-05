@@ -13,3 +13,4 @@
 
 ## Journal des matchs marquants
 - **`29/11/2026` — Magdeburg `2 - 1` Cottbus** : défense bricolée en `3-4-3`, dernier du classement.
+- **`04/12/2026` — Energie Cottbus `2 - 1` VfL Osnabrück (après match)** : pause `1 - 1`, en `3-4-2-1`, ballon `61 %` ; tirs `20 - 17`, cadrés `9 - 5`, buts attendus `1,98 - 2,60`, corners `5 - 9` (domicile - extérieur) ; buts : `10e` Daniel-Kofi Kyereh (penalty), `37e` Justin Butler, `60e` Christian Kinsombi.

@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`04/12/2026` — Arminia – Dresde** : troisième match en sept jours.
+- **`04/12/2026` — Arminia Bielefeld `0 - 0` Dynamo Dresden (après match)** : `Dynamo Dresden` en `4-2-3-1` ; `2` des `6` titulaires annoncés sûrs par la fiche d'avant-match débutent (sur le banc : `Sterner`, `Hauptmann`, `Bobzien`, `Vermeij`).

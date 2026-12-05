@@ -12,3 +12,4 @@
 
 ## Journal des matchs marquants
 - **`22/11/2026` — Karlsruhe `0 - 0` Osnabrück** : dominé (`0.71` contre `2.05`), sauvé par `Krumrey` (`+1.50`).
+- **`04/12/2026` — Energie Cottbus `2 - 1` VfL Osnabrück (après match)** : pause `1 - 1`, en `3-4-2-1`, ballon `39 %` ; tirs `20 - 17`, cadrés `9 - 5`, buts attendus `1,98 - 2,60`, corners `5 - 9` (domicile - extérieur) ; buts : `10e` Daniel-Kofi Kyereh (penalty), `37e` Justin Butler, `60e` Christian Kinsombi.

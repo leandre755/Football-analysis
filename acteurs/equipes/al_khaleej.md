@@ -14,3 +14,4 @@
 ## Journal des matchs marquants
 - **`27/11/2026` — Al Kholood `2 - 1` Al Khaleej** : penalty de `King` (`7e`), puis deux buts encaissés.
 - **`29/10/2026` — Al Khaleej `4 - 2` Al Hazem** : mené à la pause, `3 - 0` en deuxième mi-temps, trois passes de `Fulgini`.
+- **`04/12/2026` — Al Khaleej `2 - 2` Al Ittihad (après match)** : pause `1 - 1`, en `4-2-3-1`, ballon `53 %` ; tirs `20 - 17`, cadrés `5 - 6`, buts attendus `1,63 - 2,97`, corners `5 - 7` (domicile - extérieur) ; buts : `10e` Danilo Pereira (contre son camp), `15e` Youssef En-Nesyri, `60e` Mansour Hamzi, `72e` Youssef En-Nesyri.

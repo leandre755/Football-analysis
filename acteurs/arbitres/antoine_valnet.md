@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`04/12/2026` — Grenoble – Guingamp**.
+- **`04/12/2026` — Grenoble `1 - 2` Guingamp (après match)** : jaunes `2 - 3`, fautes `19 - 13`, expulsions `0`, penalties tirés `0` (domicile - extérieur).

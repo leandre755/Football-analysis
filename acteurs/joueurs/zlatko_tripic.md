@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`29/11/2026` — Viking `7 - 2` Vålerenga** : `3` passes décisives, note `9.7`.
+- **`04/12/2026` — Molde `3 - 5` Viking (après match)** : but à la `59e`.

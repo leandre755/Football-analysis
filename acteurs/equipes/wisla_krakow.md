@@ -7,7 +7,8 @@
 - **Efficacité faible loin de chez lui** : `8` buts en `8` déplacements ; `4` défaites sur `8` (`evaluations/vendredi_2026_12_04_prematch_v1/23_zaglebie_lubin_vs_wisla_krakow.md`).
 
 ## Tendances temporaires (à re-vérifier avant chaque match)
-- Trois blessés au `04/12/2026` : `Igbekeme`, `Guillemenot`, `Tokarczyk`
+- Trois joueurs annoncés blessés avant le `04/12/2026` : `Igbekeme`, `Guillemenot`, `Tokarczyk`. **Après match** : `Guillemenot`, donné « incertain » par la source, est entré à la `78e` ; la source disait aussi « incertains » `Igbekeme` et `Tokarczyk`.
 
 ## Journal des matchs marquants
 - **`28/11/2026` — Wisła `1 - 1` Motor Lublin** : but de `Youan` à la `79e`, égalisation à la `83e`.
+- **`04/12/2026` — Zagłębie Lubin `1 - 0` Wisła Kraków (après match)** : pause `1 - 0`, en `4-5-1`, ballon `64 %` ; tirs `16 - 19`, cadrés `3 - 4`, buts attendus `0,87 - 0,98`, corners `1 - 6` (domicile - extérieur) ; buts : `7e` Levente Szabó. À retenir : `64 %` du ballon et `19` tirs sans marquer, aucune grosse occasion.

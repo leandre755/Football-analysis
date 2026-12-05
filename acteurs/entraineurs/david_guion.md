@@ -9,4 +9,4 @@
 - À domicile, ses remplaçants ont marqué `1` but, contre `1` pour les remplaçants adverses (au `07/11/2026`)
 
 ## Journal des matchs marquants
-- Aucun match marquant isolé à ce jour.
+- **`04/12/2026` — Clermont Foot `0 - 3` Metz (après match)** : `Clermont Foot` en `4-1-4-1` ; `4` des `5` titulaires annoncés sûrs par la fiche d'avant-match débutent (sur le banc : `Ethan Kena Kabeya`).

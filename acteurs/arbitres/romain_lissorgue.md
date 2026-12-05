@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`04/12/2026` — Annecy – Laval**.
+- **`04/12/2026` — Annecy FC `3 - 3` Laval (après match)** : jaunes `3 - 1`, fautes `16 - 14`, expulsions `0`, penalties tirés `0` (domicile - extérieur).
