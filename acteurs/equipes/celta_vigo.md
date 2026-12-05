@@ -1,0 +1,17 @@
+# Celta Vigo — Équipe
+
+- **Contexte actuel** : LaLiga (`2026/2027`, entraîneur `Claudio Giráldez`, `3-4-3`) *(mis à jour le `2026-12-05`)*
+
+## Traits durables observés
+- **Stérile en déplacement (`Ligne 1`)** : `6` matchs dehors : `0` victoire, `4` nuls, `2` défaites, **`2` buts marqués pour `6` encaissés**, `4` matchs sans marquer ; `xG 0.90` / `xGA 1.34`.
+- **Verrou d'entame dehors (`Piste 29`)** : `0 - 0` à la pause dans `3` matchs sur `6`, et dans ces `3` matchs la `2e` mi-temps est restée `0 : 0` : il ferme plus qu'il n'attaque.
+- **Profil « réagit mieux contre les grands »** : `1` but au Real Madrid, mais `0` contre Valence et Elche : il produit mieux en transition quand on le bouscule que quand il doit faire le jeu.
+
+## Tendances temporaires (à re-vérifier avant chaque match)
+- **Gardien `Ionuț Radu` en déficit** (`+0.16`, `−0.84`, `0.00`, `−0.18`, `−1.06`).
+- **Cinq journées sans victoire en championnat** avant ce match.
+- **Absents le `05/12`** : `Abdoulaye Faye`, `Miguel Román`, `Hugo González`.
+- **Finisseurs en dette** : `Pablo Durán` (`−1.6`), `Swedberg` (`−0.6`).
+
+## Journal des matchs marquants
+- **`05/12/2026` — Barcelona vs Celta (analyse pré-match)** : `72` h de repos après un match de Coupe. Reçoit le leader, invaincu à domicile sur la saison.
