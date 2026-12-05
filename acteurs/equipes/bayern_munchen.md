@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`28/11/2026` — Hambourg `0 - 0` Bayern** : `0.39` but attendu, `0.03` pour Hambourg, match fermé.
+- **`04/12/2026` — Bayern München `1 - 0` Paderborn (après match)** : pause `1 - 0`, en `4-2-3-1`, ballon `59 %` ; tirs `23 - 18`, cadrés `8 - 6`, buts attendus `2,58 - 2,57`, corners `7 - 4` (domicile - extérieur) ; buts : `11e` Michael Olise. À retenir : sans `Kane` ni `Musiala`, concède `2,03` buts attendus après la pause.

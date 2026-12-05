@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - `20/11/2026`, Metz `2 - 1` Boulogne : deux passes décisives.
+- **`04/12/2026` — Clermont Foot `0 - 3` Metz (après match)** : but à la `64e` sur penalty.

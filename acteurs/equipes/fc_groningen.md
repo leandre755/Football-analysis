@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`27/11/2026` — Groningen `1 - 1` Willem II** : `31` tirs, égalisation de `van Bergen` à la `90+3`.
+- **`04/12/2026` — Telstar `1 - 1` FC Groningen (après match)** : pause `0 - 1`, en `4-2-3-1`, ballon `58 %` ; tirs `7 - 21`, cadrés `3 - 8`, buts attendus `0,93 - 1,96`, corners `3 - 5` (domicile - extérieur) ; buts : `32e` Brynjólfur Willumsson, `76e` Rui Mendes.

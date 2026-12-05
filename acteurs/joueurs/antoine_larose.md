@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - `20/11/2026`, Annecy `4 - 2` Clermont : but à la `4e` et passe décisive.
+- **`04/12/2026` — Annecy FC `3 - 3` Laval (après match)** : but à la `34e`.

@@ -12,3 +12,4 @@
 
 ## Journal des matchs marquants
 - **`27/11/2026` — Al Qadsiah `2 - 0` Al-Fayha** : sans `Retegui` ni `Bonsu Baah`, `Al Salem` et `Sani Suleiman` titulaires ; deux buts après la `70e`.
+- **`04/12/2026` — Al Nassr FC `1 - 0` Al Qadsiah (après match)** : `Al Qadsiah` en `3-1-4-2` ; `7` des `8` titulaires annoncés sûrs par la fiche d'avant-match débutent (pas sur la feuille de match : `Jehad Thakri`).

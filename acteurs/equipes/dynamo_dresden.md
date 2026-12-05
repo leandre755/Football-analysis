@@ -14,3 +14,4 @@
 ## Journal des matchs marquants
 - **`01/11/2026` — Hannover `2 - 1` Dresde** : menait `1 - 0` à la pause, environ `91` heures après une victoire en coupe ; `Müller` expulsé.
 - **`28/11/2026` — Dresde `2 - 1` St. Pauli** : buts à la `90+4` (penalty) et `90+6`.
+- **`04/12/2026` — Arminia Bielefeld `0 - 0` Dynamo Dresden (après match)** : pause `0 - 0`, en `4-2-3-1`, ballon `60 %` ; tirs `14 - 3`, cadrés `2 - 1`, buts attendus `0,64 - 0,14`, corners `8 - 1` (domicile - extérieur) ; buts : aucun but. À retenir : onze très changé, presque aucune menace malgré `60 %` du ballon.

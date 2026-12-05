@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`04/12/2026` — Montpellier – Nantes**.
+- **`04/12/2026` — Montpellier `1 - 1` Nantes (après match)** : jaunes `3 - 1`, fautes `21 - 23`, expulsions `0`, penalties tirés `1` (domicile - extérieur).

@@ -19,3 +19,4 @@
 
 ## Journal des matchs marquants
 - **`28/11/2026` — Rosenborg `2 - 1` Molde** : `3` changements dès la `46e`–`61e` minute après une entame sans ses cadres offensifs.
+- **`04/12/2026` — Molde `3 - 5` Viking (après match)** : `Molde` en `4-2-3-1` ; `1` des `3` titulaires annoncés sûrs par la fiche d'avant-match débutent (sur le banc : `Sondre Milian Granaas` ; pas sur la feuille de match : `Fredrik Kristensen Dahl`).

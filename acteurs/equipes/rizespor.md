@@ -14,3 +14,4 @@
 ## Journal des matchs marquants
 - **`21/11/2026` — Amed `0 - 2` Rizespor** : doublé de `Sowe`, `Görgen` décisif.
 - **`26/10/2026` — Rizespor `3 - 4` Trabzonspor** : mène `2 - 0` à la pause, encaisse trois buts entre la `49e` et la `57e`.
+- **`04/12/2026` — Galatasaray `3 - 2` Rizespor (après match)** : pause `2 - 0`, en `4-1-4-1`, ballon `44 %` ; tirs `14 - 13`, cadrés `5 - 7`, buts attendus `2,11 - 2,72`, corners `7 - 5` (domicile - extérieur) ; buts : `10e` Barış Alper Yılmaz, `27e` Barış Alper Yılmaz (penalty), `63e` Emrecan Bulut, `65e` Deniz Gül, `74e` Gennaro Borrelli.

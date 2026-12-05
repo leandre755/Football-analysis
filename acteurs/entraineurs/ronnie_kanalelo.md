@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`30/10/2026` — Marumo `3 - 2` Siwelele** : première victoire.
+- **`04/12/2026` — Marumo Gallants `1 - 0` Chippa United (après match)** : `Marumo Gallants` en `4-1-4-1` ; `3` des `4` titulaires annoncés sûrs par la fiche d'avant-match débutent (sur le banc : `Siphosakhe Ntiya-Ntiya`).

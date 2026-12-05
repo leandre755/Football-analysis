@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`2026` — Eliteserien (`24` matchs)** : profil régulier sans sévérité excessive.
+- **`04/12/2026` — Molde contre Viking** : annoncé avant le match, mais c'est `Sigurd Smehus Kringstad` qui a arbitré.

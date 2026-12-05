@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`04/12/2026` — Clermont – Metz**.
+- **`04/12/2026` — Clermont Foot `0 - 3` Metz (après match)** : jaunes `2 - 1`, fautes `15 - 19`, expulsions `0`, penalties tirés `2` (domicile - extérieur).

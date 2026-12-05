@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`04/12/2026` — Cottbus – Osnabrück** : désigné.
+- **`04/12/2026` — Energie Cottbus `2 - 1` VfL Osnabrück (après match)** : jaunes `2 - 1`, fautes `9 - 10`, expulsions `0`, penalties tirés `1` (domicile - extérieur).

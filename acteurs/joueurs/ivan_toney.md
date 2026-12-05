@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`28/11/2026` — Al Ahli `3 - 1` Al-Taawoun** : doublé (`45+2`, penalty à la `72e`).
+- **`04/12/2026` — Al Ahli `2 - 1` Al-Faisaly (après match)** : but à la `21e` sur penalty ; but à la `24e` sur penalty.

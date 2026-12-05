@@ -10,9 +10,10 @@
 - **Marque après la pause** : `6` de ses `7` buts à domicile après la pause.
 - **À `0 - 0` à la pause, perd souvent la deuxième mi-temps** : `1` victoire, `1` nul, `5` défaites (`7 : 13`, saison).
 - **`4` matchs à domicile de suite sans victoire**, en encaissant à chaque fois (au `22/11/2026`).
-- **Absents le `04/12/2026`** : `Alarcón` et `Apshatsev` suspendus, `Sandrachuk` et `Voronin` blessés (FotMob).
+- **Absents annoncés avant le `04/12/2026`** : `Alarcón` et `Apshatsev` suspendus, `Sandrachuk` et `Voronin` blessés (FotMob). **Après match** : `Sandrachuk` était sur le banc (pas entré).
 
 ## Journal des matchs marquants
 - **`22/11/2026` — Dynamo Makhachkala `1 - 1` Spartak** : mené dès la `14e`, domine (`1.90` contre `0.36` buts attendus), égalise à la `89e`.
 - **`01/11/2026` — Dynamo Makhachkala `0 - 3` Rostov** : rouge de `Makhamadzhonov` à la `14e`.
 - **`16/08/2026` — Krylya Sovetov `1 - 4` Dynamo Makhachkala** : victoire à Samara.
+- **`04/12/2026` — Dynamo Makhachkala `1 - 2` Krylya Sovetov Samara (après match)** : pause `1 - 1`, en `4-2-3-1`, ballon `50 %` ; tirs `10 - 10`, cadrés `4 - 4`, buts attendus `0,96 - 1,38`, corners `7 - 3` (domicile - extérieur) ; buts : `6e` Miro, `24e` Kirill Stolbov, `77e` Mihajlo Banjac.

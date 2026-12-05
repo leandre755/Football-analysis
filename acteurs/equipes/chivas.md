@@ -14,3 +14,4 @@
 ## Journal des matchs marquants
 - **`30/11/2026` — Chivas `4 - 1` Pachuca** : score flatteur (`1.57` contre `2.52` attendu), `Rangel` `+1.38`.
 - **`27/11/2026` — Pachuca `2 - 1` Chivas** : sans avant-centre au départ, `7` tirs seulement.
+- **`04/12/2026` — Monterrey `0 - 0` Chivas (après match)** : pause `0 - 0`, en `3-4-2-1`, ballon `50 %` ; tirs `17 - 17`, cadrés `5 - 5`, buts attendus `0,95 - 1,41`, corners `6 - 5` (domicile - extérieur) ; buts : aucun but. À retenir : match aller fermé, très peu d'occasions avant la pause.

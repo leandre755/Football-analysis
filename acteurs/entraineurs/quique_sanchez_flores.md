@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`27–28/11/2026` — Real Madrid – Alavés** : annonce en conférence de presse un plan ultra-fermé en `5-3-2`, met `Boyé` sur le banc, et mène `0 - 1` à la `44e` minute avec `25 %` de possession et un réalisme clinique (`1` tir cadré, `1` but).
+- **`04/12/2026` — Deportivo Alavés `2 - 2` Espanyol (après match)** : `Deportivo Alavés` en `4-4-2` ; `9` des `9` titulaires annoncés sûrs par la fiche d'avant-match débutent.

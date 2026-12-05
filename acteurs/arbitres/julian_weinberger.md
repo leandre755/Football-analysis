@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`04/12/2026` — Altach – Salzburg** (`evaluations/vendredi_2026_12_04_prematch_v1/20_altach_vs_salzburg.md`).
+- **`04/12/2026` — Altach `1 - 6` Salzburg (après match)** : jaunes `1 - 1`, fautes `8 - 7`, expulsions `0`, penalties tirés `3` (domicile - extérieur).

@@ -14,3 +14,4 @@
 ## Journal des matchs marquants
 - **`29/11/2026` — Viking `7 - 2` Vålerenga** : `4 - 0` à la pause, `18` corners obtenus, relâchement défensif dans le temps additionnel (`90+2`, `90+4`).
 - **`21/11/2026` — Tromsø `3 - 2` Viking** : mené `0 - 3` à la `58e`, revient à `2 - 3` (`88e`, `90+4`).
+- **`04/12/2026` — Molde `3 - 5` Viking (après match)** : pause `2 - 2`, en `4-4-2`, ballon `37 %` ; tirs `21 - 18`, cadrés `6 - 7`, buts attendus `1,75 - 1,82`, corners `7 - 4` (domicile - extérieur) ; buts : `14e` Peter Christiansen, `26e` Oskar Spiten-Nysæter, `40e` Mads Myklebust (contre son camp), `45e+1` Daniel Daga, `51e` Henrik Heggheim, `59e` Zlatko Tripić, `74e` Oskar Spiten-Nysæter, `90e` Veton Berisha.

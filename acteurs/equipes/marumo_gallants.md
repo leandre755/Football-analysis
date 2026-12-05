@@ -15,3 +15,4 @@
 ## Journal des matchs marquants
 - **`29/11/2026` — Marumo `0 - 1` Richards Bay** : domine (`0.95` contre `0.32` buts attendus) et perd sur un but à la `67e`.
 - **`30/10/2026` — Marumo `3 - 2` Siwelele** : première victoire de la saison, doublé de `Sihlali`.
+- **`04/12/2026` — Marumo Gallants `1 - 0` Chippa United (après match)** : pause `0 - 0`, en `4-1-4-1`, ballon `55 %` ; tirs `15 - 5`, cadrés `4 - 2`, buts attendus `1,74 - 0,17`, corners `2 - 4` (domicile - extérieur) ; buts : `90e+1` Thabiso Kutumela (penalty).

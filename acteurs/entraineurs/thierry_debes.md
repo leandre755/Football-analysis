@@ -9,4 +9,4 @@
 - Ses entrants pèsent : renversement contre Grenoble (`Sebas` passeur, `Rajot` buteur) ; à l'extérieur, ses remplaçants ont marqué `2` buts, contre `2` pour les remplaçants adverses (au `20/11/2026`)
 
 ## Journal des matchs marquants
-- Aucun match marquant isolé à ce jour.
+- **`04/12/2026` — Boulogne `4 - 3` Pau (après match)** : `Pau` en `5-3-2` ; `6` des `6` titulaires annoncés sûrs par la fiche d'avant-match débutent.

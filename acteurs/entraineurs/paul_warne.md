@@ -17,3 +17,4 @@
 - **`28/11/2026` — Milton Keynes Dons – Notts County (`M-1`)** : Troisième reconduction à `11/11` et coaching très tardif sans parvenir à débloquer le match.
 - **`01/12/2026` — Bradford City – Milton Keynes Dons (`H-1`)** : Remplace `Will Dennis` par `Craig MacGillivray` dans les buts, mais maintient ses `10` joueurs de champ sans aucune rotation.
 - **`04/12/2026 (avant-match)` — Wycombe Wanderers – Milton Keynes Dons (FA Cup)** : le `3-1-4-2` de la dernière composition de championnat ne confirme pas le système de coupe ; les choix de rotation et de gardien restent inconnus.
+- **`04/12/2026` — Wycombe Wanderers `0 - 2` Milton Keynes Dons (après match)** : `Milton Keynes Dons` en `3-1-4-2`.

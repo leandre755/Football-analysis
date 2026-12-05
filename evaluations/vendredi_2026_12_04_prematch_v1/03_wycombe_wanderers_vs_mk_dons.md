@@ -113,4 +113,4 @@ Je ne peux pas attribuer un décompte honnête sur dix rencontres comparables av
 3. **Lisibilité causale** : l’hypothèse à très faible confiance est que les deux équipes marquent (`Note B 4.0/10`) ; l’issue et les scores exacts restent ouverts.
 4. **Facteur qui ferait changer l’analyse** : les onze officiels, les gardiens et les créateurs alignés ; réécriture obligatoire si la rotation change le mécanisme.
 
-[GPT-6 — Codex]
+[GPT-6-Luna (High) — Codex]

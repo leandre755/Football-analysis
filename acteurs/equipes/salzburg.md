@@ -14,3 +14,4 @@
 ## Journal des matchs marquants
 - **`22/11/2026` — Austria Vienne `1 - 0` Salzburg** : penalty de `Konaté` raté, seule défaite de la saison.
 - **`25/10/2026` — LASK `1 - 3` Salzburg** : triplé de `Tabaković`.
+- **`04/12/2026` — Altach `1 - 6` Salzburg (après match)** : pause `1 - 4`, en `4-2-3-1`, ballon `51 %` ; tirs `8 - 22`, cadrés `4 - 12`, buts attendus `1,90 - 3,02`, corners `3 - 6` (domicile - extérieur) ; buts : `3e` Karim Konaté, `9e` Patrick Greil (penalty), `19e` Yorbe Vertessen, `23e` Bartosz Mazurek, `37e` Dejan Stojanović (contre son camp), `58e` Bartosz Mazurek, `89e` Nikolas Veratschnig (penalty).

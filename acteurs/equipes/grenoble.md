@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`06/11/2026` — Grenoble `3 - 2` Reims** : victoire en subissant après la pause (`2` tirs contre `11`).
+- **`04/12/2026` — Grenoble `1 - 2` Guingamp (après match)** : pause `1 - 2`, en `4-2-3-1`, ballon `54 %` ; tirs `16 - 13`, cadrés `5 - 4`, buts attendus `1,17 - 0,82`, corners `5 - 6` (domicile - extérieur) ; buts : `30e` Jean-Guy Akpa Akpro, `39e` Teddy Averlant, `45e+1` Donatien Gomis.

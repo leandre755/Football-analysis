@@ -9,4 +9,4 @@
 - Impact de ses remplaçants non mesuré dans nos données (au `04/12/2026`)
 
 ## Journal des matchs marquants
-- Aucun match marquant isolé à ce jour.
+- **`04/12/2026` — Zagłębie Lubin `1 - 0` Wisła Kraków (après match)** : `Zagłębie Lubin` en `3-4-2-1` ; `6` des `9` titulaires annoncés sûrs par la fiche d'avant-match débutent (sur le banc : `Igor Orlikowski`, `Sebastian Kerk`, `Damian Dąbrowski`).

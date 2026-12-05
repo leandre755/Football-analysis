@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`29/11/2026` — Kawasaki `1 - 2` Gamba** : équipe changée, mené après la pause.
+- **`04/12/2026` — FC Tokyo `1 - 0` Kawasaki Frontale (après match)** : `Kawasaki Frontale` en `4-2-3-1` ; `3` des `3` titulaires annoncés sûrs par la fiche d'avant-match débutent.

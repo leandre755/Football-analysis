@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`04/12/2026 (avant-match)` — Wycombe Wanderers – Milton Keynes Dons (FA Cup)** : le profil agrégé ne fournit pas les déclencheurs réels de ses fautes ou sanctions ; aucun seuil disciplinaire n’est inféré.
+- **`04/12/2026` — Wycombe Wanderers `0 - 2` Milton Keynes Dons (après match)** : expulsions `0`, penalties tirés `0` (domicile - extérieur).

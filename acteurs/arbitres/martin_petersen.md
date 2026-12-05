@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`04/12/2026` — Arminia – Dresde** : désigné.
+- **`04/12/2026` — Arminia Bielefeld `0 - 0` Dynamo Dresden (après match)** : jaunes `1 - 1`, fautes `10 - 9`, expulsions `0`, penalties tirés `0` (domicile - extérieur).

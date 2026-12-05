@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`16/08/2026` — Tirol `0 - 3` Salzburg** : buteur à la `15e`.
+- **`04/12/2026` — Altach `1 - 6` Salzburg (après match)** : but à la `3e`.

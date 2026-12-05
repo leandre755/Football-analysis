@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`27/11/2026` — Al Kholood `2 - 1` Al Khaleej** : retour d'`Utkus` et de `Cissé`.
+- **`04/12/2026` — Neom SC `1 - 3` Al Kholood (après match)** : `Al Kholood` en `4-3-3`.

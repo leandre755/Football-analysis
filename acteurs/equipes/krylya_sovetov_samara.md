@@ -15,3 +15,4 @@
 ## Journal des matchs marquants
 - **`29/10/2026` — Krylya Sovetov `2 - 0` Dynamo Makhachkala (coupe)**.
 - **`20/11/2026` — Rostov `3 - 0` Krylya Sovetov** : score plus lourd que le jeu (`1.13` contre `0.69` buts attendus).
+- **`04/12/2026` — Dynamo Makhachkala `1 - 2` Krylya Sovetov Samara (après match)** : pause `1 - 1`, en `4-2-3-1`, ballon `50 %` ; tirs `10 - 10`, cadrés `4 - 4`, buts attendus `0,96 - 1,38`, corners `7 - 3` (domicile - extérieur) ; buts : `6e` Miro, `24e` Kirill Stolbov, `77e` Mihajlo Banjac.

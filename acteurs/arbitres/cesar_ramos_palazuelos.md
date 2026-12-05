@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`04/12/2026` — Désignation Monterrey – Chivas (demi-finale aller)**.
+- **`04/12/2026` — Monterrey `0 - 0` Chivas (après match)** : jaunes `3 - 2`, fautes `14 - 13`, expulsions `0`, penalties tirés `0` (domicile - extérieur).

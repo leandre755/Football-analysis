@@ -9,4 +9,4 @@
 - Marque au-dessus de ses occasions (au `20/11/2026`)
 
 ## Journal des matchs marquants
-- Aucun match marquant isolé à ce jour.
+- **`04/12/2026` — Clermont Foot `0 - 3` Metz (après match)** : but à la `30e` sur penalty.

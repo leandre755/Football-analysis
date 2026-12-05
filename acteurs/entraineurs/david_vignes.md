@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`16/10/2026` — Laval `3 - 3` Clermont** : ses entrants (`Kanté` doublé) arrachent le nul.
+- **`04/12/2026` — Annecy FC `3 - 3` Laval (après match)** : `Laval` en `4-2-3-1` ; `5` des `5` titulaires annoncés sûrs par la fiche d'avant-match débutent.

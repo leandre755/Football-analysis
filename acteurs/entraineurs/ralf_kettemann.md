@@ -9,4 +9,4 @@
 - Ses remplaçants ont marqué `1` but sur la saison, contre `2` pour les remplaçants adverses (au `28/11/2026`)
 
 ## Journal des matchs marquants
-- Aucun match marquant isolé à ce jour.
+- **`04/12/2026` — Bayern München `1 - 0` Paderborn (après match)** : `Paderborn` en `3-4-2-1` ; `5` des `7` titulaires annoncés sûrs par la fiche d'avant-match débutent (pas sur la feuille de match : `Raphael Obermair` ; sur le banc : `Steffen Tigges`).

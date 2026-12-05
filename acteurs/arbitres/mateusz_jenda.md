@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`04/12/2026` — Wieczysta – Korona** : désigné.
+- **`04/12/2026` — Wieczysta Kraków `2 - 3` Korona Kielce (après match)** : jaunes `4 - 2`, fautes `18 - 10`, expulsions `0`, penalties tirés `0` (domicile - extérieur).

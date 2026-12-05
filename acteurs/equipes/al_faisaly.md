@@ -15,3 +15,4 @@
 ## Journal des matchs marquants
 - **`26/11/2026` — Al-Faisaly `2 - 2` Al Diriyah** : mené `0 - 2` à la pause, revient par `Alexandre Mendy` (`71e`) et `Bongonda` (`89e`).
 - **`27/10/2026` — Abha `0 - 1` Al-Faisaly** : victoire chanceuse (`0.95` contre `1.68` buts attendus, `11` corners concédés).
+- **`04/12/2026` — Al Ahli `2 - 1` Al-Faisaly (après match)** : pause `2 - 0`, en `4-4-2`, ballon `56 %` ; tirs `15 - 9`, cadrés `5 - 3`, buts attendus `2,96 - 1,05`, corners `6 - 6` (domicile - extérieur) ; buts : `21e` Ivan Toney (penalty), `24e` Ivan Toney (penalty), `80e` Alexandre Mendy.

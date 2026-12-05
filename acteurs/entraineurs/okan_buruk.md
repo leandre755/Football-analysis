@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`21/11/2026` — Galatasaray `2 - 1` Samsunspor** : onze remanié trois jours avant Aston Villa.
+- **`04/12/2026` — Galatasaray `3 - 2` Rizespor (après match)** : `Galatasaray` en `4-2-3-1` ; `4` des `4` titulaires annoncés sûrs par la fiche d'avant-match débutent.

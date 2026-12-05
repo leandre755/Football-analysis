@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`29/11/2026` — Legia `2 - 0` Wieczysta** : titulaire, sorti à la `69e`.
+- **`04/12/2026` — Wieczysta Kraków `2 - 3` Korona Kielce (après match)** : but à la `24e` ; but à la `31e`.

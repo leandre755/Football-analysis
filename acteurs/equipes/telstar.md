@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`21/11/2026` — Telstar `1 - 3` PEC Zwolle** : `1 - 2` à la pause, `15` tirs après la pause sans égaliser.
+- **`04/12/2026` — Telstar `1 - 1` FC Groningen (après match)** : pause `0 - 1`, en `3-4-2-1`, ballon `42 %` ; tirs `7 - 21`, cadrés `3 - 8`, buts attendus `0,93 - 1,96`, corners `3 - 5` (domicile - extérieur) ; buts : `32e` Brynjólfur Willumsson, `76e` Rui Mendes.

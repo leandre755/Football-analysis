@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - `29/11/2026`, Salzburg `1 - 1` LASK : ouvre le score (`69e`).
+- **`04/12/2026` — Altach `1 - 6` Salzburg (après match)** : but à la `23e` ; but à la `58e`.

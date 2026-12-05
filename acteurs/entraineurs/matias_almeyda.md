@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`26/11/2026` — Monterrey `0 - 0` América** : match joué à dix depuis la `11e` (rouge de `Chávez`).
+- **`04/12/2026` — Monterrey `0 - 0` Chivas (après match)** : `Monterrey` en `3-4-2-1`.

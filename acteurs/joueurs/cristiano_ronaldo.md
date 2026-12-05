@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`29/10/2026` — Al Nassr `5 - 3` Al Kholood** : triplé (`66e`, `72e`, `81e`).
+- **`04/12/2026` — Al Nassr FC `1 - 0` Al Qadsiah (après match)** : but à la `61e`.

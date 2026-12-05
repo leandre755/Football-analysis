@@ -9,4 +9,4 @@
 - À l'extérieur, ses remplaçants ont marqué `2` buts, contre `1` pour les remplaçants adverses (au `07/11/2026`)
 
 ## Journal des matchs marquants
-- Aucun match marquant isolé à ce jour.
+- **`04/12/2026` — Montpellier `1 - 1` Nantes (après match)** : `Nantes` en `3-4-1-2` ; `5` des `5` titulaires annoncés sûrs par la fiche d'avant-match débutent.

@@ -9,4 +9,4 @@
 - Ses remplaçants n'ont marqué aucun but à domicile, les remplaçants adverses non plus (au `06/11/2026`)
 
 ## Journal des matchs marquants
-- Aucun match marquant isolé à ce jour.
+- **`04/12/2026` — Boulogne `4 - 3` Pau (après match)** : `Boulogne` en `5-3-2` ; `7` des `7` titulaires annoncés sûrs par la fiche d'avant-match débutent.

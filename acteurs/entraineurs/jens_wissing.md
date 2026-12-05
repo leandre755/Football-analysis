@@ -12,3 +12,4 @@
 
 ## Journal des matchs marquants
 - **`27/11/2026` — Al Ittihad `1 - 0` NEOM** : dit que le match d'Asie contre Pakhtakor a pesé sur la préparation.
+- **`04/12/2026` — Al Khaleej `2 - 2` Al Ittihad (après match)** : `Al Ittihad` en `4-2-3-1` ; `3` des `3` titulaires annoncés sûrs par la fiche d'avant-match débutent.

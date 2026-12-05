@@ -14,3 +14,4 @@
 ## Journal des matchs marquants
 - **`08/08/2026` — FC Tokyo `1 - 5` Machida** : seule défaite à domicile, rouge à la `37e`.
 - **`25/10/2026` — FC Tokyo `6 - 0` Mito** : `5` buts après la pause.
+- **`04/12/2026` — FC Tokyo `1 - 0` Kawasaki Frontale (après match)** : pause `1 - 0`, en `4-4-2`, ballon `42 %` ; tirs `15 - 13`, cadrés `4 - 3`, buts attendus `2,29 - 1,05`, corners `8 - 7` (domicile - extérieur) ; buts : `45e` Motoki Nagakura. À retenir : domine avant la pause, puis le match se ferme.

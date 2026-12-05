@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`27/11/2026` — Rizespor `3 - 2` Kasımpaşa** : entrants décisifs en fin de match (`Bulut` `81e`, `Borrelli` `90+1`).
+- **`04/12/2026` — Galatasaray `3 - 2` Rizespor (après match)** : `Rizespor` en `4-1-4-1`.

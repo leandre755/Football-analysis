@@ -9,4 +9,4 @@
 - Ses remplaçants ont marqué `2` buts à domicile, contre `2` pour les remplaçants adverses (au `28/11/2026`)
 
 ## Journal des matchs marquants
-- Aucun match marquant isolé à ce jour.
+- **`04/12/2026` — Bayern München `1 - 0` Paderborn (après match)** : `Bayern München` en `4-2-3-1` ; `4` des `5` titulaires annoncés sûrs par la fiche d'avant-match débutent (sur le banc : `Luis Díaz`).

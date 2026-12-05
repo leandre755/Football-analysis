@@ -16,3 +16,4 @@
 ## Journal des matchs marquants
 - **`28/11/2026` — Wycombe Wanderers – Bradford City (`M-1`)** : Équipe gardée conquérante à `10` contre `11` après la `38e`, récompensée à la `90+5e`.
 - **`04/12/2026 (avant-match)` — Wycombe Wanderers – Milton Keynes Dons (FA Cup)** : la source ne fournit que son dernier onze de League One (`4-2-3-1`), pas une composition de coupe ; la politique de rotation et le choix du gardien restent inconnus.
+- **`04/12/2026` — Wycombe Wanderers `0 - 2` Milton Keynes Dons (après match)** : `Wycombe Wanderers` en `4-2-3-1`.

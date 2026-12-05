@@ -14,3 +14,4 @@
 ## Journal des matchs marquants
 - **`29/11/2026` — América `0 - 2` Monterrey** : deux penalties tardifs (`Orellano` `70e`, `Djurdjevic` `82e`).
 - **`25/10/2026` — Monterrey `0 - 1` Chivas** : `1.85` contre `1.77` attendu, penalty manqué par `Ocampos` à la `19e`, `Rangel` noté `9.2`.
+- **`04/12/2026` — Monterrey `0 - 0` Chivas (après match)** : pause `0 - 0`, en `3-4-2-1`, ballon `50 %` ; tirs `17 - 17`, cadrés `5 - 5`, buts attendus `0,95 - 1,41`, corners `6 - 5` (domicile - extérieur) ; buts : aucun but. À retenir : match aller fermé, très peu d'occasions avant la pause.

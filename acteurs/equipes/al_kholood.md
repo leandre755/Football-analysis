@@ -15,3 +15,4 @@
 ## Journal des matchs marquants
 - **`27/11/2026` — Al Kholood `2 - 1` Al Khaleej** : retour d'`Utkus` et de `Cissé`, `2.27` contre `1.10` buts attendus.
 - **`09/10/2026` — Al Kholood `0 - 5` Al Qadsiah** : sans `Utkus`, `5.48` buts attendus concédés.
+- **`04/12/2026` — Neom SC `1 - 3` Al Kholood (après match)** : pause `0 - 1`, en `4-3-3`, ballon `36 %` ; tirs `19 - 13`, cadrés `6 - 7`, buts attendus `1,79 - 2,48`, corners `7 - 3` (domicile - extérieur) ; buts : `37e` Julien Domingues, `62e` Abdulaziz Al Othman, `65e` Loic Essomba, `68e` Julien Domingues.

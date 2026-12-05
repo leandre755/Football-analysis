@@ -9,4 +9,4 @@
 - À domicile, ses remplaçants n'ont marqué aucun but, contre `4` pour les remplaçants adverses (au `06/11/2026`)
 
 ## Journal des matchs marquants
-- Aucun match marquant isolé à ce jour.
+- **`04/12/2026` — Grenoble `1 - 2` Guingamp (après match)** : `Grenoble` en `4-2-3-1` ; `4` des `4` titulaires annoncés sûrs par la fiche d'avant-match débutent.

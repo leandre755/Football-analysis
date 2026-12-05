@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`25–28/11/2026` — PSG `2 - 2` Roma → PSG – Lorient** : ménage `Marquinhos` (`0'`), `Lucas Hernández` (`11'`), `Mika Godts` (`23'`), `Ousmane Dembélé` (`31'`) et `Warren Zaïre-Emery` (`31'`) contre la Roma pour les titulariser tous ensemble frais trois jours plus tard contre Lorient.
+- **`04/12/2026` — Toulouse `0 - 2` Paris Saint-Germain (après match)** : `Paris Saint-Germain` en `4-2-3-1` ; `6` des `11` titulaires annoncés sûrs par la fiche d'avant-match débutent (sur le banc : `Achraf Hakimi`, `Willian Pacho`, `Lucas Hernández`, `Maghnes Akliouche` ; blessé : `Fabián Ruiz`).

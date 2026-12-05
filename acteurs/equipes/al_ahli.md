@@ -17,3 +17,4 @@
 - **`30/10/2026` — Al Shabab `6 - 1` Al Ahli** : gardien `Al Sanbi` expulsé à la `22e`.
 - **`20/11/2026` — Al Ahli `3 - 1` Al Nassr** : mené par `Ronaldo` (`14e`), qui rate ensuite un penalty (`18e`).
 - **`28/11/2026` — Al Ahli `3 - 1` Al-Taawoun** : mené à la `39e`, renverse ; `10` corners à `4`.
+- **`04/12/2026` — Al Ahli `2 - 1` Al-Faisaly (après match)** : pause `2 - 0`, en `4-3-3`, ballon `44 %` ; tirs `15 - 9`, cadrés `5 - 3`, buts attendus `2,96 - 1,05`, corners `6 - 6` (domicile - extérieur) ; buts : `21e` Ivan Toney (penalty), `24e` Ivan Toney (penalty), `80e` Alexandre Mendy. À retenir : deux penalties de `Toney` avant la pause, puis gestion.

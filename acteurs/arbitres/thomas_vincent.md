@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`04/12/2026` — Dijon – Sochaux**.
+- **`04/12/2026` — Dijon `0 - 0` Sochaux (après match)** : jaunes `0 - 2`, fautes `11 - 11`, expulsions `0`, penalties tirés `0` (domicile - extérieur).
