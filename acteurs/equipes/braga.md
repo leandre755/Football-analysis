@@ -11,6 +11,7 @@
 - **`2` indisponibles confirmés à `H-1` (`30/11/2026`)** : le milieu `Carvalho` (`8` titularisations) et `Sikou Niakaté` — en l'absence de `Niakaté`, la défense est passée à quatre (`Víctor Gómez – Barišić – Lagerbielke – Diogo Travassos`) avec `Moutinho – Gorby` devant. (À ne pas confondre avec l'entraîneur `Franclim Carvalho`, lui bien présent sur le banc.)
 
 ## Journal des matchs marquants
+- **`05/12/2026` (après match) — Braga `3 - 2` Arouca** : doublé de `Gabri Martínez` (`17e`, `35e`), `Trezza` (`26e`), `Gabriel Silva` (`79e`), `Barbero` (`85e`) ; `17` tirs à `13`, `2.07` contre `1.95` attendus, corners `7 - 2` dont `6 - 0` en `1re` MT. `Arruabarrena` noté `4.8` après une série de matchs positifs. Braga menait `2 - 1` à la pause et a gagné la `2e` période `1 - 1`.
 - **`30/11/2026` — Casa Pia AC `1 - 1` Braga (`1 - 0` MT)** : `10/11` titulaires reconduits `96` h après KuPS (`4 - 0`), baisse nette derrière et devant, penalty manqué par `Horta` (`52e`), `Travassos` expulsé (`69e`), égalisation tardive de `Lagerbielke` (`90e`).
 - **`08/11/2026` — Rio Ave `0 - 1` Braga (`0 - 0` MT)** : `3` grosses occasions à `0`, `8 - 0` aux corners, verrouille la `1re` période avant de frapper après la pause.
 - **`01/11/2026` — Braga `3 - 0` Famalicão (`0 - 0` MT)** : `3` grosses occasions à `0`, `7 - 1` aux corners, `3` buts inscrits en `2e` mi-temps.

@@ -1,30 +1,30 @@
 # Session Handoff
 
 ## 🎯 Functional Outcome & Task Reality
-- **Requested Task**: analyser de façon rigoureuse les `7` matchs du pack `pack_05_12_2026_7_matchs_complet`, après être reparti de la branche `main`.
-- **Functional Status**: `7` fiches pré-match complètes (`01` à `07`) et `1` synthèse de campagne livrées dans `evaluations/samedi_2026_12_05_prematch_v3/`, avec `acteurs/` enrichie et `.GCC/` synchronisé.
-- **Behavioral Proof**: `7 / 7` matchs `ÉLIGIBLES` ; bilans de terrain recalculés depuis les records bruts sans divergence ; `2` planches manquantes régénérées et conformes aux boussoles du pack ; `58 passed` sur `pytest tests/unit` ; `198` liens relatifs, `0` cassé.
+- **Requested Task**: analyser de façon rigoureuse les `7` matchs du pack `pack_05_12_2026_7_matchs_complet`, puis reverse-analyser leurs résultats réels.
+- **Functional Status**: `7` fiches pré-match + `1` synthèse livrées (`evaluations/samedi_2026_12_05_prematch_v3/`), puis `7` fiches reverse + `1` synthèse (`evaluations/reverse_analyse_samedi_2026_12_05/`).
+- **Behavioral Proof**: prédictions causales `4 / 7` (`57 %`) contre `70 %` annoncés en moyenne ; mi-temps exactes `2 / 7` ; scores finaux exacts `0 / 7` ; orientation finale `5 / 7` ; `58 passed` sur `pytest tests/unit` avant la reverse.
 
 ## ⚡ Technical Diffs / Atomic Modifications
-- **Branche**: `analysis/prematch-05-12-7-matchs`, créée depuis `main` (`main` à jour avec `origin/main`). Les modifications préexistantes de `.GCC/main.md` et `.GCC/resume.md` (autres agents) sont conservées dans le commit de la campagne.
-- **Livrables**: `evaluations/samedi_2026_12_05_prematch_v3/` (`7` fiches + `SYNTHESE_PREMATCH_7_MATCHS_SAMEDI_05_12_2026.md` + `MANIFEST_COLLECTE.md` + `data_prematch/` + `planches/` + `players_to_watch/`).
-- **Planches ajoutées**: `7` `*_06_boussole_scores.png` et `7` `*_07_indice_niveau.png` régénérées depuis les records (`score_distribution_visual.py`, `match_index_visual.py`).
-- **Mémoire**: `acteurs/equipes/` (`10` nouvelles fiches : paris_fc, lecce, brentford, manchester_city, celta_vigo, tenerife, eldense, fortuna_sittard, pec_zwolle, arouca ; `4` mises à jour : fc_barcelona, napoli, braga, le_mans_fc), `acteurs/arbitres/` (`6` nouvelles : zufferli, gillett, sanchez_martinez, lax_franco, teuben, pinheiro ; `1` mise à jour : dechepy), `acteurs/entraineurs/` (`4` : rosenior, maresca, flick, videira), `acteurs/joueurs/` (`3` : sinayoko, dame_gueye, hojlund).
-- **GCC**: `main.md` (décision de campagne ajoutée), `branches/test.md` (Run 90), `resume.md` (ce fichier).
+- **Branche**: `analysis/prematch-05-12-7-matchs`, construite depuis `main`.
+- **Pré-match**: `evaluations/samedi_2026_12_05_prematch_v3/` (`7` fiches + `SYNTHESE_PREMATCH_7_MATCHS_SAMEDI_05_12_2026.md` + `00_calendrier_verifie.md` + données et planches du pack, dont `14` PNG régénérés).
+- **Reverse**: `evaluations/reverse_analyse_samedi_2026_12_05/` (`7` fiches + synthèse).
+- **Méthode**: `methode/07` (`Cause n°19`, `164` rencontres auditées, campagne `13`), `methode/01` et `03` (règle d'écriture du chiffre), `AGENTS.md` et `CLAUDE.md` (puce *Every Statistic Carries Its Cause*).
+- **Mémoire**: `acteurs/` (`9` fiches équipe mises à jour après match, `1` joueur créé : `Kocik`).
 
 ## 🛠️ Static Codebase Health
 - **Verification Command Run**: `.venv\Scripts\python.exe -m pytest tests/unit -q`.
-- **Linter/Compiler Status**: `58 passed` en `14.66 s` ; aucun fichier de code modifié cette session (seuls des livrables Markdown/PNG et `acteurs/`).
+- **Linter/Compiler Status**: `58 passed` ; aucun fichier de code modifié cette session.
 
 ## 🚧 Unfinished Work & Technical Failures
-- **Relecture indépendante `Verrou 3`**: terminée sur les `7` fiches et la synthèse (sous-agent non auteur, sources brutes uniquement) : `37` défauts relevés sur environ `550` chiffres contrôlés, `100 %` corrigés (détail dans `branches/test.md`, Run 90).
-- **Compositions officielles `H-1`**: `null` dans le pack (collecte avant les onze, bancs vides). Les fiches analysent les onze attendus, jamais présentés comme officiels.
-- **Presse locale inexploitable** sur `02`, `05` et `07` (`null` assumé).
-- **Limites**: pas de cotes ni de conseils de pari (Branche A pure) ; aucune garantie sur les scores exacts (Notes A entre `3.5` et `5.0`) ; les rangs d'adversaires du pack peuvent refléter une table partielle et sont signalés comme tels.
+- **Recalibrage de la `Note B`**: non fait volontairement (une seule soirée ; règle des `>= 3` cas, `methode/05`). À suivre sur les prochaines campagnes.
+- **`Braga – Arouca`**: lu à la `93e` (`3 - 2`), non marqué terminé par la source lors de la lecture.
+- **Compositions `H-1`**: les onze réels ont parfois différé des onze attendus du pack (`Tenerife`, `Eldense`, `City`, `Braga`) : les fiches pré-match l'avaient signalé comme incertain et n'ont pas été réécrites.
+- **Limites**: `0` cote (Branche A), `0` garantie sur les scores exacts.
 
 ## 👉 Handover Directives for the Next Agent
-1. **Target File**: `evaluations/samedi_2026_12_05_prematch_v3/SYNTHESE_PREMATCH_7_MATCHS_SAMEDI_05_12_2026.md`.
-2. **Immediate Action**: après les matchs du `05/12`, lancer la reverse-analyse des `7` fiches (scores `MT`/`Fin`, prédictions causales, pistes appliquées) dans `evaluations/reverse_analyse_samedi_2026_12_05/`, en vérifiant chaque palier de `Note B` contre la réussite réelle.
+1. **Target File**: `evaluations/reverse_analyse_samedi_2026_12_05/SYNTHESE_REVERSE_ANALYSE_7_MATCHS_SAMEDI_05_12.md`.
+2. **Immediate Action**: nourrir les prochaines campagnes avec la `Cause n°19` (moteur d'une série avant usage) et surveiller le palier `7.0` de la `Note B` ; ne recalibrer qu'avec `>= 3` cas convergents.
 3. **Verification Command**: `.venv\Scripts\python.exe -m pytest tests/unit -q`, puis relecture indépendante après la dernière modification.
 
 `[SubQ Savant 1.4 Free — OpenCode]`

@@ -13,4 +13,5 @@
 - **`72` h après un match de Coupe gagné contre Twente** (`02/12`).
 
 ## Journal des matchs marquants
+- **`05/12/2026` (après match) — Fortuna Sittard `0 - 0` PEC Zwolle** : `15` tirs à `13`, `1.38` contre `0.56` attendus, `6 - 8` aux corners (`14` au total, la prédiction de volume a tenu) ; `0` but malgré `1.38` attendu et un `Schendelaar` décisif (`xGOT` adverse `0.99` sur `0.56` attendu). La `2e` mi-temps est restée `0 - 0` malgré le profil de la saison (`4 : 8` après le repos).
 - **`05/12/2026` — Fortuna vs PEC Zwolle (analyse pré-match)** : `23` points malgré le `xGA` le plus élevé de la fiche. Reçoit un PEC frais (`148` h) et invaincu depuis `6` matchs.

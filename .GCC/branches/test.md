@@ -1396,3 +1396,14 @@
 - **Contrôle**: `.venv\Scripts\python.exe -m pytest tests/unit -q` → `58 passed` ; `198` liens relatifs, `0` cassé.
 - **Limites**: compositions officielles `null` (pack avant les onze, bancs vides) ; presse inexploitable sur `02`, `05` et `07` ; `0` cote et `0` conseil de pari (Branche A).
 `[SubQ Savant 1.4 Free — OpenCode]`
+
+### Run 91: reverse-analyse des `7` matchs du `05/12/2026`
+- **Date**: 2026-12-05
+- **Livré**: `evaluations/reverse_analyse_samedi_2026_12_05/` : `7` fiches reverse (`01` à `07`) + `SYNTHESE_REVERSE_ANALYSE_7_MATCHS_SAMEDI_05_12.md` ; `methode/07` (`164` rencontres auditées, campagne `13` ajoutée, `Cause n°19` enrichie de `3` confirmations) ; `acteurs/` (`8` fiches équipe mises à jour après match, `1` fiche joueur créée : `Nicolas Kocik`).
+- **Données (FotMob après match, Branch A)**: scores finaux, mi-temps reconstituées sur les événements, carte des tirs complète (`xG` et `xGOT` par équipe), corners et passes par période. `Braga – Arouca` lu à la `93e` (temps additionnel final) : `3 - 2`.
+- **Résultats**: `01` PFC `0 - 0` Le Mans ; `02` Napoli `0 - 1` Lecce ; `03` Brentford `1 - 1` City ; `04` Barça `4 - 1` Celta ; `05` Tenerife `1 - 1` Eldense ; `06` Fortuna `0 - 0` PEC ; `07` Braga `3 - 2` Arouca.
+- **Mesures**: prédictions causales `4 / 7` (`57 %`) contre `7.0 / 10` annoncés en moyenne ; mi-temps exactes `2 / 7` (`29 %`) ; scores finaux exacts `0 / 7` ; orientation finale `5 / 7` (`71 %`) ; orientation à la pause `2 / 7` (`29 %`).
+- **Défauts confirmés et documentés**: habitude prise pour un mécanisme (`Cause n°19`, `3` cas) ; gardien extrême dans les deux sens (`Cause n°5` : `Kocik 8.8`, `Falcone`, `Arruabarrena 4.8`) ; `Ligne 7` dépendante du scénario (`Cause n°23`).
+- **Non retenu**: recalibrer la `Note B` sur cette seule soirée (règle des `>= 3` cas au fil des campagnes, `methode/05`).
+- **Limites**: `1` soirée, `7` matchs ; compositions `H-1` réelles parfois différentes des onze attendus du pack ; `Braga – Arouca` non marqué terminé lors de la lecture.
+`[SubQ Savant 1.4 Free — OpenCode]`

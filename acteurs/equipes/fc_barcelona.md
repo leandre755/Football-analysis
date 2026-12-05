@@ -11,6 +11,7 @@
 - **Domination totale en déplacement en LaLiga (`novembre 2026`)** : `7` victoires en `7` voyages (`29` buts inscrits, `4,14` buts par déplacement), avec une puissance maximale lorsque le trio `Lamine Yamal` – `Raphinha` – `Pedri` démarre ensemble (`Ligne 6`, vérifié à Valence `0 - 5`, Séville `1 - 3` et La Corogne `1 - 5`).
 
 ## Journal des matchs marquants
+- **`05/12/2026` (après match) — Barcelona `4 - 1` Celta Vigo** : `Gavi` `42e`, double de `Raphinha` (`68e`, `81e`), `Gordon` `57e`, `Swedberg` `89e` ; `21` tirs à `8`, `3.33` contre `1.04` attendus, mais seulement `2 - 3` aux corners (l'avance précoce a éteint le siège par les ailes). `Fermín López` `8.5`.
 - **`25/11/2026` — Sabah FK `1 - 4` FC Barcelona** : Ouverture concédée sur transition adverse (`1,14` but attendu local) largement submergée par le volume offensif catalan (`4,13` buts attendus).
 - **`29/11/2026` — Deportivo La Coruña `1 - 5` FC Barcelona (`1 - 2` MT)** : Avec `Yamal` (`9,5`), `Raphinha` (`9,8`, triplé en `2e` MT) et `Pedri` (`8,8`) titulaires, Barcelone concède `3` grosses occasions en `1re` mi-temps (`1,15` attendu) tout en obtenant **`7` corners à `1`**, puis verrouille la `2e` période (`4` grosses occasions à `0`, `1,73` contre `0,17` attendu, `1` seul corner après le `1 - 3` de la `50e`) et inscrit `5` buts malgré les `7` arrêts de `Leo Román`.
 
