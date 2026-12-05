@@ -3,7 +3,7 @@
 ## 🎯 Functional Outcome & Task Reality
 - **Requested Task**: analyser de façon rigoureuse les `7` matchs du pack `pack_05_12_2026_7_matchs_complet`, puis reverse-analyser leurs résultats réels.
 - **Functional Status**: `7` fiches pré-match + `1` synthèse livrées (`evaluations/samedi_2026_12_05_prematch_v3/`), puis `7` fiches reverse + `1` synthèse (`evaluations/reverse_analyse_samedi_2026_12_05/`).
-- **Behavioral Proof**: prédictions causales `4 / 7` (`57 %`) contre `70 %` annoncés en moyenne ; mi-temps exactes `2 / 7` ; scores finaux exacts `0 / 7` ; orientation finale `5 / 7` ; `58 passed` sur `pytest tests/unit` avant la reverse.
+- **Behavioral Proof**: prédictions causales `4 / 7` (`57 %`) contre `70 %` annoncés en moyenne ; mi-temps exactes `2 / 7` ; scores finaux exacts `0 / 7` ; orientation finale `3 / 7` ; `58 passed` sur `pytest tests/unit` avant la reverse.
 
 ## ⚡ Technical Diffs / Atomic Modifications
 - **Branche**: `analysis/prematch-05-12-7-matchs`, construite depuis `main`.

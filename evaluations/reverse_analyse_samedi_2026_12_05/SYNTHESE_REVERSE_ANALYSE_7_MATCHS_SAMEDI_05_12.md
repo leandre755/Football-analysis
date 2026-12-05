@@ -19,7 +19,7 @@
 
 - **Prédictions causales** : `4 / 7` (`57 %`) pour une moyenne annoncée de `7.0 / 10` (`70 %`) : la `Note B` a surestimé d'environ `13` points. Palier unique concerné : `Lisible sous réserve` (`6.5`–`7.5`).
 - **Scores finaux exacts** : `0 / 7`. **Mi-temps exactes** : `2 / 7` (`29 %`, sous la base documentée de `43,5 %`).
-- **Orientation finale juste (1 / N / 2)** : `5 / 7` (`71 %`, au-dessus de la fréquence habituelle de `64 %`). **Orientation à la pause** : `2 / 7` (`29 %`).
+- **Orientation finale juste (1 / N / 2)** : `3 / 7` (`43 %`, sous la fréquence habituelle de `64 %`). **Orientation à la pause** : `2 / 7` (`29 %`).
 - **`Note A`** : toutes entre `3.5` et `5.0`, et `0` score final exact : la note basse a correctement annoncé la dispersion des scores, c'est la partie la plus fiable du système.
 - **Buteurs en dette / en surrégime** : `Højlund` (déjà `−1.4`) n'a pas marqué sur `2.86` attendus, `Sinayoko` (déjà `+1.8`) n'a pas marqué non plus : les deux retournent vers la moyenne, dans des sens opposés au score.
 
