@@ -14,3 +14,4 @@
 
 ## Journal des matchs marquants
 - **`05/12/2026` — Brentford vs Manchester City (analyse pré-match)** : `2e` avec `26` points, `72.5` h de repos après le `2 - 0` contre Leeds. Aucune absence annoncée dans le pack.
+- **`06/12/2026` — cause relue (Brentford `1 - 1` Manchester City, [reverse](../../evaluations/reverse_analyse_samedi_2026_12_05/03_reverse_brentford_vs_manchester_city.md))** : rotation trois jours après Leeds et avant Barcelone (`Foden`, `Doku`, `Gvardiol`, `Cherki` remplaçants) ; menant à la pause, City gère (`0,38` but attendu après la pause) et encaisse sur un dégagement de `Guéhi` dans `Rúben Dias` (`88e`). *Tendance* : erreurs défensives individuelles répétées, `1` victoire en `7` matchs de championnat, celui-ci compris.

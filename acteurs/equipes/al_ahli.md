@@ -18,3 +18,4 @@
 - **`20/11/2026` — Al Ahli `3 - 1` Al Nassr** : mené par `Ronaldo` (`14e`), qui rate ensuite un penalty (`18e`).
 - **`28/11/2026` — Al Ahli `3 - 1` Al-Taawoun** : mené à la `39e`, renverse ; `10` corners à `4`.
 - **`04/12/2026` — Al Ahli `2 - 1` Al-Faisaly (après match)** : pause `2 - 0`, en `4-3-3`, ballon `44 %` ; tirs `15 - 9`, cadrés `5 - 3`, buts attendus `2,96 - 1,05`, corners `6 - 6` (domicile - extérieur) ; buts : `21e` Ivan Toney (penalty), `24e` Ivan Toney (penalty), `80e` Alexandre Mendy. À retenir : deux penalties de `Toney` avant la pause, puis gestion.
+- **`06/12/2026` — cause relue (Al Ahli `2 - 1` Al-Faisaly, [reverse](../../evaluations/reverse_analyse_vendredi_2026_12_04/28_reverse_al_ahli_vs_al_faisaly.md))** : buts portés par `Toney` (`14` des `26` buts avant ce match, deux penalties ce soir, actions non décrites) ; menant `2 - 0` à la pause avant un match d'Asie, il gère la seconde mi-temps (`0,62` but attendu).

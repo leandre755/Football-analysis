@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - Aucun match marquant isolé à ce jour.
+- **`06/12/2026` — cause relue (Montpellier `1 - 1` Nantes, [reverse](../../evaluations/reverse_analyse_vendredi_2026_12_04/16_reverse_montpellier_vs_nantes.md))** : `7` arrêts (note `8,0`) ; il empêche Montpellier de passer devant après la pause.

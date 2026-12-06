@@ -15,3 +15,4 @@
 - **`23/11/2026` — Wieczysta `2 - 1` Motor Lublin** : premier match de `Zieliński`, victoire un peu chanceuse (`1.84` contre `2.27` buts attendus).
 - **`29/11/2026` — Legia `2 - 0` Wieczysta** : dominé (`0.28` contre `2.48`), `3-4-3` calqué sur Legia.
 - **`04/12/2026` — Wieczysta Kraków `2 - 3` Korona Kielce (après match)** : pause `2 - 1`, en `4-5-1`, ballon `43 %` ; tirs `7 - 23`, cadrés `3 - 6`, buts attendus `0,51 - 2,13`, corners `5 - 4` (domicile - extérieur) ; buts : `24e` Efthimios Koulouris, `29e` Dawid Błanik, `31e` Efthimios Koulouris, `71e` Camilo Mena, `87e` Camilo Mena.
+- **`06/12/2026` — cause relue (Wieczysta `2 - 3` Korona, [reverse](../../evaluations/reverse_analyse_vendredi_2026_12_04/22_reverse_wieczysta_krakow_vs_korona_kielce.md))** : ne sait pas garder une avance : devant à la pause, il recule et ne tire plus (déjà `3` buts encaissés après la pause à Piast).

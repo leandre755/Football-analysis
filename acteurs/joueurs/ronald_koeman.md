@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - Aucun match marquant isolé à ce jour.
+- **`06/12/2026` — cause relue (Telstar `1 - 1` Groningen, [reverse](../../evaluations/reverse_analyse_vendredi_2026_12_04/18_reverse_telstar_vs_fc_groningen.md))** : `7` arrêts, dont `Willumsson` à la `71e` et `van Bergen` deux fois en fin de match.

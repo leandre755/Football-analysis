@@ -2,7 +2,7 @@
 
 - **Compétition et coup d'envoi** : Premier League russe, vendredi `04/12/2026`, `16 h 30` UTC.
 - **Fiche figée avant le coup d'envoi** : [`24_dynamo_makhachkala_vs_krylya_sovetov.md`](../vendredi_2026_12_04_prematch_v1/24_dynamo_makhachkala_vs_krylya_sovetov.md) (aucune note ni prédiction modifiée après le coup d'envoi).
-- **Résultats bruts** : [`resultats_vendredi_04_12.json`](data_postmatch/resultats_vendredi_04_12.json) (match `5847249`, pages publiques FotMob).
+- **Sources du match** : premier relevé du `05/12` (`resultats_vendredi_04_12.json`, match `5847249`, retiré avec les données brutes de la campagne et lisible dans l'historique du dépôt), puis [page publique FotMob](https://www.fotmob.com/match/5847249) relue le `06/12`. Comptes rendus : [Sportmail, récit](https://sportmail.ru/news/football-rus-premier/72993991/), [Sportmail, réaction d'Evseev](https://sportmail.ru/news/football-rus-premier/72993995/).
 
 ---
 
@@ -19,17 +19,38 @@
 `V1` : l'équipe à domicile devant ; `X` : égalité ; `V2` : l'équipe visiteuse devant.
 
 - **Buts** : `6e` Miro pour Dynamo Makhachkala · `24e` Kirill Stolbov pour Krylya Sovetov Samara · `77e` Mihajlo Banjac pour Krylya Sovetov Samara.
-- **Occasions (domicile - extérieur)** : buts attendus `0,96 - 1,38` (1re MT `0,86 - 0,46`, 2e MT `0,10 - 0,93`), tirs `10 - 10` dont cadrés `4 - 4`.
+- **Occasions (domicile - extérieur)** : buts attendus `0,96 - 1,38` (1re MT `0,86 - 0,46`, 2e MT `0,10 - 0,93`), tirs `10 - 10` dont cadrés `4 - 4`, grosses occasions `2 - 2`, ballons touchés dans la surface adverse `22 - 17` (1re MT `17 - 7`, 2e MT `5 - 10`).
 - **Corners et discipline** : corners `7 - 3` (1re MT `4 - 2`, 2e MT `3 - 1`), cartons jaunes `3 - 4`, rouges `0 - 0`, fautes `12 - 16`.
 
 ## 2. Composition et lecture d'entraîneur (`Piste 35`)
 
-Les `9` certitudes ont débuté ; la condition sur le gardien et la charnière de `Krylya` est remplie.
+- **Dynamo Makhatchkala (`Evseev`, `4-2-3-1`)** : `Alarcón` et `Apshatsev` suspendus, comme prévu. `Agalarov`, son meilleur buteur (`5` buts), commence sur le banc ; `Miro` joue en pointe. Les certitudes de la fiche débutent.
+- **Krylia Sovetov (`Bulatov`, `4-2-3-1`)** : `Pesyakov`, `Chernov` et `Bozhin` débutent, la condition est remplie. Manquent `Vityugov` et `Chesnokov` (suspendus), `Oleynikov` et `Kramarič`. `Bozhin` sort à la `44e` ; `Banjac` entre à la `65e`.
 
 ## 3. Pourquoi ça a tenu, pourquoi ça a manqué
 
-- **Ce qui a tenu** : `Dynamo` ne mène pas à la pause (`1 - 1`). Après la pause `Krylya` prend nettement le dessus (`0,93` but attendu contre `0,10`) et gagne par `Banjac` (`77e`), alors que la fiche prévoyait un nul `1 - 1`.
-- **Ce qui a manqué** : Le mécanisme annoncé avant la pause était faux : `Dynamo` n'est pas resté bas, il a ouvert à la `6e` par `Miro` et a créé plus que `Krylya` (`0,86` contre `0,46`). La prédiction n'a été sauvée que par l'égalisation de `Stolbov` à la `24e`.
+### 3.1 Comment le match s'est réellement joué
+
+1. **`6e`, `1 - 0`** : centre du latéral `Makhamadzhonov`, tête de `Miro` (`0,09` but attendu). `Miro` avait déjà eu une grosse occasion dès la `1re` minute.
+2. **`24e`, `1 - 1`** : `Stolbov` égalise (`0,10`). Dynamo garde l'avantage du jeu avant la pause (`0,86` contre `0,46` but attendu, `17` ballons dans la surface contre `7`). Pause `1 - 1`.
+3. **Après la pause, Krylia prend la main** : selon `Evseev`, Krylia « s'est réorganisé » à la pause. Dynamo ne crée plus rien (`0,10` but attendu), Krylia manque une grosse occasion (`Rahmanović`, `56e`) et domine sans marquer jusqu'à la `77e`.
+4. **`77e`, `1 - 2`** : `Banjac`, entré à la `65e`, marque après une grosse erreur de sortie du gardien `Timur Magomedov`.
+5. **Les changements de Dynamo** (`46e`, `64e`, `69e`, `80e`) n'apportent rien : `Evseev` reconnaît avoir « fait entrer les mauvais joueurs ».
+
+### 3.2 Ce qui a tenu : « Dynamo Makhatchkala ne mène pas à la pause »
+
+- **La raison écrite n'a pas tenu, la conclusion si.** La fiche voyait un Dynamo qui n'avait jamais mené à la pause chez lui (`1` but avant la pause en `7` réceptions) et resterait bas, sans `Alarcón` ni `Apshatsev`. Or Dynamo marque à la `6e` et domine la mi-temps. C'est l'égalisation de `Stolbov` à la `24e` qui sauve la prédiction.
+- **Pourquoi Dynamo a pu marquer tôt** : il ne restait pas bas ce soir ; ses latéraux montaient (but sur centre de `Makhamadzhonov`), face à une défense de Krylia privée de `Vityugov` et `Chesnokov`. La série « ne mène jamais à la pause » était une habitude faite de `0 - 0` (`3` des `7` réceptions), pas un mécanisme (Cause n°19).
+
+### 3.3 Pourquoi `1 - 2` et pas le `1 - 1` prévu
+
+- **Krylia a mieux géré la seconde mi-temps** : il se réorganise à la pause, Dynamo s'éteint, et le remplaçant `Banjac` marque.
+- **Le but décisif vient d'une erreur du gardien** de Dynamo (note `4,9`) : Krylia, qui dominait mais avait manqué sa grosse occasion de la `56e`, marque sur cette erreur.
+
+### 3.4 Hasard ou lisible avant le match ?
+
+- **Lisible** : peu de choses ; le banc de `Agalarov` et un Dynamo qui s'éteint souvent après la pause (il avait perdu la seconde mi-temps dans `7` de ses `10` matchs à égalité à la pause).
+- **Hasard** : le but tôt de `Miro`, l'égalisation de `Stolbov`, l'erreur de sortie du gardien.
 
 ## 4. Ce que la note aurait dû dire
 
@@ -39,7 +60,7 @@ Point de départ avec la nouvelle règle, recalculé après le match avec les se
 
 ## 5. Leçon
 
-Une série « jamais devant à la pause chez lui » ne protège pas d'un but à la `6e`.
+Une prédiction peut tenir alors que sa raison est démentie : ici, Dynamo mène dès la `6e` et n'est rattrapé qu'à la `24e`. Une série « ne mène jamais à la pause » faite de `0 - 0` ne dit pas qu'une équipe ne marquera pas tôt ; il faut regarder si elle crée avant la pause.
 
 ## 6. Critères et pistes, un par un
 
@@ -63,4 +84,4 @@ Jugé après le match : `5` justes, `3` à affiner, `3` trompeurs. Un verdict di
 - **Pistes 25 et 35** : voir la section `2`.
 - **Annoncés blessés mais présents sur la feuille de match** : `Sandrachuk` (banc ; retour estimé mi-décembre).
 
-`[Claude Sonnet 5.5 — Claude Code]`
+`[Claude Sonnet 5.5 — Claude Code]` (première version) · `[Claude Opus 5.5 — Claude Code]` (causes ajoutées le `06/12/2026`)

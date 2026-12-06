@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`05/12/2026` — Napoli vs Lecce (avant-match)** : arbitre du jour, `0.50` penalty par match en moyenne, avec un Lecce qui cumule `14` jaunes en `7` déplacements.
+- **`06/12/2026` — Napoli `0 - 1` Lecce ([reverse](../../evaluations/reverse_analyse_samedi_2026_12_05/02_reverse_napoli_vs_lecce.md))** : penalty à la `9e` pour une poussée de `Gaspar` sur `McTominay`, entré dans la surface ; un seul jaune, fidèle à son profil clément.

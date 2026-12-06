@@ -17,22 +17,34 @@
 
 ## Chiffres de la campagne
 
-- **Prédictions causales** : `4 / 7` (`57 %`) pour une moyenne annoncée de `7.0 / 10` (`70 %`) : la `Note B` a surestimé d'environ `13` points. Palier unique concerné : `Lisible sous réserve` (`6.5`–`7.5`).
+- **Prédictions causales** : `4 / 7` (`57 %`) pour une moyenne annoncée de `7.0 / 10` (`70 %`) : la `Note B` a surestimé d'environ `13` points. Paliers concernés : `Lisible sous réserve` (`7.0`–`7.5`, `5` matchs) et `Piégeux / partagé` (`6.5`, Brentford et Tenerife).
 - **Scores finaux exacts** : `0 / 7`. **Mi-temps exactes** : `2 / 7` (`29 %`, sous la base documentée de `43,5 %`).
 - **Orientation finale juste (1 / N / 2)** : `3 / 7` (`43 %`, sous la fréquence habituelle de `64 %`). **Orientation à la pause** : `2 / 7` (`29 %`).
 - **`Note A`** : toutes entre `3.5` et `5.0`, et `0` score final exact : la note basse a correctement annoncé la dispersion des scores, c'est la partie la plus fiable du système.
-- **Buteurs en dette / en surrégime** : `Højlund` (déjà `−1.4`) n'a pas marqué sur `2.86` attendus, `Sinayoko` (déjà `+1.8`) n'a pas marqué non plus : les deux retournent vers la moyenne, dans des sens opposés au score.
+- **Buteurs en dette / en surrégime** : `Højlund` (déjà `−1.4`) n'a pas marqué, Naples restant muet sur `3.05` buts attendus, `Sinayoko` (déjà `+1.8`) n'a pas marqué non plus : le premier prolonge sa dette, le second retombe de son surrégime.
 
 ## Les trois leçons dominantes
 
 1. **Habitude n'est pas mécanisme (`Cause n°19`, confirmée `3` fois après coup)** : « Le Mans marque dehors `5/6` », « Naples n'a jamais été muet chez lui `6/6` » et « `0 - 0` à la pause à Braga `3/5` × `4/6` » sont toutes tombées le même soir. Dans les trois cas, la série était réelle mais son moteur n'était pas écrit, donc sa condition d'arrêt n'était pas surveillée.
-2. **Le gardien extrême est une cause de premier ordre (`Cause n°5`)** : `Kocik` `8.8` (Paris FC `0 - 0` sur `1.61` attendu), `Falcone` héroïque (Naples `0 - 1` sur `2.86` attendu), `Arruabarrena` `4.8` (Braga `2 - 1` à la pause). Le déficit comme le surrégime sont des états, pas des promesses : ils peuvent s'inverser en un match.
-3. **La `Ligne 7` dépend du scénario (`Cause n°23` / `n°11`)** : elle a vu juste à Fortuna (`14` corners attendus élevés), mais s'est trompée à Barcelone (`2 - 3` corners pour une équipe qui obtient `9` en moyenne chez elle) parce que l'avance précoce a éteint le siège catalan. Le volume de corners n'est pas une mesure de la domination.
+2. **Le gardien extrême est une cause de premier ordre (`Cause n°5`)** : `Kocik` `8.9` (Paris FC `0 - 0` sur `1.68` attendu), `Falcone` héroïque (Naples `0 - 1` sur `3.05` attendu), `Arruabarrena` `5.0` (Braga `2 - 1` à la pause). Le déficit comme le surrégime sont des états, pas des promesses : ils peuvent s'inverser en un match.
+3. **La `Ligne 7` dépend du scénario (`Cause n°23` / `n°11`)** : elle a vu juste à Fortuna (`14` corners attendus élevés), mais s'est trompée à Barcelone (`2 - 3` corners pour une équipe qui obtient `9` en moyenne chez elle) parce que l'avance prise à la `42e`, puis le large écart, ont éteint le siège catalan. Le volume de corners n'est pas une mesure de la domination.
+
+## Les vraies causes, match par match (fiches réécrites le `06/12/2026`)
+
+Les `7` fiches ont été réécrites au format complet (sections `1` à `6`), avec le déroulé réel du match et les causes trouvées dans la presse et dans l'historique des matchs :
+
+1. **Paris FC – Le Mans** : Le Mans marquait surtout à l'extérieur après avoir encaissé (Rennes, Paris Saint-Germain, Marseille ; `3` de ses `5` déplacements avec but). Paris FC n'ayant jamais marqué, Le Mans est resté dans son bloc (`0` tir avant la pause) ; `Kocik` (`9` arrêts) a fait le reste.
+2. **Naples – Lecce** : penalty de `McTominay` arrêté à la `9e` (une vraie course dans la surface, stoppée par une poussée de `Gaspar`), but de `Geubbels` dévié `45` secondes plus tard. Lecce menant, sa série « casse quand il est mené » ne s'appliquait plus ; Naples, sans `De Bruyne` ni `Lobotka`, n'a eu que les centres contre une défense forte de la tête.
+3. **Brentford – Manchester City** : prédiction tenue, mais le but de Brentford vient d'un dégagement de `Guéhi` dans `Rúben Dias` à la `88e`, sur une défense de City qui offre des buts depuis plusieurs semaines. City, qui menait, a géré au lieu d'accélérer après la pause.
+4. **Barcelone – Celta** : `Raphinha` (banc) et `Yamal` (absent) avaient marqué `9` des `14` buts de Barcelone avant la pause à domicile ; sans eux, la prédiction ne tient que sur une frappe de `Gavi` à `0,07` but attendu (`42e`). « Jamais `0 - 0` à la pause » n'était pas « marque toujours avant la pause » (`6` réceptions sur `8`).
+5. **Tenerife – Eldense** : les deux onzes réels contredisaient les deux prémisses de la fiche (`Gallego` et `Nacho Gil` titulaires, Eldense avec ses attaquants). Le penalty d'Eldense vient d'un coup franc de `Roberto López` qui touche le bras de `Krdžalić` : une situation créée, seul le bras relève du hasard.
+6. **Fortuna – PEC** : corners tenus parce que le `0 - 0` a gardé les deux équipes en attaque ; PEC marquait au-dessus de ses occasions (`10` buts pour environ `6,8` attendus dehors) et revient à son niveau ; la fatigue annoncée de Fortuna ne vient pas.
+7. **Braga – Arouca** : le `0 - 0` à la pause additionnait deux habitudes ; Braga créait beaucoup et finit par marquer (`2 - 1` à la pause), sa défense recomposée cède. Le rouge de `Gabri Martínez` (`59e`) explique la seconde mi-temps.
 
 ## Ce qui reste à surveiller pour la prochaine campagne
 
 - Recalibrer le palier `7.0` seulement sur de nouvelles preuves (`>= 3` cas) : ici `7` cas, dont `3` échecs, convergent vers une baisse, mais une soirée ne suffit pas (`methode/05`, recalibrage bidirectionnel).
 - Mieux séparer `Note A` (score) et `Note B` (événement) dans les `TL;DR` : l'événement est plus fiable que le score, et c'est déjà ce que la méthode veut mesurer.
-- Continuer la reverse des matchs du soir (`Braga – Arouca` au temps additionnel) et remplir `acteurs/` avec les faits de la soirée.
+- Relire chaque série par mi-temps ou par score avec le score de la pause où elle s'est construite, et chaque série de buts avec les buteurs qui l'ont faite (Causes n°16 et n°19).
 
-`[SubQ Savant 1.4 Free — OpenCode]`
+`[SubQ Savant 1.4 Free — OpenCode]` (première version) · `[Claude Opus 5.5 — Claude Code]` (causes ajoutées le `06/12/2026`)

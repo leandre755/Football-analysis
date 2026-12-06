@@ -12,3 +12,4 @@
 ## Journal des matchs marquants
 - **`06/11/2026` — Montpellier `2 - 3` Metz** : dominé au score malgré `16` tirs après la pause.
 - **`04/12/2026` — Montpellier `1 - 1` Nantes (après match)** : pause `0 - 1`, en `4-2-3-1`, ballon `68 %` ; tirs `17 - 8`, cadrés `8 - 3`, buts attendus `1,08 - 1,16`, corners `10 - 1` (domicile - extérieur) ; buts : `14e` Killian Corredor (penalty), `51e` Mamadou Camara. À retenir : gros volume à domicile (`17` tirs, `8` cadrés) pour un seul but.
+- **`06/12/2026` — cause relue (Montpellier `1 - 1` Nantes, [reverse](../../evaluations/reverse_analyse_vendredi_2026_12_04/16_reverse_montpellier_vs_nantes.md))** : use l'adversaire avec le ballon (`68 %`) et marque après la pause (`5` réceptions sur `6`), même sans `Pays`, sorti à la `38e` : la cause tient au plan de jeu, pas à un joueur.

@@ -13,3 +13,4 @@
 ## Journal des matchs marquants
 - **`20/11/2026` — Al Ahli `3 - 1` Al Nassr** : équipe dominée après la pause malgré une première mi-temps maîtrisée.
 - **`04/12/2026` — Al Nassr FC `1 - 0` Al Qadsiah (après match)** : `Al Nassr FC` en `4-4-1-1` ; `5` des `6` titulaires annoncés sûrs par la fiche d'avant-match débutent (pas sur la feuille de match : `Iñigo Martínez`).
+- **`06/12/2026` — Al Nassr `1 - 0` Al Qadsiah ([reverse](../../evaluations/reverse_analyse_vendredi_2026_12_04/29_reverse_al_nassr_fc_vs_al_qadsiah.md))** : après le `1 - 0`, laisse le ballon (`32 %` en seconde mi-temps) et joue le contre ; `Ronaldo` sort à la `77e` pour `Al Hamddan`.

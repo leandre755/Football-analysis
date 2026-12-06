@@ -18,3 +18,4 @@
 - **`20/11/2026` — Al Ahli `3 - 1` Al Nassr** : domine la première mi-temps (`2.28` contre `0.20` buts attendus, penalty de `Ronaldo` raté), s'effondre après la pause (`0.12` contre `2.01`).
 - **`29/10/2026` — Al Nassr `5 - 3` Al Kholood** : triplé de `Ronaldo` après la pause, `4` passes décisives de `Félix`.
 - **`04/12/2026` — Al Nassr FC `1 - 0` Al Qadsiah (après match)** : pause `0 - 0`, en `4-4-1-1`, ballon `38 %` ; tirs `31 - 9`, cadrés `10 - 1`, buts attendus `2,68 - 1,18`, corners `10 - 6` (domicile - extérieur) ; buts : `61e` Cristiano Ronaldo.
+- **`06/12/2026` — cause relue (Al Nassr `1 - 0` Al Qadsiah, [reverse](../../evaluations/reverse_analyse_vendredi_2026_12_04/29_reverse_al_nassr_fc_vs_al_qadsiah.md))** : `Iñigo Martínez` blessé au genou le `28/11` (selon Khel Now), remplacé par `Simakan` ; `6` grosses occasions, but sur corner (`Félix` pour `Ronaldo`) ; après le but, Al Nassr recule (`32 %` du ballon) et contre.

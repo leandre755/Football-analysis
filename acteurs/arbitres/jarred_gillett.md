@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`05/12/2026` — Brentford vs Manchester City (avant-match)** : arbitre du jour, `0.21` penalty par match, sur un match où Brentford a déjà concédé `3` penaltys à domicile cette saison.
+- **`06/12/2026` — Brentford `1 - 1` Manchester City ([reverse](../../evaluations/reverse_analyse_samedi_2026_12_05/03_reverse_brentford_vs_manchester_city.md))** : penalty à la `45e` pour un tacle par derrière d'`Anthony` sur `O'Reilly` dans la surface ; `2` jaunes.

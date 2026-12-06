@@ -17,3 +17,4 @@
 - **`23/10/2026` — Al Qadsiah `2 - 3` Al Hilal** : dominé (`0.80` contre `2.87` buts attendus).
 - **`29/10/2026` — Al Riyadh `0 - 6` Al Qadsiah** : triplé de `Reijnders`, `5.20` buts attendus.
 - **`04/12/2026` — Al Nassr FC `1 - 0` Al Qadsiah (après match)** : pause `0 - 0`, en `3-1-4-2`, ballon `62 %` ; tirs `31 - 9`, cadrés `10 - 1`, buts attendus `2,68 - 1,18`, corners `10 - 6` (domicile - extérieur) ; buts : `61e` Cristiano Ronaldo.
+- **`06/12/2026` — cause relue (Al Nassr `1 - 0` Al Qadsiah, [reverse](../../evaluations/reverse_analyse_vendredi_2026_12_04/29_reverse_al_nassr_fc_vs_al_qadsiah.md))** : sans `Retegui` ni `Bonsu Baah`, une seule grosse occasion (`Sani Suleiman`, `0,66`) ; `68 %` du ballon après la pause pour `0,15` but attendu. Ses buts à l'extérieur avaient été marqués chez des équipes plus faibles.

@@ -1,4 +1,4 @@
-# Lukás Horníček
+# Lukás Hornícek — Gardien
 
 - **Poste exact & Club (`2026/2027`)** : **Gardien de but** titulaire — Newcastle United (`Premier League`).
 - **Profil durable & Mesures observées au `2026-12-02` (`Ligne 5`)** :

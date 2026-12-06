@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - Aucun match marquant isolé à ce jour.
+- **`06/12/2026` — cause relue (Boulogne `4 - 3` Pau, [reverse](../../evaluations/reverse_analyse_vendredi_2026_12_04/12_reverse_boulogne_vs_pau.md))** : `4` buts encaissés pour `2` arrêts (note `4,6`).

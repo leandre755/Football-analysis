@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`16/08/2026` — Arminia `3 - 0` Cottbus** : triplé.
+- **`06/12/2026` — cause relue (Arminia `0 - 0` Dynamo Dresden, [reverse](../../evaluations/reverse_analyse_vendredi_2026_12_04/08_reverse_arminia_bielefeld_vs_dynamo_dresden.md))** : blessé (muscle), absent ; il avait marqué `3` des `6` buts d'Arminia après la pause à domicile et portait `9` des `17` buts et passes de l'équipe.

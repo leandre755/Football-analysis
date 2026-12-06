@@ -16,3 +16,4 @@
 - **`27/11/2026` — Al Ittihad `1 - 0` NEOM** : sans `Benrahma` ni `Koné`, `Lacazette` laissé sur le banc par choix ; `1.42` contre `2.82` buts attendus.
 - **`30/10/2026` — Al Diriyah `1 - 2` NEOM** : penalty de `Benrahma` (`45+5`), but de `Lacazette` (`68e`).
 - **`04/12/2026` — Neom SC `1 - 3` Al Kholood (après match)** : pause `0 - 1`, en `4-4-2`, ballon `64 %` ; tirs `19 - 13`, cadrés `6 - 7`, buts attendus `1,79 - 2,48`, corners `7 - 3` (domicile - extérieur) ; buts : `37e` Julien Domingues, `62e` Abdulaziz Al Othman, `65e` Loic Essomba, `68e` Julien Domingues.
+- **`06/12/2026` — cause relue (NEOM `1 - 3` Al Kholood, [reverse](../../evaluations/reverse_analyse_vendredi_2026_12_04/26_reverse_neom_sc_vs_al_kholood.md))** : sans `Benrahma` ni `Koné`, le ballon (`64 %`) mais des tirs de loin (`9` hors de la surface) ; sa série « marque avant la pause chez lui » s'était faite avec eux.

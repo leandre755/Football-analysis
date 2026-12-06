@@ -17,3 +17,4 @@
 
 ## Journal des matchs marquants
 - **`05/12/2026` — Paris FC vs Le Mans (avant-match)** : `13e` avec `14` points, il défie le `2e` avec la meilleure attaque maison relative au classement. `Samuel Yohou`, son capitaine de `35` ans, affronte son club formateur (*Le Parisien*, `04/12`).
+- **`06/12/2026` — Paris FC `0 - 0` Le Mans ([reverse](../../evaluations/reverse_analyse_samedi_2026_12_05/01_reverse_paris_fc_vs_le_mans.md))** : `3-1-4-2` transformé en bloc à cinq dès le coup d'envoi chez un gros (`28 %` du ballon). *Tendance à re-vérifier* : ses buts à l'extérieur viennent surtout quand il est mené (`3` déplacements sur `5`), pas toujours (Nice, Auxerre).

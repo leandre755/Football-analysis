@@ -11,3 +11,4 @@
 ## Journal des matchs marquants
 - **`28/11/2026` — Rochdale – Barnet (`2 - 1`)** : Défaite malgré `12` corners obtenus face au nouveau `5-4-1` adverse.
 - **`01/12/2026 (Post-match)` — Barnet `3 - 0` Rotherham United (`MT 1-0`)** : Privé de `Tshimanga`, pilonne le côté droit visiteur privé de `Denzel Hall` pour obtenir **`8` corners (`8 - 6`)** et l'emporte `3 - 0` (`42e`, `56e`, `90'+2'`) avec `6` tirs cadrés partout (`1re` cage inviolée à domicile).
+- **`06/12/2026` — Plymouth Parkway – Barnet (FA Cup)** : leader de League Two (`33` points), `4` victoires, `1` nul, `1` défaite sur les `6` derniers (`13 : 5`), `8` corners par déplacement (`5`, `7`, `12`) ; en déplacement `0V-2N-1D` (`2 : 3`) avec `1` cage inviolée sur `3` (`0 - 0` à Crawley).

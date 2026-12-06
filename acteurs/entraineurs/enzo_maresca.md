@@ -16,3 +16,4 @@
 
 ## Journal des matchs marquants
 - **`05/12/2026` — Brentford vs Manchester City (avant-match)** : déplacement chez le `8e` avec l'équipe `2e` (`26` points), sans absence annoncée dans le pack.
+- **`06/12/2026` — Brentford `1 - 1` Manchester City ([reverse](../../evaluations/reverse_analyse_samedi_2026_12_05/03_reverse_brentford_vs_manchester_city.md))** : rotation avant Barcelone (`Foden`, `Doku`, `Gvardiol`, `Cherki` remplaçants) ; à `0 - 1`, gestion plutôt qu'accélération (« nous avions le contrôle ») ; égalisation encaissée à la `88e`.

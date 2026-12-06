@@ -2,7 +2,7 @@
 
 - **Compétition et coup d'envoi** : Liga MX, vendredi `04/12/2026`, `03 h 00` UTC.
 - **Fiche d'avant-match** : [`25_monterrey_vs_chivas.md`](../vendredi_2026_12_04_prematch_v1/25_monterrey_vs_chivas.md) (retouchée après le coup d'envoi ; le journal des retouches ne montre aucune note ni prédiction modifiée).
-- **Résultats bruts** : [`resultats_vendredi_04_12.json`](data_postmatch/resultats_vendredi_04_12.json) (match `1000022860`, pages publiques FotMob).
+- **Sources du match** : premier relevé du `05/12` (`resultats_vendredi_04_12.json`, match `1000022860`, retiré avec les données brutes de la campagne et lisible dans l'historique du dépôt), puis [page publique FotMob](https://www.fotmob.com/match/1000022860) relue le `06/12` (buts attendus révisés). Comptes rendus : [Telemundo](https://www.telemundo.com/deportes/liga-mx/monterrey-no-puede-sacar-ventaja-y-chivas-es-favorito-para-llegar-a-la-rcna612745), [Récord](https://www.record.com.mx/historia/sigue-imbatible-luis-cardenas-brilla-ante-chivas-y-rayados-resiste-en-la-semifinal-de-ida-2026120405130534748), [Claro Sports](https://www.clarosports.com/futbol/liga-mx/la-moneda-sigue-en-el-aire-monterrey-y-chivas-no-se-hacen-dano-y-se-dejan-todo-para-la-vuelta/).
 
 ---
 
@@ -19,17 +19,37 @@
 `V1` : l'équipe à domicile devant ; `X` : égalité ; `V2` : l'équipe visiteuse devant.
 
 - **Buts** : aucun but.
-- **Occasions (domicile - extérieur)** : buts attendus `0,95 - 1,41` (1re MT `0,25 - 0,43`, 2e MT `0,70 - 0,98`), tirs `17 - 17` dont cadrés `5 - 5`.
+- **Occasions (domicile - extérieur)** : buts attendus `0,91 - 1,67` (1re MT `0,30 - 0,69`, 2e MT `0,61 - 0,98`), tirs `17 - 17` dont cadrés `5 - 5`, grosses occasions `0 - 3` (toutes manquées), arrêts des gardiens `5 - 5`.
 - **Corners et discipline** : corners `6 - 5` (1re MT `0 - 1`, 2e MT `6 - 4`), cartons jaunes `3 - 2`, rouges `0 - 0`, fautes `14 - 13`.
 
 ## 2. Composition et lecture d'entraîneur (`Piste 35`)
 
-Les certitudes tiennent : `Chivas` aligne `Rangel`, `Alvarado` et `Sandoval`, sans `Bryan González` ; `Monterrey` joue sans `Guzmán`, `Pineda` ni `Andrada`. Les deux entraîneurs se sont répondu en `3-4-2-1`.
+- **Le contexte** : demi-finale aller de la phase finale, au stade de Monterrey. Selon la presse, en cas d'égalité sur les deux matchs, Chivas, premier de la saison régulière, se qualifie : Monterrey devait gagner l'un des deux matchs, Chivas pouvait se contenter de deux nuls.
+- **Monterrey (`Almeyda`, `3-4-2-1`)** : sans `Guzmán`, `Pineda` ni `Andrada`, comme prévu, et sans ses deux buteurs `Cuypers` (`4` buts) et `Rossi` (`2`). En pointe, `Orellano` ; `de la Rosa` et `Corona` derrière.
+- **Chivas (`Milito`, `3-4-2-1`)** : `Rangel` au but, `Alvarado`, `Sandoval` (`6` buts et passes), `Marín` et `Sepúlveda` titulaires ; `Bryan González` absent.
 
 ## 3. Pourquoi ça a tenu, pourquoi ça a manqué
 
-- **Ce qui a tenu** : La première mi-temps lente annoncée est arrivée : `0 - 0`, et les deux équipes créent très peu (`0,25` et `0,43` but attendu). D'après la presse citée par la fiche (règlement non vérifié), le nul cumulé qualifie `Chivas` ; aucun camp ne s'est découvert.
-- **Ce qui a manqué** : Le `1 - 1` final reposait sur deux habitudes (`Monterrey` marque après un `0 - 0`, `Chivas` encaisse après la pause à l'extérieur). Le jeu s'est bien ouvert après la pause (`0,70` contre `0,98` but attendu, `6` corners à `4`), mais personne n'a marqué.
+### 3.1 Comment le match s'est réellement joué
+
+1. **Une première mi-temps fermée** : `0,30` contre `0,69` but attendu. La seule grosse occasion est pour Chivas : `Sandoval` en contre à la `31e` (`0,46`), arrêté par `Cárdenas`.
+2. **Après la pause, le jeu s'ouvre un peu** : Chivas contre et a deux grosses occasions (`Ledezma` `68e`, `Brian Gutiérrez` `78e`, `0,35`), toutes deux arrêtées par `Cárdenas`, que la presse désigne comme l'homme du match. Monterrey pousse en fin de match sans occasion nette.
+3. **`0 - 0`** : la presse mexicaine parle d'une demi-finale fermée, voire ennuyeuse, chacun laissant tout pour le retour.
+
+### 3.2 Ce qui a tenu : « Chivas ne perd pas à la pause »
+
+- **La cause écrite a tenu** : Monterrey, privé de ses deux buteurs et de trois titulaires, n'avait pas marqué avant la pause lors de ses `5` derniers matchs ; ce soir encore, `0,30` but attendu avant la pause, aucune grosse occasion. Chivas n'avait pas encaissé avant la pause lors de ses déplacements (`6` selon la fiche d'avant-match, `5` dans les données relues).
+- **Le règlement renforçait la prudence** : un nul arrangeait Chivas, qui n'avait aucune raison de se découvrir avant la pause.
+
+### 3.3 Pourquoi `0 - 0` et pas le `1 - 1` prévu
+
+- **Le but de Monterrey n'avait pas d'auteur** : sans `Cuypers` ni `Rossi`, il ne crée aucune grosse occasion de tout le match. La fiche s'appuyait sur une habitude (« Monterrey marque après un `0 - 0` »), construite avec ses buteurs.
+- **Le but de Chivas a été empêché par `Cárdenas`** : trois grosses occasions, trois arrêts. C'est lui qui fait passer le score de `0 - 1` à `0 - 0`.
+
+### 3.4 Hasard ou lisible avant le match ?
+
+- **Lisible** : un Monterrey sans buteurs et un match aller où le nul arrange l'un des deux.
+- **Hasard** : la soirée de `Cárdenas`.
 
 ## 4. Ce que la note aurait dû dire
 
@@ -39,7 +59,7 @@ Point de départ avec la nouvelle règle, recalculé après le match avec les se
 
 ## 5. Leçon
 
-Si un nul cumulé suffit bien à l'un des deux camps, le `0 - 0` doit rester en tête jusqu'au bout et pas seulement à la pause.
+Dans un match à élimination directe, le règlement est une cause à part entière : l'équipe à qui le nul suffit ne se découvre pas. Et un but annoncé pour une équipe privée de ses buteurs doit avoir un auteur probable, sinon il ne faut pas l'écrire.
 
 ## 6. Critères et pistes, un par un
 
@@ -49,7 +69,7 @@ Jugé après le match : `4` justes, `3` à affiner, `1` trompeur. Un verdict dit
 | :--- | :---: | :--- |
 | Ligne 1 | Juste | `Chivas` n'encaisse pas avant la pause et `Monterrey` ne marque pas après. |
 | Ligne 2 | À affiner | `Monterrey` reste muet avant la pause (juste) ; `Chivas` ne marque plus. |
-| Ligne 5 | À affiner | Les deux gardiens signalés comme porteurs des résultats tiennent encore (`7,9` et `7,7`). |
+| Ligne 5 | À affiner | Les deux gardiens signalés comme porteurs des résultats tiennent encore (`8,0` et `7,7`). |
 | Ligne 6 | Juste | Attaque de `Monterrey` amputée : aucun but, aucune grosse occasion. |
 | Piste 19 | Trompeur | `Monterrey` marquait tard après un `0 - 0` : rien. |
 | Piste 28 | Juste | Match aller prudent donné en hypothèse : `0 - 0`. |
@@ -59,4 +79,4 @@ Jugé après le match : `4` justes, `3` à affiner, `1` trompeur. Un verdict dit
 - **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3, 4, 7 ; pistes 1, 5 et 20, 12 et 21b, 14, 21a, 27.
 - **Pistes 25 et 35** : voir la section `2`.
 
-`[Claude Sonnet 5.5 — Claude Code]`
+`[Claude Sonnet 5.5 — Claude Code]` (première version) · `[Claude Opus 5.5 — Claude Code]` (causes ajoutées le `06/12/2026`)

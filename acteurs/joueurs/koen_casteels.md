@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - Aucun match marquant isolé à ce jour.
+- **`06/12/2026` — Al Nassr `1 - 0` Al Qadsiah ([reverse](../../evaluations/reverse_analyse_vendredi_2026_12_04/29_reverse_al_nassr_fc_vs_al_qadsiah.md))** : `9` arrêts selon FotMob, devant `Félix`, `Samú` et `Al Hamddan` ; il tient le score à `1 - 0` malgré `3,19` buts attendus.

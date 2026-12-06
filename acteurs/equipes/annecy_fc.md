@@ -15,3 +15,4 @@
 - **`20/11/2026` — Annecy `4 - 2` Clermont** : `2 - 0` à la pause, deux buts encaissés après la `75e`.
 - **`31/10/2026` — Annecy `0 - 3` Montpellier** : `2.46` buts attendus sans marquer, `Guyot` exclu à la `35e`.
 - **`04/12/2026` — Annecy FC `3 - 3` Laval (après match)** : pause `1 - 1`, en `4-2-3-1`, ballon `34 %` ; tirs `7 - 9`, cadrés `5 - 4`, buts attendus `1,06 - 1,69`, corners `3 - 5` (domicile - extérieur) ; buts : `34e` Antoine Larose, `43e` Aboubakary Kanté, `51e` Clément Billemaz, `67e` Esteban Mouton, `82e` Souleymane Fofana, `90e+4` Ethan Clavreul.
+- **`06/12/2026` — cause relue (Annecy `3 - 3` Laval, [reverse](../../evaluations/reverse_analyse_vendredi_2026_12_04/11_reverse_annecy_fc_vs_laval.md))** : marque vite par ses ailiers (`Larose`, `Billemaz` : trois buts sur trois) mais ne garde pas une avance : il avait encaissé après la pause dans `5` de ses `8` matchs menés à la pause ; ce soir rejoint trois fois.

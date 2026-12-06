@@ -13,3 +13,4 @@
 
 ## Journal des matchs marquants
 - **`05/12/2026` — Napoli vs Lecce (analyse pré-match)** : `10` points, `122.2` h de repos, sans 6 joueurs dont son latéral droit `Veiga` et un central. En face, Naples n'a jamais été muet chez lui.
+- **`06/12/2026` — cause relue (Napoli `0 - 1` Lecce, [reverse](../../evaluations/reverse_analyse_samedi_2026_12_05/02_reverse_napoli_vs_lecce.md))** : défense forte dans les airs (`Gaspar`, `Siebert`), qui écarte presque tous les `42` centres napolitains (`14` réussis) ; but né d'un pressing de `Siebert` sur `Anguissa`. Devant dès la `10e`, Lecce garde sa ligne de quatre et dégage tout. Sa série « casse quand il est mené » ne vaut que quand il est mené.

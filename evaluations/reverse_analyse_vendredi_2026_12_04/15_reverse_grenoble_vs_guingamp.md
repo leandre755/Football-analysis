@@ -2,7 +2,7 @@
 
 - **Compétition et coup d'envoi** : Ligue 2, vendredi `04/12/2026`, `19 h 00` UTC.
 - **Fiche figée avant le coup d'envoi** : [`15_grenoble_vs_guingamp.md`](../vendredi_2026_12_04_prematch_v1/15_grenoble_vs_guingamp.md) (aucune note ni prédiction modifiée après le coup d'envoi).
-- **Résultats bruts** : [`resultats_vendredi_04_12.json`](data_postmatch/resultats_vendredi_04_12.json) (match `5803331`, pages publiques FotMob).
+- **Sources du match** : premier relevé du `05/12` (`resultats_vendredi_04_12.json`, match `5803331`, retiré avec les données brutes de la campagne et lisible dans l'historique du dépôt), puis [page publique FotMob](https://www.fotmob.com/match/5803331) relue le `06/12` (buts attendus révisés). Aucun compte rendu de ce match trouvé ; les causes viennent des données du match et des `13` matchs de chaque équipe gardés avant la purge.
 
 ---
 
@@ -19,17 +19,37 @@
 `V1` : l'équipe à domicile devant ; `X` : égalité ; `V2` : l'équipe visiteuse devant.
 
 - **Buts** : `30e` Jean-Guy Akpa Akpro pour Grenoble · `39e` Teddy Averlant pour Guingamp · `45e+1` Donatien Gomis pour Guingamp.
-- **Occasions (domicile - extérieur)** : buts attendus `1,17 - 0,82` (1re MT `0,60 - 0,29`, 2e MT `0,58 - 0,53`), tirs `16 - 13` dont cadrés `5 - 4`.
+- **Occasions (domicile - extérieur)** : buts attendus `1,77 - 1,12` (1re MT `0,71 - 0,60`, 2e MT `1,06 - 0,52`), tirs `17 - 13` dont cadrés `5 - 3`, grosses occasions `2 - 2` (les deux de Grenoble manquées), ballons touchés dans la surface adverse `24 - 27`.
 - **Corners et discipline** : corners `5 - 6` (1re MT `4 - 2`, 2e MT `1 - 4`), cartons jaunes `2 - 3`, rouges `0 - 0`, fautes `19 - 13`.
 
 ## 2. Composition et lecture d'entraîneur (`Piste 35`)
 
-`Olliero` et `Ortolá` débutent, aucune défense à cinq : conditions remplies ; `Louiserre`, annoncé sûr, ne débute pas.
+- **Grenoble (`Frapolli`, `4-2-3-1`)** : `Olliero` au but, quatre défenseurs, `Bonnet` (`5` buts et passes) en pointe : la condition est remplie. `Xantippe`, titulaire `11` fois, commence sur le banc.
+- **Guingamp (`Ripoll`, `4-4-2`)** : `Ortolá` au but ; ses six meilleurs producteurs débutent (`Kielt`, `Ben Brahim`, `Gomis`, `Averlant`, `Démouchy`, `Hemia`). `Louiserre`, annoncé sûr, commence sur le banc.
 
 ## 3. Pourquoi ça a tenu, pourquoi ça a manqué
 
-- **Ce qui a tenu** : Rien du scénario principal n'a tenu.
-- **Ce qui a manqué** : Tout est inversé : `3` buts avant la pause (`30e`, `39e`, `45e+1`), aucun après, alors que la fiche attendait `0 - 0` puis des buts.
+### 3.1 Comment le match s'est réellement joué
+
+1. **Une première mi-temps équilibrée** (`50 %` de possession, `0,71` contre `0,60` but attendu). `Diba` manque la plus grosse occasion de Grenoble à la `23e` (`0,46` but attendu).
+2. **`30e`, `1 - 0`** : sur corner, `Akpa Akpro` marque (`0,07` but attendu).
+3. **`39e` et `45e+1`, `1 - 2`** : Guingamp marque deux fois en six minutes sur ses deux seules vraies actions : `Ducrocq` pour `Averlant` (`0,22`), puis le latéral `Koffi` pour le défenseur `Gomis` (`0,29`). Pause `1 - 2`.
+4. **Après la pause, Grenoble a le ballon, Guingamp contre** (`21` ballons dans la surface de Grenoble contre `15`) : Grenoble a `59 %` du ballon et `1,06` but attendu, Guingamp `0,52` sur des tirs lointains et des corners. `Bonnet` manque la grosse occasion de la `78e` (`0,35`). Grenoble ne cadre que deux tirs, pour `0,13` but attendu cadré.
+
+### 3.2 Ce qui a manqué : « au moins un but en deuxième mi-temps »
+
+- **Les buts de Grenoble après la pause venaient d'un autre état de score.** Grenoble encaissait après la pause dans `5` réceptions sur `6`, surtout quand il menait ou tenait le nul et que l'adversaire devait attaquer (Clermont, Boulogne, Annecy, Reims). Ce soir, il est mené dès la pause ; c'est lui qui attaque, et Guingamp, devant, n'a plus besoin de marquer. Le chiffre « Grenoble encaisse après la pause » ne s'applique pas à un Grenoble qui court après le score (Cause n°19).
+- **Guingamp devant gère** : il avait déjà mené à la pause à Clermont et y avait tenu `0 - 0` en seconde mi-temps. Ce soir, il ne tire plus que de loin ou sur corner.
+- **Grenoble n'a pas su conclure** : `1,06` but attendu après la pause, mais la grosse occasion de `Bonnet` est manquée et les autres tirs sont faibles ou contrés. La fiche disait elle-même que son banc ne marque pas : les remplaçants entrés (`Xantippe`, `Ze Leite`, `Bechikh`, `Fofana`) n'ont rien changé.
+
+### 3.3 Pourquoi trois buts avant la pause
+
+- **Deux défenses qui encaissent, deux attaques complètes** : les trois buts viennent d'un corner et de deux actions en six minutes, sans domination nette. La fiche attendait un `0 - 0` de prudence sans cause ; rien dans les deux équipes, qui avaient chacune vu un but avant la pause dans la plupart de leurs matchs, ne le justifiait.
+
+### 3.4 Hasard ou lisible avant le match ?
+
+- **Lisible** : que le but d'après la pause dépendait du score à la pause ; que Guingamp, devant, sait fermer.
+- **Hasard** : le moment des buts (trois en quinze minutes avant la pause), les occasions manquées de `Diba` et `Bonnet`.
 
 ## 4. Ce que la note aurait dû dire
 
@@ -39,7 +59,7 @@ Point de départ avec la nouvelle règle, recalculé après le match avec les se
 
 ## 5. Leçon
 
-Une bonne chance habituelle peut échouer ; la fiche doit le dire au lieu d'annoncer une « prédiction limpide ».
+« Au moins un but après la pause » dépend de qui doit attaquer. Un chiffre bâti sur des matchs où une équipe encaisse en défendant une avance ne dit rien du soir où elle est menée. Il faut écrire dans la fiche ce qui arrive si le score de la pause est inverse de celui attendu.
 
 ## 6. Critères et pistes, un par un
 
@@ -47,10 +67,10 @@ Jugé après le match : `5` justes, `2` à affiner, `3` trompeurs. Un verdict di
 
 | Repère | Verdict | Ce que le match a montré |
 | :--- | :---: | :--- |
-| Ligne 1 | Trompeur | Deuxièmes mi-temps animées annoncées : aucun but ni grosse occasion après la pause. |
+| Ligne 1 | Trompeur | Deuxièmes mi-temps animées annoncées : aucun but après la pause, une seule grosse occasion (`Bonnet`, `78e`). |
 | Ligne 2 | Juste | Penchait un peu vers `Guingamp`, qui gagne. |
 | Ligne 7 | Juste | `Guingamp` devant aux corners (`6 - 5`). |
-| Piste 5 | À affiner | `Grenoble` annoncé un peu fatigué : il tire autant que `Guingamp` après la pause (`10` à `10`). |
+| Piste 5 | À affiner | `Grenoble` annoncé un peu fatigué : il tire même un peu plus que `Guingamp` après la pause (`11` à `10`). |
 | Piste 6 | Juste | Pas de relâchement annoncé chez `Guingamp` malgré la presse : il marque deux fois avant la pause et gagne. |
 | Piste 13 | Trompeur | Premières mi-temps prudentes et secondes ouvertes annoncées : l'inverse (`3` buts puis aucun). |
 | Piste 17 | À affiner | Moral de `Grenoble` annoncé touché surtout au début : il ouvre le score à la `30e`, puis cède avant la pause. |
@@ -61,4 +81,4 @@ Jugé après le match : `5` justes, `2` à affiner, `3` trompeurs. Un verdict di
 - **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3, 4, 5, 6 ; pistes 4, 8, 11, 12, 21b, 15, 19.
 - **Pistes 25 et 35** : voir la section `2`.
 
-`[Claude Sonnet 5.5 — Claude Code]`
+`[Claude Sonnet 5.5 — Claude Code]` (première version) · `[Claude Opus 5.5 — Claude Code]` (causes ajoutées le `06/12/2026`)

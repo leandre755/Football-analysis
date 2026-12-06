@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`05/12/2026` — Tenerife vs Eldense (avant-match)** : arbitre du jour, dans un match où Eldense cumule `27` jaunes en `8` déplacements (`3.4` par match).
+- **`06/12/2026` — Tenerife `1 - 1` Eldense ([reverse](../../evaluations/reverse_analyse_samedi_2026_12_05/05_reverse_tenerife_vs_eldense.md))** : penalty sans hésitation à la `17e` (coup franc de `Roberto López` sur le bras de `Krdžalić`) ; rouge direct à `Gallego`, déjà remplacé, pour des protestations (`89e`) ; `8` jaunes.

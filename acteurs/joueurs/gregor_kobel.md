@@ -3,7 +3,8 @@
 - **Contexte actuel** : Borussia Dortmund (`Bundesliga` & `DFB-Pokal`) *(mis à jour le `2026-12-02`)*
 
 ## Traits durables observés
-- **Gardien généralement très solide sur sa ligne (`Ligne 5`)** : affichait `+4,60` buts évités en Bundesliga (`+4,66` sur `5` matchs) avant le `02/12/2026`.
+- **Gardien décisif sur la ligne (`Ligne 5`)** : meilleur joueur de l'affiche Schalke – Dortmund (`7.6` de note moyenne), capable de maintenir son équipe dans les matchs dominés (`+2.12` à Munich).
+- **Peu de sorties sur centres** : `0 %` de centres captés sur ses `3` derniers matchs de Bundesliga (`Piste 31`).
 
-## Journal des matchs marquants
-- **`02/12/2026` — Eintracht Frankfurt `5 - 2` Borussia Dortmund (`1 - 0` MT, `DFB-Pokal`)** : trou d'air historique avec **`-2,05` buts évités** (`5` buts encaissés sur `2,92` attendu, `0 %` de centres captés).
+## Tendances temporaires (à re-vérifier avant chaque match)
+- **Surrégime majeur (`06/12/2026`)** : `+4.66` buts évités sur ses `5` derniers matchs de Bundesliga (`+0.70`, `+2.12`, `+0.14`, `+0.59`, `+1.11`).

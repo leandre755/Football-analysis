@@ -14,3 +14,4 @@
 
 ## Journal des matchs marquants
 - **`05/12/2026` — Brentford vs Manchester City (analyse pré-match)** : `8e` avec `21` points, `71.8` h de repos après le `1 - 1` contre Arsenal. Domicile `15 : 4` contre une attaque de City qui marque dans tous ses déplacements (`12` buts en `6`).
+- **`06/12/2026` — cause relue (Brentford `1 - 1` Manchester City, [reverse](../../evaluations/reverse_analyse_samedi_2026_12_05/03_reverse_brentford_vs_manchester_city.md))** : sans `Schade` titulaire ni ses latéraux habituels, Brentford crée surtout sur coups de pied arrêtés ; il marque à la `88e` sur un centre du remplaçant `Diouf` et une erreur de City. Temps fort final à domicile confirmé.

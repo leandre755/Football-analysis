@@ -2,7 +2,7 @@
 
 - **Compétition et coup d'envoi** : Saudi Pro League, vendredi `04/12/2026`, `15 h 15` UTC.
 - **Fiche d'avant-match** : [`28_al_ahli_vs_al_faisaly.md`](../vendredi_2026_12_04_prematch_v1/28_al_ahli_vs_al_faisaly.md) (retouchée après le coup d'envoi ; le journal des retouches ne montre aucune note ni prédiction modifiée).
-- **Résultats bruts** : [`resultats_vendredi_04_12.json`](data_postmatch/resultats_vendredi_04_12.json) (match `1000021477`, pages publiques FotMob).
+- **Sources du match** : premier relevé du `05/12` (`resultats_vendredi_04_12.json`, match `1000021477`, retiré avec les données brutes de la campagne et lisible dans l'historique du dépôt), puis [page publique FotMob](https://www.fotmob.com/match/1000021477) relue le `06/12` (buts attendus révisés). Titres de presse : [Sabq, résultat](https://sabq.org/article/2q38g83), [Sabq, réactions des entraîneurs](https://sabq.org/article/0bj0o5t) (pages refusées à la lecture ; seuls les titres et extraits ont été vus). Les actions qui ont amené les deux penalties ne sont décrites dans aucune source lue.
 
 ---
 
@@ -19,17 +19,37 @@
 `V1` : l'équipe à domicile devant ; `X` : égalité ; `V2` : l'équipe visiteuse devant.
 
 - **Buts** : `21e` Ivan Toney (penalty) pour Al Ahli · `24e` Ivan Toney (penalty) pour Al Ahli · `80e` Alexandre Mendy pour Al-Faisaly.
-- **Occasions (domicile - extérieur)** : buts attendus `2,96 - 1,05` (1re MT `2,38 - 0,16`, 2e MT `0,57 - 0,89`), tirs `15 - 9` dont cadrés `5 - 3`.
+- **Occasions (domicile - extérieur)** : buts attendus `3,14 - 0,92` (1re MT `2,52 - 0,16`, 2e MT `0,62 - 0,76`), dont `1,58` pour les deux penalties de `Toney`. Tirs `15 - 9` dont cadrés `5 - 3`, grosses occasions `4 - 2`, ballons touchés dans la surface adverse `22 - 10` (1re MT `15 - 4`).
 - **Corners et discipline** : corners `6 - 6` (1re MT `3 - 2`, 2e MT `3 - 4`), cartons jaunes `0 - 0`, rouges `0 - 0`, fautes `16 - 6`.
 
 ## 2. Composition et lecture d'entraîneur (`Piste 35`)
 
-`Toney` et `Trincão`, dont la présence conditionnait la lecture, débutent. Pas de rotation avant l'Asie.
+- **Al Ahli (`Pušić`, `4-3-3`)** : `Toney` (`14` buts, `17` buts et passes en `10` matchs) et `Trincão` débutent, la condition est remplie ; `Galeno`, `Spertsyan` et `Demiral` aussi. Pas de rotation avant le match d'Asie.
+- **Al Faisaly (`Dahmane`, `4-4-2`)** : `Mendy` (`6` buts) et `Bongonda` (`4`) devant ; son onze habituel.
 
 ## 3. Pourquoi ça a tenu, pourquoi ça a manqué
 
-- **Ce qui a tenu** : `Al Ahli` plie le match avant la pause avec `2` penalties de `Toney` (`21e`, `24e`) et `2,38` buts attendus contre `0,16`. La victoire est restée acquise.
-- **Ce qui a manqué** : La deuxième mi-temps est gérée (`0,57` but attendu contre `0,89`) et `Al-Faisaly` réduit à la `80e` : `2 - 1` et non `3 - 1`.
+### 3.1 Comment le match s'est réellement joué
+
+1. **Al Ahli domine la première mi-temps** : `15` ballons touchés dans la surface d'Al Faisaly contre `4`, `2,52` buts attendus contre `0,16`. Al Faisaly ne cadre qu'un tir avant la pause.
+2. **`21e` et `24e`, `2 - 0`** : deux penalties en trois minutes, transformés par `Toney`. Aucune source lue ne décrit les actions ; on sait seulement qu'ils arrivent au cœur du temps fort d'Al Ahli, qui entre souvent dans la surface. `Toney` manque ensuite une grosse occasion en contre à la `45e` (`0,54`). Pause `2 - 0`.
+3. **La seconde mi-temps est équilibrée** : `0,62` contre `0,76` but attendu ; `Pušić` reconnaît une seconde période difficile. **`80e`, `2 - 1`** : `Bongonda` sert `Mendy` (`0,47`).
+
+### 3.2 Ce qui a tenu : « victoire d'Al Ahli »
+
+- **La cause écrite a tenu** : Al Ahli gagnait chez lui avec `Toney` et `Trincão`, et ses buts dépendaient d'abord de `Toney` (`14` des `26` buts de l'équipe). Ce soir encore, c'est lui qui marque les deux buts.
+- **Al Ahli a eu sa domination avant la pause**, comme dans ses matchs à domicile (il menait à la pause dans `3` de ses `5` réceptions).
+
+### 3.3 Pourquoi `2 - 1` et pas le `3 - 1` prévu
+
+- **Al Ahli a levé le pied après la pause**, comme il l'avait déjà fait chez lui contre Al Hazem (`0 - 0` en seconde mi-temps après `3 - 1` à la pause) : `0,62` but attendu seulement. `Toney` avait eu l'occasion du `3 - 0` à la `45e`.
+- **Al Faisaly marque avec ses deux meilleurs joueurs** (`Bongonda` pour `Mendy`) quand Al Ahli recule.
+
+### 3.4 Hasard ou lisible avant le match ?
+
+- **Lisible** : `Toney` titulaire et un Al Ahli qui domine avant la pause chez lui ; un Al Ahli qui gère ensuite.
+- **Non tranché faute de récit** : la part de hasard dans les deux penalties.
+- **Hasard** : l'occasion manquée de `Toney` à la `45e`.
 
 ## 4. Ce que la note aurait dû dire
 
@@ -39,7 +59,7 @@ Point de départ avec la nouvelle règle, recalculé après le match avec les se
 
 ## 5. Leçon
 
-La fréquence habituelle est un point de départ ; un vrai écart de niveau est une cause qui permet de s'en éloigner, à condition de la nommer.
+La prédiction a tenu pour la bonne raison (le buteur titulaire, la domination à domicile). Pour le score, une équipe qui mène `2 - 0` à la pause et doit jouer en Asie quelques jours plus tard a une raison de gérer : le `2 - 1` était aussi probable que le `3 - 1`.
 
 ## 6. Critères et pistes, un par un
 
@@ -62,4 +82,4 @@ Jugé après le match : `5` justes, `6` à affiner, `0` trompeur. Un verdict dit
 - **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3, 5, 6 ; pistes 7, 11, 12, 21b, 14, 16.
 - **Pistes 25 et 35** : voir la section `2`.
 
-`[Claude Sonnet 5.5 — Claude Code]`
+`[Claude Sonnet 5.5 — Claude Code]` (première version) · `[Claude Opus 5.5 — Claude Code]` (causes ajoutées le `06/12/2026`)

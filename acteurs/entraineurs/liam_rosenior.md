@@ -16,3 +16,4 @@
 
 ## Journal des matchs marquants
 - **`05/12/2026` — Paris FC vs Le Mans (avant-match)** : reçoit Le Mans avec un bilan maison de `5V 1N` et `16 : 5`.
+- **`06/12/2026` — Paris FC `0 - 0` Le Mans ([reverse](../../evaluations/reverse_analyse_samedi_2026_12_05/01_reverse_paris_fc_vs_le_mans.md))** : onze attendu complet, premiers changements à la `73e`-`74e` (`Ikoné`, `Zabi`, `Otávio`) ; pas de solution contre un bloc bas à cinq.

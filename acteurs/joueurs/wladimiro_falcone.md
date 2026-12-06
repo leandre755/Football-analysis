@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`23/08/2026` — Venezia `0 - 2` Lecce (`0 - 0` MT)** : note `9,0` avec `6` arrêts sur `1,82` but cadré attendu pour préserver la victoire à l'extérieur.
+- **`06/12/2026` — Napoli `0 - 1` Lecce ([reverse](../../evaluations/reverse_analyse_samedi_2026_12_05/02_reverse_napoli_vs_lecce.md))** : arrête le penalty de `McTominay` (`9e`, parti du bon côté), pour `4` arrêts au total (note `9,0`), alors qu'il était en déficit sur ses derniers matchs.

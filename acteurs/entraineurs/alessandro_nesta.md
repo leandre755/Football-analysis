@@ -13,4 +13,5 @@
 - Après le `1 - 0` à Cremonese, il **relance directement `Russo` et `Cheddira` du premier coup** (presse du `30/11/2026`) : pas de tournure d'effectif malgré le résultat gagnant.
 
 ## Journal des matchs marquants
+- **`06/12/2026` — Avellino – Südtirol** : reconduit encore le duo `Cheddira`–`Russo` ; son équipe pousse en seconde période à domicile (`3 : 0`) contre un Südtirol sans victoire en `4` déplacements (`3 : 11`), mais le doute de suspension sur `Besaggio` fragilise le milieu.
 - **`30/11/2026` — H-1 Catanzaro – Avellino** : maintien du `3-5-2` attendu, aucune suspension côté avellinien.

@@ -114,6 +114,18 @@ La méthode demande de réanalyser le match dans ce cas (`Cause n°15`). Quatre 
 
 La fiche [`21_molde_vs_viking_gemini.md`](../vendredi_2026_12_04_prematch_v1/21_molde_vs_viking_gemini.md) (« les deux équipes marquent », `7,5`) est réussie (`3 - 5`). Elle n'est pas comptée : un seul verdict par match.
 
+### Les vraies causes des écarts (fiches relues le `06/12/2026`)
+
+Chaque fiche dit maintenant, en section `3`, comment le match s'est joué et pourquoi la prédiction a tenu ou manqué, à partir des comptes rendus de presse et de l'historique des matchs. Les mêmes causes reviennent :
+
+1. **Une série portée par un joueur absent ce soir** (Cause n°16) : `Malen` et `Soulé` sur le banc (`11` des `19` buts de la Roma avant la pause, `#05`), `Grodowski` blessé (`#08`), Sochaux sans ses buteurs (`#14`), `Owusu` absent (`#18`), `Jordi Sánchez` absent (`#23`), Monterrey sans `Cuypers` ni `Rossi` (`#25`), NEOM sans `Benrahma` ni `Koné` (`#26`), Al Qadsiah sans `Retegui` (`#29`).
+2. **Une série qui dépend du score à la pause** (Cause n°19) : `9` des `13` buts du PSG après la pause à l'extérieur venaient quand il était mené ou à égalité (`#10`) ; Grenoble (`#15`) ; Espanyol, dont les matchs à un but s'étaient joués fermés (`#04`) ; Tokyo, qui marque tard quand c'est `0 - 0` et défend quand il mène (`#30`).
+3. **Une série construite sous un autre entraîneur ou un autre système** : `7` des `8` buts encaissés avant la pause par la Sampdoria dataient d'avant `D'Angelo` (`#06`) ; la série d'Espanyol, bâtie surtout en `4-2-3-1` alors qu'il jouait à trois centraux depuis trois matchs (`#04`).
+4. **Une « panne » qui était une panne de finition, pas de création** : Osnabrück (`#09`), Korona (`#22`).
+5. **Une série « peu de buts » faite d'attaques faibles, pas de défenses solides** : Boulogne (`#12`) ; Chippa, dont le bloc bas ferme les premières mi-temps sans le faire marquer (`#31`).
+6. **Le gardien du soir** : `Koeman` (`#18`), `Cárdenas` (`#25`), `Casteels` (`#29`) ; une réussite chanceuse au Bayern, Paderborn ayant créé autant (`#07`).
+7. **Les penalties lus par l'action qui les a produits** (règle du `06/12`, [`methode/03`](../../methode/03_synthese_et_rendu.md)) : action décrite à Alavés (`#04`), au Sporting (`#17`), à Galatasaray (`#19`), à Altach pour la main de `Jäger` (`#20`, le penalty arrêté de `Diawara` n'étant pas décrit) ; action non décrite, donc part de hasard non tranchée, à Boulogne, Clermont, Montpellier, NEOM, Al Ahli et Marumo (`#12`, `#13`, `#16`, `#26`, `#28`, `#31`).
+
 ## 6. Les critères et les pistes, jugés un par un
 
 Le détail est au bas de chaque fiche de championnat (section `6`). Règles suivies :
@@ -124,14 +136,14 @@ Le détail est au bas de chaque fiche de championnat (section `6`). Règles suiv
 - arbitre (`Piste 8`) : seul compte ce qui est annoncé fermement ; un penalty « possible » ou « aucun effet » ne se juge pas ; les associations (`Piste 22`) et la rotation (`Piste 5`) se vérifient sur la composition de départ ;
 - « rien à juger » : aucune annonce vérifiable, condition non réalisée ou donnée absente.
 
-**Critères** : `114` verdicts, `60` justes, `28` à affiner, `26` trompeurs. **Pistes** : `203` verdicts, `79` justes, `58` à affiner, `66` trompeuses ; `152` applications ne laissaient rien à juger.
+**Critères** : `114` verdicts, `60` justes, `30` à affiner, `24` trompeurs. **Pistes** : `202` verdicts, `78` justes, `59` à affiner, `65` trompeuses ; `156` applications ne laissaient rien à juger (en comptant séparément les pistes `5` et `20` quand une fiche les cite ensemble).
 
 | Critère | Juste | À affiner | Trompeur | Rien à juger |
 |---|---:|---:|---:|---:|
 | Ligne 1 — domicile contre extérieur | `14` | `5` | `8` | `2` |
 | Ligne 2 — forme récente | `10` | `6` | `3` | `10` |
 | Ligne 4 — poids des adversaires | `10` | `6` | `2` | `11` |
-| Ligne 5 — scores trompeurs | `9` | `5` | `5` | `10` |
+| Ligne 5 — scores trompeurs | `9` | `7` | `3` | `10` |
 | Ligne 6 — absents | `8` | `5` | `2` | `14` |
 | Ligne 7 — corners | `9` | `1` | `6` | `13` |
 
@@ -148,7 +160,7 @@ Les pistes jugées au moins `5` fois (les `3` pistes de finition, citées ensemb
 | `22` — associations de joueurs (au sens des fiches) | `16` | `2` | `3` | `6` |
 | `8` — météo et arbitre | `5` | `3` | `5` | `12` |
 | `5` — enchaînement de matchs | `7` | `6` | `2` | `12` |
-| `17` — contrecoup moral | `2` | `3` | `3` | `1` |
+| `17` — contrecoup moral | `1` | `3` | `3` | `2` |
 | `1` — défense recomposée | `3` | `1` | `2` | `11` |
 | `15` — corners | `4` | `1` | `3` | `4` |
 | `23` — frein aux corners | `2` | `1` | `2` | `5` |
@@ -159,7 +171,7 @@ La ligne `17` compte une annonce commune aux pistes `14` et `17` (`#11`).
 
 ### Ce qu'on en retient
 
-1. **Les pistes qui tirent une annonce d'une série par mi-temps ou selon le score** (`13`, `19`, `29`) **ont trompé plus souvent que les autres** : `30` annonces trompeuses sur `67` (`45 %`), contre `36` sur `136` (`26 %`) pour toutes les autres pistes (`33` sur `115`, `29 %`, sans la `22`) ; `11` seulement ont été justes. La [`Piste 13`](../../methode/04_pistes_a_prouver.md) interdisait déjà de réutiliser un chiffre par mi-temps sans en expliquer le mécanisme, et la [`Cause n°16`](../../methode/07_index_erreurs_predictions.md) l'a rappelé le `04/12` : les fiches ont surtout recopié des chiffres.
+1. **Les pistes qui tirent une annonce d'une série par mi-temps ou selon le score** (`13`, `19`, `29`) **ont trompé plus souvent que les autres** : `30` annonces trompeuses sur `67` (`45 %`), contre `35` sur `135` (`26 %`) pour toutes les autres pistes (`32` sur `114`, `28 %`, sans la `22`) ; `11` seulement ont été justes. La [`Piste 13`](../../methode/04_pistes_a_prouver.md) interdisait déjà de réutiliser un chiffre par mi-temps sans en expliquer le mécanisme, et la [`Cause n°16`](../../methode/07_index_erreurs_predictions.md) l'a rappelé le `04/12` : les fiches ont surtout recopié des chiffres.
 2. **L'étiquette « verrou frais » n'a pas annoncé le `0 - 0`** : sur les `10` matchs où une fiche la colle à une équipe, `2` étaient à `0 - 0` à la pause (`20 %`), contre `28 %` d'habitude. Une seule (`#16`) la collait aux deux équipes, comme la méthode le demande pour annoncer `0 - 0` : `0 - 1` à la pause. Dix matchs, c'est peu.
 3. **La `Piste 17` a été allumée sur de simples défaites ou mauvaises séries** (`9` fiches) alors qu'elle vise la perte d'un objectif majeur.
 4. **Corners** : l'équipe annoncée devant l'a été `12` fois sur `20` ; le total est tombé à `2,5` près `14` fois sur `29`, avec `2,8` corners d'écart en moyenne.
@@ -212,4 +224,4 @@ L'erreur moyenne est le carré de l'écart entre la chance annoncée et le résu
 5. Pour chaque piste appliquée, écrire ce qu'elle annonce sur le terrain ce soir ; sinon l'écrire « sans effet prévu ».
 6. Recopier le statut exact d'un absent (« incertain », date de retour estimée) au lieu de « blessé », et le revérifier à la composition officielle.
 
-`[Claude Sonnet 5.5 — Claude Code]`
+`[Claude Sonnet 5.5 — Claude Code]` (première version) · `[Claude Opus 5.5 — Claude Code]` (causes ajoutées et décomptes mis à jour le `06/12/2026`)

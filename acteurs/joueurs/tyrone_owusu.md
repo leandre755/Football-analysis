@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - `01/11/2026`, Telstar `4 - 2` Utrecht : but à la `8e` et passe décisive pour `Thorisson` (`44e`).
+- **`06/12/2026` — cause relue (Telstar `1 - 1` Groningen, [reverse](../../evaluations/reverse_analyse_vendredi_2026_12_04/18_reverse_telstar_vs_fc_groningen.md))** : absent de la feuille ; titulaire `13` fois en `14` matchs, il avait joué tous les matchs à domicile de Telstar et y avait marqué `4` buts.

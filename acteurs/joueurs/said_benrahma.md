@@ -12,3 +12,4 @@
 
 ## Journal des matchs marquants
 - **`30/10/2026` — Al Diriyah `1 - 2` NEOM** : égalise sur penalty (`45+5`).
+- **`06/12/2026` — cause relue (NEOM `1 - 3` Al Kholood, [reverse](../../evaluations/reverse_analyse_vendredi_2026_12_04/26_reverse_neom_sc_vs_al_kholood.md))** : absent ; sans lui ni `Koné`, NEOM a le ballon mais tire de loin et mal (`0,90` but attendu sur ses tirs cadrés).

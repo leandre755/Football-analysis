@@ -12,3 +12,4 @@
 ## Journal des matchs marquants
 - **`01/12/2026` — Désignation Leyton Orient – Peterborough United (`H-1` vérifié)** : `25,47` fautes par match relevées sur `17` rencontres de `League One` (contexte validé à `H-1` avec `Aaron Connolly` titulaire face à `Harley Mills` et `Josh Feeney`).
 - **`01/12/2026 (Post-match)` — Leyton Orient `2 - 1` Peterborough United** : **Confirmation exacte de son profil siffleur (`Piste 8` × `Piste 21a`)** — `27` fautes sifflées (`11 - 16`), **`7` cartons jaunes (`4 - 3`, dont les `3` joueurs ciblés `Mills 40e`, `Connolly 56e`, `Feeney 56e`, plus `Johnston 57e`)**, et `1` penalty accordé à Peterborough (`79e`).
+- **`06/12/2026` — Plymouth Parkway – Barnet (FA Cup)** : échantillon porté à `18` matchs (`3,56` jaunes, `2` rouges, `3` penaltys soit `0,17` par match, `25,56` fautes) ; amateur contre professionnel, penalty plausible dans la surface amateur.

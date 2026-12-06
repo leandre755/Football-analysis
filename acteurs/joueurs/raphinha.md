@@ -14,3 +14,4 @@
 
 ## Mise à jour pré-match `2026-12-02` (`14` journées de LaLiga)
 - **Régularité clinique confirmée (`Piste 21b`)** : `18` buts et `3` passes décisives en `14` journées de championnat, auteur d'un triplé en `45` minutes lors de la seconde période à La Corogne (`5 - 1` le `29/11/2026`), avec **`+1,92` de gain net de qualité de frappe** sur ses `5` derniers matchs sans forcer de tirs fermés.
+- **`06/12/2026` — Barcelona `4 - 1` Celta ([reverse](../../evaluations/reverse_analyse_samedi_2026_12_05/04_reverse_barcelona_vs_celta_vigo.md))** : remplaçant trois jours après l'Atlético, entre à la `56e` et marque deux fois (`68e`, `81e`). Avant ce match, `7` des `14` buts de Barcelone avant la pause à domicile étaient de lui.

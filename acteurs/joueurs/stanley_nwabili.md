@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`12/09/2026` — Chippa `1 - 1` Mamelodi Sundowns** : `6` arrêts.
+- **`06/12/2026` — Marumo `1 - 0` Chippa ([reverse](../../evaluations/reverse_analyse_vendredi_2026_12_04/31_reverse_marumo_gallants_vs_chippa_united.md))** : `3` arrêts salués par la presse, battu sur penalty à la `90e+1`.

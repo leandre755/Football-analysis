@@ -11,3 +11,4 @@
 ## Journal des matchs marquants
 - **`28/11/2026` — PSG – FC Lorient (avant-match)** : identifié comme levier de risque penalty face aux percussions de `Dembélé`, `Godts` et `Hakimi` contre le `5-4-1` bas de Lorient.
 - **`05/12/2026` — Paris FC vs Le Mans (données de carrière du pack, avant-match)** : `29` matchs, `4.48` jaunes par match (moyenne de la compétition `3.71`), `5` rouges, **`19` penaltys soit `0.66` par match** et `25.45` fautes sifflées (moyenne `24.25`). Croisement du jour : une pelouse synthétique, un Le Mans à `18` jaunes et `1` rouge en `6` déplacements, et deux équipes qui entrent beaucoup dans la surface.
+- **`06/12/2026` — Paris FC `0 - 0` Le Mans ([reverse](../../evaluations/reverse_analyse_samedi_2026_12_05/01_reverse_paris_fc_vs_le_mans.md))** : aucun penalty malgré `34` ballons parisiens dans la surface ; `7` jaunes (`5 - 2`). Son taux de penalties ne s'est pas allumé face à un bloc bas qui ne commet pas de faute dans la surface.

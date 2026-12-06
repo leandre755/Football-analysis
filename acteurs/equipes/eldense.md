@@ -15,3 +15,4 @@
 ## Journal des matchs marquants
 - **`05/12/2026` (après match) — Tenerife `1 - 1` Eldense** : `12` tirs, `1.28` attendu, `462` passes, `5 - 5` aux corners ; égalisation de `Roberto López` sur penalty (`17e`). `Ramón Vilà` a gardé (et non `Juanpa`), `Smand`, `Recio`, `David Ruiz`, `Manu Nieto` et `Roberto López` ont débuté, contrairement aux onze attendus du pack.
 - **`05/12/2026` — Tenerife vs Eldense (analyse pré-match)** : `20` points. Se déplace chez un Tenerife qui marque `7` buts en première période sur `8` réceptions.
+- **`06/12/2026` — cause relue (Tenerife `1 - 1` Eldense, [reverse](../../evaluations/reverse_analyse_samedi_2026_12_05/05_reverse_tenerife_vs_eldense.md))** : pas d'équipe B après la Coupe : `Roberto López`, `Manu Nieto`, `Jordi Martín`, `Smand` et `Ramón Vilà` débutent. Eldense garde le ballon (`55 %`, `66 %` après la pause) sans percer ; son but vient d'un coup franc de `Roberto López` qui touche un bras (penalty).

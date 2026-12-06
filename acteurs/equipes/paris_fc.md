@@ -15,3 +15,4 @@
 ## Journal des matchs marquants
 - **`05/12/2026` (après match) — Paris FC `0 - 0` Le Mans** : `17` tirs à `2`, `1.61` but attendu contre `0.04`, `5 - 1` aux corners, `803` passes à `311` : domination totale sans but, gardien adverse `Kocik` homme du match (`8.8`). `Sinayoko` (`+1.8` avant match) est resté muet.
 - **`05/12/2026` — Paris FC vs Le Mans (analyse pré-match, avant coup d'envoi)** : `2e` de Ligue 1 avec `23` points, `192` h de repos, ensemble au complet sauf `Nhoa Sangui`. Elle reçoit Le Mans, `0 %` de cage inviolée en `6` déplacements et `83 %` de matchs à buts des deux côtés.
+- **`06/12/2026` — cause relue (Paris FC `0 - 0` Le Mans, [reverse](../../evaluations/reverse_analyse_samedi_2026_12_05/01_reverse_paris_fc_vs_le_mans.md))** : contre un bloc bas, Paris FC tire beaucoup mais crée peu de grosses occasions (`18` tirs, `1` grosse occasion) ; déjà `0 - 0` contre Lyon. Il n'encaisse chez lui que contre des adversaires qui attaquent.

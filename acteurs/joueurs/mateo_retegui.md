@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`16/10/2026` — Al Qadsiah `2 - 1` Abha** : penalty raté (`5e`), puis but (`30e`).
+- **`06/12/2026` — Al Nassr `1 - 0` Al Qadsiah ([reverse](../../evaluations/reverse_analyse_vendredi_2026_12_04/29_reverse_al_nassr_fc_vs_al_qadsiah.md))** : absent de la feuille, raison non trouvée ; sans lui, Al Qadsiah n'a eu qu'une grosse occasion.

@@ -17,3 +17,4 @@
 - **`01/11/2026` — Dynamo Makhachkala `0 - 3` Rostov** : rouge de `Makhamadzhonov` à la `14e`.
 - **`16/08/2026` — Krylya Sovetov `1 - 4` Dynamo Makhachkala** : victoire à Samara.
 - **`04/12/2026` — Dynamo Makhachkala `1 - 2` Krylya Sovetov Samara (après match)** : pause `1 - 1`, en `4-2-3-1`, ballon `50 %` ; tirs `10 - 10`, cadrés `4 - 4`, buts attendus `0,96 - 1,38`, corners `7 - 3` (domicile - extérieur) ; buts : `6e` Miro, `24e` Kirill Stolbov, `77e` Mihajlo Banjac.
+- **`06/12/2026` — cause relue (Dynamo `1 - 2` Krylia, [reverse](../../evaluations/reverse_analyse_vendredi_2026_12_04/24_reverse_dynamo_makhachkala_vs_krylya_sovetov.md))** : sa série « ne mène jamais à la pause » était faite de `0 - 0` ; ce soir ses latéraux montent et il marque à la `6e`. Il s'éteint après la pause (`0,10` but attendu) ; `Evseev` reconnaît de mauvais changements.

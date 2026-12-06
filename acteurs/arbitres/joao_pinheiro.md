@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`05/12/2026` — Braga vs Arouca (avant-match)** : arbitre du jour, avec un Braga qui cumule `11` jaunes à domicile et un Arouca `14` dehors plus `2` rouges.
+- **`06/12/2026` — Braga `3 - 2` Arouca ([reverse](../../evaluations/reverse_analyse_samedi_2026_12_05/07_reverse_braga_vs_arouca.md))** : jaune de `Gabri Martínez` transformé en rouge après vidéo (tacle dur sur `Trezza`, `59e`) ; penalty à la `85e` après vidéo pour un tirage de maillot de `Barcia` sur `Barbero`. Son profil « rouges et penalties » s'est allumé.

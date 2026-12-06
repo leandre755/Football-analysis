@@ -14,3 +14,4 @@
 
 ## Journal des matchs marquants
 - **`05/12/2026` — Fortuna vs PEC Zwolle (analyse pré-match)** : `16` points, `1.29` point par déplacement et invaincu depuis six journées. Le contraste de fraîcheur avec Fortuna (`72` h) est le facteur principal de l'analyse.
+- **`06/12/2026` — cause relue (Fortuna `0 - 0` PEC Zwolle, [reverse](../../evaluations/reverse_analyse_samedi_2026_12_05/06_reverse_fortuna_sittard_vs_pec_zwolle.md))** : PEC marquait dehors au-dessus de ses occasions (`10` buts pour environ `6,8` attendus, `Mbayo` `+2,3`) ; ce soir `0,56` but attendu, aucune grosse occasion. *Tendance à re-vérifier* : surrégime de finition qui retombe.

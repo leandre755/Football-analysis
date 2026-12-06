@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`05/12/2026` — Paris FC vs Le Mans (avant-match)** : titulaire attendu en pointe, il est le principal danger d'une équipe qui a marqué dans `5` réceptions sur `6`.
+- **`06/12/2026` — Paris FC `0 - 0` Le Mans ([reverse](../../evaluations/reverse_analyse_samedi_2026_12_05/01_reverse_paris_fc_vs_le_mans.md))** : effacé face au bloc bas manceau (note `6,3`) ; son surrégime d'avant-match (`+1,8`) ne se prolonge pas.

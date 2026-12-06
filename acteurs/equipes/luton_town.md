@@ -10,5 +10,6 @@
 - Série portée à `10` matchs sans défaite toutes compétitions confondues (`8` en League One) au `01/12/2026`, avec un onze très stable (`11/11` reconduit le `01/12`).
 
 ## Journal des matchs marquants
+- **`06/12/2026` — AFC Fylde – Luton Town (FA Cup)** : onze attendu identique `11/11` à celui du `01/12` (Catégorie 1 en coupe), série de `4` victoires et `2` nuls sur `6` matchs, `9/9` déplacements en marquant ; gardien `James Shea` neutre (`-0,80`, `+0,08`, `+0,05`), `Nahki Wells` en surrégime (`+2,2` : `6` buts pour `3,8` attendus, `20` tirs).
 - **`28/11/2026` — Luton Town – Oxford United (`2 - 2`)** : Doublé sur penalty de `Nahki Wells` pour arracher un nul à domicile dans un match ouvert.
 - **`01/12/2026 (Post-match)` — Blackpool `0 - 2` Luton Town (`MT 0-2`)** : Avec son `11/11` intact sous pluie continue (`1,4` mm/h), punit immédiatement la charnière locale privée d'`Oliver Casey` (`Nahki Wells 16e`, `Isaiah Jones 29e`) puis verrouille la `2e` mi-temps (`63,6 %` de ballon, `16` tirs à `7`, `3 - 3` corners, `0 - 0` après la pause).

@@ -15,3 +15,4 @@
 
 ## Journal des matchs marquants
 - **`05/12/2026` — Barcelona vs Celta (analyse pré-match)** : `72` h de repos après un match de Coupe. Reçoit le leader, invaincu à domicile sur la saison.
+- **`06/12/2026` — cause relue (Barcelona `4 - 1` Celta, [reverse](../../evaluations/reverse_analyse_samedi_2026_12_05/04_reverse_barcelona_vs_celta_vigo.md))** : mené `1 - 0` à la pause, `Giráldez` change trois joueurs et avance ; le Celta encaisse trois buts après la pause. `Radu` (note `5,6`) concède `4` buts sur des tirs cadrés valant `2,42` buts attendus.

@@ -14,3 +14,4 @@
 
 ## Journal des matchs marquants
 - **`05/12/2026` — Braga vs Arouca (analyse pré-match)** : à `173` h de repos. Se déplace chez un Braga qui n'a encaissé aucun but en première mi-temps sur `5` réceptions.
+- **`06/12/2026` — cause relue (Braga `3 - 2` Arouca, [reverse](../../evaluations/reverse_analyse_samedi_2026_12_05/07_reverse_braga_vs_arouca.md))** : marque sur sa première vraie attaque (centre de `Lebedenko`, `Trezza`) et, en supériorité numérique, prend le ballon (`68 %`) et crée `1,43` but attendu après la pause. `Arruabarrena` (note `5,0`) passe un soir sans.

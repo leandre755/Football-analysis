@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`05/12/2026` — Paris FC `0 - 0` Le Mans** : première cage inviolée à l'extérieur de la saison, `2` tirs concédés (`0.04` attendu), note `8.8`.
+- **`06/12/2026` — Paris FC `0 - 0` Le Mans ([reverse](../../evaluations/reverse_analyse_samedi_2026_12_05/01_reverse_paris_fc_vs_le_mans.md))** : `9` arrêts, note `8,9`, dont la reprise de `Lees-Melou` sur corner (`83e`) ; jugé « neutre » avant le match. *Tendance* : un soir isolé, à re-vérifier.

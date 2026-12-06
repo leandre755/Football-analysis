@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`30/11/2026` — Benfica – Famalicão** : profil retenu pour son exposition aux fautes en surface sous pression lisboète.
+- **`06/12/2026` — Estoril – Vitória de Guimarães** : échantillon porté à `36` matchs (`4,69` jaunes, `4` rouges, `16` penaltys soit `0,44` par match, `25,71` fautes) ; le profil « laisse jouer mais siffle beaucoup dans la surface » est confirmé.

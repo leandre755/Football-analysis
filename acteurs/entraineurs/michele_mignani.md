@@ -13,4 +13,5 @@
 - **Élan offensif récent** : `3 - 1` Palermo puis `3 - 1` Juve Stabia — à re-vérifier à chaque réception, car le même homme laisse des brèches en défense.
 
 ## Journal des matchs marquants
+- **`06/12/2026` — Cremonese – Catanzaro** : `7e` match environ sur le banc, reconduit son bloc du `30/11` avec `Iemmello` sur le banc ; son équipe en déplacement affiche `1V-2N-1D` (`6 : 5`) et une finition en surrégime (`6` buts sur environ `3,0` attendus).
 - **`30/11/2026` — H-1 Catanzaro – Avellino** : maintien du `3-5-2` avec doute en attaque (`Iemmello` / `Tchaouna`), `0` absent.

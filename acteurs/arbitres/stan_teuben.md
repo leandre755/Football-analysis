@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`05/12/2026` — Fortuna Sittard vs PEC Zwolle (avant-match)** : arbitre du jour, `2` rouges cumulés en saison pour les deux équipes (Fortuna à domicile, PEC dehors : `4` rouges au total pour Teuben).
+- **`06/12/2026` — Fortuna `0 - 0` PEC Zwolle ([reverse](../../evaluations/reverse_analyse_samedi_2026_12_05/06_reverse_fortuna_sittard_vs_pec_zwolle.md))** : `6` jaunes (`4 - 2`), dont trois à la `89e` ; aucun penalty.

@@ -12,3 +12,4 @@
 ## Journal des matchs marquants
 - **`23/11/2026` — Sochaux `2 - 3` Dunkerque** : trois buts encaissés entre la `40e` et la `58e`.
 - **`04/12/2026` — Dijon `0 - 0` Sochaux (après match)** : pause `0 - 0`, en `4-2-3-1`, ballon `19 %` ; tirs `11 - 4`, cadrés `2 - 3`, buts attendus `0,79 - 0,33`, corners `11 - 0` (domicile - extérieur) ; buts : aucun but. À retenir : se regroupe derrière et tient le `0 - 0`.
+- **`06/12/2026` — cause relue (Dijon `0 - 0` Sochaux, [reverse](../../evaluations/reverse_analyse_vendredi_2026_12_04/14_reverse_dijon_vs_sochaux.md))** : sans ses buteurs, bloc très bas (`19 %` du ballon), aucune grosse occasion.

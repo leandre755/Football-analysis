@@ -16,3 +16,4 @@
 - **`27/11/2026` — Al Ittihad `1 - 0` NEOM** : même onze que le `23/11` ; trois changements à la pause, but d'`En-Nesyri` à la `75e`, `2.82` contre `1.42` buts attendus.
 - **`21/08/2026` — Al Qadsiah `0 - 1` Al Ittihad** : `Rajković` `8` arrêts, `0.28` contre `2.61` buts attendus.
 - **`04/12/2026` — Al Khaleej `2 - 2` Al Ittihad (après match)** : pause `1 - 1`, en `4-2-3-1`, ballon `47 %` ; tirs `20 - 17`, cadrés `5 - 6`, buts attendus `1,63 - 2,97`, corners `5 - 7` (domicile - extérieur) ; buts : `10e` Danilo Pereira (contre son camp), `15e` Youssef En-Nesyri, `60e` Mansour Hamzi, `72e` Youssef En-Nesyri.
+- **`06/12/2026` — cause relue (Al Khaleej `2 - 2` Al Ittihad, [reverse](../../evaluations/reverse_analyse_vendredi_2026_12_04/27_reverse_al_khaleej_vs_al_ittihad.md))** : pas de rotation avant l'Asie ; `En-Nesyri` marque deux fois, le remplaçant `Ilenikhena` donne le `2 - 2`.
