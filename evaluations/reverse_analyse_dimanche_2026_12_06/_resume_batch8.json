@@ -1,0 +1,382 @@
+{
+  "batch": 8,
+  "matchs": [
+    {
+      "num": "75",
+      "fichier_reverse": "75_reverse_st_gallen_vs_grasshoppers.md",
+      "event": "St. Gallen gagne le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "3 - 0",
+      "mt_exact": false,
+      "fin_annonce": "2 - 0",
+      "fin_reelle": "3 - 1",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "V1 / V1",
+      "mt_fin_ok": true,
+      "halves_annonce": "V1 / V1",
+      "halves_reelles": "V1 / V2",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "9",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "31",
+        "34"
+      ],
+      "lecon": "Un plafond à 1-0 à la pause doit être justifié contre sa propre série : St. Gallen avait 5:0 en 1re MT chez lui et a mené 3-0 dès la pause.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "St. Gallen",
+          "fait": "06/12/2026 : bat Grasshopper 3-1 chez lui ; 25 tirs, 2,24 attendus, 6 grosses occasions, 3-0 à la pause."
+        },
+        {
+          "type": "equipe",
+          "nom": "Grasshopper",
+          "fait": "06/12/2026 : perd 1-3 à St. Gallen ; 13 tirs et 0,99 attendu ; marque en 2e MT (Krasniqi 76e) mais encaisse 3 buts avant la pause."
+        },
+        {
+          "type": "joueur",
+          "nom": "Andrin Hunziker",
+          "fait": "06/12/2026 : titulaire et double buteur (38e, 45+1) pour St. Gallen."
+        }
+      ]
+    },
+    {
+      "num": "76",
+      "fichier_reverse": "76_reverse_erzurumspor_fk_vs_kocaelispor.md",
+      "event": "Kocaelispor ne perd pas",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 1",
+      "mt_reel": "0 - 0",
+      "mt_exact": false,
+      "fin_annonce": "0 - 1",
+      "fin_reelle": "2 - 2",
+      "fin_exact": false,
+      "mt_fin_annonce": "V2 / V2",
+      "mt_fin_reel": "X / X",
+      "mt_fin_ok": false,
+      "halves_annonce": "V2 / X",
+      "halves_reelles": "X / X",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "19",
+        "12"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "16",
+        "29",
+        "34"
+      ],
+      "lecon": "Deux habitudes opposées (tout marquer avant la pause dehors, rien après) se sont annulées : 0-0 à la pause puis 4 buts en 2e MT, et le « ne perd pas » n'a tenu qu'à la 90+2.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Kocaelispor",
+          "fait": "06/12/2026 : fait 2-2 à Erzurumspor ; 15 tirs et 1,68 attendu ; mène 0-1 (Ayé 53e), encaisse 2 buts en 4 minutes (79e, 83e) et égalise à 90+2 (Altunbaş)."
+        },
+        {
+          "type": "equipe",
+          "nom": "Erzurumspor FK",
+          "fait": "06/12/2026 : 2-2 chez lui ; 10 tirs et 1,26 attendu ; 2 buts en 2e MT après 0-0 à la pause."
+        },
+        {
+          "type": "joueur",
+          "nom": "Metehan Altunbaş",
+          "fait": "06/12/2026 : égalise à 90+2 pour Kocaelispor alors qu'il était annoncé titulaire mais n'a pas débuté."
+        }
+      ]
+    },
+    {
+      "num": "78",
+      "fichier_reverse": "78_reverse_genclerbirligi_vs_eyupspor.md",
+      "event": "Gençlerbirliği gagne le match",
+      "event_verdict": "Échec",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": false,
+      "fin_annonce": "2 - 0",
+      "fin_reelle": "0 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "X / X",
+      "mt_fin_ok": false,
+      "halves_annonce": "V1 / V1",
+      "halves_reelles": "X / X",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "3",
+        "5"
+      ],
+      "pistes_trompeuses": [
+        "1",
+        "13",
+        "24",
+        "29",
+        "31"
+      ],
+      "lecon": "La pire défense du lot ne rend pas les buts : 17 tirs pour 3 cadrés et un gardien annoncé en déficit qui signe un 0-0 ; le 0-0 final n'était pas « négligeable ».",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Gençlerbirliği",
+          "fait": "06/12/2026 : 0-0 chez lui contre Eyüpspor ; 64 % de possession, 17 tirs, 1,51 attendu (1,03 après frappe), 3 cadrés, 10 corners à 4, 2 grosses occasions manquées."
+        },
+        {
+          "type": "equipe",
+          "nom": "Eyüpspor",
+          "fait": "06/12/2026 : tient 0-0 à Gençlerbirliği avec 36 % de possession, 9 tirs et 0,62 attendu, malgré l'expulsion de Pintor (80e)."
+        },
+        {
+          "type": "joueur",
+          "nom": "Emre Bilgin",
+          "fait": "06/12/2026 : gardien titulaire (la fiche en annonçait un autre) et cage inviolée sur 3 tirs cadrés locaux, après des données annoncées en déficit."
+        },
+        {
+          "type": "joueur",
+          "nom": "Lenny Pintor",
+          "fait": "06/12/2026 : annoncé indisponible (blessure), il entre en jeu et est expulsé à la 80e (deuxième jaune)."
+        }
+      ]
+    },
+    {
+      "num": "79",
+      "fichier_reverse": "79_reverse_trabzonspor_vs_corum_fk.md",
+      "event": "Trabzonspor marque au moins 2 buts",
+      "event_verdict": "Réussite",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "2 - 0",
+      "mt_exact": false,
+      "fin_annonce": "2 - 1",
+      "fin_reelle": "3 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "V1 / V1",
+      "mt_fin_ok": true,
+      "halves_annonce": "V1 / X",
+      "halves_reelles": "V1 / V1",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "9",
+        "3"
+      ],
+      "pistes_trompeuses": [
+        "12",
+        "21b",
+        "34"
+      ],
+      "lecon": "Une alerte de surrégime n'est pas une chute garantie : Onana a tenu sa cage alors que Çorum accumulait 19 tirs sans qualité (0,25 après frappe) ; et Onuachu, annoncé plombé, a marqué.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Trabzonspor",
+          "fait": "06/12/2026 : bat Çorum FK 3-0 ; 16 tirs et 2,08 attendus, 4 cadrés ; cage inviolée sur 19 tirs adverses et 0,82 attendu."
+        },
+        {
+          "type": "equipe",
+          "nom": "Çorum FK",
+          "fait": "06/12/2026 : perd 0-3 à Trabzonspor malgré 19 tirs et 49 % de possession ; 5 cadrés et 0,25 après frappe, 0 but."
+        },
+        {
+          "type": "joueur",
+          "nom": "Paul Onuachu",
+          "fait": "06/12/2026 : buteur à 90+1 alors qu'il restait sur 0 but pour 2,63 attendus et qu'il n'a pas débuté."
+        }
+      ]
+    },
+    {
+      "num": "80",
+      "fichier_reverse": "80_reverse_new_england_revolution_vs_columbus_crew.md",
+      "event": "au moins 2 buts dans le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "1 - 1",
+      "mt_reel": "1 - 1",
+      "mt_exact": true,
+      "fin_annonce": "1 - 2",
+      "fin_reelle": "2 - 1",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V2 ou X / V2",
+      "mt_fin_reel": "X / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / V2 ou V1 / V2",
+      "halves_reelles": "X / V1",
+      "halves_ok": false,
+      "note_b": 7.0,
+      "causes": [
+        "5",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "5",
+        "13",
+        "19",
+        "20"
+      ],
+      "lecon": "La finition visiteuse en surrégime et ses 4 victoires dehors n'étaient pas un mécanisme : New England a gagné la 2e MT donnée à Columbus, et le gardien annoncé chaud a cédé sur les 2 tirs cadrés locaux.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "New England Revolution",
+          "fait": "06/12/2026 : bat Columbus 2-1 chez lui ; 10 tirs mais 1,94 attendu et 2 grosses occasions converties ; buts à la 8e (Harrison) et la 89e (Gil)."
+        },
+        {
+          "type": "equipe",
+          "nom": "Columbus Crew",
+          "fait": "06/12/2026 : perd 1-2 à New England ; 20 tirs, 1,85 attendu (2,06 après frappe), 6 cadrés, 1 seul but ; 6 corners à 1."
+        },
+        {
+          "type": "joueur",
+          "nom": "Carles Gil",
+          "fait": "06/12/2026 : buteur décisif à la 89e pour New England."
+        }
+      ]
+    },
+    {
+      "num": "81",
+      "fichier_reverse": "81_reverse_charlotte_vs_cincinnati.md",
+      "event": "Charlotte ne perd pas",
+      "event_verdict": "Réussite",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": false,
+      "fin_annonce": "2 - 1",
+      "fin_reelle": "3 - 1",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "X / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "V1 / V1",
+      "halves_reelles": "X / V1",
+      "halves_ok": false,
+      "note_b": 7.0,
+      "causes": [
+        "5",
+        "12"
+      ],
+      "pistes_trompeuses": [
+        "11",
+        "12",
+        "34"
+      ],
+      "lecon": "Le surrégime de Celentano était une fragilité, pas une garantie : 3 buts sur 3 tirs cadrés en 2e MT ; et un 0-0 à la pause n'empêche pas une 2e MT à 3-1.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Charlotte FC",
+          "fait": "06/12/2026 : bat Cincinnati 3-1 ; 0-0 à la pause puis 3 buts en 2e MT sur 3 tirs cadrés (2,01 après frappe) pour seulement 9 tirs."
+        },
+        {
+          "type": "equipe",
+          "nom": "FC Cincinnati",
+          "fait": "06/12/2026 : perd 1-3 à Charlotte ; 11 tirs et 0,80 attendu, rouge de Malatini (72e), but à 90+4."
+        },
+        {
+          "type": "joueur",
+          "nom": "Roman Celentano",
+          "fait": "06/12/2026 : gardien titulaire, 3 buts encaissés sur 3 tirs cadrés locaux après un surrégime annoncé à +3,99."
+        }
+      ]
+    },
+    {
+      "num": "82",
+      "fichier_reverse": "82_reverse_fc_dallas_vs_st_louis_city.md",
+      "event": "FC Dallas marque en 2e mi-temps",
+      "event_verdict": "Échec",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": true,
+      "fin_annonce": "2 - 0",
+      "fin_reelle": "0 - 2",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / V1 (ou V1 / V1)",
+      "mt_fin_reel": "X / V2",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / V1",
+      "halves_reelles": "X / V2",
+      "halves_ok": false,
+      "note_b": 7.0,
+      "causes": [
+        "19",
+        "7"
+      ],
+      "pistes_trompeuses": [
+        "5",
+        "13",
+        "19",
+        "34"
+      ],
+      "lecon": "Le 0-0 à la pause s'est répété, mais « Dallas marque toujours après le repos chez lui » était une habitude à 5/5 sans moteur : un rouge et 6 tirs cadrés plus tard, St. Louis a marqué 2 fois.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "St. Louis City",
+          "fait": "06/12/2026 : gagne 2-0 à Dallas ; 11 tirs, 1,82 attendu (3,30 après frappe), 6 cadrés, 2 buts en 2e MT (68e, 77e), cage inviolée."
+        },
+        {
+          "type": "equipe",
+          "nom": "FC Dallas",
+          "fait": "06/12/2026 : perd 0-2 chez lui ; 53 % de possession, 11 tirs, 0,74 attendu (0,47 après frappe), 3 cadrés, 0 but ; rouge d'Urhoghide (65e)."
+        },
+        {
+          "type": "joueur",
+          "nom": "Roman Bürki",
+          "fait": "06/12/2026 : gardien titulaire sans données dans le pack, cage inviolée sur 3 tirs cadrés locaux."
+        }
+      ]
+    },
+    {
+      "num": "83",
+      "fichier_reverse": "83_reverse_vancouver_whitecaps_vs_san_jose_earthquakes.md",
+      "event": "Vancouver marque en 1re mi-temps",
+      "event_verdict": "Réussite",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "1 - 2",
+      "mt_exact": false,
+      "fin_annonce": "2 - 0",
+      "fin_reelle": "3 - 2",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "V2 / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "V1 / V1",
+      "halves_reelles": "V2 / V1",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "19",
+        "12"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "29"
+      ],
+      "lecon": "Le 6:0 en 1re MT à domicile n'était qu'une série : San Jose a marqué 2 fois avant la pause, mais son effondrement après le repos (0 tir, 0 but attendu en 2e MT) a rendu la victoire locale.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Vancouver Whitecaps",
+          "fait": "06/12/2026 : bat San Jose 3-2 ; 14 tirs, 2,41 attendus (3,44 après frappe), 4 grosses occasions ; mené 1-2 à la pause puis 2 buts en 2e MT (50e Müller, 51e Gauld) avec 0 tir concédé après le repos."
+        },
+        {
+          "type": "equipe",
+          "nom": "San Jose Earthquakes",
+          "fait": "06/12/2026 : perd 2-3 à Vancouver ; 7 tirs, 1,10 attendu (1,73 après frappe), 2 buts avant la pause, 0 tir en 2e MT."
+        },
+        {
+          "type": "joueur",
+          "nom": "Thomas Müller",
+          "fait": "06/12/2026 : double buteur (12e, 50e) pour Vancouver."
+        }
+      ]
+    }
+  ]
+}

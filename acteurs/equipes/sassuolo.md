@@ -1,6 +1,6 @@
 # Sassuolo — Équipe
 
-- **Contexte actuel** : Serie A (`Roberto D'Aversa`) *(mis à jour le `2026-12-03`)*
+- **Contexte actuel** : Serie A (`Roberto D'Aversa`) *(mis à jour le `2026-12-07`)*
 
 ## Traits durables observés
 - **Grande perméabilité à l'extérieur avant l'arrivée de `D'Aversa`** : `0 %` de cages inviolées sur `6` déplacements (`6 : 15`, `2.50` buts encaissés et `7.3` corners concédés par voyage ; `0` but marqué en `2e` mi-temps sur les `3` derniers déplacements).

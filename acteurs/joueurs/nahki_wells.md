@@ -1,6 +1,6 @@
 # Nahki Wells — Joueur
 
-- **Contexte actuel** : `Luton Town` (`League One`, `2026/2027`), poste : **avant-centre** *(mis à jour le `2026-12-01`)*
+- **Contexte actuel** : Luton Town · League One · Attaquant *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Finisseur chaud sur la fenêtre** : `+2,2` buts au-dessus de ses buts attendus sur les `5` derniers matchs (`6` buts pour `3,8` attendus, `20` tirs).

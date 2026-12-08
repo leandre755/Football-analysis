@@ -1,6 +1,6 @@
 # Pontus Dahlberg — Joueur
 
-- **Contexte actuel** : Lillestrøm SK · Eliteserien · Gardien de but *(mis à jour le `2026-11-30`)*
+- **Contexte actuel** : Lillestrøm SK · Eliteserien · Gardien de but *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Gardien capable de renverser à lui seul un match très subi (`Ligne 5`)** : tient sa cage inviolée même sous un gros volume de tirs adverses, masquant parfois les espaces laissés par son bloc.

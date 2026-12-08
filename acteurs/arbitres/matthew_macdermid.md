@@ -1,6 +1,6 @@
 # Matthew MacDermid — Arbitre
 
-- **Contexte actuel** : Premiership écossaise *(mis à jour le `2026-12-02`)*
+- **Contexte actuel** : Premiership écossaise *(mis à jour le `2026-12-07`)*
 
 ## Traits durables observés
 - **Propension élevée aux penaltys (`Piste 8`)** : `17` penaltys sifflés en `38` matchs (`0,45` par match) pour `3,79` jaunes et `22,0` fautes/match en Premiership, particulièrement déclenché dans les surfaces encombrées face aux équipes qui subissent sur les ailes.

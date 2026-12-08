@@ -1,6 +1,6 @@
 # Barnet — Équipe
 
-- **Contexte actuel** : League Two (`2026/2027`), entraîneur `Dean Brennan`, schéma `4-2-3-1` *(mis à jour le `2026-12-01`)*
+- **Contexte actuel** : League Two (`2026/2027`), entraîneur `Dean Brennan`, schéma `4-2-3-1`, `1er` avec `33` points *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Domination aux corners et puissance au Hive Stadium (`Ligne 7`)** : bilan porté à `6 - 2 - 1` chez lui au `01/12/2026` (`20 : 11`, `7,6` corners avant le `01/12` puis **`8 - 6`** contre Rotherham), avec `1re` cage inviolée à domicile de la saison le `01/12` (`8/9` réceptions avec buts des deux côtés).

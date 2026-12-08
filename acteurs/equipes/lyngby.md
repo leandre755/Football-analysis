@@ -1,6 +1,6 @@
 # Lyngby BK — Équipe
 
-- **Contexte actuel** : Superligaen (`Mikkel Jespersen`, `4-4-2`) *(mis à jour le `2026-12-03`)*
+- **Contexte actuel** : Superligaen (`Mikkel Jespersen`, `4-4-2`) *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Ouverture systématique à domicile** : `0 %` de cages inviolées sur `8` réceptions (`12 : 17`, `88 %` de matchs avec buts des deux équipes, `100 %` de secondes mi-temps avec au moins un but).

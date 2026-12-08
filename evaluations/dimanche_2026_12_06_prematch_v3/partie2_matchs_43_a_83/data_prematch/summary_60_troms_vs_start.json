@@ -1,0 +1,2127 @@
+{
+  "prefix": "60_troms_vs_start",
+  "match_id": 5105071,
+  "home": "Tromsø",
+  "away": "Start",
+  "home_id": 8608,
+  "away_id": 9919,
+  "competition": "Eliteserien",
+  "kickoff_utc": "2026-12-06T16:00:00Z",
+  "is_finished": false,
+  "stadium_fotmob": {
+    "name": "Romssa Arena",
+    "city": "Tromsø",
+    "country": "Norway",
+    "lat": 69.648856848,
+    "long": 18.934550285,
+    "capacity": 6691,
+    "surface": "artificial turf"
+  },
+  "referee_fotmob": {
+    "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/nor.png",
+    "text": "Stian Røvig Sletner",
+    "countryCode": "NOR",
+    "country": "Norway",
+    "id": 1001071365,
+    "leagueId": 59,
+    "leagueName": "Eliteserien",
+    "stats": [
+      {
+        "type": "matches",
+        "value": 29,
+        "valueType": "total"
+      },
+      {
+        "type": "yellowCards",
+        "value": 3.24,
+        "valueType": "perMatch",
+        "average": 3.4,
+        "total": 94,
+        "averageType": "average",
+        "fillPercentage": 45.8,
+        "averagePercentage": 50
+      },
+      {
+        "type": "redCards",
+        "value": 1,
+        "valueType": "total"
+      },
+      {
+        "type": "unknown",
+        "value": 0,
+        "valueType": "total"
+      },
+      {
+        "type": "penalties",
+        "value": 8,
+        "valueType": "total"
+      },
+      {
+        "type": "fouls",
+        "value": 22.45,
+        "valueType": "perMatch",
+        "average": 23.19,
+        "total": 651,
+        "averageType": "average",
+        "fillPercentage": 39.77,
+        "averagePercentage": 50
+      }
+    ]
+  },
+  "lineup_fotmob": {
+    "homeTeam": {
+      "coach": "Jørgen Vik",
+      "formation": "3-5-2",
+      "starters": [
+        "Jakob Haugaard",
+        "Vetle Skjærvik",
+        "Casper Øyvann",
+        "Isak Vådebu",
+        "Isak Dahlqvist",
+        "David Edvardsson",
+        "Ruben Yttergård Jenssen",
+        "Morten Bjørlo",
+        "Alexander Warneryd",
+        "Vegard Østraat Erlien",
+        "Heine Åsen Larsen"
+      ],
+      "subs": [],
+      "unavailable": [
+        "Troy Nyhammer (injury)"
+      ]
+    },
+    "awayTeam": {
+      "coach": "Azar Karadaş",
+      "formation": "5-3-2",
+      "starters": [
+        "Magnus Smelhus Sjøeng",
+        "Sander Aske Granheim",
+        "Johan Meyer",
+        "John Olav Norheim",
+        "Erlend Dahl Reitan",
+        "Deni Dashaev",
+        "Mikael Ugland",
+        "Erlend Segberg",
+        "Eirik Schulze",
+        "Marius Nordal",
+        "Jesper Cornelius"
+      ],
+      "subs": [],
+      "unavailable": [
+        "Filip Manojlović (injury)",
+        "Jens Husebø (injury)",
+        "Kristoffer Tønnessen (injury)"
+      ]
+    }
+  },
+  "geo_wiki": {
+    "display_name": "Romssa Arena, Tromsø, Norway",
+    "city": "Tromsø",
+    "country": "Norway",
+    "country_code": "no",
+    "lat": 69.648856848,
+    "lon": 18.934550285
+  },
+  "weather": {
+    "time_utc": "2026-12-06T16:00",
+    "temp_c": 3.0,
+    "precip_mm": 0.6,
+    "wind_kmh": 24.1,
+    "gusts_kmh": 48.2
+  },
+  "fh_profile": {
+    "home_h1_mult": 1.093,
+    "away_h1_mult": 1.165,
+    "zero_lock_mult": 0.76,
+    "home_regime": "Équilibré",
+    "away_regime": "Fragile d'entame (cède tôt)"
+  },
+  "home_records": [
+    {
+      "match_id": "5105012",
+      "utc_time": "2026-09-20T15:00:00.000Z",
+      "is_home": true,
+      "opponent": "Hamarkameratene",
+      "gf": 3,
+      "ga": 2,
+      "h1_gf": 1,
+      "h1_ga": 1,
+      "h2_gf": 2,
+      "h2_ga": 1,
+      "corners_for": 7,
+      "corners_against": 1,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 8,
+      "fouls_against": 9,
+      "big_chances_for": 4,
+      "big_chances_against": 3,
+      "h1_xg_for": 1.39,
+      "h1_xg_against": 0.41,
+      "h2_xg_for": 1.21,
+      "h2_xg_against": 0.16,
+      "h1_bc_for": 3,
+      "h1_bc_against": 2,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 10,
+      "h1_shots_against": 3,
+      "h2_shots_for": 8,
+      "h2_shots_against": 2,
+      "h1_sot_for": 7,
+      "h1_sot_against": 1,
+      "h2_sot_for": 4,
+      "h2_sot_against": 1,
+      "h1_cor_for": 4,
+      "h1_cor_against": 1,
+      "h2_cor_for": 3,
+      "h2_cor_against": 0,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          6,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 68,
+      "halftime_subs": 0,
+      "bench_gf": 1,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5105019",
+      "utc_time": "2026-10-11T12:30:00.000Z",
+      "is_home": false,
+      "opponent": "Fredrikstad",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": 2,
+      "corners_against": 8,
+      "yellow_for": 3,
+      "red_for": 1,
+      "red_against": 0,
+      "fouls_for": 9,
+      "fouls_against": 10,
+      "big_chances_for": 4,
+      "big_chances_against": 1,
+      "h1_xg_for": 1.04,
+      "h1_xg_against": 0.28,
+      "h2_xg_for": 0.12,
+      "h2_xg_against": 1.69,
+      "h1_bc_for": 4,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 1,
+      "h1_shots_for": 9,
+      "h1_shots_against": 5,
+      "h2_shots_for": 2,
+      "h2_shots_against": 21,
+      "h1_sot_for": 5,
+      "h1_sot_against": 0,
+      "h2_sot_for": 0,
+      "h2_sot_against": 5,
+      "h1_cor_for": 1,
+      "h1_cor_against": 2,
+      "h2_cor_for": 1,
+      "h2_cor_against": 6,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          11
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 54,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5105031",
+      "utc_time": "2026-10-18T17:15:00.000Z",
+      "is_home": true,
+      "opponent": "KFUM",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 1,
+      "corners_for": 1,
+      "corners_against": 2,
+      "yellow_for": 4,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 12,
+      "big_chances_for": 0,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.53,
+      "h1_xg_against": 0.06,
+      "h2_xg_for": 0.83,
+      "h2_xg_against": 0.58,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 1,
+      "h1_shots_for": 7,
+      "h1_shots_against": 1,
+      "h2_shots_for": 8,
+      "h2_shots_against": 6,
+      "h1_sot_for": 1,
+      "h1_sot_against": 1,
+      "h2_sot_for": 2,
+      "h2_sot_against": 1,
+      "h1_cor_for": 0,
+      "h1_cor_against": 1,
+      "h2_cor_for": 1,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          1
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 68,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5104930",
+      "utc_time": "2026-10-25T13:30:00.000Z",
+      "is_home": false,
+      "opponent": "Viking",
+      "gf": 1,
+      "ga": 3,
+      "h1_gf": 0,
+      "h1_ga": 3,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 6,
+      "corners_against": 4,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 11,
+      "big_chances_for": 1,
+      "big_chances_against": 3,
+      "h1_xg_for": 0.62,
+      "h1_xg_against": 1.07,
+      "h2_xg_for": 0.49,
+      "h2_xg_against": 0.58,
+      "h1_bc_for": 0,
+      "h1_bc_against": 2,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 11,
+      "h1_shots_against": 5,
+      "h2_shots_for": 7,
+      "h2_shots_against": 4,
+      "h1_sot_for": 2,
+      "h1_sot_against": 3,
+      "h2_sot_for": 2,
+      "h2_sot_against": 2,
+      "h1_cor_for": 4,
+      "h1_cor_against": 3,
+      "h2_cor_for": 2,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 1,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5105038",
+      "utc_time": "2026-11-01T18:15:00.000Z",
+      "is_home": false,
+      "opponent": "Vålerenga",
+      "gf": 0,
+      "ga": 4,
+      "h1_gf": 0,
+      "h1_ga": 2,
+      "h2_gf": 0,
+      "h2_ga": 2,
+      "corners_for": 2,
+      "corners_against": 3,
+      "yellow_for": 0,
+      "red_for": 2,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 12,
+      "big_chances_for": 1,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.23,
+      "h1_xg_against": 1.29,
+      "h2_xg_for": 0.08,
+      "h2_xg_against": 0.83,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 0,
+      "h2_bc_against": 1,
+      "h1_shots_for": 2,
+      "h1_shots_against": 7,
+      "h2_shots_for": 1,
+      "h2_shots_against": 11,
+      "h1_sot_for": 0,
+      "h1_sot_against": 4,
+      "h2_sot_for": 0,
+      "h2_sot_against": 5,
+      "h1_cor_for": 2,
+      "h1_cor_against": 0,
+      "h2_cor_for": 0,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 65,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 1
+    },
+    {
+      "match_id": "5105041",
+      "utc_time": "2026-11-08T13:30:00.000Z",
+      "is_home": true,
+      "opponent": "Bodø/Glimt",
+      "gf": 0,
+      "ga": 2,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": 4,
+      "corners_against": 4,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 11,
+      "big_chances_for": 2,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.85,
+      "h1_xg_against": 1.01,
+      "h2_xg_for": 0.35,
+      "h2_xg_against": 1.02,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 8,
+      "h1_shots_against": 6,
+      "h2_shots_for": 5,
+      "h2_shots_against": 3,
+      "h1_sot_for": 1,
+      "h1_sot_against": 1,
+      "h2_sot_for": 2,
+      "h2_sot_against": 1,
+      "h1_cor_for": 2,
+      "h1_cor_against": 4,
+      "h2_cor_for": 2,
+      "h2_cor_against": 0,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          4,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 63,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 2
+    },
+    {
+      "match_id": "5105052",
+      "utc_time": "2026-11-21T13:00:00.000Z",
+      "is_home": true,
+      "opponent": "Viking",
+      "gf": 3,
+      "ga": 2,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 2,
+      "h2_ga": 2,
+      "corners_for": 2,
+      "corners_against": 7,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 21,
+      "fouls_against": 14,
+      "big_chances_for": 2,
+      "big_chances_against": 3,
+      "h1_xg_for": 1.01,
+      "h1_xg_against": 0.2,
+      "h2_xg_for": 0.68,
+      "h2_xg_against": 1.68,
+      "h1_bc_for": 1,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 3,
+      "h1_shots_for": 10,
+      "h1_shots_against": 2,
+      "h2_shots_for": 3,
+      "h2_shots_against": 9,
+      "h1_sot_for": 2,
+      "h1_sot_against": 1,
+      "h2_sot_for": 2,
+      "h2_sot_against": 4,
+      "h1_cor_for": 1,
+      "h1_cor_against": 2,
+      "h2_cor_for": 1,
+      "h2_cor_against": 5,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "shots_15m": [
+        [
+          5,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "chances_15m": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 76,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5105062",
+      "utc_time": "2026-11-29T16:00:00.000Z",
+      "is_home": false,
+      "opponent": "Sandefjord",
+      "gf": 2,
+      "ga": 2,
+      "h1_gf": 2,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": 3,
+      "corners_against": 4,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 20,
+      "fouls_against": 11,
+      "big_chances_for": 3,
+      "big_chances_against": 3,
+      "h1_xg_for": 0.6,
+      "h1_xg_against": 1.26,
+      "h2_xg_for": 0.7,
+      "h2_xg_against": 0.67,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 2,
+      "h2_bc_against": 2,
+      "h1_shots_for": 3,
+      "h1_shots_against": 7,
+      "h2_shots_for": 6,
+      "h2_shots_against": 8,
+      "h1_sot_for": 3,
+      "h1_sot_against": 4,
+      "h2_sot_for": 1,
+      "h2_sot_against": 4,
+      "h1_cor_for": 0,
+      "h1_cor_against": 1,
+      "h2_cor_for": 3,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 60,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 1
+    }
+  ],
+  "away_records": [
+    {
+      "match_id": "5105014",
+      "utc_time": "2026-09-20T15:00:00.000Z",
+      "is_home": false,
+      "opponent": "Sandefjord",
+      "gf": 0,
+      "ga": 3,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 3,
+      "corners_for": 4,
+      "corners_against": 5,
+      "yellow_for": 1,
+      "red_for": 1,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 10,
+      "big_chances_for": 1,
+      "big_chances_against": 4,
+      "h1_xg_for": 0.09,
+      "h1_xg_against": 0.23,
+      "h2_xg_for": 0.2,
+      "h2_xg_against": 2.06,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 3,
+      "h1_shots_for": 3,
+      "h1_shots_against": 3,
+      "h2_shots_for": 4,
+      "h2_shots_against": 16,
+      "h1_sot_for": 0,
+      "h1_sot_against": 0,
+      "h2_sot_for": 0,
+      "h2_sot_against": 5,
+      "h1_cor_for": 0,
+      "h1_cor_against": 2,
+      "h2_cor_for": 4,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          9
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 2
+    },
+    {
+      "match_id": "5105021",
+      "utc_time": "2026-10-11T15:00:00.000Z",
+      "is_home": true,
+      "opponent": "Hamarkameratene",
+      "gf": 2,
+      "ga": 4,
+      "h1_gf": 1,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 3,
+      "corners_for": 5,
+      "corners_against": 4,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 10,
+      "fouls_against": 10,
+      "big_chances_for": 4,
+      "big_chances_against": 4,
+      "h1_xg_for": 1.38,
+      "h1_xg_against": 1.04,
+      "h2_xg_for": 1.39,
+      "h2_xg_against": 2.05,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 3,
+      "h2_bc_against": 3,
+      "h1_shots_for": 10,
+      "h1_shots_against": 7,
+      "h2_shots_for": 14,
+      "h2_shots_against": 10,
+      "h1_sot_for": 2,
+      "h1_sot_against": 2,
+      "h2_sot_for": 3,
+      "h2_sot_against": 5,
+      "h1_cor_for": 3,
+      "h1_cor_against": 3,
+      "h2_cor_for": 2,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 62,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 2
+    },
+    {
+      "match_id": "5105029",
+      "utc_time": "2026-10-18T15:00:00.000Z",
+      "is_home": false,
+      "opponent": "Molde",
+      "gf": 1,
+      "ga": 6,
+      "h1_gf": 0,
+      "h1_ga": 2,
+      "h2_gf": 1,
+      "h2_ga": 4,
+      "corners_for": 6,
+      "corners_against": 5,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 10,
+      "fouls_against": 6,
+      "big_chances_for": 5,
+      "big_chances_against": 10,
+      "h1_xg_for": 0.02,
+      "h1_xg_against": 1.94,
+      "h2_xg_for": 2.19,
+      "h2_xg_against": 3.1,
+      "h1_bc_for": 0,
+      "h1_bc_against": 5,
+      "h2_bc_for": 5,
+      "h2_bc_against": 5,
+      "h1_shots_for": 1,
+      "h1_shots_against": 9,
+      "h2_shots_for": 9,
+      "h2_shots_against": 13,
+      "h1_sot_for": 0,
+      "h1_sot_against": 6,
+      "h2_sot_for": 3,
+      "h2_sot_against": 7,
+      "h1_cor_for": 1,
+      "h1_cor_against": 3,
+      "h2_cor_for": 5,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5104936",
+      "utc_time": "2026-10-25T16:00:00.000Z",
+      "is_home": true,
+      "opponent": "Sandefjord",
+      "gf": 1,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 5,
+      "corners_against": 5,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 16,
+      "fouls_against": 16,
+      "big_chances_for": 1,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.27,
+      "h1_xg_against": 0.34,
+      "h2_xg_for": 0.57,
+      "h2_xg_against": 1.12,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 5,
+      "h1_shots_against": 6,
+      "h2_shots_for": 7,
+      "h2_shots_against": 12,
+      "h1_sot_for": 1,
+      "h1_sot_against": 0,
+      "h2_sot_for": 1,
+      "h2_sot_against": 0,
+      "h1_cor_for": 4,
+      "h1_cor_against": 3,
+      "h2_cor_for": 1,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 61,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5105040",
+      "utc_time": "2026-11-01T16:00:00.000Z",
+      "is_home": true,
+      "opponent": "Lillestrøm",
+      "gf": 0,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 5,
+      "corners_against": 5,
+      "yellow_for": 0,
+      "red_for": 1,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 11,
+      "big_chances_for": 1,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.52,
+      "h1_xg_against": 2.58,
+      "h2_xg_for": 0.74,
+      "h2_xg_against": 0.46,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 0,
+      "h2_bc_against": 0,
+      "h1_shots_for": 3,
+      "h1_shots_against": 16,
+      "h2_shots_for": 9,
+      "h2_shots_against": 6,
+      "h1_sot_for": 1,
+      "h1_sot_against": 4,
+      "h2_sot_for": 0,
+      "h2_sot_against": 1,
+      "h1_cor_for": 1,
+      "h1_cor_against": 4,
+      "h2_cor_for": 4,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          6
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 68,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5105048",
+      "utc_time": "2026-11-07T17:00:00.000Z",
+      "is_home": false,
+      "opponent": "Rosenborg",
+      "gf": 1,
+      "ga": 4,
+      "h1_gf": 0,
+      "h1_ga": 2,
+      "h2_gf": 1,
+      "h2_ga": 2,
+      "corners_for": 3,
+      "corners_against": 6,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 9,
+      "big_chances_for": 1,
+      "big_chances_against": 4,
+      "h1_xg_for": 0.39,
+      "h1_xg_against": 1.05,
+      "h2_xg_for": 0.12,
+      "h2_xg_against": 1.56,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 0,
+      "h2_bc_against": 3,
+      "h1_shots_for": 6,
+      "h1_shots_against": 8,
+      "h2_shots_for": 3,
+      "h2_shots_against": 9,
+      "h1_sot_for": 0,
+      "h1_sot_against": 2,
+      "h2_sot_for": 2,
+      "h2_sot_against": 3,
+      "h1_cor_for": 2,
+      "h1_cor_against": 5,
+      "h2_cor_for": 1,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 63,
+      "halftime_subs": 0,
+      "bench_gf": 1,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5105050",
+      "utc_time": "2026-11-21T17:00:00.000Z",
+      "is_home": false,
+      "opponent": "Vålerenga",
+      "gf": 2,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 2,
+      "h2_ga": 0,
+      "corners_for": 8,
+      "corners_against": 5,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 7,
+      "fouls_against": 11,
+      "big_chances_for": 1,
+      "big_chances_against": 4,
+      "h1_xg_for": 0.26,
+      "h1_xg_against": 1.8,
+      "h2_xg_for": 1.3,
+      "h2_xg_against": 0.66,
+      "h1_bc_for": 0,
+      "h1_bc_against": 2,
+      "h2_bc_for": 1,
+      "h2_bc_against": 2,
+      "h1_shots_for": 7,
+      "h1_shots_against": 9,
+      "h2_shots_for": 12,
+      "h2_shots_against": 7,
+      "h1_sot_for": 0,
+      "h1_sot_against": 2,
+      "h2_sot_for": 5,
+      "h2_sot_against": 0,
+      "h1_cor_for": 4,
+      "h1_cor_against": 2,
+      "h2_cor_for": 4,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 63,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5105063",
+      "utc_time": "2026-11-29T16:00:00.000Z",
+      "is_home": true,
+      "opponent": "Sarpsborg 08",
+      "gf": 2,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 5,
+      "corners_against": 4,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 12,
+      "fouls_against": 12,
+      "big_chances_for": 3,
+      "big_chances_against": 1,
+      "h1_xg_for": 1.14,
+      "h1_xg_against": 0.57,
+      "h2_xg_for": 0.26,
+      "h2_xg_against": 0.41,
+      "h1_bc_for": 3,
+      "h1_bc_against": 1,
+      "h2_bc_for": 0,
+      "h2_bc_against": 0,
+      "h1_shots_for": 9,
+      "h1_shots_against": 8,
+      "h2_shots_for": 4,
+      "h2_shots_against": 8,
+      "h1_sot_for": 5,
+      "h1_sot_against": 3,
+      "h2_sot_for": 1,
+      "h2_sot_against": 3,
+      "h1_cor_for": 4,
+      "h1_cor_against": 2,
+      "h2_cor_for": 1,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 64,
+      "halftime_subs": 0,
+      "bench_gf": 1,
+      "bench_ga": 0
+    }
+  ]
+}

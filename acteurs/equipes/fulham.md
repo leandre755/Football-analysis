@@ -1,6 +1,6 @@
 # Fulham — Équipe
 
-- **Contexte actuel** : Premier League (`Álvaro Arbeloa`) *(mis à jour le `2026-12-03`)*
+- **Contexte actuel** : Premier League (`Álvaro Arbeloa`, `4-2-3-1`) *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Bloc compact en `1re` mi-temps à l'extérieur et plafond offensif à `1` but** : `5` déplacements de suite à exactement `1` but marqué (`5 : 5`, `0 %` à `2+` buts marqués, `0 %` à `3+` buts encaissés) ; recule lorsqu'il mène à la pause dehors (`0 : 2` en `2e` MT à City et Tottenham).

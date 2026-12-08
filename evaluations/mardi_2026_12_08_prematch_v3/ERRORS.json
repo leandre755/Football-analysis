@@ -1,0 +1,16 @@
+[
+  {
+    "prefix": "15_national_bank_vs_el_gouna",
+    "home": "National Bank of Egypt",
+    "away": "El Gouna",
+    "error": "Team 'National Bank of Egypt' not found on FotMob.",
+    "trace": "Traceback (most recent call last):\n  File \"/working_dir/c_bc53a865d10a5ce5/artifacts/file_generation/ttl=63d/intermediate/run_batch.py\", line 38, in main\n    res = collect_one_match(sp, args.out_dir, cache_dir, include_odds=True, last_n=args.last_n)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/working_dir/c_bc53a865d10a5ce5/skills/user/football-match-stats/scripts/collect_match_pack.py\", line 109, in collect_one_match\n    summary = build_prematch_core_files(\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/working_dir/c_bc53a865d10a5ce5/skills/user/football-match-stats/scripts/pack_prematch_builder.py\", line 157, in build_prematch_core_files\n    h_id, h_name, _ = resolve_fotmob_team(home_q)\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/working_dir/c_bc53a865d10a5ce5/skills/user/football-match-stats/football_analysis/collectors/sport/fotmob_players_to_watch.py\", line 50, in resolve_fotmob_team\n    raise RuntimeError(f\"Team '{query}' not found on FotMob.\")\nRuntimeError: Team 'National Bank of Egypt' not found on FotMob.\n"
+  },
+  {
+    "prefix": "17_al_ittihad_alex_vs_enppi",
+    "home": "Al Ittihad Alexandria",
+    "away": "ENPPI",
+    "error": "Team 'ENPPI' not found on FotMob.",
+    "trace": "Traceback (most recent call last):\n  File \"/working_dir/c_bc53a865d10a5ce5/artifacts/file_generation/ttl=63d/intermediate/run_batch.py\", line 38, in main\n    res = collect_one_match(sp, args.out_dir, cache_dir, include_odds=True, last_n=args.last_n)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/working_dir/c_bc53a865d10a5ce5/skills/user/football-match-stats/scripts/collect_match_pack.py\", line 109, in collect_one_match\n    summary = build_prematch_core_files(\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/working_dir/c_bc53a865d10a5ce5/skills/user/football-match-stats/scripts/pack_prematch_builder.py\", line 158, in build_prematch_core_files\n    a_id, a_name, _ = resolve_fotmob_team(away_q)\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/working_dir/c_bc53a865d10a5ce5/skills/user/football-match-stats/football_analysis/collectors/sport/fotmob_players_to_watch.py\", line 50, in resolve_fotmob_team\n    raise RuntimeError(f\"Team '{query}' not found on FotMob.\")\nRuntimeError: Team 'ENPPI' not found on FotMob.\n"
+  }
+]

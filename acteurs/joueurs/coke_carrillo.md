@@ -1,6 +1,6 @@
 # Coke Carrillo — Joueur
 
-- **Contexte actuel** : Celta Fortuna · LaLiga2 · Gardien de but *(mis à jour le `2026-11-30`)*
+- **Contexte actuel** : Celta Fortuna · LaLiga2 · Gardien de but *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Gardien très sollicité sur sa ligne derrière un `3-4-3` joueur (`Ligne 5`)** : alterne matchs à forte exposition aux tirs et séries d'arrêts qui limitent les écarts au score.

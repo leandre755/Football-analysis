@@ -1,0 +1,2157 @@
+{
+  "prefix": "63_pogon_szczecin_vs_gornik_zabrze",
+  "match_id": 5804062,
+  "home": "Pogoń Szczecin",
+  "away": "Górnik Zabrze",
+  "home_id": 8023,
+  "away_id": 8020,
+  "competition": "Ekstraklasa",
+  "kickoff_utc": "2026-12-06T13:45:00Z",
+  "is_finished": false,
+  "stadium_fotmob": {
+    "name": "Stadion Miejski im. Floriana Krygiera",
+    "city": "Szczecin",
+    "country": "Poland",
+    "lat": 53.43650687,
+    "long": 14.518775974,
+    "capacity": 21163,
+    "surface": "grass"
+  },
+  "referee_fotmob": {
+    "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/pol.png",
+    "text": "Łukasz Kuźma",
+    "countryCode": "POL",
+    "country": "Poland",
+    "id": 1001072727,
+    "leagueId": 196,
+    "leagueName": "Ekstraklasa",
+    "stats": [
+      {
+        "type": "matches",
+        "value": 39,
+        "valueType": "total"
+      },
+      {
+        "type": "yellowCards",
+        "value": 4,
+        "valueType": "perMatch",
+        "average": 3.99,
+        "total": 156,
+        "averageType": "average",
+        "fillPercentage": 50.25,
+        "averagePercentage": 50
+      },
+      {
+        "type": "redCards",
+        "value": 4,
+        "valueType": "total"
+      },
+      {
+        "type": "unknown",
+        "value": 3,
+        "valueType": "total"
+      },
+      {
+        "type": "penalties",
+        "value": 14,
+        "valueType": "total"
+      },
+      {
+        "type": "fouls",
+        "value": 25.97,
+        "valueType": "perMatch",
+        "average": 25,
+        "total": 1013,
+        "averageType": "above",
+        "fillPercentage": 54.42,
+        "averagePercentage": 50
+      }
+    ]
+  },
+  "lineup_fotmob": {
+    "homeTeam": {
+      "coach": "Óscar García",
+      "formation": "5-3-2",
+      "starters": [
+        "Valentin Cojocaru",
+        "Dimitrios Keramitsis",
+        "Attila Szalai",
+        "Alessandro Pio Riccio",
+        "Hussein Ali",
+        "Paul Mukairu",
+        "Jan Biegański",
+        "Patryk Dziczek",
+        "Maciej Wojciechowski",
+        "Darko Churlinov",
+        "Jordi Sánchez"
+      ],
+      "subs": [
+        "Kevin Dąbrowski",
+        "Nikolaos Botis",
+        "Andrzej Ossowski",
+        "Jakub Zawadzki",
+        "Lukas Willen",
+        "Kellyn Acosta",
+        "Musa Juwara",
+        "Natan Ława",
+        "Filip Čuić",
+        "Jacek Czapliński",
+        "Jean Pierre Nsame",
+        "Kamil Grosicki"
+      ],
+      "unavailable": [
+        "Jan Biegański (injury)",
+        "Benjamin Mendy (injury)",
+        "Linus Wahlqvist Egnell (injury)",
+        "Mor Ndiaye (injury)",
+        "José Pozo (injury)"
+      ]
+    },
+    "awayTeam": {
+      "coach": "Michal Gasparík",
+      "formation": "5-4-1",
+      "starters": [
+        "Philipp Schulze",
+        "Ondřej Zmrzlý",
+        "Rafał Janicki",
+        "Paweł Bochniewicz",
+        "Peter González",
+        "Josema",
+        "Paulo Bernardo",
+        "Malthe Højholt",
+        "Kacper Urbański",
+        "Maksym Khlan",
+        "Erik Prekop"
+      ],
+      "subs": [
+        "Tomasz Loska",
+        "Wiktor Kania",
+        "Patryk Warczak",
+        "Janïs Antiste",
+        "Jarosław Kubicki",
+        "Ksawery Semik",
+        "Maximilian Dietz",
+        "Bruno Durdov",
+        "Sondre Liseth",
+        "Yvan Ikia Dimi",
+        "Zeidane Inoussa"
+      ],
+      "unavailable": [
+        "Janïs Antiste (suspension)",
+        "Erik Janža (injury)",
+        "Lukás Sadílek (injury)",
+        "Michal Sácek (injury)"
+      ]
+    }
+  },
+  "geo_wiki": {
+    "display_name": "Stadion Miejski im. Floriana Krygiera, Szczecin, Poland",
+    "city": "Szczecin",
+    "country": "Poland",
+    "country_code": "pl",
+    "lat": 53.43650687,
+    "lon": 14.518775974
+  },
+  "weather": {
+    "time_utc": "2026-12-06T13:00",
+    "temp_c": -1.2,
+    "precip_mm": 0.0,
+    "wind_kmh": 7.3,
+    "gusts_kmh": 16.2
+  },
+  "fh_profile": {
+    "home_h1_mult": 0.906,
+    "away_h1_mult": 1.017,
+    "zero_lock_mult": 1.085,
+    "home_regime": "Équilibré",
+    "away_regime": "Verrou frais (0 - 0 fréquent)"
+  },
+  "home_records": [
+    {
+      "match_id": "5803991",
+      "utc_time": "2026-09-20T10:15:00.000Z",
+      "is_home": false,
+      "opponent": "Piast Gliwice",
+      "gf": 2,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 3,
+      "corners_against": 2,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 15,
+      "fouls_against": 16,
+      "big_chances_for": 2,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.35,
+      "h1_xg_against": 0.29,
+      "h2_xg_for": 1.54,
+      "h2_xg_against": 0.63,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 2,
+      "h2_bc_against": 0,
+      "h1_shots_for": 3,
+      "h1_shots_against": 3,
+      "h2_shots_for": 6,
+      "h2_shots_against": 9,
+      "h1_sot_for": 1,
+      "h1_sot_against": 3,
+      "h2_sot_for": 4,
+      "h2_sot_against": 1,
+      "h1_cor_for": 2,
+      "h1_cor_against": 1,
+      "h2_cor_for": 1,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 71,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5803999",
+      "utc_time": "2026-10-11T15:30:00.000Z",
+      "is_home": true,
+      "opponent": "Korona Kielce",
+      "gf": 2,
+      "ga": 0,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 2,
+      "corners_against": 7,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 21,
+      "fouls_against": 6,
+      "big_chances_for": 2,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.4,
+      "h1_xg_against": 0.44,
+      "h2_xg_for": 0.41,
+      "h2_xg_against": 0.55,
+      "h1_bc_for": 1,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 5,
+      "h1_shots_against": 5,
+      "h2_shots_for": 2,
+      "h2_shots_against": 12,
+      "h1_sot_for": 1,
+      "h1_sot_against": 1,
+      "h2_sot_for": 1,
+      "h2_sot_against": 2,
+      "h1_cor_for": 1,
+      "h1_cor_against": 3,
+      "h2_cor_for": 1,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          9
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 73,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5804005",
+      "utc_time": "2026-10-17T15:30:00.000Z",
+      "is_home": false,
+      "opponent": "GKS Katowice",
+      "gf": 1,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 3,
+      "corners_against": 6,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 10,
+      "fouls_against": 9,
+      "big_chances_for": 4,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.34,
+      "h1_xg_against": 0.5,
+      "h2_xg_for": 1.64,
+      "h2_xg_against": 0.9,
+      "h1_bc_for": 1,
+      "h1_bc_against": 0,
+      "h2_bc_for": 3,
+      "h2_bc_against": 2,
+      "h1_shots_for": 6,
+      "h1_shots_against": 7,
+      "h2_shots_for": 8,
+      "h2_shots_against": 13,
+      "h1_sot_for": 1,
+      "h1_sot_against": 2,
+      "h2_sot_for": 4,
+      "h2_sot_against": 2,
+      "h1_cor_for": 0,
+      "h1_cor_against": 2,
+      "h2_cor_for": 3,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 72,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5804018",
+      "utc_time": "2026-10-24T15:30:00.000Z",
+      "is_home": true,
+      "opponent": "Radomiak Radom",
+      "gf": 4,
+      "ga": 3,
+      "h1_gf": 2,
+      "h1_ga": 2,
+      "h2_gf": 2,
+      "h2_ga": 1,
+      "corners_for": 2,
+      "corners_against": 7,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 1,
+      "fouls_for": 14,
+      "fouls_against": 7,
+      "big_chances_for": 5,
+      "big_chances_against": 6,
+      "h1_xg_for": 0.61,
+      "h1_xg_against": 1.39,
+      "h2_xg_for": 0.68,
+      "h2_xg_against": 1.03,
+      "h1_bc_for": 3,
+      "h1_bc_against": 3,
+      "h2_bc_for": 2,
+      "h2_bc_against": 3,
+      "h1_shots_for": 5,
+      "h1_shots_against": 8,
+      "h2_shots_for": 5,
+      "h2_shots_against": 8,
+      "h1_sot_for": 2,
+      "h1_sot_against": 4,
+      "h2_sot_for": 3,
+      "h2_sot_against": 1,
+      "h1_cor_for": 2,
+      "h1_cor_against": 2,
+      "h2_cor_for": 0,
+      "h2_cor_against": 5,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 2,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5804027",
+      "utc_time": "2026-11-02T19:30:00.000Z",
+      "is_home": false,
+      "opponent": "Raków Częstochowa",
+      "gf": 1,
+      "ga": 3,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 3,
+      "corners_for": 6,
+      "corners_against": 7,
+      "yellow_for": 2,
+      "red_for": 2,
+      "red_against": 0,
+      "fouls_for": 14,
+      "fouls_against": 11,
+      "big_chances_for": 1,
+      "big_chances_against": 3,
+      "h1_xg_for": 0.19,
+      "h1_xg_against": 1.14,
+      "h2_xg_for": 0.51,
+      "h2_xg_against": 1.35,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 0,
+      "h2_bc_against": 2,
+      "h1_shots_for": 2,
+      "h1_shots_against": 8,
+      "h2_shots_for": 6,
+      "h2_shots_against": 10,
+      "h1_sot_for": 1,
+      "h1_sot_against": 1,
+      "h2_sot_for": 0,
+      "h2_sot_against": 4,
+      "h1_cor_for": 1,
+      "h1_cor_against": 5,
+      "h2_cor_for": 5,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 57,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 1
+    },
+    {
+      "match_id": "5804038",
+      "utc_time": "2026-11-07T19:15:00.000Z",
+      "is_home": false,
+      "opponent": "Widzew Łódź",
+      "gf": 0,
+      "ga": 3,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 2,
+      "corners_for": 5,
+      "corners_against": 4,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 17,
+      "fouls_against": 13,
+      "big_chances_for": 1,
+      "big_chances_against": 4,
+      "h1_xg_for": 0.32,
+      "h1_xg_against": 0.63,
+      "h2_xg_for": 0.49,
+      "h2_xg_against": 1.1,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 0,
+      "h2_bc_against": 3,
+      "h1_shots_for": 4,
+      "h1_shots_against": 8,
+      "h2_shots_for": 8,
+      "h2_shots_against": 9,
+      "h1_sot_for": 1,
+      "h1_sot_against": 1,
+      "h2_sot_for": 0,
+      "h2_sot_against": 4,
+      "h1_cor_for": 1,
+      "h1_cor_against": 1,
+      "h2_cor_for": 4,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 1
+    },
+    {
+      "match_id": "5804043",
+      "utc_time": "2026-11-20T19:30:00.000Z",
+      "is_home": true,
+      "opponent": "Śląsk Wrocław",
+      "gf": 1,
+      "ga": 2,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 2,
+      "corners_for": 5,
+      "corners_against": 1,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 8,
+      "fouls_against": 13,
+      "big_chances_for": 6,
+      "big_chances_against": 4,
+      "h1_xg_for": 0.72,
+      "h1_xg_against": 0.71,
+      "h2_xg_for": 1.35,
+      "h2_xg_against": 0.7,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 5,
+      "h2_bc_against": 3,
+      "h1_shots_for": 7,
+      "h1_shots_against": 4,
+      "h2_shots_for": 9,
+      "h2_shots_against": 5,
+      "h1_sot_for": 2,
+      "h1_sot_against": 0,
+      "h2_sot_for": 6,
+      "h2_sot_against": 4,
+      "h1_cor_for": 5,
+      "h1_cor_against": 0,
+      "h2_cor_for": 0,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 66,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 1
+    },
+    {
+      "match_id": "5804052",
+      "utc_time": "2026-11-29T13:45:00.000Z",
+      "is_home": false,
+      "opponent": "Lech Poznań",
+      "gf": 3,
+      "ga": 0,
+      "h1_gf": 2,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 4,
+      "corners_against": 2,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 11,
+      "big_chances_for": 4,
+      "big_chances_against": 1,
+      "h1_xg_for": 1.56,
+      "h1_xg_against": 0.07,
+      "h2_xg_for": 0.78,
+      "h2_xg_against": 0.49,
+      "h1_bc_for": 3,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 11,
+      "h1_shots_against": 3,
+      "h2_shots_for": 4,
+      "h2_shots_against": 10,
+      "h1_sot_for": 3,
+      "h1_sot_against": 1,
+      "h2_sot_for": 3,
+      "h2_sot_against": 4,
+      "h1_cor_for": 1,
+      "h1_cor_against": 1,
+      "h2_cor_for": 3,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 67,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    }
+  ],
+  "away_records": [
+    {
+      "match_id": "5803990",
+      "utc_time": "2026-09-19T18:15:00.000Z",
+      "is_home": false,
+      "opponent": "Motor Lublin",
+      "gf": 0,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 3,
+      "corners_against": 2,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 14,
+      "big_chances_for": 2,
+      "big_chances_against": 0,
+      "h1_xg_for": 0.76,
+      "h1_xg_against": 0.4,
+      "h2_xg_for": 0.56,
+      "h2_xg_against": 0.21,
+      "h1_bc_for": 2,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 0,
+      "h1_shots_for": 6,
+      "h1_shots_against": 10,
+      "h2_shots_for": 7,
+      "h2_shots_against": 4,
+      "h1_sot_for": 0,
+      "h1_sot_against": 2,
+      "h2_sot_for": 2,
+      "h2_sot_against": 1,
+      "h1_cor_for": 2,
+      "h1_cor_against": 2,
+      "h2_cor_for": 1,
+      "h2_cor_against": 0,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 63,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5803996",
+      "utc_time": "2026-10-10T18:15:00.000Z",
+      "is_home": false,
+      "opponent": "Jagiellonia Białystok",
+      "gf": 3,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 3,
+      "h2_ga": 1,
+      "corners_for": 4,
+      "corners_against": 4,
+      "yellow_for": 4,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 18,
+      "fouls_against": 13,
+      "big_chances_for": 4,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.74,
+      "h1_xg_against": 0.39,
+      "h2_xg_for": 1.32,
+      "h2_xg_against": 0.21,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 3,
+      "h2_bc_against": 0,
+      "h1_shots_for": 6,
+      "h1_shots_against": 5,
+      "h2_shots_for": 9,
+      "h2_shots_against": 6,
+      "h1_sot_for": 4,
+      "h1_sot_against": 1,
+      "h2_sot_for": 5,
+      "h2_sot_against": 2,
+      "h1_cor_for": 1,
+      "h1_cor_against": 3,
+      "h2_cor_for": 3,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 58,
+      "halftime_subs": 0,
+      "bench_gf": 1,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5804006",
+      "utc_time": "2026-10-18T10:15:00.000Z",
+      "is_home": true,
+      "opponent": "Piast Gliwice",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 10,
+      "corners_against": 1,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 9,
+      "fouls_against": 9,
+      "big_chances_for": 2,
+      "big_chances_against": 0,
+      "h1_xg_for": 1.25,
+      "h1_xg_against": 0.5,
+      "h2_xg_for": 1.6,
+      "h2_xg_against": 0.19,
+      "h1_bc_for": 1,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 12,
+      "h1_shots_against": 6,
+      "h2_shots_for": 15,
+      "h2_shots_against": 4,
+      "h1_sot_for": 3,
+      "h1_sot_against": 1,
+      "h2_sot_for": 2,
+      "h2_sot_against": 2,
+      "h1_cor_for": 8,
+      "h1_cor_against": 1,
+      "h2_cor_for": 2,
+      "h2_cor_against": 0,
+      "goals_15m": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          10,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 60,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5804020",
+      "utc_time": "2026-10-23T18:30:00.000Z",
+      "is_home": false,
+      "opponent": "Widzew Łódź",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 7,
+      "corners_against": 4,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 16,
+      "fouls_against": 18,
+      "big_chances_for": 2,
+      "big_chances_against": 2,
+      "h1_xg_for": 1.59,
+      "h1_xg_against": 0.83,
+      "h2_xg_for": 0.58,
+      "h2_xg_against": 0.47,
+      "h1_bc_for": 2,
+      "h1_bc_against": 1,
+      "h2_bc_for": 0,
+      "h2_bc_against": 1,
+      "h1_shots_for": 12,
+      "h1_shots_against": 7,
+      "h2_shots_for": 12,
+      "h2_shots_against": 4,
+      "h1_sot_for": 3,
+      "h1_sot_against": 2,
+      "h2_sot_for": 3,
+      "h2_sot_against": 3,
+      "h1_cor_for": 2,
+      "h1_cor_against": 2,
+      "h2_cor_for": 5,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 63,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5804024",
+      "utc_time": "2026-10-30T19:30:00.000Z",
+      "is_home": true,
+      "opponent": "Legia Warszawa",
+      "gf": 0,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 4,
+      "corners_against": 0,
+      "yellow_for": 4,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 20,
+      "fouls_against": 11,
+      "big_chances_for": 0,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.37,
+      "h1_xg_against": 0.1,
+      "h2_xg_for": 0.49,
+      "h2_xg_against": 0.24,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 1,
+      "h1_shots_for": 7,
+      "h1_shots_against": 2,
+      "h2_shots_for": 11,
+      "h2_shots_against": 2,
+      "h1_sot_for": 0,
+      "h1_sot_against": 0,
+      "h2_sot_for": 0,
+      "h2_sot_against": 0,
+      "h1_cor_for": 2,
+      "h1_cor_against": 0,
+      "h2_cor_for": 2,
+      "h2_cor_against": 0,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 73,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5804031",
+      "utc_time": "2026-11-07T16:30:00.000Z",
+      "is_home": true,
+      "opponent": "Wieczysta Kraków",
+      "gf": 2,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 3,
+      "corners_against": 5,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 1,
+      "fouls_for": 8,
+      "fouls_against": 11,
+      "big_chances_for": 5,
+      "big_chances_against": 0,
+      "h1_xg_for": 1.7,
+      "h1_xg_against": 0.42,
+      "h2_xg_for": 1.45,
+      "h2_xg_against": 0.04,
+      "h1_bc_for": 2,
+      "h1_bc_against": 0,
+      "h2_bc_for": 3,
+      "h2_bc_against": 0,
+      "h1_shots_for": 11,
+      "h1_shots_against": 6,
+      "h2_shots_for": 14,
+      "h2_shots_against": 1,
+      "h1_sot_for": 4,
+      "h1_sot_against": 3,
+      "h2_sot_for": 7,
+      "h2_sot_against": 1,
+      "h1_cor_for": 0,
+      "h1_cor_against": 1,
+      "h2_cor_for": 3,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 61,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5804048",
+      "utc_time": "2026-11-21T16:30:00.000Z",
+      "is_home": false,
+      "opponent": "Zagłębie Lubin",
+      "gf": 0,
+      "ga": 2,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": 4,
+      "corners_against": 4,
+      "yellow_for": 3,
+      "red_for": 1,
+      "red_against": 0,
+      "fouls_for": 12,
+      "fouls_against": 17,
+      "big_chances_for": 2,
+      "big_chances_against": 2,
+      "h1_xg_for": 1.46,
+      "h1_xg_against": 0.24,
+      "h2_xg_for": 0.17,
+      "h2_xg_against": 1.51,
+      "h1_bc_for": 2,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 2,
+      "h1_shots_for": 6,
+      "h1_shots_against": 4,
+      "h2_shots_for": 3,
+      "h2_shots_against": 15,
+      "h1_sot_for": 2,
+      "h1_sot_against": 2,
+      "h2_sot_for": 1,
+      "h2_sot_against": 4,
+      "h1_cor_for": 1,
+      "h1_cor_against": 1,
+      "h2_cor_for": 3,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 57,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 1
+    },
+    {
+      "match_id": "5804049",
+      "utc_time": "2026-11-27T19:30:00.000Z",
+      "is_home": true,
+      "opponent": "Wisła Płock",
+      "gf": 3,
+      "ga": 2,
+      "h1_gf": 2,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 2,
+      "corners_for": 6,
+      "corners_against": 7,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 18,
+      "fouls_against": 13,
+      "big_chances_for": 3,
+      "big_chances_against": 3,
+      "h1_xg_for": 0.75,
+      "h1_xg_against": 0.19,
+      "h2_xg_for": 1.4,
+      "h2_xg_against": 1.05,
+      "h1_bc_for": 2,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 3,
+      "h1_shots_for": 9,
+      "h1_shots_against": 3,
+      "h2_shots_for": 6,
+      "h2_shots_against": 9,
+      "h1_sot_for": 4,
+      "h1_sot_against": 0,
+      "h2_sot_for": 3,
+      "h2_sot_against": 4,
+      "h1_cor_for": 3,
+      "h1_cor_against": 3,
+      "h2_cor_for": 3,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 77,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 1
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Luton Town — Équipe
 
-- **Contexte actuel** : League One (`2026/2027`), entraîneur `Jack Wilshere`, schéma `4-1-4-1` *(mis à jour le `2026-12-01`)*
+- **Contexte actuel** : League One (`2026/2027`), entraîneur `Jack Wilshere`, schéma `4-1-4-1` *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Régularité extérieure totale et menace sur penalty** : a marqué dans `9/9` déplacements au `01/12/2026` (`9/9` `1res` mi-temps extérieures avec but), crée `3,0` grosses occasions par match, et inscrit `19,4 %` (`6/31` avant le `01/12`) de ses buts sur penalty. Défense en revanche perméable sur coups de pied arrêtés (`33,3 %` avant le `01/12`).

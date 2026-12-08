@@ -1,6 +1,6 @@
 # Gregor Kobel — Gardien
 
-- **Contexte actuel** : Borussia Dortmund (`Bundesliga` & `DFB-Pokal`) *(mis à jour le `2026-12-02`)*
+- **Contexte actuel** : Borussia Dortmund (`Bundesliga`, poste exact : gardien titulaire) *(créé le `2026-12-06`)*
 
 ## Traits durables observés
 - **Gardien décisif sur la ligne (`Ligne 5`)** : meilleur joueur de l'affiche Schalke – Dortmund (`7.6` de note moyenne), capable de maintenir son équipe dans les matchs dominés (`+2.12` à Munich).

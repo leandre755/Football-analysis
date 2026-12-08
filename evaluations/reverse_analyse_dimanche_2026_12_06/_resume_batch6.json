@@ -1,0 +1,459 @@
+{
+  "batch": 6,
+  "matchs": [
+    {
+      "num": "54",
+      "fichier_reverse": "54_reverse_kashiwa_reysol_vs_avispa_fukuoka.md",
+      "event": "Kashiwa Reysol marque au moins un but en seconde mi-temps",
+      "event_verdict": "Échec",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "1 - 0",
+      "mt_exact": true,
+      "fin_annonce": "2 - 0",
+      "fin_reelle": "1 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "V1 / V1",
+      "mt_fin_ok": true,
+      "halves_annonce": "V1 / V1",
+      "halves_reelles": "V1 / X",
+      "halves_ok": false,
+      "note_b": 7.0,
+      "causes": [
+        "3",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "19"
+      ],
+      "lecon": "Un « marque en 2e MT » sur un favori déjà devant à la pause doit être décoté : 13 tirs pour 1 cadré après le repos montrent un siège peu dangereux, pas un but promis.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Kashiwa Reysol",
+          "fait": "06/12/2026 : bat Avispa Fukuoka 1-0 chez lui avec 28 tirs et 2,08 buts attendus, mais un seul but (Endo, 33e) et 0 but après le repos sur 13 tirs et 0,84 attendu."
+        },
+        {
+          "type": "equipe",
+          "nom": "Avispa Fukuoka",
+          "fait": "06/12/2026 : perd 0-1 à Kashiwa avec 5 tirs et 0,18 attendu ; toujours aucune cage inviolée ni aucun point dehors sur la fenêtre."
+        },
+        {
+          "type": "joueur",
+          "nom": "Keita Endo",
+          "fait": "06/12/2026 : titulaire et buteur du 1-0 à la 33e."
+        }
+      ]
+    },
+    {
+      "num": "55",
+      "fichier_reverse": "55_reverse_machida_zelvia_vs_fagiano_okayama.md",
+      "event": "Fagiano Okayama ne marque pas en 1re mi-temps",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": true,
+      "fin_annonce": "1 - 0",
+      "fin_reelle": "1 - 1",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / V1",
+      "mt_fin_reel": "X / X",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / V1",
+      "halves_reelles": "X / X",
+      "halves_ok": false,
+      "note_b": 7.0,
+      "causes": [
+        "3",
+        "7"
+      ],
+      "pistes_trompeuses": [
+        "21b"
+      ],
+      "lecon": "Quatre grosses occasions manquées sur cinq tiennent le 1-0 ; le gardien qui monte à 90+2 rappelle qu'un score d'un but d'écart n'est jamais clos.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Machida Zelvia",
+          "fait": "06/12/2026 : 1-1 chez lui contre Fagiano ; 19 tirs, 1,57 attendu, 5 grosses occasions dont 4 manquées, 8 corners à 4."
+        },
+        {
+          "type": "equipe",
+          "nom": "Fagiano Okayama",
+          "fait": "06/12/2026 : 1-1 à Machida avec 5 tirs et 0,66 attendu ; Kawano marque à la 88e sur sa première grosse occasion."
+        },
+        {
+          "type": "joueur",
+          "nom": "Kosei Tani",
+          "fait": "06/12/2026 : titulaire dans les buts (annoncé sur le banc) et buteur égalisateur à 90+2."
+        }
+      ]
+    },
+    {
+      "num": "56",
+      "fichier_reverse": "56_reverse_cruz_azul_vs_toluca.md",
+      "event": "les deux équipes marquent",
+      "event_verdict": "Échec",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": false,
+      "fin_annonce": "2 - 1",
+      "fin_reelle": "2 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "X / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "V1 / V2 ou V1 / V1",
+      "halves_reelles": "X / V1",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "3",
+        "5"
+      ],
+      "pistes_trompeuses": [
+        "2",
+        "29",
+        "34"
+      ],
+      "lecon": "« Les deux équipes marquent » se vérifie sur les créateurs alignés : Toluca sans Vega ni Paulinho n'a pas marqué, et Gudiño a tenu sa cage sur 5 tirs cadrés.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Cruz Azul",
+          "fait": "06/12/2026 : bat Toluca 2-0 chez lui ; 12 tirs, 1,44 attendu, 9 cadrés ; cage inviolée sur 0,69 attendu adverse ; buts à la 56e et la 68e."
+        },
+        {
+          "type": "equipe",
+          "nom": "Toluca",
+          "fait": "06/12/2026 : perd 0-2 à Cruz Azul avec 12 tirs, 0,69 attendu et 5 cadrés ; Vega et Paulinho n'ont pas débuté."
+        },
+        {
+          "type": "joueur",
+          "nom": "Gabriel Fernández",
+          "fait": "06/12/2026 : titulaire, averti à la 35e et buteur du 1-0 à la 56e."
+        }
+      ]
+    },
+    {
+      "num": "57",
+      "fichier_reverse": "57_reverse_sarpsborg_08_vs_brann.md",
+      "event": "au moins 3 buts dans le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 1",
+      "mt_reel": "1 - 1",
+      "mt_exact": false,
+      "fin_annonce": "1 - 2",
+      "fin_reelle": "3 - 2",
+      "fin_exact": false,
+      "mt_fin_annonce": "V2 / V2",
+      "mt_fin_reel": "X / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "V2 / X ou V2 / V2",
+      "halves_reelles": "X / V1",
+      "halves_ok": false,
+      "note_b": 7.5,
+      "causes": [
+        "12",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "11",
+        "12",
+        "21b",
+        "29",
+        "34"
+      ],
+      "lecon": "Une crise de finition documentée n'est pas un mécanisme : Karlsbakk, 0 but sur 2,2 attendu, a doublé, et un 3-2 local naît surtout du score qui change le comportement.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Sarpsborg 08",
+          "fait": "06/12/2026 : bat Brann 3-2 avec 31 % de possession ; 17 tirs et 1,79 attendu contre 10 tirs et 1,35 ; Karlsbakk double (47e, 54e)."
+        },
+        {
+          "type": "equipe",
+          "nom": "Brann",
+          "fait": "06/12/2026 : perd 2-3 à Sarpsborg malgré 69 % de possession et 36 touches dans la surface ; aucune cage inviolée dehors sur la fenêtre."
+        },
+        {
+          "type": "joueur",
+          "nom": "Daniel Seland Karlsbakk",
+          "fait": "06/12/2026 : doublé alors qu'il restait sur 0 but pour 2,2 attendus (17 tirs) : la crise de finition annoncée ne s'est pas vérifiée."
+        }
+      ]
+    },
+    {
+      "num": "58",
+      "fichier_reverse": "58_reverse_kfum_vs_fredrikstad.md",
+      "event": "au moins 3 buts dans le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "1 - 1",
+      "mt_reel": "0 - 0",
+      "mt_exact": false,
+      "fin_annonce": "2 - 1",
+      "fin_reelle": "2 - 1",
+      "fin_exact": true,
+      "mt_fin_annonce": "X / V1",
+      "mt_fin_reel": "X / V1",
+      "mt_fin_ok": true,
+      "halves_annonce": "X / V1",
+      "halves_reelles": "X / V1",
+      "halves_ok": true,
+      "note_b": 6.5,
+      "causes": [
+        "13"
+      ],
+      "pistes_trompeuses": [
+        "13"
+      ],
+      "lecon": "Le 1-1 à la pause était une habitude du receveur contre la boussole : les 0-0 s'empilaient déjà avant le match, et deux joueurs annoncés hors onze ont débuté.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "KFUM",
+          "fait": "06/12/2026 : bat Fredrikstad 2-1 avec 29 % de possession ; 16 tirs et 1,93 attendu ; Hjorth (51e) et Grødem (66e) buteurs."
+        },
+        {
+          "type": "equipe",
+          "nom": "Fredrikstad",
+          "fait": "06/12/2026 : perd 1-2 à KFUM avec 71 % de possession mais 6 tirs et 0,86 attendu ; Sørløkk, entrant, réduit à la 82e."
+        },
+        {
+          "type": "joueur",
+          "nom": "Bilal Njie",
+          "fait": "06/12/2026 : titulaire pour KFUM alors que la fiche le donnait hors du onze attendu ; Jonas Lange Hjorth, autre joueur annoncé hors onze, a ouvert le score à la 51e."
+        }
+      ]
+    },
+    {
+      "num": "59",
+      "fichier_reverse": "59_reverse_kristiansund_vs_lillestr_m.md",
+      "event": "Lillestrøm marque au moins 1 but en 2e mi-temps",
+      "event_verdict": "Échec",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "2 - 0",
+      "mt_exact": false,
+      "fin_annonce": "1 - 2",
+      "fin_reelle": "4 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V2",
+      "mt_fin_reel": "V1 / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "V1 / V2",
+      "halves_reelles": "V1 / V1",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "5",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "19",
+        "21b",
+        "34"
+      ],
+      "lecon": "Une série de victoires portée par le surrégime d'un gardien reste exposée : Dahlberg a pris 4 buts sur 7 tirs cadrés.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Kristiansund",
+          "fait": "06/12/2026 : bat Lillestrøm 4-0 chez lui ; 11 tirs et 1,23 attendu (2,34 après frappe), 2 buts avant la pause et 2 après ; 9 corners à 4."
+        },
+        {
+          "type": "equipe",
+          "nom": "Lillestrøm",
+          "fait": "06/12/2026 : perd 0-4 à Kristiansund ; 10 tirs et 0,80 attendu, 5 cadrés, 0 but ; 60 % de possession sans conséquence."
+        },
+        {
+          "type": "joueur",
+          "nom": "Pontus Dahlberg",
+          "fait": "06/12/2026 : 4 buts encaissés sur 7 tirs cadrés après un surrégime cumulé de +4,02 : la régression vers la moyenne était l'angle mort n°1 de la fiche."
+        }
+      ]
+    },
+    {
+      "num": "60",
+      "fichier_reverse": "60_reverse_troms_vs_start.md",
+      "event": "Tromsø marque au moins 2 buts",
+      "event_verdict": "Réussite",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "2 - 0",
+      "mt_exact": false,
+      "fin_annonce": "2 - 1",
+      "fin_reelle": "5 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "V1 / V1",
+      "mt_fin_ok": true,
+      "halves_annonce": "V1 / X ou V1 / V1",
+      "halves_reelles": "V1 / V1",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "9",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "19",
+        "21b"
+      ],
+      "lecon": "Un 1-0 à la pause sur une attaque à 2,63 buts attendus répète le plafond à 1 but ; et la série « 1 but par déplacement » de Start ne valait rien devant 0,44 attendu.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Tromsø",
+          "fait": "06/12/2026 : bat Start 5-0 ; 25 tirs, 3,25 attendu (3,66 après frappe), 3 grosses occasions toutes converties, 7 corners à 1 ; 2-0 à la pause."
+        },
+        {
+          "type": "equipe",
+          "nom": "Start",
+          "fait": "06/12/2026 : perd 0-5 à Tromsø ; 6 tirs et 0,44 attendu, 0 grosse occasion ; 0 but malgré la série de 1 but par déplacement."
+        },
+        {
+          "type": "joueur",
+          "nom": "Jakob Haugaard",
+          "fait": "06/12/2026 : cage inviolée sur 0,44 attendu après un déficit mesuré de -2,67 : le déficit annoncé n'est pas une garantie de but adverse."
+        }
+      ]
+    },
+    {
+      "num": "61",
+      "fichier_reverse": "61_reverse_hamkam_vs_sandefjord.md",
+      "event": "au moins 3 buts dans le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 1",
+      "mt_reel": "1 - 2",
+      "mt_exact": false,
+      "fin_annonce": "1 - 2",
+      "fin_reelle": "3 - 3",
+      "fin_exact": false,
+      "mt_fin_annonce": "V2 / V2",
+      "mt_fin_reel": "V2 / X",
+      "mt_fin_ok": false,
+      "halves_annonce": "V2 / X ou V2 / V2",
+      "halves_reelles": "V2 / V1",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "12",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "19",
+        "34"
+      ],
+      "lecon": "Un match à 25 buts sur 4 rencontres peut rendre 6 buts : le 3+ était juste, mais les profils mentaux annoncés se sont exactement inversés.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "HamKam",
+          "fait": "06/12/2026 : 3-3 chez lui contre Sandefjord ; 14 tirs et 2,02 attendu, mené 1-2 à la pause puis 2 buts en 2e MT."
+        },
+        {
+          "type": "equipe",
+          "nom": "Sandefjord",
+          "fait": "06/12/2026 : 3-3 à HamKam ; 12 tirs et 1,23 attendu, 3 grosses occasions toutes converties ; deux fois devant sans tenir."
+        },
+        {
+          "type": "joueur",
+          "nom": "Henrik Udahl",
+          "fait": "06/12/2026 : titulaire en pointe comme attendu et buteur du 3-2 à la 65e."
+        }
+      ]
+    },
+    {
+      "num": "62",
+      "fichier_reverse": "62_reverse_radomiak_radom_vs_rakow.md",
+      "event": "3 buts ou plus dans le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "0 - 2",
+      "mt_exact": false,
+      "fin_annonce": "1 - 2",
+      "fin_reelle": "0 - 5",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / V2 (17 %) ou V2 / V2 (23 %)",
+      "mt_fin_reel": "V2 / V2",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / V2",
+      "halves_reelles": "V2 / V2",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "13",
+        "18"
+      ],
+      "pistes_trompeuses": [
+        "24",
+        "29",
+        "34"
+      ],
+      "lecon": "Le 0-0 à la pause était le piège optique classique : Raków a mis 2 buts et 2,39 attendus dès la 1re période, et la boussole corners (9,4) a rendu 5 corners.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Raków Częstochowa",
+          "fait": "06/12/2026 : gagne 5-0 à Radomiak ; 18 tirs, 4,09 attendu, 6 grosses occasions ; Makuch double (6e, 26e), 2-0 dès la pause."
+        },
+        {
+          "type": "equipe",
+          "nom": "Radomiak Radom",
+          "fait": "06/12/2026 : perd 0-5 chez lui contre Raków ; 56 % de possession mais 5 tirs et 0,97 attendu ; Kingue expulsé à 90+3."
+        },
+        {
+          "type": "joueur",
+          "nom": "Patryk Makuch",
+          "fait": "06/12/2026 : doublé en 26 minutes alors que la fiche retenait un 0-0 à la pause."
+        }
+      ]
+    },
+    {
+      "num": "63",
+      "fichier_reverse": "63_reverse_pogon_szczecin_vs_gornik_zabrze.md",
+      "event": "Górnik Zabrze ne perd pas (nul ou victoire)",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": true,
+      "fin_annonce": "1 - 1",
+      "fin_reelle": "0 - 2",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / X (principal), V2 / V2 (second)",
+      "mt_fin_reel": "X / V2",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / X ou X / V2",
+      "halves_reelles": "X / V2",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "3",
+        "5"
+      ],
+      "pistes_trompeuses": [
+        "21b",
+        "34"
+      ],
+      "lecon": "Un « ne perd pas » peut réussir sans maîtrise : Górnik a gagné avec 4 tirs contre 17, sur l'inefficacité de Pogoń (2 grosses occasions manquées) et le déficit de Cojocaru.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Górnik Zabrze",
+          "fait": "06/12/2026 : gagne 2-0 à Pogoń avec 4 tirs et 1,13 attendu ; Prekop double (53e, 83e) après une série de 0 but sur 1,56 attendu."
+        },
+        {
+          "type": "equipe",
+          "nom": "Pogoń Szczecin",
+          "fait": "06/12/2026 : perd 0-2 chez lui ; 17 tirs et 1,58 attendu, 2 grosses occasions manquées, 8 corners à 1 ; Cojocaru battu 2 fois sur 3 tirs cadrés."
+        },
+        {
+          "type": "joueur",
+          "nom": "Erik Prekop",
+          "fait": "06/12/2026 : doublé à Szczecin alors qu'il était en déficit de -1,6 but."
+        }
+      ]
+    }
+  ]
+}

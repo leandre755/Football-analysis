@@ -1,6 +1,6 @@
 # US Avellino 1912 — Équipe
 
-- **Contexte actuel** : Serie B ITA (`Alessandro Nesta`, `3-5-2`) *(mis à jour le `2026-11-30`)*
+- **Contexte actuel** : Serie B ITA (`Alessandro Nesta`, `3-5-2`) *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Bloc pragmatique et transitions rapides, jamais de `0 - 0` stérile à l'extérieur** : marque dans `67 %` de ses matchs et **`0 %` sans marquer en déplacement**.

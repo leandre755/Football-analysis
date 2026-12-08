@@ -1,6 +1,6 @@
 # Miguel Nogueira — Arbitre
 
-- **Contexte actuel** : Liga Portugal POR *(mis à jour le `2026-11-30`)*
+- **Contexte actuel** : Liga Portugal POR, désigné sur Estoril – Vitória de Guimarães le `06/12/2026` *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Arbitrage qui laisse jouer mais sanctionne dans la surface** : `4,77` cartons jaunes par match (sous la norme portugaise `4,96`) et `25,85` fautes sifflées (sous `27,52`) sur `35` matchs suivis, mais **`15` penaltys accordés (`0,43` par match)** — exposition réelle aux fautes commises dans la surface.

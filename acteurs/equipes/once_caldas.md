@@ -1,10 +1,10 @@
 # Once Caldas — Équipe
 
-## Identité structurelle durable (`Clausura 2026` — `Hernán Darío Herrera`)
-- **Verrou extrême de l'Estadio Palogrande à `2 160` m d'altitude (`Ligne 1` & `Ligne 6`, observé au `2026-12-02` sur `8` réceptions)** : `4` victoires, `2` nuls, `2` défaites pour seulement **`7` buts marqués et `6` encaissés (`1,63` but total/m)**. Once Caldas n'a inscrit `2` buts ou plus lors d'**aucune** de ses `8` réceptions (`0 %`, `7/8` à `1` but, `1/8` à `0` but), avec **`62 %` (`5 / 8`) de `0 - 0` à la mi-temps** (`0 : 0` entre la `1re` et la `30e` minute sur toute la série à domicile) et **`7,1` corners obtenus/m** à force de frapper contre des blocs bas.
-- **Dépendance axiale `Piste 22`** : `1,54` point pris par match avec le milieu `Jader Quiñónes` titulaire (`13` matchs) contre `0,00` point sans lui (`3` matchs).
+- **Contexte actuel** : Primera A colombienne (`Carlos Valencia`, `4-2-3-1`) *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
+- **Verrou d'altitude de l'Estadio Palogrande (`2 160` m, observé le `02/12/2026` sous `Hernán Darío Herrera`, à re-vérifier sous `Carlos Valencia`)** : `4` victoires, `2` nuls, `2` défaites sur `8` réceptions pour `7` buts marqués et `6` encaissés ; jamais `2` buts ou plus chez lui (`7/8` à `1` but, `1/8` à `0`), `62 %` de `0 - 0` à la mi-temps et `7,1` corners obtenus par match.
+- **Dépendance axiale à `Jader Quiñónes` (`Piste 22`, observée le `02/12/2026`)** : `1,54` point par match avec lui (`13` matchs) contre `0,00` sans lui (`3` matchs) — à re-vérifier, un effet de calendrier n'est pas exclu.
 - **Muraille d'entame à domicile** : `0` but encaissé en première mi-temps sur `5` réceptions (`1 : 0` en buts avant la pause), puis `4 : 2` après le repos.
 - **Solide chez lui mais peu prolifique** : `3` victoires et `2` nuls sur `5` réceptions (`5 : 2`), `2` cages inviolées, `1,0` but marqué par match.
 - **Gros volume de corners à domicile** : `8,4` par match (`12`, `8`, `8`, `7`, `7`).

@@ -1,6 +1,6 @@
 # Harvey Barnes — Ailier gauche
 
-- **Contexte actuel** : Newcastle United (`Premier League`) *(mis à jour le `2026-12-02`)*
+- **Contexte actuel** : Newcastle United (`Premier League`, poste exact : ailier gauche, parfois ailier droit) *(créé le `2026-12-06`)*
 
 ## Traits durables observés
 - **Percuteur principal du couloir gauche de Newcastle** : moteur des transitions rapides de `Matthias Jaissle` (`7.4` de note moyenne).

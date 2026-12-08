@@ -1,6 +1,6 @@
 # Plymouth Argyle — Équipe
 
-- **Contexte actuel** : League One (`2026/2027`), entraîneur `Tom Cleverley`, schéma `3-4-3` *(mis à jour le `2026-12-01`)*
+- **Contexte actuel** : League One (`2026/2027`), entraîneur `Tom Cleverley`, schéma `4-4-2` attendu le `06/12` (après un passage en `3-4-3`) *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Puissance sur ballons arrêtés à Home Park mais fragilité du gardien et gestion fragile de l'avance** : avant le `01/12/2026`, `37,5 %` de ses buts à domicile inscrits sur coups de pied arrêtés pour seulement `11,1 %` concédés (`1` but sur `8` réceptions), mais pénalisée par le bilan négatif de `Murphy Cooper` (`-2,64` buts évités sur `14` matchs évalués, `25` encaissés avant le `01/12`, `27` après le `2 - 2` contre Bromley) et par sa tendance à reculer une fois devant (`2 - 0` dès la `24e` renversé en `2 - 2`, `4 - 4` corners).

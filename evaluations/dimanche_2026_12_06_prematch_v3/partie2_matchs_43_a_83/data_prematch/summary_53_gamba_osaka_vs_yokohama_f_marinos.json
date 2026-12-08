@@ -1,0 +1,2097 @@
+{
+  "prefix": "53_gamba_osaka_vs_yokohama_f_marinos",
+  "match_id": 5803688,
+  "home": "Gamba Osaka",
+  "away": "Yokohama F.Marinos",
+  "home_id": 6582,
+  "away_id": 6581,
+  "competition": "J. League",
+  "kickoff_utc": "2026-12-06T06:00:00Z",
+  "is_finished": false,
+  "stadium_fotmob": {
+    "name": "Panasonic Stadium Suita",
+    "city": "Suita",
+    "country": "Japan",
+    "lat": 34.802762516,
+    "long": 135.538198716,
+    "capacity": 40322,
+    "surface": "grass"
+  },
+  "referee_fotmob": {
+    "text": "",
+    "countryCode": "",
+    "country": ""
+  },
+  "lineup_fotmob": {
+    "homeTeam": {
+      "coach": "Tomokazu Myojin",
+      "formation": "4-2-3-1",
+      "starters": [
+        "Aolin Zhang",
+        "Takeru Kishimoto",
+        "Ginjiro Ikegaya",
+        "Shota Fukuoka",
+        "Ryo Hatsuse",
+        "Tokuma Suzuki",
+        "Shu Kurata",
+        "Naru Nakatsumi",
+        "Tsuyoshi Ogashiwa",
+        "Taiki Tono",
+        "Yusei Toshida"
+      ],
+      "subs": [
+        "Jun Ichimori",
+        "Yuma Nobata",
+        "Shinnosuke Nakatani",
+        "Shinya Nakano",
+        "Shogo Sasaki",
+        "Soya Fujiwara",
+        "Juanpe",
+        "Rin Mito",
+        "Shuto Abe",
+        "Ryotaro Meshino",
+        "Ryoya Yamashita"
+      ],
+      "unavailable": []
+    },
+    "awayTeam": {
+      "coach": "Steve Corica",
+      "formation": "3-4-2-1",
+      "starters": [
+        "Hiroki Iikura",
+        "Taisei Inoue",
+        "Jeison Quiñónes",
+        "Shota Fujii",
+        "Tomoki Kondo",
+        "Kosuke Matsumura",
+        "Yuta Tanaka",
+        "Toichi Suzuki",
+        "Rio Nitta",
+        "Daiya Tono",
+        "Kaina Tanimura"
+      ],
+      "subs": [
+        "Il-Kyu Park",
+        "Kosei Suwama",
+        "Takuto Kimura",
+        "Jun Amano",
+        "Takuya Kida",
+        "Tevis",
+        "George Onaiwu",
+        "Ryo Miyaichi",
+        "Shin Miidera"
+      ],
+      "unavailable": []
+    }
+  },
+  "geo_wiki": {
+    "display_name": "Panasonic Stadium Suita, Suita, Japan",
+    "city": "Suita",
+    "country": "Japan",
+    "country_code": "jp",
+    "lat": 34.802762516,
+    "lon": 135.538198716
+  },
+  "weather": {
+    "time_utc": "2026-12-06T06:00",
+    "temp_c": 18.7,
+    "precip_mm": 0.0,
+    "wind_kmh": 2.6,
+    "gusts_kmh": 26.3
+  },
+  "fh_profile": {
+    "home_h1_mult": 1.046,
+    "away_h1_mult": 1.056,
+    "zero_lock_mult": 0.873,
+    "home_regime": "Équilibré",
+    "away_regime": "Équilibré"
+  },
+  "home_records": [
+    {
+      "match_id": "5803602",
+      "utc_time": "2026-10-09T10:00:00.000Z",
+      "is_home": false,
+      "opponent": "Kashima Antlers",
+      "gf": 0,
+      "ga": 2,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": 4,
+      "corners_against": 1,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 18,
+      "fouls_against": 13,
+      "big_chances_for": 4,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.51,
+      "h1_xg_against": 0.63,
+      "h2_xg_for": 0.82,
+      "h2_xg_against": 0.67,
+      "h1_bc_for": 1,
+      "h1_bc_against": 0,
+      "h2_bc_for": 3,
+      "h2_bc_against": 2,
+      "h1_shots_for": 4,
+      "h1_shots_against": 8,
+      "h2_shots_for": 8,
+      "h2_shots_against": 6,
+      "h1_sot_for": 0,
+      "h1_sot_against": 1,
+      "h2_sot_for": 5,
+      "h2_sot_against": 2,
+      "h1_cor_for": 0,
+      "h1_cor_against": 0,
+      "h2_cor_for": 4,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 57,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5803616",
+      "utc_time": "2026-10-17T04:00:00.000Z",
+      "is_home": false,
+      "opponent": "Shimizu S-Pulse",
+      "gf": 2,
+      "ga": 2,
+      "h1_gf": 0,
+      "h1_ga": 2,
+      "h2_gf": 2,
+      "h2_ga": 0,
+      "corners_for": 4,
+      "corners_against": 7,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 9,
+      "big_chances_for": 2,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.09,
+      "h1_xg_against": 0.36,
+      "h2_xg_for": 1.41,
+      "h2_xg_against": 0.38,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 2,
+      "h2_bc_against": 0,
+      "h1_shots_for": 1,
+      "h1_shots_against": 6,
+      "h2_shots_for": 11,
+      "h2_shots_against": 6,
+      "h1_sot_for": 0,
+      "h1_sot_against": 4,
+      "h2_sot_for": 4,
+      "h2_sot_against": 1,
+      "h1_cor_for": 0,
+      "h1_cor_against": 4,
+      "h2_cor_for": 4,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 2,
+      "bench_gf": 1,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5803618",
+      "utc_time": "2026-10-21T10:00:00.000Z",
+      "is_home": false,
+      "opponent": "Avispa Fukuoka",
+      "gf": 2,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 2,
+      "h2_ga": 1,
+      "corners_for": 6,
+      "corners_against": 3,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 14,
+      "fouls_against": 12,
+      "big_chances_for": 2,
+      "big_chances_against": 0,
+      "h1_xg_for": 0.08,
+      "h1_xg_against": 0.14,
+      "h2_xg_for": 0.5,
+      "h2_xg_against": 0.58,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 2,
+      "h2_bc_against": 0,
+      "h1_shots_for": 3,
+      "h1_shots_against": 4,
+      "h2_shots_for": 4,
+      "h2_shots_against": 11,
+      "h1_sot_for": 0,
+      "h1_sot_against": 0,
+      "h2_sot_for": 3,
+      "h2_sot_against": 3,
+      "h1_cor_for": 5,
+      "h1_cor_against": 2,
+      "h2_cor_for": 1,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 72,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 1
+    },
+    {
+      "match_id": "5803630",
+      "utc_time": "2026-10-24T07:00:00.000Z",
+      "is_home": true,
+      "opponent": "Kyoto Sanga FC",
+      "gf": 2,
+      "ga": 2,
+      "h1_gf": 1,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 1,
+      "corners_for": 2,
+      "corners_against": 2,
+      "yellow_for": 1,
+      "red_for": 1,
+      "red_against": 0,
+      "fouls_for": 12,
+      "fouls_against": 15,
+      "big_chances_for": 2,
+      "big_chances_against": 2,
+      "h1_xg_for": 1.08,
+      "h1_xg_against": 0.41,
+      "h2_xg_for": 0.34,
+      "h2_xg_against": 1.32,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 9,
+      "h1_shots_against": 3,
+      "h2_shots_for": 3,
+      "h2_shots_against": 11,
+      "h1_sot_for": 5,
+      "h1_sot_against": 2,
+      "h2_sot_for": 2,
+      "h2_sot_against": 1,
+      "h1_cor_for": 1,
+      "h1_cor_against": 0,
+      "h2_cor_for": 1,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          8
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 57,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 1
+    },
+    {
+      "match_id": "5803642",
+      "utc_time": "2026-11-01T07:00:00.000Z",
+      "is_home": false,
+      "opponent": "Machida Zelvia",
+      "gf": 0,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 6,
+      "corners_against": 7,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 4,
+      "big_chances_for": 1,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.58,
+      "h1_xg_against": 0.58,
+      "h2_xg_for": 0.73,
+      "h2_xg_against": 0.68,
+      "h1_bc_for": 1,
+      "h1_bc_against": 2,
+      "h2_bc_for": 0,
+      "h2_bc_against": 0,
+      "h1_shots_for": 9,
+      "h1_shots_against": 5,
+      "h2_shots_for": 12,
+      "h2_shots_against": 9,
+      "h1_sot_for": 6,
+      "h1_sot_against": 2,
+      "h2_sot_for": 4,
+      "h2_sot_against": 3,
+      "h1_cor_for": 3,
+      "h1_cor_against": 3,
+      "h2_cor_for": 3,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5803651",
+      "utc_time": "2026-11-08T06:00:00.000Z",
+      "is_home": true,
+      "opponent": "Cerezo Osaka",
+      "gf": 2,
+      "ga": 3,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 2,
+      "h2_ga": 2,
+      "corners_for": 4,
+      "corners_against": 6,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 12,
+      "big_chances_for": 1,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.26,
+      "h1_xg_against": 0.54,
+      "h2_xg_for": 1.38,
+      "h2_xg_against": 0.74,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 5,
+      "h1_shots_against": 7,
+      "h2_shots_for": 16,
+      "h2_shots_against": 10,
+      "h1_sot_for": 1,
+      "h1_sot_against": 3,
+      "h2_sot_for": 4,
+      "h2_sot_against": 5,
+      "h1_cor_for": 0,
+      "h1_cor_against": 5,
+      "h2_cor_for": 4,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          9,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 1,
+      "bench_ga": 1
+    },
+    {
+      "match_id": "5803659",
+      "utc_time": "2026-11-21T07:00:00.000Z",
+      "is_home": true,
+      "opponent": "Fagiano Okayama FC",
+      "gf": 0,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": 6,
+      "corners_against": 3,
+      "yellow_for": 1,
+      "red_for": 1,
+      "red_against": 0,
+      "fouls_for": 5,
+      "fouls_against": 17,
+      "big_chances_for": 1,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.84,
+      "h1_xg_against": 0.2,
+      "h2_xg_for": 0.23,
+      "h2_xg_against": 0.63,
+      "h1_bc_for": 1,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 2,
+      "h1_shots_for": 10,
+      "h1_shots_against": 2,
+      "h2_shots_for": 6,
+      "h2_shots_against": 4,
+      "h1_sot_for": 2,
+      "h1_sot_against": 0,
+      "h2_sot_for": 1,
+      "h2_sot_against": 1,
+      "h1_cor_for": 4,
+      "h1_cor_against": 2,
+      "h2_cor_for": 2,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5803677",
+      "utc_time": "2026-11-29T06:00:00.000Z",
+      "is_home": false,
+      "opponent": "Kawasaki Frontale",
+      "gf": 2,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 2,
+      "h2_ga": 0,
+      "corners_for": 7,
+      "corners_against": 6,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 12,
+      "fouls_against": 5,
+      "big_chances_for": 2,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.14,
+      "h1_xg_against": 0.67,
+      "h2_xg_for": 0.77,
+      "h2_xg_against": 0.56,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 2,
+      "h2_bc_against": 1,
+      "h1_shots_for": 2,
+      "h1_shots_against": 7,
+      "h2_shots_for": 10,
+      "h2_shots_against": 4,
+      "h1_sot_for": 0,
+      "h1_sot_against": 1,
+      "h2_sot_for": 4,
+      "h2_sot_against": 0,
+      "h1_cor_for": 3,
+      "h1_cor_against": 4,
+      "h2_cor_for": 4,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 67,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    }
+  ],
+  "away_records": [
+    {
+      "match_id": "5803609",
+      "utc_time": "2026-10-17T05:00:00.000Z",
+      "is_home": false,
+      "opponent": "JEF United Chiba",
+      "gf": 0,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 6,
+      "corners_against": 8,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 12,
+      "fouls_against": 17,
+      "big_chances_for": 2,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.21,
+      "h1_xg_against": 0.35,
+      "h2_xg_for": 0.57,
+      "h2_xg_against": 0.29,
+      "h1_bc_for": 1,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 4,
+      "h1_shots_against": 10,
+      "h2_shots_for": 7,
+      "h2_shots_against": 6,
+      "h1_sot_for": 0,
+      "h1_sot_against": 4,
+      "h2_sot_for": 2,
+      "h2_sot_against": 0,
+      "h1_cor_for": 2,
+      "h1_cor_against": 4,
+      "h2_cor_for": 4,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 61,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5803627",
+      "utc_time": "2026-10-21T10:00:00.000Z",
+      "is_home": true,
+      "opponent": "Tokyo Verdy",
+      "gf": 2,
+      "ga": 2,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 2,
+      "corners_for": 6,
+      "corners_against": 6,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 18,
+      "big_chances_for": 3,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.77,
+      "h1_xg_against": 0.33,
+      "h2_xg_for": 1.14,
+      "h2_xg_against": 0.97,
+      "h1_bc_for": 1,
+      "h1_bc_against": 0,
+      "h2_bc_for": 2,
+      "h2_bc_against": 2,
+      "h1_shots_for": 10,
+      "h1_shots_against": 5,
+      "h2_shots_for": 4,
+      "h2_shots_against": 7,
+      "h1_sot_for": 2,
+      "h1_sot_against": 1,
+      "h2_sot_for": 2,
+      "h2_sot_against": 2,
+      "h1_cor_for": 4,
+      "h1_cor_against": 3,
+      "h2_cor_for": 2,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 64,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 1
+    },
+    {
+      "match_id": "5803633",
+      "utc_time": "2026-10-25T05:00:00.000Z",
+      "is_home": false,
+      "opponent": "Nagoya Grampus",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": 3,
+      "corners_against": 7,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 18,
+      "fouls_against": 10,
+      "big_chances_for": 2,
+      "big_chances_against": 2,
+      "h1_xg_for": 1.13,
+      "h1_xg_against": 0.34,
+      "h2_xg_for": 0.43,
+      "h2_xg_against": 1.84,
+      "h1_bc_for": 2,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 2,
+      "h1_shots_for": 6,
+      "h1_shots_against": 7,
+      "h2_shots_for": 5,
+      "h2_shots_against": 14,
+      "h1_sot_for": 6,
+      "h1_sot_against": 1,
+      "h2_sot_for": 1,
+      "h2_sot_against": 6,
+      "h1_cor_for": 1,
+      "h1_cor_against": 3,
+      "h2_cor_for": 2,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          5,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "chances_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 59,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5803647",
+      "utc_time": "2026-11-01T04:00:00.000Z",
+      "is_home": true,
+      "opponent": "Kawasaki Frontale",
+      "gf": 4,
+      "ga": 2,
+      "h1_gf": 3,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 1,
+      "corners_for": 7,
+      "corners_against": 4,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 13,
+      "big_chances_for": 5,
+      "big_chances_against": 2,
+      "h1_xg_for": 1.3,
+      "h1_xg_against": 0.17,
+      "h2_xg_for": 0.71,
+      "h2_xg_against": 1.17,
+      "h1_bc_for": 3,
+      "h1_bc_against": 1,
+      "h2_bc_for": 2,
+      "h2_bc_against": 1,
+      "h1_shots_for": 10,
+      "h1_shots_against": 2,
+      "h2_shots_for": 7,
+      "h2_shots_against": 12,
+      "h1_sot_for": 6,
+      "h1_sot_against": 2,
+      "h2_sot_for": 2,
+      "h2_sot_against": 2,
+      "h1_cor_for": 6,
+      "h1_cor_against": 0,
+      "h2_cor_for": 1,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 56,
+      "halftime_subs": 0,
+      "bench_gf": 1,
+      "bench_ga": 1
+    },
+    {
+      "match_id": "5803656",
+      "utc_time": "2026-11-07T05:00:00.000Z",
+      "is_home": true,
+      "opponent": "Fagiano Okayama FC",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 8,
+      "corners_against": 6,
+      "yellow_for": 0,
+      "red_for": 1,
+      "red_against": 0,
+      "fouls_for": 9,
+      "fouls_against": 21,
+      "big_chances_for": 2,
+      "big_chances_against": 7,
+      "h1_xg_for": 0.52,
+      "h1_xg_against": 1.53,
+      "h2_xg_for": 0.54,
+      "h2_xg_against": 0.81,
+      "h1_bc_for": 1,
+      "h1_bc_against": 5,
+      "h2_bc_for": 1,
+      "h2_bc_against": 2,
+      "h1_shots_for": 5,
+      "h1_shots_against": 8,
+      "h2_shots_for": 4,
+      "h2_shots_against": 6,
+      "h1_sot_for": 1,
+      "h1_sot_against": 3,
+      "h2_sot_for": 1,
+      "h2_sot_against": 2,
+      "h1_cor_for": 3,
+      "h1_cor_against": 4,
+      "h2_cor_for": 5,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 49,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5803665",
+      "utc_time": "2026-11-21T05:00:00.000Z",
+      "is_home": false,
+      "opponent": "Sanfrecce Hiroshima",
+      "gf": 2,
+      "ga": 2,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 2,
+      "h2_ga": 1,
+      "corners_for": 0,
+      "corners_against": 5,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 13,
+      "big_chances_for": 1,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.48,
+      "h1_xg_against": 1.47,
+      "h2_xg_for": 0.67,
+      "h2_xg_against": 0.35,
+      "h1_bc_for": 0,
+      "h1_bc_against": 2,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 8,
+      "h1_shots_against": 12,
+      "h2_shots_for": 11,
+      "h2_shots_against": 6,
+      "h1_sot_for": 2,
+      "h1_sot_against": 4,
+      "h2_sot_for": 7,
+      "h2_sot_against": 3,
+      "h1_cor_for": 0,
+      "h1_cor_against": 4,
+      "h2_cor_for": 0,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 59,
+      "halftime_subs": 0,
+      "bench_gf": 1,
+      "bench_ga": 1
+    },
+    {
+      "match_id": "5803668",
+      "utc_time": "2026-11-25T10:00:00.000Z",
+      "is_home": false,
+      "opponent": "Avispa Fukuoka",
+      "gf": 2,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 2,
+      "h2_ga": 0,
+      "corners_for": 5,
+      "corners_against": 4,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 14,
+      "big_chances_for": 1,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.23,
+      "h1_xg_against": 0.72,
+      "h2_xg_for": 0.36,
+      "h2_xg_against": 0.19,
+      "h1_bc_for": 0,
+      "h1_bc_against": 2,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 4,
+      "h1_shots_against": 5,
+      "h2_shots_for": 5,
+      "h2_shots_against": 6,
+      "h1_sot_for": 2,
+      "h1_sot_against": 2,
+      "h2_sot_for": 2,
+      "h2_sot_against": 1,
+      "h1_cor_for": 2,
+      "h1_cor_against": 1,
+      "h2_cor_for": 3,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          4,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 2,
+      "bench_gf": 2,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5803684",
+      "utc_time": "2026-11-29T05:00:00.000Z",
+      "is_home": true,
+      "opponent": "FC Tokyo",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 3,
+      "corners_against": 6,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 17,
+      "big_chances_for": 3,
+      "big_chances_against": 2,
+      "h1_xg_for": 1.07,
+      "h1_xg_against": 0.98,
+      "h2_xg_for": 1.23,
+      "h2_xg_against": 0.26,
+      "h1_bc_for": 2,
+      "h1_bc_against": 2,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 9,
+      "h1_shots_against": 7,
+      "h2_shots_for": 8,
+      "h2_shots_against": 2,
+      "h1_sot_for": 4,
+      "h1_sot_against": 2,
+      "h2_sot_for": 1,
+      "h2_sot_against": 0,
+      "h1_cor_for": 1,
+      "h1_cor_against": 4,
+      "h2_cor_for": 2,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          5,
+          4
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 56,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # FC Nordsjælland — Équipe
 
-- **Contexte actuel** : Superligaen (`Jens Olsen`, `3-4-3`) *(mis à jour le `2026-12-03`)*
+- **Contexte actuel** : Superligaen (`Jens Olsen`, `3-4-3`) *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Attaque très prolifique en `3-4-3` avec accélération nette en `2e` mi-temps à l'extérieur** : `13 : 6` après la pause sur `9` déplacements de championnat (contre `5 : 10` en `1re` période).

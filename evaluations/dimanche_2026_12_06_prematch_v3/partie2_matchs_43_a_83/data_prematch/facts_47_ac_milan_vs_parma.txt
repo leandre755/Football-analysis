@@ -1,0 +1,26 @@
+# Milan (8564) vs Parma (10167) — Serie A (2026-12-06T19:45:00Z)
+Ranks: 8564=(20, 'Milan', 6) | 10167=(19, 'Parma', 8)
+Lineup/Coach/Unavail: {"homeTeam": {"coach": "Ruben Amorim", "formation": "3-4-2-1", "starters": ["Mike Maignan", "Mario Gila", "Koni De Winter", "Sankhoun Diawara", "Omari Hutchinson", "Yunus Musah", "Luka Modrić", "Diego Moreira", "Christian Pulisic", "Adrien Rabiot", "Gonçalo Ramos"], "subs": [], "unavailable": ["Nirash Perera (suspension)", "Pietro Terracciano (injury)", "Matteo Gabbia (injury)", "Alexis Saelemaekers (injury)", "Ruben Loftus-Cheek (injury)", "Samuel Chukwueze (injury)"]}, "awayTeam": {"coach": "Alberto Gilardino", "formation": "3-5-2", "starters": ["Giovanni Daffara", "Diego Carlos", "Mariano Troilo", "Abdoulaye Ndiaye", "Enrico Del Prato", "Giovanni Fabbian", "Hans Nicolussi Caviglia", "Mandela Keita", "Emanuele Valeri", "Nesta Elphege", "Simone Lontani"], "subs": [], "unavailable": ["Djibril Diallo (internationalDuty)", "Dominik Drobnič (injury)", "Sascha Britschgi (injury)", "David Romero (injury)"]}}
+Stadium: {'name': 'Stadio Giuseppe Meazza', 'city': 'Milano', 'country': 'Italy', 'lat': 45.478083998, 'long': 9.123979211, 'capacity': 75817, 'surface': 'grass'} | Weather: {'time_utc': '2026-12-06T19:00', 'temp_c': 3.3, 'precip_mm': 0.0, 'wind_kmh': 1.4, 'gusts_kmh': 1.8}
+Referee: Daniele Chiffi | Stats: [{'type': 'matches', 'value': 32, 'valueType': 'total'}, {'type': 'yellowCards', 'value': 2.94, 'valueType': 'perMatch', 'average': 3.65, 'total': 94, 'averageType': 'below', 'fillPercentage': 40.28, 'averagePercentage': 50}, {'type': 'redCards', 'value': 4, 'valueType': 'total'}, {'type': 'unknown', 'value': 1, 'valueType': 'total'}, {'type': 'penalties', 'value': 10, 'valueType': 'total'}, {'type': 'fouls', 'value': 21.42, 'valueType': 'perMatch', 'average': 24.67, 'total': 664, 'averageType': 'below', 'fillPercentage': 28.79, 'averagePercentage': 50}]
+FH Profile: {'home_h1_mult': 0.88, 'away_h1_mult': 1.031, 'zero_lock_mult': 0.796, 'home_regime': "Sprinter d'entame (1'-30')", 'away_regime': 'Verrou frais (0 - 0 fréquent)'}
+
+## HOME Milan (8 matches)
+  [1] 2026-10-11 A vs Sassuolo (rk=18): 1-1 (MT 0-0, 2H 1-1) | xG=1.17:1.19 | BC=3:1 | Cor=5:3
+  [2] 2026-10-18 H vs Atalanta (rk=10): 3-2 (MT 2-0, 2H 1-2) | xG=2.58:1.74 | BC=3:4 | Cor=2:2
+  [3] 2026-10-25 A vs Udinese (rk=17): 2-0 (MT 1-0, 2H 1-0) | xG=3.59:0.55 | BC=6:1 | Cor=4:5
+  [4] 2026-10-28 H vs Bologna (rk=7): 2-4 (MT 2-1, 2H 0-3) | xG=1.8:2.09 | BC=4:4 | Cor=2:3
+  [5] 2026-10-31 H vs Inter (rk=3): 3-1 (MT 3-1, 2H 0-0) | xG=0.62:1.68 | BC=2:4 | Cor=3:11
+  [6] 2026-11-08 A vs Genoa (rk=11): 2-1 (MT 2-0, 2H 0-1) | xG=0.59:1.08 | BC=2:2 | Cor=0:3
+  [7] 2026-11-22 H vs Frosinone (rk=6): 5-1 (MT 2-1, 2H 3-0) | xG=2.85:1.09 | BC=5:3 | Cor=2:9
+  [8] 2026-11-30 A vs Cagliari (rk=12): 1-0 (MT 1-0, 2H 0-0) | xG=1.18:0.69 | BC=3:1 | Cor=7:2
+
+## AWAY Parma (8 matches)
+  [1] 2026-10-10 A vs Inter (rk=3): 0-3 (MT 0-3, 2H 0-0) | xG=0.45:2.42 | BC=0:4 | Cor=1:3
+  [2] 2026-10-19 H vs Torino (rk=13): 0-3 (MT 0-2, 2H 0-1) | xG=1.57:1.56 | BC=1:2 | Cor=6:2
+  [3] 2026-10-24 A vs Lazio (rk=1): 1-2 (MT 0-0, 2H 1-2) | xG=0.81:1.74 | BC=3:4 | Cor=3:8
+  [4] 2026-10-28 H vs Udinese (rk=17): 0-0 (MT 0-0, 2H 0-0) | xG=1.12:1.37 | BC=1:4 | Cor=3:6
+  [5] 2026-11-02 A vs Atalanta (rk=10): 3-0 (MT 1-0, 2H 2-0) | xG=0.46:2.94 | BC=1:4 | Cor=4:8
+  [6] 2026-11-07 H vs Bologna (rk=7): 1-2 (MT 0-0, 2H 1-2) | xG=1.44:3.52 | BC=2:4 | Cor=1:15
+  [7] 2026-11-21 H vs Roma (rk=2): 1-5 (MT 0-1, 2H 1-4) | xG=2.1:3.01 | BC=4:6 | Cor=3:8
+  [8] 2026-11-28 A vs Frosinone (rk=6): 0-3 (MT 0-0, 2H 0-3) | xG=0.61:1.99 | BC=1:6 | Cor=5:10

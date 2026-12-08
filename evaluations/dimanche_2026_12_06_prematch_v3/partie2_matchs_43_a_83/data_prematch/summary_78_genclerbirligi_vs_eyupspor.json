@@ -1,0 +1,2104 @@
+{
+  "prefix": "78_genclerbirligi_vs_eyupspor",
+  "match_id": 5904825,
+  "home": "Gençlerbirliği",
+  "away": "Eyüpspor",
+  "home_id": 7800,
+  "away_id": 4681,
+  "competition": "Süper Lig",
+  "kickoff_utc": "2026-12-06T13:00:00Z",
+  "is_finished": false,
+  "stadium_fotmob": {
+    "name": "Eryaman Stadyumu",
+    "city": "Ankara",
+    "country": "Türkiye",
+    "lat": 39.980081541,
+    "long": 32.613982556,
+    "capacity": 20560,
+    "surface": "grass"
+  },
+  "referee_fotmob": {},
+  "lineup_fotmob": {
+    "homeTeam": {
+      "coach": "Non spécifié",
+      "formation": "4-2-3-1",
+      "starters": [
+        "İrfan Eğribayat",
+        "Firatcan Üzüm",
+        "Metehan Baltacı",
+        "Arda Çelik",
+        "Hamza Aydar",
+        "Göktuğ Erdem",
+        "Peter Etebo",
+        "Sékou Koïta",
+        "Rafael Luís",
+        "Tiago Gouveia",
+        "Prince Martor Jr."
+      ],
+      "subs": [
+        "Emir Arslan",
+        "Thalisson",
+        "Abdurrahim Dursun",
+        "Erk Aslan",
+        "Salih Uçan",
+        "Yusuf Hasan Temel",
+        "Ayaz Özcan",
+        "Adama Traoré",
+        "Victor Orakpo",
+        "Pedro Mendes"
+      ],
+      "unavailable": [
+        "Thalisson (injury)",
+        "Ousmane Diabate (injury)",
+        "Abdurrahim Dursun (injury)",
+        "Gökhan Akkan (injury)",
+        "Ensar Çavuşoğlu (injury)",
+        "Dimitrios Goutas (injury)",
+        "Peter Etebo (injury)",
+        "Kévin Rodrigues (injury)"
+      ]
+    },
+    "awayTeam": {
+      "coach": "Non spécifié",
+      "formation": "3-5-2",
+      "starters": [
+        "Keri̇m Yerli̇kaya",
+        "Levent Deniz",
+        "Ömer Ceyhan",
+        "Alan Aktaş",
+        "Musa Karakaş",
+        "Ramazan Mızrak",
+        "Ömer Ay",
+        "Berhan Şatlı",
+        "Arda Yavuz",
+        "Emir Yalçın",
+        "Ertuğrul Bedir"
+      ],
+      "subs": [
+        "Kaan Süslü",
+        "Burak Işık",
+        "Yunus Tuzluoğlu",
+        "Sabri Burak Bilgiç",
+        "Alemdar Aktaş",
+        "Utku Deniz Düztaş",
+        "Doğukan Üzgül",
+        "Kaan Gençoğlu",
+        "Ahmet Mirhat Avcı",
+        "Rıdvan Canıbek"
+      ],
+      "unavailable": [
+        "Lenny Pintor (injury)"
+      ]
+    }
+  },
+  "geo_wiki": {
+    "display_name": "Eryaman Stadyumu, Ankara, Türkiye",
+    "city": "Ankara",
+    "country": "Türkiye",
+    "country_code": "tr",
+    "lat": 39.980081541,
+    "lon": 32.613982556
+  },
+  "weather": {
+    "time_utc": "2026-12-06T13:00",
+    "temp_c": 3.4,
+    "precip_mm": 0.0,
+    "wind_kmh": 13.0,
+    "gusts_kmh": 22.0
+  },
+  "fh_profile": {
+    "home_h1_mult": 0.95,
+    "away_h1_mult": 1.13,
+    "zero_lock_mult": 0.76,
+    "home_regime": "Équilibré",
+    "away_regime": "Fragile d'entame (cède tôt)"
+  },
+  "home_records": [
+    {
+      "match_id": "5904751",
+      "utc_time": "2026-09-19T17:00:00.000Z",
+      "is_home": false,
+      "opponent": "Başakşehir",
+      "gf": 0,
+      "ga": 4,
+      "h1_gf": 0,
+      "h1_ga": 2,
+      "h2_gf": 0,
+      "h2_ga": 2,
+      "corners_for": 7,
+      "corners_against": 3,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 9,
+      "fouls_against": 11,
+      "big_chances_for": 0,
+      "big_chances_against": 4,
+      "h1_xg_for": 0.35,
+      "h1_xg_against": 1.21,
+      "h2_xg_for": 0.17,
+      "h2_xg_against": 1.53,
+      "h1_bc_for": 0,
+      "h1_bc_against": 2,
+      "h2_bc_for": 0,
+      "h2_bc_against": 2,
+      "h1_shots_for": 4,
+      "h1_shots_against": 8,
+      "h2_shots_for": 3,
+      "h2_shots_against": 10,
+      "h1_sot_for": 0,
+      "h1_sot_against": 6,
+      "h2_sot_for": 0,
+      "h2_sot_against": 5,
+      "h1_cor_for": 3,
+      "h1_cor_against": 1,
+      "h2_cor_for": 4,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5904762",
+      "utc_time": "2026-10-10T10:30:00.000Z",
+      "is_home": true,
+      "opponent": "Amed Sportif",
+      "gf": 2,
+      "ga": 2,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 2,
+      "h2_ga": 1,
+      "corners_for": 6,
+      "corners_against": 3,
+      "yellow_for": 4,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 14,
+      "fouls_against": 11,
+      "big_chances_for": 1,
+      "big_chances_against": 3,
+      "h1_xg_for": 0.17,
+      "h1_xg_against": 1.17,
+      "h2_xg_for": 0.33,
+      "h2_xg_against": 0.99,
+      "h1_bc_for": 0,
+      "h1_bc_against": 2,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 5,
+      "h1_shots_against": 11,
+      "h2_shots_for": 6,
+      "h2_shots_against": 8,
+      "h1_sot_for": 1,
+      "h1_sot_against": 2,
+      "h2_sot_for": 3,
+      "h2_sot_against": 3,
+      "h1_cor_for": 0,
+      "h1_cor_against": 2,
+      "h2_cor_for": 6,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5904771",
+      "utc_time": "2026-10-17T13:00:00.000Z",
+      "is_home": true,
+      "opponent": "Galatasaray",
+      "gf": 0,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": 9,
+      "corners_against": 10,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 12,
+      "fouls_against": 10,
+      "big_chances_for": 3,
+      "big_chances_against": 1,
+      "h1_xg_for": 1.03,
+      "h1_xg_against": 1.3,
+      "h2_xg_for": 0.71,
+      "h2_xg_against": 0.61,
+      "h1_bc_for": 3,
+      "h1_bc_against": 1,
+      "h2_bc_for": 0,
+      "h2_bc_against": 0,
+      "h1_shots_for": 10,
+      "h1_shots_against": 8,
+      "h2_shots_for": 9,
+      "h2_shots_against": 10,
+      "h1_sot_for": 3,
+      "h1_sot_against": 2,
+      "h2_sot_for": 3,
+      "h2_sot_against": 2,
+      "h1_cor_for": 6,
+      "h1_cor_against": 3,
+      "h2_cor_for": 3,
+      "h2_cor_against": 7,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 72,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5904781",
+      "utc_time": "2026-10-25T13:00:00.000Z",
+      "is_home": false,
+      "opponent": "Konyaspor",
+      "gf": 0,
+      "ga": 2,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": 3,
+      "corners_against": 9,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 19,
+      "fouls_against": 12,
+      "big_chances_for": 2,
+      "big_chances_against": 6,
+      "h1_xg_for": 0.23,
+      "h1_xg_against": 0.93,
+      "h2_xg_for": 0.94,
+      "h2_xg_against": 1.34,
+      "h1_bc_for": 0,
+      "h1_bc_against": 3,
+      "h2_bc_for": 2,
+      "h2_bc_against": 3,
+      "h1_shots_for": 2,
+      "h1_shots_against": 8,
+      "h2_shots_for": 5,
+      "h2_shots_against": 8,
+      "h1_sot_for": 0,
+      "h1_sot_against": 4,
+      "h2_sot_for": 2,
+      "h2_sot_against": 3,
+      "h1_cor_for": 0,
+      "h1_cor_against": 3,
+      "h2_cor_for": 3,
+      "h2_cor_against": 6,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5904789",
+      "utc_time": "2026-11-02T17:00:00.000Z",
+      "is_home": true,
+      "opponent": "Alanyaspor",
+      "gf": 5,
+      "ga": 0,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 4,
+      "h2_ga": 0,
+      "corners_for": 3,
+      "corners_against": 1,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 15,
+      "fouls_against": 10,
+      "big_chances_for": 5,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.94,
+      "h1_xg_against": 0.51,
+      "h2_xg_for": 1.02,
+      "h2_xg_against": 0.0,
+      "h1_bc_for": 2,
+      "h1_bc_against": 1,
+      "h2_bc_for": 3,
+      "h2_bc_against": 0,
+      "h1_shots_for": 4,
+      "h1_shots_against": 9,
+      "h2_shots_for": 8,
+      "h2_shots_against": 0,
+      "h1_sot_for": 3,
+      "h1_sot_against": 3,
+      "h2_sot_for": 4,
+      "h2_sot_against": 0,
+      "h1_cor_for": 0,
+      "h1_cor_against": 1,
+      "h2_cor_for": 3,
+      "h2_cor_against": 0,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 72,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5904801",
+      "utc_time": "2026-11-08T18:00:00.000Z",
+      "is_home": false,
+      "opponent": "Beşiktaş",
+      "gf": 0,
+      "ga": 3,
+      "h1_gf": 0,
+      "h1_ga": 2,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": 1,
+      "corners_against": 4,
+      "yellow_for": 1,
+      "red_for": 1,
+      "red_against": 0,
+      "fouls_for": 15,
+      "fouls_against": 14,
+      "big_chances_for": 0,
+      "big_chances_against": 4,
+      "h1_xg_for": 0.16,
+      "h1_xg_against": 1.49,
+      "h2_xg_for": 0.14,
+      "h2_xg_against": 2.45,
+      "h1_bc_for": 0,
+      "h1_bc_against": 2,
+      "h2_bc_for": 0,
+      "h2_bc_against": 2,
+      "h1_shots_for": 2,
+      "h1_shots_against": 8,
+      "h2_shots_for": 1,
+      "h2_shots_against": 12,
+      "h1_sot_for": 0,
+      "h1_sot_against": 4,
+      "h2_sot_for": 1,
+      "h2_sot_against": 6,
+      "h1_cor_for": 0,
+      "h1_cor_against": 3,
+      "h2_cor_for": 1,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 71,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 1
+    },
+    {
+      "match_id": "5904807",
+      "utc_time": "2026-11-21T10:30:00.000Z",
+      "is_home": true,
+      "opponent": "Gaziantep FK",
+      "gf": 1,
+      "ga": 0,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 1,
+      "corners_against": 3,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 18,
+      "fouls_against": 13,
+      "big_chances_for": 1,
+      "big_chances_against": 4,
+      "h1_xg_for": 0.26,
+      "h1_xg_against": 0.62,
+      "h2_xg_for": 0.23,
+      "h2_xg_against": 0.34,
+      "h1_bc_for": 1,
+      "h1_bc_against": 3,
+      "h2_bc_for": 0,
+      "h2_bc_against": 1,
+      "h1_shots_for": 3,
+      "h1_shots_against": 7,
+      "h2_shots_for": 4,
+      "h2_shots_against": 6,
+      "h1_sot_for": 2,
+      "h1_sot_against": 1,
+      "h2_sot_for": 0,
+      "h2_sot_against": 1,
+      "h1_cor_for": 0,
+      "h1_cor_against": 1,
+      "h2_cor_for": 1,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5904820",
+      "utc_time": "2026-11-28T13:00:00.000Z",
+      "is_home": false,
+      "opponent": "Samsunspor",
+      "gf": 1,
+      "ga": 3,
+      "h1_gf": 0,
+      "h1_ga": 3,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 1,
+      "corners_against": 5,
+      "yellow_for": 4,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 18,
+      "fouls_against": 15,
+      "big_chances_for": 2,
+      "big_chances_against": 3,
+      "h1_xg_for": 0.26,
+      "h1_xg_against": 1.62,
+      "h2_xg_for": 0.65,
+      "h2_xg_against": 0.31,
+      "h1_bc_for": 1,
+      "h1_bc_against": 3,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 3,
+      "h1_shots_against": 7,
+      "h2_shots_for": 11,
+      "h2_shots_against": 7,
+      "h1_sot_for": 0,
+      "h1_sot_against": 4,
+      "h2_sot_for": 2,
+      "h2_sot_against": 1,
+      "h1_cor_for": 0,
+      "h1_cor_against": 3,
+      "h2_cor_for": 1,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0
+    }
+  ],
+  "away_records": [
+    {
+      "match_id": "5904755",
+      "utc_time": "2026-09-20T14:00:00.000Z",
+      "is_home": false,
+      "opponent": "Fenerbahçe",
+      "gf": 0,
+      "ga": 8,
+      "h1_gf": 0,
+      "h1_ga": 5,
+      "h2_gf": 0,
+      "h2_ga": 3,
+      "corners_for": 6,
+      "corners_against": 8,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 9,
+      "fouls_against": 12,
+      "big_chances_for": 1,
+      "big_chances_against": 7,
+      "h1_xg_for": 0.49,
+      "h1_xg_against": 3.24,
+      "h2_xg_for": 0.23,
+      "h2_xg_against": 1.9,
+      "h1_bc_for": 1,
+      "h1_bc_against": 3,
+      "h2_bc_for": 0,
+      "h2_bc_against": 4,
+      "h1_shots_for": 9,
+      "h1_shots_against": 12,
+      "h2_shots_for": 8,
+      "h2_shots_against": 12,
+      "h1_sot_for": 4,
+      "h1_sot_against": 7,
+      "h2_sot_for": 2,
+      "h2_sot_against": 6,
+      "h1_cor_for": 2,
+      "h1_cor_against": 2,
+      "h2_cor_for": 4,
+      "h2_cor_against": 6,
+      "goals_15m": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 2,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5904759",
+      "utc_time": "2026-10-12T17:00:00.000Z",
+      "is_home": true,
+      "opponent": "Göztepe",
+      "gf": 0,
+      "ga": 4,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 3,
+      "corners_for": 3,
+      "corners_against": 7,
+      "yellow_for": 2,
+      "red_for": 1,
+      "red_against": 0,
+      "fouls_for": 8,
+      "fouls_against": 17,
+      "big_chances_for": 2,
+      "big_chances_against": 4,
+      "h1_xg_for": 0.65,
+      "h1_xg_against": 1.01,
+      "h2_xg_for": 0.68,
+      "h2_xg_against": 2.14,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 3,
+      "h1_shots_for": 4,
+      "h1_shots_against": 7,
+      "h2_shots_for": 3,
+      "h2_shots_against": 12,
+      "h1_sot_for": 2,
+      "h1_sot_against": 2,
+      "h2_sot_for": 2,
+      "h2_sot_against": 5,
+      "h1_cor_for": 2,
+      "h1_cor_against": 5,
+      "h2_cor_for": 1,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 60,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 3
+    },
+    {
+      "match_id": "5904775",
+      "utc_time": "2026-10-17T10:30:00.000Z",
+      "is_home": false,
+      "opponent": "Erzurumspor FK",
+      "gf": 0,
+      "ga": 2,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": 2,
+      "corners_against": 3,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 3,
+      "fouls_against": 20,
+      "big_chances_for": 0,
+      "big_chances_against": 3,
+      "h1_xg_for": 0.18,
+      "h1_xg_against": 0.57,
+      "h2_xg_for": 0.26,
+      "h2_xg_against": 0.72,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 0,
+      "h2_bc_against": 2,
+      "h1_shots_for": 4,
+      "h1_shots_against": 2,
+      "h2_shots_for": 6,
+      "h2_shots_against": 5,
+      "h1_sot_for": 1,
+      "h1_sot_against": 1,
+      "h2_sot_for": 3,
+      "h2_sot_against": 2,
+      "h1_cor_for": 0,
+      "h1_cor_against": 2,
+      "h2_cor_for": 2,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 55,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5904777",
+      "utc_time": "2026-10-24T10:30:00.000Z",
+      "is_home": true,
+      "opponent": "Kasımpaşa",
+      "gf": 0,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 6,
+      "corners_against": 5,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 12,
+      "fouls_against": 21,
+      "big_chances_for": 0,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.28,
+      "h1_xg_against": 0.3,
+      "h2_xg_for": 0.15,
+      "h2_xg_against": 0.29,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 0,
+      "h2_bc_against": 0,
+      "h1_shots_for": 7,
+      "h1_shots_against": 5,
+      "h2_shots_for": 5,
+      "h2_shots_against": 5,
+      "h1_sot_for": 2,
+      "h1_sot_against": 2,
+      "h2_sot_for": 2,
+      "h2_sot_against": 2,
+      "h1_cor_for": 2,
+      "h1_cor_against": 1,
+      "h2_cor_for": 4,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5904788",
+      "utc_time": "2026-11-01T10:30:00.000Z",
+      "is_home": false,
+      "opponent": "Amed Sportif",
+      "gf": 1,
+      "ga": 5,
+      "h1_gf": 0,
+      "h1_ga": 3,
+      "h2_gf": 1,
+      "h2_ga": 2,
+      "corners_for": 2,
+      "corners_against": 7,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 1,
+      "fouls_for": 5,
+      "fouls_against": 18,
+      "big_chances_for": 1,
+      "big_chances_against": 6,
+      "h1_xg_for": 0.08,
+      "h1_xg_against": 2.34,
+      "h2_xg_for": 0.84,
+      "h2_xg_against": 2.85,
+      "h1_bc_for": 0,
+      "h1_bc_against": 3,
+      "h2_bc_for": 1,
+      "h2_bc_against": 3,
+      "h1_shots_for": 2,
+      "h1_shots_against": 9,
+      "h2_shots_for": 6,
+      "h2_shots_against": 11,
+      "h1_sot_for": 0,
+      "h1_sot_against": 3,
+      "h2_sot_for": 2,
+      "h2_sot_against": 4,
+      "h1_cor_for": 2,
+      "h1_cor_against": 1,
+      "h2_cor_for": 0,
+      "h2_cor_against": 6,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 1,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5904795",
+      "utc_time": "2026-11-07T10:30:00.000Z",
+      "is_home": true,
+      "opponent": "Kocaelispor",
+      "gf": 0,
+      "ga": 2,
+      "h1_gf": 0,
+      "h1_ga": 2,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 4,
+      "corners_against": 1,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 17,
+      "big_chances_for": 1,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.01,
+      "h1_xg_against": 0.97,
+      "h2_xg_for": 0.57,
+      "h2_xg_against": 0.18,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 1,
+      "h1_shots_against": 9,
+      "h2_shots_for": 5,
+      "h2_shots_against": 3,
+      "h1_sot_for": 1,
+      "h1_sot_against": 5,
+      "h2_sot_for": 2,
+      "h2_sot_against": 2,
+      "h1_cor_for": 1,
+      "h1_cor_against": 0,
+      "h2_cor_for": 3,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 2,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5904803",
+      "utc_time": "2026-11-22T16:00:00.000Z",
+      "is_home": false,
+      "opponent": "Trabzonspor",
+      "gf": 0,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 4,
+      "corners_against": 11,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 8,
+      "fouls_against": 10,
+      "big_chances_for": 1,
+      "big_chances_against": 6,
+      "h1_xg_for": 0.08,
+      "h1_xg_against": 1.59,
+      "h2_xg_for": 0.51,
+      "h2_xg_against": 0.84,
+      "h1_bc_for": 0,
+      "h1_bc_against": 4,
+      "h2_bc_for": 1,
+      "h2_bc_against": 2,
+      "h1_shots_for": 3,
+      "h1_shots_against": 15,
+      "h2_shots_for": 4,
+      "h2_shots_against": 9,
+      "h1_sot_for": 0,
+      "h1_sot_against": 7,
+      "h2_sot_for": 1,
+      "h2_sot_against": 2,
+      "h1_cor_for": 1,
+      "h1_cor_against": 5,
+      "h2_cor_for": 3,
+      "h2_cor_against": 6,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 74,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0
+    },
+    {
+      "match_id": "5904813",
+      "utc_time": "2026-11-29T13:00:00.000Z",
+      "is_home": true,
+      "opponent": "Başakşehir",
+      "gf": 1,
+      "ga": 5,
+      "h1_gf": 1,
+      "h1_ga": 3,
+      "h2_gf": 0,
+      "h2_ga": 2,
+      "corners_for": 5,
+      "corners_against": 7,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 9,
+      "fouls_against": 11,
+      "big_chances_for": 2,
+      "big_chances_against": 3,
+      "h1_xg_for": 0.35,
+      "h1_xg_against": 1.25,
+      "h2_xg_for": 0.24,
+      "h2_xg_against": 0.66,
+      "h1_bc_for": 1,
+      "h1_bc_against": 2,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 4,
+      "h1_shots_against": 6,
+      "h2_shots_for": 6,
+      "h2_shots_against": 5,
+      "h1_sot_for": 1,
+      "h1_sot_against": 4,
+      "h2_sot_for": 1,
+      "h2_sot_against": 2,
+      "h1_cor_for": 1,
+      "h1_cor_against": 3,
+      "h2_cor_for": 4,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 73,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 2
+    }
+  ]
+}

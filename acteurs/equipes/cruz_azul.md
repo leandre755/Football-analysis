@@ -1,0 +1,15 @@
+# Cruz Azul — Équipe
+
+- **Contexte actuel** : Liga MX (`Apertura` 2026, demi-finale retour) (`Joel Huiqui`, `5-3-2`) *(mis à jour le `2026-12-06`)*
+
+## Traits durables observés
+- **Matchs systématiquement ouverts à domicile** : `2` victoires et `2` nuls sur `4` réceptions (`12 : 6`, `3,0` marqués contre `1,5` encaissé), **`0` cage inviolée**.
+- **Force d'entame puis exposition** : `5 : 1` avant la pause mais `7 : 5` après sur ces `4` réceptions.
+- **Attaque productive** : `20` buts marqués sur `8` matchs de la fenêtre (`20 : 14`).
+
+## Tendances temporaires (à re-vérifier avant chaque match)
+- **Déficit de finition** : `1` but sur `2,21` attendu en M-1, `0` sur `1,79` à Chivas ; le volume ne se convertit pas.
+- **Contexte d'agrégat** : mené `1 - 2` après la manche aller, il doit gagner par `1` but pour arracher la prolongation et par `2` pour se qualifier ; les règles exactes ne sont pas documentées dans le pack.
+
+## Journal des matchs marquants
+- **`06/12/2026` — Cruz Azul – Toluca** : `4` réceptions toutes avec but, `0` cage inviolée chez lui, contre un Toluca sans victoire en `4` déplacements (`0V-3N-1D`, `5 : 7`).

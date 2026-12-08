@@ -1,0 +1,477 @@
+{
+  "batch": 3,
+  "matchs": [
+    {
+      "num": "23",
+      "fichier_reverse": "23_reverse_independiente_medellin_vs_atletico_nacional.md",
+      "event": "moins de 3 buts dans le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "1 - 0",
+      "mt_exact": false,
+      "fin_annonce": "1 - 0",
+      "fin_reelle": "2 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / V1",
+      "mt_fin_reel": "V1 / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / X",
+      "halves_reelles": "V1 / V1",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "2",
+        "12"
+      ],
+      "pistes_trompeuses": [
+        "19",
+        "22",
+        "24",
+        "29",
+        "34"
+      ],
+      "lecon": "Une série de 0 but avant la pause chez soi est une habitude liée au onze : Quintero titulaire a changé l'entame, et moins de 3 buts a réussi grâce au gardien, pas à la stérilité des attaques.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Independiente Medellín",
+          "fait": "06/12/2026 : bat Atlético Nacional 2-0 chez lui avec 35 % de possession et 0,87 xG contre 1,80 ; Chaux garde sa cage inviolée sur 1,80 but attendu."
+        },
+        {
+          "type": "equipe",
+          "nom": "Atlético Nacional",
+          "fait": "06/12/2026 : perd 0-2 à Medellín malgré 65 % de possession, 21 tirs et 1,80 xG ; Campuzano expulsé à la 44e ; sa série d'invincibilité (8 matchs) s'arrête."
+        },
+        {
+          "type": "joueur",
+          "nom": "Juan Quintero",
+          "fait": "06/12/2026 : titulaire et buteur à la 23e alors que la fiche le donnait sur le banc."
+        },
+        {
+          "type": "joueur",
+          "nom": "Eder Chaux",
+          "fait": "06/12/2026 : 8 tirs cadrés subis, 0 but encaissé sur 1,80 xG."
+        }
+      ]
+    },
+    {
+      "num": "24",
+      "fichier_reverse": "24_reverse_once_caldas_vs_santa_fe.md",
+      "event": "moins de 3 buts dans le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "0 - 1",
+      "mt_exact": false,
+      "fin_annonce": "1 - 0",
+      "fin_reelle": "0 - 1",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / V1",
+      "mt_fin_reel": "V2 / V2",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / V1",
+      "halves_reelles": "V2 / X",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "2",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "22",
+        "24",
+        "29",
+        "34"
+      ],
+      "lecon": "Un gardien « en réussite » n'est une preuve que s'il est le titulaire réel : Mosquera annoncé n'a pas joué, et les signaux H2H/mentalité favorables à Santa Fe ont été rabotés au profit de l'ancre domicile.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Santa Fe",
+          "fait": "07/12/2026 : gagne 1-0 à Once Caldas ; Omar Fernández buteur à la 39e ; Asprilla titulaire dans les buts à la place de Mosquera annoncé."
+        },
+        {
+          "type": "equipe",
+          "nom": "Once Caldas",
+          "fait": "07/12/2026 : perd 0-1 chez lui contre Santa Fe avec 64 % de possession, 15 tirs mais 0 grosse occasion et 0,79 xG contre 1,48."
+        },
+        {
+          "type": "joueur",
+          "nom": "Omar Fernández",
+          "fait": "07/12/2026 : titulaire à la place d'Alexis Zapata et buteur décisif à la 39e."
+        }
+      ]
+    },
+    {
+      "num": "25",
+      "fichier_reverse": "25_reverse_daejeon_vs_ulsan_hd.md",
+      "event": "les deux équipes marquent",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 1",
+      "mt_reel": "3 - 1",
+      "mt_exact": false,
+      "fin_annonce": "2 - 1",
+      "fin_reelle": "3 - 1",
+      "fin_exact": false,
+      "mt_fin_annonce": "V2 / V1",
+      "mt_fin_reel": "V1 / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "V2 / V1",
+      "halves_reelles": "V1 / X",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "13",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "18",
+        "19",
+        "23",
+        "34"
+      ],
+      "lecon": "Le 0 but en 1re MT à domicile sur 3 matchs a cédé dès que Um et Ludwigson ont débuté : un régime d'entame se réécrit au H-1, pas seulement la finale.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Daejeon Hana Citizen",
+          "fait": "06/12/2026 : bat Ulsan 3-1 en menant 3-1 dès la pause ; 39 % de possession mais 3 buts sur 1,00 xG ; 0 but après le repos."
+        },
+        {
+          "type": "equipe",
+          "nom": "Ulsan HD",
+          "fait": "06/12/2026 : perd 1-3 à Daejeon malgré 23 tirs, 14 corners et 1,78 xG ; toujours 0 cage inviolée."
+        },
+        {
+          "type": "joueur",
+          "nom": "Won-Sang Um",
+          "fait": "06/12/2026 : titulaire (annoncé sur le banc) et buteur à la 29e."
+        }
+      ]
+    },
+    {
+      "num": "26",
+      "fichier_reverse": "26_reverse_gangwon_vs_seoul.md",
+      "event": "au moins 2 buts dans le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": true,
+      "fin_annonce": "1 - 1",
+      "fin_reelle": "1 - 1",
+      "fin_exact": true,
+      "mt_fin_annonce": "X / X",
+      "mt_fin_reel": "X / X",
+      "mt_fin_ok": true,
+      "halves_annonce": "X / X",
+      "halves_reelles": "X / X",
+      "halves_ok": true,
+      "note_b": 7.5,
+      "causes": [],
+      "pistes_trompeuses": [],
+      "lecon": "Le X / X exact est venu de deux blocs prudents en 1re MT puis d'un but par équipe en 2e : la structure était lisible, mais l'exactitude du 1-1 doit une part au hasard (11 %).",
+      "acteurs": [
+        {
+          "type": "joueur",
+          "nom": "Sung-Yun Gu",
+          "fait": "06/12/2026 : titulaire dans les buts de Seoul (surrégime mesuré +3,50 avant le match) sur le 1-1 ; ni exploit décisif ni effondrement."
+        },
+        {
+          "type": "equipe",
+          "nom": "Gangwon FC",
+          "fait": "06/12/2026 : 1-1 chez lui contre Seoul ; 62 % de possession, 12 tirs à 9 ; 0-0 MT puis 1-1 en 2e MT."
+        },
+        {
+          "type": "equipe",
+          "nom": "FC Seoul",
+          "fait": "06/12/2026 : 1-1 à Gangwon avec une rotation réelle malgré le titre déjà acquis ; Seung-Won Jung égalise à la 79e."
+        }
+      ]
+    },
+    {
+      "num": "27",
+      "fichier_reverse": "27_reverse_jeonbuk_vs_incheon.md",
+      "event": "Jeonbuk marque au moins 1 but",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "1 - 0",
+      "mt_exact": false,
+      "fin_annonce": "1 - 0",
+      "fin_reelle": "2 - 1",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / V1",
+      "mt_fin_reel": "V1 / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / V1",
+      "halves_reelles": "V1 / X",
+      "halves_ok": false,
+      "note_b": 7.0,
+      "causes": [
+        "2",
+        "12"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "19",
+        "22",
+        "24",
+        "29",
+        "34"
+      ],
+      "lecon": "Un gardien adverse à -2,54 rend le 0-0 à la pause fragile : le but est venu à la 12e, et le 1-0 en 2e MT annoncé s'est inversé en 1-1.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Jeonbuk Hyundai Motors",
+          "fait": "06/12/2026 : bat Incheon 2-1 ; Italo et Orobó titulaires (annoncés sur le banc), Bruno Mota buteur à la 90+5 ; 2,68 xG."
+        },
+        {
+          "type": "equipe",
+          "nom": "Incheon United",
+          "fait": "06/12/2026 : perd 1-2 à Jeonbuk ; Morgan Ferrier, entrant, égalise à la 87e ; 1,36 xG."
+        },
+        {
+          "type": "joueur",
+          "nom": "Bruno Mota",
+          "fait": "06/12/2026 : entré en cours de jeu, buteur vainqueur à la 90+5."
+        }
+      ]
+    },
+    {
+      "num": "29",
+      "fichier_reverse": "29_reverse_nordsjaelland_vs_lyngby.md",
+      "event": "Nordsjælland marque en 1re mi-temps",
+      "event_verdict": "Échec",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": false,
+      "fin_annonce": "2 - 1",
+      "fin_reelle": "0 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "X / X",
+      "mt_fin_ok": false,
+      "halves_annonce": "V1 / V1",
+      "halves_reelles": "X / X",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "3",
+        "5",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "2",
+        "13",
+        "19",
+        "24",
+        "29",
+        "34"
+      ],
+      "lecon": "Un gardien identifié en réussite est un contre-signal direct à une prédiction de but : Kochen a fait 8 arrêts sur 20 tirs et 1,88 xG.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Nordsjælland",
+          "fait": "06/12/2026 : 0-0 chez lui contre Lyngby avec 20 tirs, 8 cadrés, 1,88 xG et 59 touches dans la surface : 0 but."
+        },
+        {
+          "type": "joueur",
+          "nom": "Diego Kochen",
+          "fait": "06/12/2026 : 8 arrêts et cage inviolée sur 1,58 xGOT, après un surrégime mesuré de +1,16 avant le match."
+        },
+        {
+          "type": "equipe",
+          "nom": "Lyngby",
+          "fait": "06/12/2026 : 0-0 à Nordsjælland avec 6 tirs et 0,51 xG ; 2 grosses occasions manquées ; première cage inviolée en déplacement de la fenêtre."
+        }
+      ]
+    },
+    {
+      "num": "30",
+      "fichier_reverse": "30_reverse_brondby_vs_odense.md",
+      "event": "Brøndby obtient plus de corners qu'OB",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": true,
+      "fin_annonce": "1 - 1",
+      "fin_reelle": "2 - 2",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / X",
+      "mt_fin_reel": "X / X",
+      "mt_fin_ok": true,
+      "halves_annonce": "X / X",
+      "halves_reelles": "X / X",
+      "halves_ok": true,
+      "note_b": 7.0,
+      "causes": [
+        "18"
+      ],
+      "pistes_trompeuses": [
+        "19"
+      ],
+      "lecon": "Un X / X exact sur la structure peut être faux sur l'amplitude : les deux secondes périodes ouvertes documentées appelaient un 2-2, pas seulement un 1-1.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Brøndby IF",
+          "fait": "06/12/2026 : 2-2 contre OB ; 11 corners à 4 ; mené 0-2 (50e, 53e) puis revenu (67e, 88e) ; 2,27 xG."
+        },
+        {
+          "type": "equipe",
+          "nom": "OB",
+          "fait": "06/12/2026 : 2-2 à Brøndby ; 2 buts sur 0,85 xG ; Myhra 6 arrêts."
+        },
+        {
+          "type": "joueur",
+          "nom": "Mads Frøkjær-Jensen",
+          "fait": "06/12/2026 : buteur égalisateur à la 88e pour Brøndby."
+        }
+      ]
+    },
+    {
+      "num": "31",
+      "fichier_reverse": "31_reverse_horsens_vs_fc_copenhagen.md",
+      "event": "Horsens ne perd pas",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "1 - 1",
+      "mt_exact": false,
+      "fin_annonce": "1 - 1",
+      "fin_reelle": "2 - 2",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / X",
+      "mt_fin_reel": "X / X",
+      "mt_fin_ok": true,
+      "halves_annonce": "X / V1",
+      "halves_reelles": "X / X",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "12",
+        "18"
+      ],
+      "pistes_trompeuses": [
+        "21a",
+        "24",
+        "29"
+      ],
+      "lecon": "Le nul a tenu à un but à la 90+9 : un « ne perd pas » réussi ne vaut pas maîtrise, et le 1-1 central sous-estimait l'ouverture des deux secondes périodes.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "AC Horsens",
+          "fait": "06/12/2026 : 2-2 contre FCK ; Ehibhatiomhan, titulaire inattendu, doublé (21e, 90+9) ; 1,78 xG pour 2 buts."
+        },
+        {
+          "type": "equipe",
+          "nom": "FC København",
+          "fait": "06/12/2026 : 2-2 à Horsens malgré 21 tirs, 2,38 xG et 53 touches dans la surface ; Maseko doublé ; Markgráf rouge à la 90e, entraîneur Bo Svensson jaune puis rouge à la 90+12."
+        },
+        {
+          "type": "joueur",
+          "nom": "Kelvin Ehibhatiomhan",
+          "fait": "06/12/2026 : titulaire en pointe à la place de Körkkö et doublé décisif."
+        }
+      ]
+    },
+    {
+      "num": "32",
+      "fichier_reverse": "32_reverse_osasuna_vs_elche.md",
+      "event": "3 buts ou moins dans le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "1 - 0",
+      "mt_exact": false,
+      "fin_annonce": "1 - 0",
+      "fin_reelle": "2 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / V1",
+      "mt_fin_reel": "V1 / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / V1",
+      "halves_reelles": "V1 / V1",
+      "halves_ok": false,
+      "note_b": 7.5,
+      "causes": [
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "21a",
+        "24",
+        "32",
+        "34"
+      ],
+      "lecon": "Deux séries de 0 encaissé avant la pause ne font pas un 0-0 garanti : le but de la 3e minute a renversé le découpage, et Osasuna a gagné avec 28 % de possession.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Osasuna",
+          "fait": "06/12/2026 : bat Elche 2-0 avec 28 % de possession ; Oroz 3e, Budimir 50e ; 1,59 xG contre 1,32."
+        },
+        {
+          "type": "equipe",
+          "nom": "Elche",
+          "fait": "06/12/2026 : perd 0-2 à Osasuna avec 72 % de possession et 11 corners à 1 ; 0 but sur 1,32 xG, 2 grosses occasions manquées."
+        },
+        {
+          "type": "joueur",
+          "nom": "Aimar Oroz",
+          "fait": "06/12/2026 : buteur dès la 3e minute."
+        }
+      ]
+    },
+    {
+      "num": "33",
+      "fichier_reverse": "33_reverse_athletic_club_vs_real_madrid.md",
+      "event": "Le Real Madrid ne perd pas",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 1",
+      "mt_reel": "0 - 0",
+      "mt_exact": false,
+      "fin_annonce": "1 - 2",
+      "fin_reelle": "1 - 1",
+      "fin_exact": false,
+      "mt_fin_annonce": "V2 / V2",
+      "mt_fin_reel": "X / X",
+      "mt_fin_ok": false,
+      "halves_annonce": "V2 / X",
+      "halves_reelles": "X / X",
+      "halves_ok": false,
+      "note_b": 7.5,
+      "causes": [
+        "7",
+        "12"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "19",
+        "21a",
+        "22",
+        "24",
+        "29",
+        "34"
+      ],
+      "lecon": "Le « ne perd pas » a tenu même une heure à dix après le rouge de Tchouaméni, mais le score prédit supposait une domination qui n'est jamais venue : 9 tirs madrilènes contre 18 basques.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Athletic Club",
+          "fait": "06/12/2026 : 1-1 contre Real Madrid ; Laporte 51e ; 18 tirs, 60 % de possession, 27 fautes."
+        },
+        {
+          "type": "equipe",
+          "nom": "Real Madrid",
+          "fait": "06/12/2026 : 1-1 à San Mamés ; Tchouaméni rouge à la 33e ; Huijsen 56e ; Diomande titulaire, Vinícius titulaire, Mbappé absent du onze."
+        },
+        {
+          "type": "joueur",
+          "nom": "Dean Huijsen",
+          "fait": "06/12/2026 : buteur égalisateur à la 56e à dix contre onze."
+        }
+      ]
+    }
+  ]
+}

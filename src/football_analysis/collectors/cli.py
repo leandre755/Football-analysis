@@ -9,6 +9,7 @@ from pathlib import Path
 from typing import Any
 
 from football_analysis.collectors.core.models import WorkbookReport
+from football_analysis.collectors.market.coupon_renderer import render_coupon_from_json
 from football_analysis.collectors.market.odds_1xbet import scrape_1xbet_odds
 from football_analysis.collectors.sport.club_environment import scrape_club_environment
 from football_analysis.collectors.sport.fbref import scrape_fbref
@@ -65,6 +66,12 @@ def _build_parser() -> argparse.ArgumentParser:
     p_odd.add_argument("--date", default=None)
     p_odd.add_argument("--local-file", default=None)
     p_odd.add_argument("--out", required=True)
+
+    p_cpn = sub.add_parser("coupon-render")
+    p_cpn.add_argument("--spec", type=Path, required=True)
+    p_cpn.add_argument("--out", type=Path, required=True)
+    p_cpn.add_argument("--width", type=int, default=1080)
+    p_cpn.add_argument("--logo-cache", type=Path, default=None)
 
     p_mv = sub.add_parser("match-visuals")
     p_mv.add_argument("--home-id", type=int, required=True)
@@ -153,6 +160,15 @@ def main(argv: list[str] | None = None) -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     args = _build_parser().parse_args(argv)
+    if args.command == "coupon-render":
+        res = render_coupon_from_json(
+            args.spec,
+            args.out,
+            width_px=args.width,
+            logo_cache_dir=args.logo_cache,
+        )
+        print(json.dumps(res, ensure_ascii=False, indent=2))
+        return 0
     if args.command == "match-visuals":
         res = generate_boussole_and_index_visuals(
             args.home_id,

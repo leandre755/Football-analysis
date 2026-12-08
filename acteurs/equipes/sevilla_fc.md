@@ -1,6 +1,6 @@
 # Sevilla FC — Équipe
 
-- **Contexte actuel** : LaLiga (`Luis García`) *(mis à jour le `2026-11-29`)*
+- **Contexte actuel** : LaLiga (`Luis García`) *(mis à jour le `2026-12-07`)*
 
 ## Traits durables observés
 - **Contraste net domicile/extérieur** : à domicile hors réception du leader barcelonais, contrôle territorial et défensif très propre (`0.54`, `0.61` et `0.62` but attendu concédé contre Alavés, Osasuna et Betis, `92 %` de buts inscrits dans le jeu courant) ; à l'extérieur, marque systématiquement (`7` matchs sur `7`, `100 %` de ses secondes périodes extérieures avec buts marqués ou encaissés), souvent en transition rapide avec ses ailiers (`Félix Correia`, `Rubén Vargas`).

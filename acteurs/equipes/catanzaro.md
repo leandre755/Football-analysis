@@ -1,6 +1,6 @@
 # Calcio Catanzaro 1929 — Équipe
 
-- **Contexte actuel** : Serie B ITA (`Michele Mignani`, `3-5-2`) *(mis à jour le `2026-11-30`)*
+- **Contexte actuel** : Serie B ITA (`Michele Mignani`, `3-5-2`) *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Réception ouverte et buts des deux côtés** : marque dans `80 %` de ses matchs et **`0 %` sans marquer à domicile** — aucune cage inviolée au Ceravolo sur la période suivie.

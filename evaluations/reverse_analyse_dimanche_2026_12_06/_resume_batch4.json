@@ -1,0 +1,524 @@
+{
+  "batch": 4,
+  "matchs": [
+    {
+      "num": "34",
+      "fichier_reverse": "34_reverse_getafe_vs_valencia.md",
+      "event": "3 buts ou moins dans le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": true,
+      "fin_annonce": "0 - 1",
+      "fin_reelle": "0 - 3",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / V2",
+      "mt_fin_reel": "X / V2",
+      "mt_fin_ok": true,
+      "halves_annonce": "X / V2",
+      "halves_reelles": "X / V2",
+      "halves_ok": true,
+      "note_b": 7.5,
+      "causes": [
+        "5",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "1",
+        "16",
+        "19",
+        "21b"
+      ],
+      "lecon": "Un 0-0 à la pause bâti sur un siège stérile n'est pas un verrou : la domination sans but finit par exposer l'équipe qui monte, et le plafond de 3 buts a tenu à l'exact.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Getafe",
+          "fait": "06/12/2026 : perd 0-3 chez lui contre Valence avec 19 tirs mais 4 cadrés et 0 but, 1,30 xG créé contre 2,08 concédé."
+        },
+        {
+          "type": "equipe",
+          "nom": "Valence",
+          "fait": "06/12/2026 : gagne 0-3 à Getafe avec 5 tirs et 2,08 xG ; 3 buts en 13 minutes (65e-78e)."
+        },
+        {
+          "type": "joueur",
+          "nom": "Arnaut Danjuma",
+          "fait": "06/12/2026 : doublé (68e, 78e) alors que la fiche le jugeait peu décisif (-0,3 de finition)."
+        },
+        {
+          "type": "joueur",
+          "nom": "David Soria",
+          "fait": "06/12/2026 : 0 arrêt sur 3 tirs cadrés et 3 buts encaissés sur 2,08 xG, après +2,92 buts évités annoncés sur 3 matchs."
+        }
+      ]
+    },
+    {
+      "num": "35",
+      "fichier_reverse": "35_reverse_atletico_madrid_vs_betis.md",
+      "event": "3 buts ou moins dans le match",
+      "event_verdict": "Échec",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "2 - 1",
+      "mt_exact": false,
+      "fin_annonce": "1 - 0",
+      "fin_reelle": "5 - 6",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / V1",
+      "mt_fin_reel": "V1 / V2",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / V1",
+      "halves_reelles": "V1 / V2",
+      "halves_ok": false,
+      "note_b": 7.0,
+      "causes": [
+        "5",
+        "7",
+        "9"
+      ],
+      "pistes_trompeuses": [
+        "11",
+        "12",
+        "13",
+        "16",
+        "19",
+        "21b",
+        "24",
+        "29"
+      ],
+      "lecon": "Quand la fiche écrit elle-même que l'équipe a marqué dans 8 matchs sur 8, le 0-0 doit céder, pas la donnée : un 0-0 est une conjonction, et quatre 0-0 de suite dehors restent une habitude.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Atlético Madrid",
+          "fait": "06/12/2026 : perd 5-6 au Metropolitano contre le Betis malgré 61 % de possession et 3,21 xG ; 6 buts encaissés sur 1,85 xG concédé."
+        },
+        {
+          "type": "equipe",
+          "nom": "Real Betis",
+          "fait": "06/12/2026 : gagne 5-6 à l'Atlético avec 13 tirs et 1,85 xG ; 6 buts sur 9 tirs cadrés."
+        },
+        {
+          "type": "joueur",
+          "nom": "Abdessamad Ezzalzouli",
+          "fait": "06/12/2026 : doublé (46e, 90+9e) alors que la fiche le donnait en panne de finition (-0,9)."
+        },
+        {
+          "type": "joueur",
+          "nom": "Isco",
+          "fait": "06/12/2026 : buteur à la 39e après être décrit à -1,3 de finition."
+        }
+      ]
+    },
+    {
+      "num": "36",
+      "fichier_reverse": "36_reverse_celta_fortuna_vs_mallorca.md",
+      "event": "moins de 3 buts dans le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": true,
+      "fin_annonce": "1 - 0",
+      "fin_reelle": "0 - 1",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / V1",
+      "mt_fin_reel": "X / V2",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / X",
+      "halves_reelles": "X / V2",
+      "halves_ok": false,
+      "note_b": 6.0,
+      "causes": [
+        "2",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "13"
+      ],
+      "lecon": "Le 4/4 de réceptions avec but du receveur était une habitude, pas un mécanisme ; le gardien réellement aligné a verrouillé la seule vraie différence du match.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Mallorca",
+          "fait": "06/12/2026 : gagne 0-1 à Celta Fortuna avec 15 tirs et 1,12 xG, 7 corners à 2, malgré une rotation massive après la Coupe."
+        },
+        {
+          "type": "equipe",
+          "nom": "Celta Fortuna",
+          "fait": "06/12/2026 : perd 0-1 chez lui ; 5 tirs et 0,29 xG, première réception sans marquer de la fenêtre."
+        },
+        {
+          "type": "joueur",
+          "nom": "Arnau Tenas",
+          "fait": "06/12/2026 : titulaire dans les buts de Mallorca (Bergström annoncé) et cage inviolée."
+        },
+        {
+          "type": "joueur",
+          "nom": "Martin Valjent",
+          "fait": "06/12/2026 : buteur à la 65e, seul but du match."
+        }
+      ]
+    },
+    {
+      "num": "37",
+      "fichier_reverse": "37_reverse_castellon_vs_almeria.md",
+      "event": "Castellón encaisse au plus un but",
+      "event_verdict": "Réussite",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": false,
+      "fin_annonce": "2 - 1",
+      "fin_reelle": "2 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "X / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "V1 / X",
+      "halves_reelles": "X / V1",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "13",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "24",
+        "29"
+      ],
+      "lecon": "Un surrégime offensif n'est pas une force à suivre mais une dette à amortir : face à un bloc qui concède 0,39 xG, la cage inviolée adverse était plus probable que le 2-1.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Castellón",
+          "fait": "06/12/2026 : bat Almería 2-0 ; 14 tirs à 3 et 1,49 xG contre 0,17 ; nouveau match sans encaisser après 1 but pris en 6 matchs."
+        },
+        {
+          "type": "equipe",
+          "nom": "Almería",
+          "fait": "06/12/2026 : perd 0-2 à Castellón, première fois muette de la fenêtre (3 tirs, 0,17 xG) après 17 buts sur 10,04 xG attendus."
+        },
+        {
+          "type": "joueur",
+          "nom": "Antonio Gala",
+          "fait": "06/12/2026 : buteur à la 67e, premier but du match."
+        }
+      ]
+    },
+    {
+      "num": "38",
+      "fichier_reverse": "38_reverse_ceuta_vs_albacete.md",
+      "event": "au moins 3 buts dans le match",
+      "event_verdict": "Échec",
+      "mt_annonce": "0 - 1",
+      "mt_reel": "0 - 0",
+      "mt_exact": false,
+      "fin_annonce": "1 - 2",
+      "fin_reelle": "0 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "V2 / V2",
+      "mt_fin_reel": "X / X",
+      "mt_fin_ok": false,
+      "halves_annonce": "V2 / V1",
+      "halves_reelles": "X / X",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "3",
+        "5"
+      ],
+      "pistes_trompeuses": [
+        "11",
+        "12",
+        "13",
+        "17",
+        "19",
+        "24",
+        "29"
+      ],
+      "lecon": "Deux défenses perméables ne garantissent pas des buts : avec trois grosses occasions manquées et un gardien à sept arrêts, le 0-0 écarté à 4 % est arrivé.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Albacete",
+          "fait": "06/12/2026 : 0-0 à Ceuta avec 13 tirs, 7 cadrés, 1,54 xG et 3 grosses occasions manquées."
+        },
+        {
+          "type": "equipe",
+          "nom": "AD Ceuta FC",
+          "fait": "06/12/2026 : 0-0 chez lui contre Albacete, première cage inviolée après 4 défaites à domicile."
+        },
+        {
+          "type": "joueur",
+          "nom": "Diego Mariño",
+          "fait": "06/12/2026 : titulaire dans les buts d'Albacete (annoncé remplaçant derrière Carlos Marín) et cage inviolée ; +2,93 buts évités mesurés avant le match."
+        },
+        {
+          "type": "joueur",
+          "nom": "Pedro López",
+          "fait": "06/12/2026 : 7 tirs cadrés subis et 0 but encaissé malgré une forme annoncée quasi inconnue."
+        }
+      ]
+    },
+    {
+      "num": "39",
+      "fichier_reverse": "39_reverse_sporting_gijon_vs_granada.md",
+      "event": "Granada ne perd pas",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 1",
+      "mt_reel": "0 - 0",
+      "mt_exact": false,
+      "fin_annonce": "1 - 2",
+      "fin_reelle": "0 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "V2 / V2",
+      "mt_fin_reel": "X / X",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / V2",
+      "halves_reelles": "X / X",
+      "halves_ok": false,
+      "note_b": 7.0,
+      "causes": [
+        "2",
+        "3",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "1",
+        "13",
+        "19",
+        "24"
+      ],
+      "lecon": "Un « ne perd pas » réussi par 0-0 avec 0 tir cadré du favori n'est pas une confirmation de supériorité : le verdict doit créditer le gardien réellement aligné et le volume stérile du receveur.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Sporting Gijón",
+          "fait": "06/12/2026 : 0-0 chez lui contre Granada ; 19 tirs, 6 cadrés, 1,05 xG, 0 grosse occasion ; entraîneur Larcamón expulsé à la 53e et Guillamón à la 90+5e."
+        },
+        {
+          "type": "equipe",
+          "nom": "Granada",
+          "fait": "06/12/2026 : 0-0 à Gijón avec 4 tirs et 0 cadré (0,13 xG) ; invincibilité prolongée sans création."
+        },
+        {
+          "type": "joueur",
+          "nom": "Alberto Flores",
+          "fait": "06/12/2026 : titulaire dans les buts de Granada (Lizoain annoncé) et cage inviolée sur 6 tirs cadrés."
+        },
+        {
+          "type": "joueur",
+          "nom": "Rubén Yáñez",
+          "fait": "06/12/2026 : titulaire dans les buts de Gijón (Arana annoncé), 0 tir cadré subi."
+        }
+      ]
+    },
+    {
+      "num": "40",
+      "fichier_reverse": "40_reverse_girona_vs_valladolid.md",
+      "event": "Girona marque en 1re mi-temps",
+      "event_verdict": "Échec",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": false,
+      "fin_annonce": "2 - 1",
+      "fin_reelle": "2 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "X / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "V1 / X",
+      "halves_reelles": "X / V1",
+      "halves_ok": false,
+      "note_b": 6.0,
+      "causes": [
+        "13",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "24",
+        "34"
+      ],
+      "lecon": "Une série de premières périodes se réécrit quand elle est portée par un seul adversaire faible : le 7:1 de Girona venait d'un 5-1 contre un 19e.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Girona",
+          "fait": "06/12/2026 : bat Valladolid 2-0 chez lui (Van de Beek 50e, Portu 88e) avec 0 tir cadré en 1re MT malgré 6 tirs."
+        },
+        {
+          "type": "equipe",
+          "nom": "Real Valladolid",
+          "fait": "06/12/2026 : perd 0-2 à Girona ; 9 tirs, 0,64 xG, 0 grosse occasion."
+        },
+        {
+          "type": "joueur",
+          "nom": "Donny van de Beek",
+          "fait": "06/12/2026 : buteur à la 50e, premier tir cadré local converti."
+        },
+        {
+          "type": "joueur",
+          "nom": "Paulo Gazzaniga",
+          "fait": "06/12/2026 : titulaire dans les buts de Girona (Krapyvtsov annoncé) et cage inviolée sur 2 tirs cadrés."
+        }
+      ]
+    },
+    {
+      "num": "41",
+      "fichier_reverse": "41_reverse_troyes_vs_lyon.md",
+      "event": "3 buts ou moins dans le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "0 - 1",
+      "mt_exact": false,
+      "fin_annonce": "1 - 1",
+      "fin_reelle": "1 - 2",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / X",
+      "mt_fin_reel": "V2 / V2",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / X",
+      "halves_reelles": "V2 / X",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "2",
+        "13"
+      ],
+      "pistes_trompeuses": [
+        "22",
+        "24",
+        "29",
+        "34"
+      ],
+      "lecon": "Une variante conditionnelle n'est pas une décoration : la fiche avait écrit 1-2 « si Nakamura démarre » et a gardé 1-1 alors que Nakamura démarrait.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Olympique Lyonnais",
+          "fait": "06/12/2026 : gagne 1-2 à Troyes avec 62 % de possession, 9 tirs et 1,55 xG ; Gomes Rodríguez 23e, Himbert 49e."
+        },
+        {
+          "type": "equipe",
+          "nom": "Troyes",
+          "fait": "06/12/2026 : perd 1-2 chez lui ; 16 tirs et 7 corners à 1 mais 38 % de possession ; Maronnier buteur à la 71e."
+        },
+        {
+          "type": "joueur",
+          "nom": "Keito Nakamura",
+          "fait": "06/12/2026 : titulaire (condition H-1 remplie) lors du 1-2 de Lyon à Troyes."
+        }
+      ]
+    },
+    {
+      "num": "42",
+      "fichier_reverse": "42_reverse_rennes_vs_brest.md",
+      "event": "Rennes obtient plus de corners que Brest",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 1",
+      "mt_reel": "2 - 1",
+      "mt_exact": false,
+      "fin_annonce": "1 - 1",
+      "fin_reelle": "4 - 3",
+      "fin_exact": false,
+      "mt_fin_annonce": "V2 / X",
+      "mt_fin_reel": "V1 / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "V2 / V1",
+      "halves_reelles": "V1 / X",
+      "halves_ok": false,
+      "note_b": 8.0,
+      "causes": [
+        "4",
+        "11",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "19",
+        "23",
+        "31"
+      ],
+      "lecon": "Le contrôle anti-contradiction avait nommé le seul scénario qui casse le volume de corners ; il a été écrit comme improbable puis le match l'a produit : 4-3, réussite à la marge.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Rennes",
+          "fait": "06/12/2026 : bat Brest 4-3 ; 18 tirs et 1,86 xG ; Lepaul doublé (34e, 72e), Mayenda 37e, Nordin 90+3e ; corners 4-3."
+        },
+        {
+          "type": "equipe",
+          "nom": "Brest",
+          "fait": "06/12/2026 : perd 4-3 à Rennes ; sa série de 4 matchs sans encaisser s'arrête ; 3 tirs cadrés, 3 buts ; Lloris 90+7e."
+        },
+        {
+          "type": "joueur",
+          "nom": "Egil Selvik",
+          "fait": "06/12/2026 : 4 buts encaissés sur 8 tirs cadrés rennais après +2,86 buts évités mesurés sur 3 matchs."
+        },
+        {
+          "type": "joueur",
+          "nom": "Estéban Lepaul",
+          "fait": "06/12/2026 : doublé (34e, 72e)."
+        }
+      ]
+    },
+    {
+      "num": "43",
+      "fichier_reverse": "43_reverse_marseille_vs_nice.md",
+      "event": "les deux équipes marquent",
+      "event_verdict": "Échec",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": false,
+      "fin_annonce": "2 - 2",
+      "fin_reelle": "1 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / X",
+      "mt_fin_reel": "X / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "V1 / V2",
+      "halves_reelles": "X / V1",
+      "halves_ok": false,
+      "note_b": 7.5,
+      "causes": [
+        "3",
+        "5",
+        "13"
+      ],
+      "pistes_trompeuses": [
+        "11",
+        "12",
+        "13",
+        "19",
+        "21b",
+        "23",
+        "24",
+        "29"
+      ],
+      "lecon": "Un gardien en surrégime n'est pas une bulle qui doit crever : tant qu'il joue, c'est une hypothèse à part entière ; et deux séries d'entame opposées se sont annulées en 0-0.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Marseille",
+          "fait": "06/12/2026 : bat Nice 1-0 au Vélodrome, but de Højbjerg à la 90+4e ; 19 tirs et 1,89 xG contre 0,82."
+        },
+        {
+          "type": "equipe",
+          "nom": "Nice",
+          "fait": "06/12/2026 : perd 0-1 à Marseille ; 2 grosses occasions manquées, 0 but sur 0,82 xG."
+        },
+        {
+          "type": "joueur",
+          "nom": "Jeffrey De Lange",
+          "fait": "06/12/2026 : cage inviolée avec 4 arrêts après +4,36 buts évités sur 5 matchs ; son surrégime n'a pas cédé."
+        },
+        {
+          "type": "joueur",
+          "nom": "Pierre-Emile Højbjerg",
+          "fait": "06/12/2026 : buteur à la 90+4e pour son retour dans le onze."
+        }
+      ]
+    }
+  ]
+}

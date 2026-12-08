@@ -1,6 +1,6 @@
 # Atalanta BC — Équipe
 
-- **Contexte actuel** : Serie A (`Maurizio Sarri`, `4-2-3-1`) *(mis à jour le `2026-11-30`)*
+- **Contexte actuel** : Serie A (`Maurizio Sarri`, `4-2-3-1`) *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Équipe à fort volume de buts en sortie de semaine européenne (`Piste 5`)** : conserve une attaque très productive (`9` buts dans le jeu courant sur ses `5` derniers matchs de Serie A) mais concède énormément d'occasions dès que `Marco Carnesecchi` ne multiplie pas les exploits.

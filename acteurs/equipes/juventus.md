@@ -1,6 +1,6 @@
 # Juventus — Équipe
 
-- **Contexte actuel** : Serie A (`Luciano Spalletti`) *(mis à jour le `2026-12-03`)*
+- **Contexte actuel** : Serie A (`Luciano Spalletti`, `4-2-3-1`) *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Contraste net à domicile (`Verrou frais 0 - 0` à la pause → accélération après le repos, `Piste 29`)** : `67 %` de `1res` mi-temps à `0 - 0` à Turin (`4/6` sur la saison ; `0 : 1` sur les `3` dernières réceptions avec `0 : 0` en `1'-30'`), suivi de **`6 : 0` en `2e` mi-temps après `0 - 0` à la pause** (changements dès la `46e` minute en moyenne, `2` buts du banc).
@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`22/11/2026` — Juventus `4 - 0` Venezia (`0 - 0` MT)** : verrouillée jusqu'à la pause avant d'inscrire `4` buts en `2e` période.
+- **`06/12/2026`** : Gagne `4 - 0` contre Udinese à `69` h de la Coupe : `2,79` de buts attendus cadrés pour `1,24` de création ; l'explosion après la pause se répète même sans fraîcheur.

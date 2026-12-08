@@ -1,0 +1,454 @@
+{
+  "batch": 5,
+  "matchs": [
+    {
+      "num": "44",
+      "fichier_reverse": "44_reverse_genoa_vs_torino.md",
+      "event": "3 buts ou moins dans le match",
+      "event_verdict": "Échec",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "1 - 1",
+      "mt_exact": false,
+      "fin_annonce": "1 - 0",
+      "fin_reelle": "2 - 2",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "X / X",
+      "mt_fin_ok": false,
+      "halves_annonce": "V1 / X",
+      "halves_reelles": "X / X",
+      "halves_ok": false,
+      "note_b": 7.0,
+      "causes": [
+        "4",
+        "5"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "34"
+      ],
+      "lecon": "Quand une fiche nomme elle-même un score qui contredit son événement principal, elle doit réviser la note au lieu de le garder en fragilité.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Genoa",
+          "fait": "Sans Østigård, le bloc de De Rossi encaisse 2 buts à domicile (2-2 contre Torino, 06/12) après le 0-4 à l'Inter : la solidité maison dépend du patron axial."
+        },
+        {
+          "type": "joueur",
+          "nom": "Justin Bijlow",
+          "fait": "2 buts encaissés sur 0,82 de but attendu cadré contre Torino (2-2), après -1,47 à l'Inter : irrégularité persistante."
+        },
+        {
+          "type": "joueur",
+          "nom": "Pietro Pellegri",
+          "fait": "Égalise à la 89e à Gênes (2-2) : Torino a marqué 2 buts dehors sur 1,43 de but attendu."
+        }
+      ]
+    },
+    {
+      "num": "45",
+      "fichier_reverse": "45_reverse_lazio_vs_atalanta.md",
+      "event": "La Lazio ne perd pas",
+      "event_verdict": "Réussite",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "1 - 2",
+      "mt_exact": false,
+      "fin_annonce": "2 - 1",
+      "fin_reelle": "2 - 2",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "V2 / X",
+      "mt_fin_ok": false,
+      "halves_annonce": "V1 / X",
+      "halves_reelles": "V2 / V1",
+      "halves_ok": false,
+      "note_b": 7.5,
+      "causes": [
+        "12",
+        "13"
+      ],
+      "pistes_trompeuses": [
+        "1",
+        "13"
+      ],
+      "lecon": "Un événement large comme « ne perd pas » peut réussir sans que la lecture du scénario soit juste : la Lazio n'a pas perdu en égalisant deux fois, pas en dominant.",
+      "acteurs": [
+        {
+          "type": "joueur",
+          "nom": "Mattia Zaccagni",
+          "fait": "Égalise dès la 46e contre l'Atalanta (2-2), après le 1-2 de la pause : la Lazio a marqué ses 2 buts sur 1,94 de but attendu cadré."
+        },
+        {
+          "type": "equipe",
+          "nom": "Atalanta",
+          "fait": "Marque 2 buts en 7 minutes à l'Olimpico (Kessié 20', Krstović 27') sans Carnesecchi ni Hien : l'attaque compense la défense amputée."
+        },
+        {
+          "type": "joueur",
+          "nom": "Christos Mandas",
+          "fait": "Encaisse 2 buts sur 1,61 de but attendu en 1re MT contre l'Atalanta après +2,97 sur 4 matchs : la forme du gardien ne s'est pas reproduite."
+        }
+      ]
+    },
+    {
+      "num": "46",
+      "fichier_reverse": "46_reverse_juventus_vs_udinese.md",
+      "event": "3 buts ou moins dans le match",
+      "event_verdict": "Échec",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "1 - 0",
+      "mt_exact": false,
+      "fin_annonce": "1 - 0",
+      "fin_reelle": "4 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / V1",
+      "mt_fin_reel": "V1 / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / V1",
+      "halves_reelles": "V1 / V1",
+      "halves_ok": false,
+      "note_b": 7.5,
+      "causes": [
+        "19",
+        "9"
+      ],
+      "pistes_trompeuses": [
+        "1",
+        "5",
+        "24",
+        "29"
+      ],
+      "lecon": "Deux matchs de bloc bas ne font pas un mécanisme, et un raisonnement de fatigue ne peut pas annuler une signature de buts comme « la Juventus marque après le repos chez elle ».",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Juventus",
+          "fait": "4-0 contre Udinese à 69 h de la Coupe, avec 2,79 de buts attendus cadrés pour 1,24 de création : l'explosion après la pause se répète même sans fraîcheur."
+        },
+        {
+          "type": "joueur",
+          "nom": "Maduka Okoye",
+          "fait": "4 buts encaissés sur 2,79 de but attendu cadré à Turin après +1,67 contre la Fiorentina : le surrégime du gardien udinois ne s'est pas prolongé."
+        },
+        {
+          "type": "equipe",
+          "nom": "Udinese",
+          "fait": "0 tir cadré et 2 ballons dans la surface adverse en 90 minutes à Turin : le 3-5-1-1 de Zanetti a tenu 45 minutes puis rompu."
+        }
+      ]
+    },
+    {
+      "num": "47",
+      "fichier_reverse": "47_reverse_ac_milan_vs_parma.md",
+      "event": "L'AC Milan marque au moins 2 buts",
+      "event_verdict": "Échec",
+      "mt_annonce": "2 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": false,
+      "fin_annonce": "3 - 1",
+      "fin_reelle": "1 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "X / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "V1 / X",
+      "halves_reelles": "X / V1",
+      "halves_ok": false,
+      "note_b": 7.5,
+      "causes": [
+        "3",
+        "5",
+        "17"
+      ],
+      "pistes_trompeuses": [
+        "1",
+        "11",
+        "12",
+        "13",
+        "23",
+        "24",
+        "29"
+      ],
+      "lecon": "Un gros écart de niveau garantit du volume, pas des buts : une prédiction de total de buts se fonde sur la création de l'attaquant, pas sur la perméabilité de l'adversaire seule.",
+      "acteurs": [
+        {
+          "type": "joueur",
+          "nom": "Giovanni Daffara",
+          "fait": "83 minutes inviolées à San Siro avec 4 arrêts (1-0) après -0,98 contre la Roma et -0,27 à Frosinone : volatilité confirmée dans les deux sens."
+        },
+        {
+          "type": "equipe",
+          "nom": "AC Milan",
+          "fait": "19 tirs et 1,26 de but attendu pour 1 seul but contre Parma (1-0) : le plafond est la finition, pas la création."
+        },
+        {
+          "type": "joueur",
+          "nom": "Ardon Jashari",
+          "fait": "Débloque Milan à la 83e contre Parma après 11 corners et 19 tirs : le siège milanais n'a cédé qu'en fin de match."
+        }
+      ]
+    },
+    {
+      "num": "48",
+      "fichier_reverse": "48_reverse_avellino_vs_s_dtirol.md",
+      "event": "Avellino gagne le match",
+      "event_verdict": "Échec",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": false,
+      "fin_annonce": "2 - 1",
+      "fin_reelle": "1 - 1",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "X / X",
+      "mt_fin_ok": false,
+      "halves_annonce": "V1 / X",
+      "halves_reelles": "X / X",
+      "halves_ok": false,
+      "note_b": 6.0,
+      "causes": [
+        "3",
+        "5"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "29"
+      ],
+      "lecon": "Quand une fiche décrit elle-même la crise de finition de son favori et la volatilité du gardien adverse, elle ne peut pas garder un score de victoire net : il faut choisir entre « gagne » et « ne perd pas ».",
+      "acteurs": [
+        {
+          "type": "joueur",
+          "nom": "Alessandro Plizzari",
+          "fait": "4 arrêts à Avellino (1-1) après -2,62 à Palerme : volatilité haute du gardien de Südtirol."
+        },
+        {
+          "type": "equipe",
+          "nom": "Avellino",
+          "fait": "17 tirs et 3 grosses occasions pour 1 but à domicile contre Südtirol (1-1) : la crise de finition se confirme."
+        },
+        {
+          "type": "joueur",
+          "nom": "Walid Cheddira",
+          "fait": "Égalise à la 76e contre Südtirol (1-1) : le duo Cheddira-Russo reste titulaire sous Nesta."
+        }
+      ]
+    },
+    {
+      "num": "49",
+      "fichier_reverse": "49_reverse_cremonese_vs_catanzaro.md",
+      "event": "Cremonese ne perd pas",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": true,
+      "fin_annonce": "1 - 1",
+      "fin_reelle": "1 - 1",
+      "fin_exact": true,
+      "mt_fin_annonce": "X / X",
+      "mt_fin_reel": "X / X",
+      "mt_fin_ok": true,
+      "halves_annonce": "X / X",
+      "halves_reelles": "X / X",
+      "halves_ok": true,
+      "note_b": 7.0,
+      "causes": [],
+      "pistes_trompeuses": [],
+      "lecon": "Un quadruple exact peut être juste par la structure des périodes tout en reposant sur des compositions fausses : ne jamais croire un onze annoncé.",
+      "acteurs": [
+        {
+          "type": "joueur",
+          "nom": "Andrea Fulignati",
+          "fait": "Titulaire dans les buts de Cremonese contre Catanzaro (1-1), 1 but encaissé sur 0,20 de but attendu cadré : le gardien annoncé sur le banc a joué."
+        },
+        {
+          "type": "joueur",
+          "nom": "David Stückler",
+          "fait": "Égalise à la 76e pour Cremonese contre Catanzaro (1-1) : un de ses rares buts convertis."
+        },
+        {
+          "type": "equipe",
+          "nom": "Cremonese",
+          "fait": "21 tirs et 2,22 de but attendu pour 1 but contre Catanzaro : la sous-finition à domicile continue."
+        }
+      ]
+    },
+    {
+      "num": "50",
+      "fichier_reverse": "50_reverse_hellas_verona_vs_palermo.md",
+      "event": "les deux équipes marquent",
+      "event_verdict": "Réussite",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "0 - 1",
+      "mt_exact": false,
+      "fin_annonce": "1 - 1",
+      "fin_reelle": "2 - 2",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / X",
+      "mt_fin_reel": "V2 / X",
+      "mt_fin_ok": false,
+      "halves_annonce": "V1 / V2",
+      "halves_reelles": "V2 / V1",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "19",
+        "29"
+      ],
+      "lecon": "La série « seconde période de Palermo » dépendait du score (mené) et non de l'équipe : la lire alors qu'il mène 2-0 était l'erreur.",
+      "acteurs": [
+        {
+          "type": "joueur",
+          "nom": "Daniel Mosquera",
+          "fait": "Doublé (71e, 81e) qui permet à Verona de revenir de 0-2 contre Palermo (2-2)."
+        },
+        {
+          "type": "joueur",
+          "nom": "Simone Perilli",
+          "fait": "2 buts encaissés sur 0,28 de but attendu cadré contre Palermo : soirée en déficit du gardien veronais."
+        },
+        {
+          "type": "equipe",
+          "nom": "Palermo",
+          "fait": "Mène 2-0 à Vérone mais ne gagne pas (2-2) : le leader de Serie B laisse filer deux points."
+        }
+      ]
+    },
+    {
+      "num": "51",
+      "fichier_reverse": "51_reverse_virtus_entella_vs_empoli.md",
+      "event": "Virtus Entella ne perd pas",
+      "event_verdict": "Réussite",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": false,
+      "fin_annonce": "1 - 1",
+      "fin_reelle": "1 - 1",
+      "fin_exact": true,
+      "mt_fin_annonce": "V1 / X",
+      "mt_fin_reel": "X / X",
+      "mt_fin_ok": false,
+      "halves_annonce": "V1 / X",
+      "halves_reelles": "X / X",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "13"
+      ],
+      "pistes_trompeuses": [
+        "13"
+      ],
+      "lecon": "Deux équipes faibles qui encaissent beaucoup ne font pas forcément une entame ouverte : la première période se lit sur ce que chacune produit, pas sur ce qu'elle encaisse sur 90 minutes.",
+      "acteurs": [
+        {
+          "type": "joueur",
+          "nom": "Bernat Guiu",
+          "fait": "Égalise à la 81e contre Empoli (1-1) : le banc d'Entella a pesé."
+        },
+        {
+          "type": "equipe",
+          "nom": "Virtus Entella",
+          "fait": "7 corners à 1 contre Empoli (1-1) sans gagner : la domination de couloirs ne produit pas de victoire."
+        },
+        {
+          "type": "joueur",
+          "nom": "Filippo Distefano",
+          "fait": "Ouvre le score à la 56e à Chiavari pour Empoli (1-1) : Empoli reste sans victoire à l'extérieur."
+        }
+      ]
+    },
+    {
+      "num": "52",
+      "fichier_reverse": "52_reverse_sanfrecce_hiroshima_vs_vissel_kobe.md",
+      "event": "Sanfrecce Hiroshima marque en 2e mi-temps",
+      "event_verdict": "Échec",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": true,
+      "fin_annonce": "2 - 1",
+      "fin_reelle": "0 - 1",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / V1",
+      "mt_fin_reel": "X / V2",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / V1",
+      "halves_reelles": "X / V2",
+      "halves_ok": false,
+      "note_b": 7.0,
+      "causes": [
+        "2",
+        "3"
+      ],
+      "pistes_trompeuses": [
+        "5",
+        "13",
+        "22"
+      ],
+      "lecon": "Une prédiction qui dépend d'une composition (« si la rotation se confirme ») est une hypothèse : à H-1, la feuille réelle doit être relue et la fiche réécrite.",
+      "acteurs": [
+        {
+          "type": "joueur",
+          "nom": "Shuichi Gonda",
+          "fait": "Titulaire et 6 arrêts à Hiroshima (0-1) alors que la fiche l'annonçait sur le banc : gardien n°1 réel de Kobe."
+        },
+        {
+          "type": "joueur",
+          "nom": "Yuya Osako",
+          "fait": "Titulaire et buteur à la 53e à Hiroshima (0-1) alors qu'il était annoncé remplaçant."
+        },
+        {
+          "type": "equipe",
+          "nom": "Sanfrecce Hiroshima",
+          "fait": "20 tirs, 2,12 de but attendu et 0 but à domicile contre Kobe : le surrégime offensif (+2,1) est retombé."
+        }
+      ]
+    },
+    {
+      "num": "53",
+      "fichier_reverse": "53_reverse_gamba_osaka_vs_yokohama_f_marinos.md",
+      "event": "Gamba Osaka ne mène pas à la mi-temps (nul ou avantage Yokohama à la pause)",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": true,
+      "fin_annonce": "1 - 1",
+      "fin_reelle": "0 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / X",
+      "mt_fin_reel": "X / X",
+      "mt_fin_ok": true,
+      "halves_annonce": "X / X",
+      "halves_reelles": "X / X",
+      "halves_ok": true,
+      "note_b": 7.0,
+      "causes": [
+        "2"
+      ],
+      "pistes_trompeuses": [
+        "13"
+      ],
+      "lecon": "Un onze annoncé peut être exactement inversé avec le banc ; une prédiction d'entame peut rester juste malgré tout, mais le score final doit alors être abaissé.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Gamba Osaka",
+          "fait": "0-0 contre Yokohama avec 15 tirs et 2 grosses occasions manquées : la finition reste le plafond."
+        },
+        {
+          "type": "joueur",
+          "nom": "Jun Ichimori",
+          "fait": "Titulaire dans les buts de Gamba (0-0) alors que l'onze annoncé donnait Aolin Zhang : 3 arrêts sur 0,89 de but attendu cadré de Yokohama."
+        },
+        {
+          "type": "equipe",
+          "nom": "Yokohama F. Marinos",
+          "fait": "0-0 à Suita avec 19 fautes et 5 jaunes : un nul plus haché que maîtrisé."
+        }
+      ]
+    }
+  ]
+}

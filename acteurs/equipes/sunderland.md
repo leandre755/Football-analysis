@@ -1,6 +1,6 @@
 # Sunderland — Équipe
 
-- **Contexte actuel** : Premier League (`2026/2027`, entraîneur `Régis Le Bris` en `4-2-3-1`) *(mis à jour le `2026-11-29`)*
+- **Contexte actuel** : Premier League (`2026/2027`, entraîneur `Régis Le Bris` en `4-2-3-1`) *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Bloc bas compact à domicile à `0 - 0`, mais indiscipline et erreurs individuelles chroniques (`Piste 8` / `Cause n°7`)** : verrouille souvent ses entames au Stadium of Light (`4` scores de `0 - 0` à la pause sur ses `6` premières réceptions), mais saborde régulièrement son plan de jeu par des expulsions (`4` cartons rouges en `12` journées, `2` en `4` déplacements récents) et des erreurs directes menant à un but (`8` recensées fin novembre, pire total de Premier League).

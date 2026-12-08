@@ -1,0 +1,422 @@
+{
+  "batch": 1,
+  "matchs": [
+    {
+      "num": "01",
+      "fichier_reverse": "01_reverse_ts_galaxy_vs_richards_bay.md",
+      "event": "moins de 3 buts dans le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "1 - 0",
+      "mt_exact": false,
+      "fin_annonce": "0 - 0",
+      "fin_reelle": "1 - 1",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / X",
+      "mt_fin_reel": "V1 / X",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / X",
+      "halves_reelles": "V1 / V2",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "13"
+      ],
+      "pistes_trompeuses": [
+        "24",
+        "29"
+      ],
+      "lecon": "Deux penaltys suffisent à transformer un 0-0 en 1-1 : le mécanisme « attaques faibles » protège le total de buts, pas le score exact.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "TS Galaxy",
+          "fait": "Le 06/12, marque enfin à domicile (penalty de Letsoalo, 32e) après 3 réceptions muettes, mais ne gagne pas (1-1)."
+        },
+        {
+          "type": "equipe",
+          "nom": "Richards Bay",
+          "fait": "Le 06/12, arrache 1-1 à Nelspruit sur un penalty de Mthembu (70e), après avoir été dominé 19 tirs à 6."
+        }
+      ]
+    },
+    {
+      "num": "02",
+      "fichier_reverse": "02_reverse_schalke_04_vs_dortmund.md",
+      "event": "Borussia Dortmund ne perd pas",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "0 - 1",
+      "mt_exact": false,
+      "fin_annonce": "0 - 1",
+      "fin_reelle": "0 - 1",
+      "fin_exact": true,
+      "mt_fin_annonce": "X / V2",
+      "mt_fin_reel": "V2 / V2",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / V2",
+      "halves_reelles": "V2 / X",
+      "halves_ok": false,
+      "note_b": 7.5,
+      "causes": [
+        "13",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "16",
+        "29"
+      ],
+      "lecon": "Un 0-0 à la pause appuyé sur une moyenne de pauses vierges n'est pas un mécanisme : Dortmund a dominé 1.96 à 0.12 et marqué à la 19e.",
+      "acteurs": [
+        {
+          "type": "joueur",
+          "nom": "Serhou Guirassy",
+          "fait": "Le 06/12, ouvre à la 19e à Gelsenkirchen ; son but suffit au 0-1 de Dortmund."
+        },
+        {
+          "type": "equipe",
+          "nom": "Schalke 04",
+          "fait": "Le 06/12, reste muet chez lui malgré 13 tirs et 4 grosses occasions en 2e MT : 0 but en 5 réceptions."
+        },
+        {
+          "type": "equipe",
+          "nom": "Borussia Dortmund",
+          "fait": "Le 06/12, gagne 0-1 dehors avec 0 tir cadré en 2e MT : victoire portée par sa 1re MT et la maladresse de Schalke."
+        },
+        {
+          "type": "joueur",
+          "nom": "Gregor Kobel",
+          "fait": "Le 06/12, garde sa cage inviolée à Gelsenkirchen malgré 1.26 xGOT subi en 2e MT."
+        }
+      ]
+    },
+    {
+      "num": "03",
+      "fichier_reverse": "03_reverse_elversberg_vs_stuttgart.md",
+      "event": "Au moins 3 buts dans le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "1 - 1",
+      "mt_reel": "3 - 0",
+      "mt_exact": false,
+      "fin_annonce": "1 - 2",
+      "fin_reelle": "5 - 2",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / V2",
+      "mt_fin_reel": "V1 / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / V2",
+      "halves_reelles": "V1 / X",
+      "halves_ok": false,
+      "note_b": 7.0,
+      "causes": [
+        "9",
+        "13"
+      ],
+      "pistes_trompeuses": [],
+      "lecon": "On ne peut pas écrire « 5-0 dans la première demi-heure à domicile » et annoncer 1-1 à la pause : le plafond de 1 but par équipe en 1re MT est un réflexe de rédaction, pas une lecture.",
+      "acteurs": [
+        {
+          "type": "joueur",
+          "nom": "Noel Futkeu",
+          "fait": "Le 06/12, titulaire alors qu'il n'était pas annoncé, marque deux fois avant la pause (19e, 41e) contre Stuttgart."
+        },
+        {
+          "type": "equipe",
+          "nom": "Elversberg",
+          "fait": "Le 06/12, bat Stuttgart 5-2 chez lui : sa production maison (8 buts en 3 réceptions) se confirme, pas un mirage."
+        },
+        {
+          "type": "equipe",
+          "nom": "VfB Stuttgart",
+          "fait": "Le 06/12, perd 5-2 à Elversberg avec 21 tirs mais 4 cadrés (3.28 xG, 1.29 xGOT) : sa dette de finition continue."
+        }
+      ]
+    },
+    {
+      "num": "04",
+      "fichier_reverse": "04_reverse_darmstadt_vs_braunschweig.md",
+      "event": "Eintracht Braunschweig ne mène pas à la mi-temps",
+      "event_verdict": "Réussite",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "1 - 0",
+      "mt_exact": true,
+      "fin_annonce": "2 - 1",
+      "fin_reelle": "1 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "V1 / V1",
+      "mt_fin_ok": true,
+      "halves_annonce": "V1 / X",
+      "halves_reelles": "V1 / X",
+      "halves_ok": true,
+      "note_b": 7.5,
+      "causes": [
+        "5",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "13"
+      ],
+      "lecon": "Une 2e mi-temps « verrouillée » à domicile est un résultat, pas un mécanisme : Braunschweig a tiré 12 fois après le repos et n'a été arrêté que par Schuhen.",
+      "acteurs": [
+        {
+          "type": "joueur",
+          "nom": "Marcel Schuhen",
+          "fait": "Le 06/12, garde sa cage inviolée face à 5 tirs cadrés et 1.68 xGOT de Braunschweig (+1.68 buts évités environ)."
+        },
+        {
+          "type": "joueur",
+          "nom": "Patric Pfeiffer",
+          "fait": "Le 06/12, annoncé indisponible dans la fiche, débute finalement en défense à trois pour Darmstadt."
+        },
+        {
+          "type": "equipe",
+          "nom": "Eintracht Braunschweig",
+          "fait": "Le 06/12, perd 0-1 à Darmstadt avec 16 tirs et 5 cadrés sans marquer : sa conversion après le repos ne s'est pas vue."
+        },
+        {
+          "type": "joueur",
+          "nom": "Milan Smit",
+          "fait": "Le 06/12, marque à la 9e le seul but de Darmstadt-Braunschweig (1-0)."
+        }
+      ]
+    },
+    {
+      "num": "05",
+      "fichier_reverse": "05_reverse_st_pauli_vs_heidenheim.md",
+      "event": "au moins 3 buts dans le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "1 - 1",
+      "mt_reel": "0 - 1",
+      "mt_exact": false,
+      "fin_annonce": "2 - 1",
+      "fin_reelle": "2 - 1",
+      "fin_exact": true,
+      "mt_fin_annonce": "X / V1",
+      "mt_fin_reel": "V2 / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / V1",
+      "halves_reelles": "V2 / V1",
+      "halves_ok": false,
+      "note_b": 6.0,
+      "causes": [
+        "13"
+      ],
+      "pistes_trompeuses": [],
+      "lecon": "Quand la fiche écrit que la finition locale est en crise, elle ne peut pas annoncer 1-1 à la pause : St. Pauli est resté muet avant le repos et a tout renversé après.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "St. Pauli",
+          "fait": "Le 06/12, renverse Heidenheim 2-1 : 19 tirs et 2.07 xG en 2e MT contre 3 tirs et 0.06, après une 1re MT à 0.21."
+        },
+        {
+          "type": "equipe",
+          "nom": "FC Heidenheim",
+          "fait": "Le 06/12, mène 1-0 à la pause au Millerntor puis s'effondre en 2e MT (3 tirs, 0 cadré, 2 buts encaissés) : profil « marque tôt dehors, s'éteint après » confirmé."
+        },
+        {
+          "type": "joueur",
+          "nom": "Budu Zivzivadze",
+          "fait": "Le 06/12, marque à la 39e à St. Pauli : son surrégime annoncé (+1.0) continue."
+        }
+      ]
+    },
+    {
+      "num": "06",
+      "fichier_reverse": "06_reverse_wolfsburg_vs_magdeburg.md",
+      "event": "Magdeburg ne marque pas en seconde mi-temps",
+      "event_verdict": "Échec",
+      "mt_annonce": "1 - 1",
+      "mt_reel": "0 - 2",
+      "mt_exact": false,
+      "fin_annonce": "2 - 1",
+      "fin_reelle": "0 - 3",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / V1",
+      "mt_fin_reel": "V2 / V2",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / V1",
+      "halves_reelles": "V2 / V2",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "19",
+        "3"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "34"
+      ],
+      "lecon": "Un 4 sur 4 par mi-temps décrit des circonstances, pas une loi : la série « Magdeburg muet en 2e MT dehors » est tombée dès la 46e, et la série miroir « Wolfsburg 8:0 après le repos » avec elle.",
+      "acteurs": [
+        {
+          "type": "joueur",
+          "nom": "Barış Atik",
+          "fait": "Le 06/12, marque à la 46e à Wolfsburg : le but qui fait tomber la série « Magdeburg muet en 2e MT dehors »."
+        },
+        {
+          "type": "equipe",
+          "nom": "1. FC Magdeburg",
+          "fait": "Le 06/12, gagne 3-0 à Wolfsburg : 3 buts sur 6 tirs cadrés, deuxième victoire à l'extérieur après Bielefeld."
+        },
+        {
+          "type": "equipe",
+          "nom": "VfL Wolfsburg",
+          "fait": "Le 06/12, perd 0-3 chez lui après 4 victoires et 13:2 : 23 tirs, 4 cadrés, 0 but."
+        },
+        {
+          "type": "joueur",
+          "nom": "Dominik Reimann",
+          "fait": "Le 06/12, garde sa cage inviolée à Wolfsburg (4 tirs cadrés, 1.22 xGOT)."
+        }
+      ]
+    },
+    {
+      "num": "07",
+      "fichier_reverse": "07_reverse_everton_vs_fulham.md",
+      "event": "Fulham marque au plus 1 but",
+      "event_verdict": "Échec",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "1 - 1",
+      "mt_exact": false,
+      "fin_annonce": "1 - 1",
+      "fin_reelle": "2 - 2",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / X",
+      "mt_fin_reel": "X / X",
+      "mt_fin_ok": true,
+      "halves_annonce": "X / X",
+      "halves_reelles": "X / X",
+      "halves_ok": true,
+      "note_b": 7.0,
+      "causes": [
+        "19",
+        "13"
+      ],
+      "pistes_trompeuses": [
+        "5",
+        "11",
+        "12",
+        "29"
+      ],
+      "lecon": "Un plafond de 1 but sur 8 matchs est une habitude tant qu'on n'a pas écrit ce qui le produit : le 2e but est venu d'un défenseur remplaçant à la 82e, quand la fatigue devait être maximale.",
+      "acteurs": [
+        {
+          "type": "joueur",
+          "nom": "Kenny Tete",
+          "fait": "Le 06/12, entré en jeu, égalise de la tête à la 82e à Everton (2-2) : le but qui brise le plafond de 1 but de Fulham."
+        },
+        {
+          "type": "equipe",
+          "nom": "Fulham",
+          "fait": "Le 06/12, marque 2 buts à Everton : première fois en 8 journées de PL qu'elle dépasse 1 but, avec deux buteurs différents (Larsson, Tete)."
+        },
+        {
+          "type": "joueur",
+          "nom": "Thierno Barry",
+          "fait": "Le 06/12, ouvre à la 19e pour Everton contre Fulham : rendement régulier confirmé."
+        },
+        {
+          "type": "equipe",
+          "nom": "Everton",
+          "fait": "Le 06/12, fait 2-2 chez lui avec 20 tirs et 11 corners à 5, mais concède 2 buts sur 1.27 xGOT sans Tarkowski."
+        }
+      ]
+    },
+    {
+      "num": "08",
+      "fichier_reverse": "08_reverse_newcastle_vs_sunderland.md",
+      "event": "Sunderland marque au plus 1 but",
+      "event_verdict": "Réussite",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "0 - 1",
+      "mt_exact": false,
+      "fin_annonce": "2 - 0",
+      "fin_reelle": "0 - 1",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "V2 / V2",
+      "mt_fin_ok": false,
+      "halves_annonce": "V1 / V1",
+      "halves_reelles": "V2 / X",
+      "halves_ok": false,
+      "note_b": 7.5,
+      "causes": [
+        "3",
+        "7"
+      ],
+      "pistes_trompeuses": [
+        "13"
+      ],
+      "lecon": "Un avantage territorial énorme sans finition dangereuse ne bat pas un bloc bas : 20 tirs, 16 corners, 0 but ; et un profil d'arbitre ne plafonne jamais une attaque.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Sunderland",
+          "fait": "Le 06/12, gagne 0-1 à Newcastle : 31% de possession, 5 tirs, 1 penalty (Hume 45+5), puis tient à 10 contre 11."
+        },
+        {
+          "type": "equipe",
+          "nom": "Newcastle United",
+          "fait": "Le 06/12, perd 0-1 chez lui : 20 tirs et 16 corners à 0 pour 0 but, 5e réception sans cage inviolée."
+        },
+        {
+          "type": "joueur",
+          "nom": "Amar Dedić",
+          "fait": "Le 06/12, prend deux jaunes en trois minutes (45+4, 45+7) et laisse Newcastle à 10 avant la pause."
+        },
+        {
+          "type": "joueur",
+          "nom": "Trai Hume",
+          "fait": "Le 06/12, transforme le penalty du 0-1 à Newcastle (45+5)."
+        }
+      ]
+    },
+    {
+      "num": "09",
+      "fichier_reverse": "09_reverse_tottenham_vs_arsenal.md",
+      "event": "Tottenham obtient plus de corners qu'Arsenal",
+      "event_verdict": "Échec",
+      "mt_annonce": "0 - 1",
+      "mt_reel": "1 - 0",
+      "mt_exact": false,
+      "fin_annonce": "1 - 1",
+      "fin_reelle": "1 - 1",
+      "fin_exact": true,
+      "mt_fin_annonce": "V2 / X",
+      "mt_fin_reel": "V1 / X",
+      "mt_fin_ok": false,
+      "halves_annonce": "V2 / V1",
+      "halves_reelles": "V1 / V2",
+      "halves_ok": false,
+      "note_b": 7.0,
+      "causes": [
+        "19",
+        "13"
+      ],
+      "pistes_trompeuses": [
+        "13"
+      ],
+      "lecon": "Un avantage corners tiré d'une série domicile gonflée par un 19-0 à onze contre dix n'est pas un mécanisme : 3-3 contre un Arsenal qui garde le ballon.",
+      "acteurs": [
+        {
+          "type": "joueur",
+          "nom": "Mohammed Kudus",
+          "fait": "Le 06/12, ouvre de la bicyclette (37e) pour Tottenham contre Arsenal, lui qui était annoncé en dette de finition (-0.9)."
+        },
+        {
+          "type": "joueur",
+          "nom": "Gabriel",
+          "fait": "Le 06/12, égalise de la tête (74e) à Tottenham : le 1-1 final."
+        },
+        {
+          "type": "equipe",
+          "nom": "Tottenham Hotspur",
+          "fait": "Le 06/12, obtient 3 corners comme Arsenal (3-3) contre un Arsenal qui en concède 6 par voyage en moyenne : avantage corners annoncé à 82% non vu."
+        }
+      ]
+    }
+  ]
+}

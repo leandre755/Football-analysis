@@ -1,0 +1,513 @@
+{
+  "batch": 7,
+  "matchs": [
+    {
+      "num": "64",
+      "fichier_reverse": "64_reverse_piast_vs_jagiellonia.md",
+      "event": "les deux équipes marquent",
+      "event_verdict": "Échec",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": false,
+      "fin_annonce": "2 - 1",
+      "fin_reelle": "0 - 1",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "X / V2",
+      "mt_fin_ok": false,
+      "halves_annonce": "V1 / V2",
+      "halves_reelles": "X / V2",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "3",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "5",
+        "19",
+        "24"
+      ],
+      "lecon": "« Les deux équipes marquent » exige que le camp qui crée le moins concrétise : Piast a créé 2,25 but attendu sans marquer, la série n'était qu'une habitude de finition.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Piast Gliwice",
+          "fait": "06/12/2026 : perd 0-1 contre Jagiellonia chez lui avec 22 tirs et 2,25 buts attendus, mais 3 tirs cadrés et 0 but ; 4 grosses occasions manquées."
+        },
+        {
+          "type": "equipe",
+          "nom": "Jagiellonia Białystok",
+          "fait": "06/12/2026 : gagne 1-0 à Piast avec 14 tirs et 1,68 attendu ; but de Szmyt (64e) ; six changements par rapport au onze annoncé."
+        },
+        {
+          "type": "joueur",
+          "nom": "Kajetan Szmyt",
+          "fait": "06/12/2026 : titulaire, buteur du 0-1 à la 64e."
+        },
+        {
+          "type": "joueur",
+          "nom": "Sławomir Abramowicz",
+          "fait": "06/12/2026 : titulaire dans les buts, cage inviolée face à 3 tirs cadrés et 2,25 buts attendus."
+        }
+      ]
+    },
+    {
+      "num": "65",
+      "fichier_reverse": "65_reverse_estrela_da_amadora_vs_gil_vicente.md",
+      "event": "Gil Vicente marque au moins un but",
+      "event_verdict": "Échec",
+      "mt_annonce": "0 - 1",
+      "mt_reel": "1 - 0",
+      "mt_exact": false,
+      "fin_annonce": "1 - 2",
+      "fin_reelle": "1 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "V2 / V2",
+      "mt_fin_reel": "V1 / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "V2 / X",
+      "halves_reelles": "V1 / X",
+      "halves_ok": false,
+      "note_b": 7.5,
+      "causes": [
+        "3",
+        "5"
+      ],
+      "pistes_trompeuses": [
+        "19",
+        "21b",
+        "24",
+        "29",
+        "34"
+      ],
+      "lecon": "Un gardien en déficit n'est pas une promesse de but : Léo Linck a inversé sa courbe, et la série « aucune cage inviolée » décrivait le passé, pas une loi.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Estrela da Amadora",
+          "fait": "06/12/2026 : bat Gil Vicente 1-0 chez lui avec 34 % de possession et 8 tirs ; but de Zvonarek (31e) ; première cage inviolée après 8 matchs sans."
+        },
+        {
+          "type": "equipe",
+          "nom": "Gil Vicente",
+          "fait": "06/12/2026 : perd 0-1 à Estrela avec 66 % de possession, 21 tirs et 1,17 attendu, mais 4 cadrés et 0 but."
+        },
+        {
+          "type": "joueur",
+          "nom": "Lovro Zvonarek",
+          "fait": "06/12/2026 : titulaire, buteur du 1-0 à la 31e."
+        },
+        {
+          "type": "joueur",
+          "nom": "Léo Linck",
+          "fait": "06/12/2026 : titulaire dans les buts, cage inviolée sur 4 tirs cadrés après un déficit annoncé de −1,83 buts évités."
+        }
+      ]
+    },
+    {
+      "num": "66",
+      "fichier_reverse": "66_reverse_rio_ave_vs_casa_pia.md",
+      "event": "Casa Pia marque au moins un but",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "2 - 1",
+      "mt_exact": false,
+      "fin_annonce": "0 - 1",
+      "fin_reelle": "2 - 2",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / V2",
+      "mt_fin_reel": "V1 / X",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / V2",
+      "halves_reelles": "V1 / V2",
+      "halves_ok": false,
+      "note_b": 7.0,
+      "causes": [
+        "5",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "19",
+        "24",
+        "29",
+        "34"
+      ],
+      "lecon": "Un 0-0 à la pause fondé sur deux profils « verrou frais » et un gardien en surrégime empile trois hypothèses : les trois ont cédé, et le match a produit trois buts avant la pause.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Rio Ave",
+          "fait": "06/12/2026 : fait 2-2 chez lui contre Casa Pia avec 0,75 attendu et 2 buts ; 0 corner obtenu ; Liavas expulsé (86e)."
+        },
+        {
+          "type": "equipe",
+          "nom": "Casa Pia AC",
+          "fait": "06/12/2026 : fait 2-2 à Rio Ave avec 2,00 attendus et 14 tirs ; buts de Seba Pérez (13e) et David Sousa (77e) ; 4 corners à 0."
+        },
+        {
+          "type": "joueur",
+          "nom": "Seba Pérez",
+          "fait": "06/12/2026 : titulaire, ouvre le score à la 13e."
+        },
+        {
+          "type": "joueur",
+          "nom": "David Sousa",
+          "fait": "06/12/2026 : titulaire en défense, buteur du 2-2 à la 77e."
+        },
+        {
+          "type": "joueur",
+          "nom": "Patrick Sequeira",
+          "fait": "06/12/2026 : encaisse 2 buts sur 5 tirs cadrés (1,17 xGOT) après un surrégime annoncé de +3,24."
+        }
+      ]
+    },
+    {
+      "num": "67",
+      "fichier_reverse": "67_reverse_estoril_vs_vitoria_de_guimaraes.md",
+      "event": "moins de 3 buts dans le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": true,
+      "fin_annonce": "1 - 1",
+      "fin_reelle": "0 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / X",
+      "mt_fin_reel": "X / X",
+      "mt_fin_ok": true,
+      "halves_annonce": "X / X",
+      "halves_reelles": "X / X",
+      "halves_ok": true,
+      "note_b": 6.0,
+      "causes": [
+        "3"
+      ],
+      "pistes_trompeuses": [
+        "13"
+      ],
+      "lecon": "Un 0-0 à la pause très probable ne doit pas devenir un 1-1 final par symétrie : deux attaques muettes et un seul gardien testé donnent 0-0.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Estoril",
+          "fait": "06/12/2026 : 0-0 chez lui contre Guimarães en jouant 54 minutes à 10 après le rouge de Tsoungui (36e) ; 9 tirs et 0,86 attendu."
+        },
+        {
+          "type": "equipe",
+          "nom": "Vitória de Guimarães",
+          "fait": "06/12/2026 : 0-0 à Estoril avec 60 % de possession et 15 tirs, mais 0 cadré et 0,94 attendu (0,00 xGOT)."
+        },
+        {
+          "type": "joueur",
+          "nom": "Antef Tsoungui",
+          "fait": "06/12/2026 : titulaire, expulsé à la 36e ; son équipe n'encaisse pas ensuite."
+        }
+      ]
+    },
+    {
+      "num": "68",
+      "fichier_reverse": "68_reverse_famalicao_vs_academico_viseu.md",
+      "event": "Académico Viseu ne perd pas",
+      "event_verdict": "Échec",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "1 - 0",
+      "mt_exact": false,
+      "fin_annonce": "0 - 1",
+      "fin_reelle": "3 - 1",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / X",
+      "mt_fin_reel": "V1 / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / X",
+      "halves_reelles": "V1 / V1",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "19",
+        "24",
+        "29"
+      ],
+      "lecon": "Une série de quatre déplacements sans défaite n'est pas une compétence défensive : il faut dire quel adversaire, quel gardien et quel volume concédé l'ont produite.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Famalicão",
+          "fait": "06/12/2026 : bat Viseu 3-1 chez lui ; 14 tirs, 2,46 attendus, 6 grosses occasions ; Koutsias double (45+3, 75)."
+        },
+        {
+          "type": "equipe",
+          "nom": "Académico Viseu",
+          "fait": "06/12/2026 : perd 1-3 à Famalicão ; 0,01 attendu en 1re MT, 13 tirs et 1,24 attendu au total ; Paulinho réduit à la 79e."
+        },
+        {
+          "type": "joueur",
+          "nom": "Georgios Koutsias",
+          "fait": "06/12/2026 : titulaire, doublé (45+3, 75)."
+        }
+      ]
+    },
+    {
+      "num": "69",
+      "fichier_reverse": "69_reverse_fakel_vs_rostov.md",
+      "event": "Rostov ne perd pas",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "1 - 1",
+      "mt_exact": false,
+      "fin_annonce": "0 - 1",
+      "fin_reelle": "2 - 2",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / V2",
+      "mt_fin_reel": "X / X",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / V2",
+      "halves_reelles": "X / X",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "7",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "8",
+        "13",
+        "19",
+        "24",
+        "29"
+      ],
+      "lecon": "« Rostov ne perd pas » a tenu, mais pas par le chemin annoncé : le froid n'a pas fermé le match et jouer à dix n'a pas empêché Rostov de dominer.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "FC Rostov",
+          "fait": "06/12/2026 : 2-2 à Fakel en jouant 74 minutes à 10 après le rouge de Sako (16e) ; 2,28 attendus et 8 cadrés pour 2 buts ; Olusegun doublé (39e, 62e)."
+        },
+        {
+          "type": "equipe",
+          "nom": "Fakel",
+          "fait": "06/12/2026 : 2-2 chez lui contre Rostov ; 1,04 attendu et 2 buts (Giorgobiani 4e, Netfullin 82e) ; marque après le repos pour la première fois en 4 réceptions."
+        },
+        {
+          "type": "joueur",
+          "nom": "Olakunle Olusegun",
+          "fait": "06/12/2026 : titulaire, doublé (39e, 62e)."
+        },
+        {
+          "type": "joueur",
+          "nom": "Oumar Sako",
+          "fait": "06/12/2026 : titulaire, expulsé à la 16e (second jaune) ; Rostov ne perd pas à dix."
+        }
+      ]
+    },
+    {
+      "num": "70",
+      "fichier_reverse": "70_reverse_spartak_moscow_vs_dynamo_moscow.md",
+      "event": "Spartak Moscow termine avec plus de corners que Dynamo Moscow",
+      "event_verdict": "Réussite",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": false,
+      "fin_annonce": "2 - 1",
+      "fin_reelle": "1 - 3",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "X / V2",
+      "mt_fin_ok": false,
+      "halves_annonce": "V1 / X",
+      "halves_reelles": "X / V2",
+      "halves_ok": false,
+      "note_b": 7.5,
+      "causes": [
+        "10",
+        "12"
+      ],
+      "pistes_trompeuses": [
+        "19",
+        "24",
+        "29"
+      ],
+      "lecon": "Un événement de volume (corners) peut tenir même quand l'équipe perd, et une série domicile 3/3 contre le bas de tableau ne dit rien du premier cador reçu.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Spartak Moscow",
+          "fait": "06/12/2026 : perd 1-3 chez lui contre Dynamo ; 12 tirs et 0,79 attendu ; 9 corners à 6 ; Solari buteur (69e) ; Gedson expulsé (90+4)."
+        },
+        {
+          "type": "equipe",
+          "nom": "Dynamo Moscow",
+          "fait": "06/12/2026 : gagne 3-1 à Spartak ; 16 tirs et 1,50 attendu ; Tyukavin (51e), Gladyshev (67e) et Bitello (80e) buteurs ; Miranchuk expulsé (63e)."
+        },
+        {
+          "type": "joueur",
+          "nom": "Konstantin Tyukavin",
+          "fait": "06/12/2026 : titulaire, ouvre le score à la 51e."
+        },
+        {
+          "type": "joueur",
+          "nom": "Yaroslav Gladyshev",
+          "fait": "06/12/2026 : titulaire (annoncé sur le banc), buteur du 2-0 à la 67e."
+        }
+      ]
+    },
+    {
+      "num": "71",
+      "fichier_reverse": "71_reverse_krasnodar_vs_rubin_kazan.md",
+      "event": "les deux équipes marquent",
+      "event_verdict": "Échec",
+      "mt_annonce": "1 - 1",
+      "mt_reel": "1 - 0",
+      "mt_exact": false,
+      "fin_annonce": "2 - 1",
+      "fin_reelle": "1 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "V1 / V1",
+      "mt_fin_ok": true,
+      "halves_annonce": "V1 / V1",
+      "halves_reelles": "V1 / X",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "3",
+        "5"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "24",
+        "34"
+      ],
+      "lecon": "« Les deux équipes marquent » exige deux attaques capables de convertir, pas deux défenses perméables : Rubin a cadré cinq fois sans marquer.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "FC Krasnodar",
+          "fait": "06/12/2026 : bat Rubin 1-0 chez lui ; 15 tirs, 2,35 attendus, 4 grosses occasions manquées ; but de Chernikov (17e)."
+        },
+        {
+          "type": "equipe",
+          "nom": "Rubin Kazan",
+          "fait": "06/12/2026 : perd 0-1 à Krasnodar ; 8 tirs, 0,82 attendu mais 5 cadrés et 0 but."
+        },
+        {
+          "type": "joueur",
+          "nom": "Aleksandr Chernikov",
+          "fait": "06/12/2026 : titulaire au milieu, buteur du 1-0 à la 17e, averti à 90+4."
+        },
+        {
+          "type": "joueur",
+          "nom": "Stanislav Agkatsev",
+          "fait": "06/12/2026 : titulaire dans les buts, 5 arrêts sur 5 tirs cadrés (0,93 xGOT adverse), cage inviolée."
+        }
+      ]
+    },
+    {
+      "num": "73",
+      "fichier_reverse": "73_reverse_basel_vs_servette.md",
+      "event": "Servette ne perd pas",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": true,
+      "fin_annonce": "0 - 1",
+      "fin_reelle": "1 - 1",
+      "fin_exact": false,
+      "mt_fin_annonce": "V2 / V2",
+      "mt_fin_reel": "X / X",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / X",
+      "halves_reelles": "X / X",
+      "halves_ok": true,
+      "note_b": 6.0,
+      "causes": [
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "19",
+        "34"
+      ],
+      "lecon": "Une équipe qui n'a pas marqué après le repos pendant trois matchs n'est pas une équipe qui ne marquera jamais : 0-1 pour un favori à 1,72 attendu était trop étroit.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Basel",
+          "fait": "06/12/2026 : 1-1 chez lui contre Servette ; 12 tirs et 1,72 attendu ; égalisation de Celar à 90+6 ; 2 cadrés seulement."
+        },
+        {
+          "type": "equipe",
+          "nom": "Servette",
+          "fait": "06/12/2026 : 1-1 à Basel ; ouvre le score par Burch (75e) ; 11 tirs et 0,54 attendu ; 5 corners à 1."
+        },
+        {
+          "type": "joueur",
+          "nom": "Žan Celar",
+          "fait": "06/12/2026 : titulaire, égalise à 90+6."
+        },
+        {
+          "type": "joueur",
+          "nom": "Marco Burch",
+          "fait": "06/12/2026 : titulaire en défense, buteur du 0-1 à la 75e."
+        }
+      ]
+    },
+    {
+      "num": "74",
+      "fichier_reverse": "74_reverse_lausanne_vs_sion.md",
+      "event": "au moins 3 buts dans le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 1",
+      "mt_reel": "1 - 0",
+      "mt_exact": false,
+      "fin_annonce": "1 - 2",
+      "fin_reelle": "2 - 2",
+      "fin_exact": false,
+      "mt_fin_annonce": "V2 / V2",
+      "mt_fin_reel": "V1 / X",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / V2",
+      "halves_reelles": "V1 / V2",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "5",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "2",
+        "19",
+        "21b",
+        "24",
+        "29"
+      ],
+      "lecon": "Un gardien en surrégime n'est pas une garantie de score : Racioppi a encaissé deux buts, et la prédiction de buts était bonne tandis que celle du vainqueur lisait le classement, pas le contenu.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Lausanne",
+          "fait": "06/12/2026 : 2-2 chez lui contre Sion avec 2,12 attendus et 14 tirs ; menait 1-0 à la pause (Traore 43e) et égalise par Bah Mendes (87e)."
+        },
+        {
+          "type": "equipe",
+          "nom": "Sion",
+          "fait": "06/12/2026 : 2-2 à Lausanne avec 7 tirs et 0,88 attendu ; Nivokazi double (48e, 84e)."
+        },
+        {
+          "type": "joueur",
+          "nom": "Rilind Nivokazi",
+          "fait": "06/12/2026 : titulaire, doublé (48e, 84e)."
+        },
+        {
+          "type": "joueur",
+          "nom": "Anthony Racioppi",
+          "fait": "06/12/2026 : encaisse 2 buts sur 3 tirs cadrés (1,25 xGOT) après un surrégime annoncé de +2,38."
+        }
+      ]
+    }
+  ]
+}

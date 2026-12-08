@@ -1408,3 +1408,277 @@
 - **Limites**: `1` soirée, `7` matchs ; compositions `H-1` réelles parfois différentes des onze attendus du pack ; `Braga – Arouca` non marqué terminé lors de la lecture.
 `[SubQ Savant 1.4 Free — OpenCode]`
 - **Relecture indépendante (`Verrou 3`, sous-agent non auteur, modèle gratuit)**: `2` occurrences d'une même erreur relevées (orientation finale annoncée `5 / 7` au lieu de `3 / 7` réel) dans la synthèse, `methode/07`, `.GCC/main.md`, `.GCC/resume.md` et ce journal ; vérification personnelle : `3 / 7` (`43 %`, sous la base habituelle de `64 %`) ; `100 %` corrigé. Aucun autre défaut sur environ `180` chiffres et assertions contrôlés (scores, mi-temps, buteurs, tirs, xG, xGOT, corners, passes, verdicts, somme des campagnes à `164`).
+
+
+## [2026-12-05 23:55 UTC] Run 90 — Campagne pré-match Top 20 prioritaire Dimanche `06/12` (`16` Big 5) & Lundi `07/12` (`4` affiches), `40` planches régénérées, `acteurs/` et double revue `Verrou 3`
+- **Target**:
+  - `evaluations/dimanche_2026_12_06_prematch_v3/{02,03,07,08,09,32,33,34,35,41,42,43,44,45,46,47}_*.md` + `SYNTHESE_PREMATCH_TOP16_DIMANCHE_06_12_2026.md` + `32` planches PNG (`06_boussole_scores.png`, `07_indice_niveau.png`)
+  - `evaluations/lundi_2026_12_07_prematch_v3/{05,06,10,11}_*.md` + `SYNTHESE_PREMATCH_TOP4_LUNDI_07_12_2026.md` + `8` planches PNG (`06_boussole_scores.png`, `07_indice_niveau.png`)
+  - `acteurs/{equipes,joueurs,entraineurs,arbitres}/*.md` (`89` fichiers créés/mis à jour, datés `2026-12-06` / `2026-12-07`, `0` cote)
+- **Preuve d'exécution brute**:
+  ```text
+  prep_top20.py: DONE ALL 20 (40 PNGs 06_boussole_scores + 07_indice_niveau générés, 5 alertes presse odds_flags filtrées)
+  Verrou 3 Lot A (28eff416-2658-40b1-9089-f6c49f2e3fc4): FAIL initial (4 défauts : rangs européens dans #35, irrégularité non pesée dans Note B #35 -> ajustée 7.5 -> 7.0, variable interne zero_lock_mult dans #08/#41, liens visuels manquants en ## 4 sur #09/#32/#33/#34) -> 100 % CORRIGÉS
+  Verrou 3 Lot B (9dd46ec7-9d0f-4ee3-84cc-2742a7155818): FAIL initial (3 défauts : Leão inexistant en L42 synthèse dimanche -> Pulisic/Rabiot/Moreira/Ramos, Note B #42 recalée depuis départ mesuré 8.4 avec mention 'cas courant : notre lecture n'ajoute rien', variantes TL;DR #44 et #06 alignées sur ## 5.1) + 2 occurrences zero_lock_mult nettoyées (#42/#43) -> 100 % CORRIGÉS
+  FINAL_REAUDIT: files=22 links=688 broken=0 issues=0
+  pytest tests/unit -q: 58 passed in 19.05s
+  ```
+- **Tag**: `[Gemini 4 Neon (Medium) — Antigravity]`
+
+
+## [2026-12-06] Run 91 — Reverse `#01` Sheffield United `1 - 1` West Ham (`04/12`) : causes ajoutées (« pourquoi »)
+- **Demande du mainteneur** : la fiche disait ce qui avait tenu et manqué, pas pourquoi.
+- **Sources** : page publique FotMob `match/5836978` relue le `05/12` `13:32:17Z` (copie de travail hors dépôt : `%TEMP%/claude/s/704555243172/scratchpad/match_5836978.json`) ; cache d'avant-match et premier relevé lus dans l'historique (`git show f7a0b4b^:…`, purgés du dossier de travail) ; scripts de calcul dans le même dossier temporaire (`scripts/avant_match.py`, `bowen.py`, `etat_pause.py`, `postes.py`).
+- **Sorties brutes utilisées** :
+  ```text
+  FotMob révisé : xG 1.18-0.58 (1re MT 1.10-0.12 ; 2e MT 0.08-0.46) ; 1er relevé 0.95-0.62
+  Événements : 12' Bamford (passe Brereton, RegularPlay, xG 0.83) ; 55' Souček (passe Engels, FromCorner, xG 0.055) ; 70' rouge Tanganga (aucun jaune avant, motif null)
+  Changements : 57' Mukasa<-Kanté, Solomon<-Austbø ; 64' Cannon<-McCallum, Castellanos<-Piroe ; 78' Riedewald<-Kitching, McGuinness<-Bamford ; 88' Norrington-Davies<-Brereton
+  WH 2e MT : 12 tirs, somme xG 0.46, P(au moins un but) = 1 - prod(1 - xG) = 0.374 ; 7 dans la surface / 5 dehors ; 5 contrés ; centres 5/22
+  WH depuis la 70e : 10 tirs, somme 0.38, max 0.061 ; pression FotMob moy. 46-55 +0.3, 55-70 +0.1, 70-80 -18.2, 80-fin -61.6 (positif = domicile)
+  Possession WH à l'extérieur (9) : 54,62,49,66,83,31,56,65,63 -> moy. 58.8 ; SHU à domicile vs Wolves 37, Birmingham 45, Norwich 46, Southampton 51
+  Bowen : 18/18 titulaire ; 7 buts + 7 passes = 14/39 ; dans 5 des 13 buts WH d'après la pause à l'extérieur (8 de ces 13 à Lincoln + Cardiff ; 12/13 contre 15e ou plus bas)
+  Corners WH : 7/39 buts (Mavropanos 5) ; passes de Bowen sur 3 ; Engels passeur du corner décisif vs Stoke 28/11 (71')
+  SHU domicile 2e MT : 8 buts, 7 contre 15e ou plus bas ; 1 contre la 1re moitié (Southampton 90') ; mène à la pause -> marque en 2e MT 2/7
+  WH mené à la pause -> 2e MT : 5 V, 2 N, 0 D sur 7 (Portsmouth 2e MT 0:0, Preston 2e MT 1:0)
+  Jaunes moyens : matchs SHU 2.22 + 2.50 ; matchs WH 1.94 + 1.50 ; 04/12 : 1 jaune avant la pause, 5 + rouge après
+  Peck : 5 jaunes (29/08, 10/10, 24/10, 07/11, 28/11) ; 6 buts ; FotMob 04/12 « suspension »
+  Postes : Choudhury 32 (arrière droit) sur ses 5 derniers 4-4-2 ; Tanganga 17/18 titulaire (34 surtout) ; Engels 32 seulement le 28/11 (milieu avant) ; Walker-Peters dernier départ 31/10
+  Ligne 4 de la fiche : « Bristol City 1-0 » absent des 18 matchs WH ; 9e déplacement = Watford 1-1 (totaux 3-4-2, 19:13 cohérents avec Watford)
+  ```
+- **Livré** : fiche `evaluations/reverse_analyse_vendredi_2026_12_04/01_reverse_sheffield_united_vs_west_ham.md` (sections 1 à 6, verdicts inchangés `6/4/3`) ; `acteurs/` : `equipes/{sheffield_united,west_ham_united}`, `entraineurs/{chris_wilder,scott_parker}`, `arbitres/sam_allison`, `joueurs/{japhet_tanganga,jarrod_bowen,arne_engels,sydie_peck}` ; `methode/07` (Cause n°19 et Cause n°2 : un cas chacune).
+- **Défaut relevé en relecture d'auteur** : « sans entrer dans la surface » (1re MT de West Ham) faux, ses `4` tirs partent de la surface ; à corriger avec les retours de la relecture indépendante.
+- **Relecture indépendante n°1 (sous-agent non auteur)** : `3` erreurs (moyenne de jaunes `4,7` → `4,4` car les rouges sur deuxième jaune avaient été comptés ; date de purge `05/12` et non `06/12` ; « au-dessus de `0,06` » alors que le maximum vaut `0,0607`), `2` causes non étayées (corners de Sheffield expliqués par le rouge alors qu'il en avait `0` avant la pause ; rôle de dernier passeur de `Bowen` affirmé sans preuve, `3` de ses `7` passes venant de corners), remarques de formulation (Choudhury « milieu de formation » non étayé, axe Tanganga–Kitching `6/11`, `4-2-3-1` de Parker en octobre). Tout corrigé.
+- **Recherche presse (demande du mainteneur, `06/12`)** : Sky Sports (résumé partiel), Goal, réactions BBC de Parker et Wilder lues ; The Star et Yorkshire Post refusés (403). Faits ajoutés : but de Bamford de la tête, hors-jeu probable non sifflé (pas d'assistance vidéo selon Sky) ; but de Souček probablement du bras (Wilder, Goal ; Parker admet la compensation) ; rouge de Tanganga pour comportement violent face à Castellanos (versions divergentes, contesté par Wilder) ; Bowen blessé au mollet. Vérifié dans le cache (historique) : match `5836968` West Ham–Stoke du `28/11`, Bowen remplacé à la `10e` par Kanté, seul but `71e` Mavropanos sur corner d'Engels. Non trouvé : raisons de l'absence d'Álvarez et du banc de Mukasa et Castellanos.
+- **Relecture indépendante n°2** : `2` erreurs factuelles (« `Parker` trouve le rouge justifié » sans source ; `Mukasa` qualifié d'ailier alors qu'il joue milieu), `1` mineure (`Tanganga` `16` fois dans l'axe et `1` fois arrière droit, pas `17` dans l'axe), `1` cause non étayée (banc de `Parker` présenté comme une habitude), formulations plus fortes que la presse (« fauché », « bras gauche » prêté à `Wilder`, « deux ou trois » situations, durée d'absence de `Bowen` selon la seule source Sky), leçon de méthode rangée dans les tendances d'`Allison`, corner de Sheffield « à dix » non vérifiable. Tout corrigé ; relecture ciblée n°3 lancée après la dernière modification.
+`[Claude Opus 5.5 — Claude Code]`
+
+
+## [2026-12-06 15:15 UTC] Run 92 — Moteur visuel mobile `1xBet` (`coupon_renderer.py`) & `Coupon socle` `8` événements
+- **Target**: `src/football_analysis/collectors/market/{coupon_models,coupon_assets,coupon_icons,coupon_renderer}.py`, `src/football_analysis/collectors/cli.py`, `tests/unit/test_coupon_renderer.py`, `methode/06_guide_coupons_marche.md`, `evaluations/coupons_socle_2026_12_06_07/{COUPON_SOCLE_8_EVENEMENTS.png,coupon_socle_spec.json,cotes_1xbet_live_2026_12_06.json,COUPONS_SOCLE_8_EVENEMENTS.md}`.
+- **Defects Caught & Fixed**:
+  1. Correction du sens d'équipe sur `#04 Viborg – SønderjyskE` (« SønderjyskE encaisse au moins 2 buts » = `Total 1. (1.5) Plus de` côté Viborg à `1.35` sur `1xBet`, et non `Total Équipe 2`).
+  2. Suppression de la coupe en bas des coupons longs via calcul dynamique préalable de la hauteur (`1080 × 4257 px`, marge basse `21 px` vérifiée à `(236, 239, 244)`).
+  3. Passes visuelles `v1 -> v2 -> v3` : suppression du trait sous `Détails du pari`, alignement optique vertical des noms d'équipes et des pastilles `LaLiga` / `EN DIRECT`, élargissement optique (`1.16x`) des blasons horizontaux (`Brann`), icône ballon `1xBet` à canaux blancs nets.
+  4. Revue indépendante `Verrou 3` (`research` subagent `f054baee-0430-43ff-a2b3-a651c09faf09` sur modèle `flash`) : `6/6` critères validés ; correction de la décimale non arrondie dans `COUPONS_SOCLE_8_EVENEMENTS.md` (`6.69366...` -> `6.694`) et affichage cumulable de `EN DIRECT` + `league_badge` dans `coupon_renderer.py`.
+- **Verification Output**:
+  ```text
+  ruff check src/football_analysis/collectors/market src/football_analysis/collectors/cli.py tests/unit/test_coupon_renderer.py : All checks passed!
+  ruff format --check ... : 10 files already formatted
+  pytest tests/unit -q : 63 passed in 24.90s
+  football-collect coupon-render : dimensions_px=[1080, 4257], events_count=8, combined_odd=6.694, status=Accepté
+  git -C ../NERURAL-BET status --short : clean (0 modified)
+  Branch A prematch sheets diff : 0 modified
+  ```
+- **Tag**: `[Gemini 4 Carbon (Medium) — Antigravity]`
+
+
+## [2026-12-06 16:06 UTC] Run 93 — Extension aux `10` types de paris `1xBet` (`coupon_math.py`) & `Règle 7` (`methode/06_guide_coupons_marche.md`)
+- **Target**: `src/football_analysis/collectors/market/{coupon_math,coupon_models,coupon_icons,coupon_renderer}.py`, `tests/unit/test_coupon_renderer.py`, `methode/06_guide_coupons_marche.md`.
+- **Defects Caught & Fixed (`v1 -> v2 -> v3`)**:
+  1. Simulation exacte des jambes ouvertes avec mise partielle (`min(1.0, account)`) dans `_eval_chain` (`1xBet §4.4`) et distinction stricte entre `Chanceux` (`§4.10`, `2^N - 1` paris avec simples, `>= 1` gagné) et `Patent` (`§4.11`, `2^N - N - 1` combinés sans simples, `>= 2` gagnés).
+  2. Statut `Remboursé` global restreint au cas où `100 %` des sélections sont remboursées (et non mélange remboursé + perdu).
+  3. Inspection visuelle de `check_pari_multiple.png` : correction de l'ordre d'affichage des blocs numérotés (`Lobby` → `Bloc 1` → `Bloc 2` → `Bloc 3` au lieu de `Bloc 2` avant `Bloc 1` par horaire) et élargissement de `block_hdr_h` (`25*s` → `30*s`) pour dégager les jambages descendants (`Lobby`) au-dessus des cartes.
+  4. Audit indépendant `Verrou 3` (`research` subagent `46465931-efb2-4449-9444-52ca3405fc47` sur modèle `flash`) : `5/5` critères factuels validés (`10/10` types, formules de règlement, rendus complets sans coupe en bas, `0` acronyme interdit dans `methode/06`, `0` directive `# noqa` / `# type: ignore`).
+- **Verification Output**:
+  ```text
+  ruff format --check src/football_analysis/collectors/market src/football_analysis/collectors/cli.py tests/unit/test_coupon_renderer.py : 11 files already formatted
+  ruff check ... : All checks passed!
+  pytest tests/unit -q : 66 passed in 50.16s
+  COUPON_SOCLE_8_EVENEMENTS.png regression check : 1080 x 4257 px, combined_odd=6.694, status=Accepté
+  git -C ../NERURAL-BET status --short : clean (0 modified)
+  ```
+- **Tag**: `[Gemini 4 Carbon (Medium) — Antigravity]`
+
+## [2026-12-06 17:41 UTC] Run 94 — Coupons Marché Dimanche soir `06/12` & Lundi `07/12` (`4` tickets `1xBet`)
+- **Target**: `evaluations/coupons_dimanche_soir_lundi_2026_12_06_07_marche/{COUPONS_DIMANCHE_SOIR_LUNDI_2026_12_06_07.md,cotes_1xbet_live_2026_12_06_07.json,COUPON_1_MINI_COTE_COMBINE.png,COUPON_2_PETITE_COTE_PARI_MULTIPLE.png,COUPON_3_GROSSE_COTE_SYSTEME_3_4.png,COUPON_4_CHAINE_SOIREE_LUNDI.png}`
+- **Defects Caught by `Verrou 3` (`297b467c`) & Fixed**:
+  1. Requalification du Coupon 2 (`3.513`, leviers `7.0 / 10`) de `Petite cote` vers `Coupon multiple` (faute de leviers `7.5 / 10` hors `Mini cote`, `Règle 4`), et correction de l'intervalle exact à `1` faute (`1.12x` à `1.24x`).
+  2. Ajout des points de contrôle `H-1` manquants pour `Getafe – Valence`, `Sporting Gijón – Granada` et `Atlético – Betis` dans `COUPONS_DIMANCHE_SOIR_LUNDI_2026_12_06_07.md`.
+- **Verification Output**:
+  ```text
+  17/17 cotes vérifiées 1-à-1 dans cotes_1xbet_live_2026_12_06_07.json
+  11/11 matchs >= 7.0/10 vérifiés dans les fiches individuelles (0 match FA Cup, 0 match 6.5/10, 0 post-coup d'envoi)
+  0 doublon d'axe entre les Coupons 1, 2 et 3
+  4/4 PNG complets 1080px inspectés (0 troncature, 22/22 vrais blasons)
+  ```
+- **Tag**: `[Gemini 4 Hydrogen (Medium) — Antigravity]`
+
+
+## 2026-12-06 — Reverses du 04/12 (`#04`–`#31`) et du 05/12 (`7` fiches) refaites avec les causes réelles
+- **Objet** : chaque reverse dit maintenant comment le match s'est joué et pourquoi la prédiction a tenu ou manqué (presse + historique des matchs), avec la règle des penalties (`methode/03`, `06/12`) appliquée partout. Les `7` fiches du `05/12` (format court) ont été réécrites au format complet (sections `1`–`6`).
+- **Fichiers touchés** : `evaluations/reverse_analyse_vendredi_2026_12_04/04_…31_*.md` et `SYNTHESE_REVERSE_ANALYSE_VENDREDI_04_12.md` ; `evaluations/reverse_analyse_samedi_2026_12_05/01_…07_*.md` et `SYNTHESE_REVERSE_ANALYSE_7_MATCHS_SAMEDI_05_12.md` ; `methode/07_index_erreurs_predictions.md` (cas relus sous Causes n°16 et n°19) ; `acteurs/` (`81` lignes datées `06/12/2026` dans les `4` dossiers).
+- **Relecture indépendante (`Verrou 3`)** : `3` relecteurs neufs (fiches `04`–`16`, `17`–`31`, `05/12` + synthèses + index + acteurs), oracles = dossiers FotMob par match et fiches d'avant-match.
+  ```text
+  Relecteur 1 (04–16) : 28 constats (15 faits faux) -> corrigés
+  Relecteur 2 (17–31) : 28 constats (13 faits faux/comptes) -> corrigés
+  Relecteur 3 (05/12, synthèses, index, acteurs) : 20 constats + 5 lignes acteurs -> corrigés
+  Contre-relecture : 40/40 RESOLVED, 0 NOT RESOLVED ; 8 points mineurs nouveaux -> corrigés
+  Comptes « Jugé après le match » = tableaux : 35/35
+  Synthèse 04/12 §6 recomptée : critères 114 (60/30/24), pistes 202 (78/59/65)
+  ```
+- **Non retenus, avec raison** : `Piste 34` « Juste » sur `#08` et `#16` (écart annoncé `< 0,5` corner = pas d'équipe désignée, règle de la synthèse §6) ; `Ligne 1` de `#06` et `Ligne 4` de `#07` « Juste » (règle « gagné = juste »).
+- **Défauts trouvés, cause** : minutes, tireurs et nombres d'arrêts recopiés de la presse sans recouper la liste des tirs FotMob ; formulations absolues sur des séries (« Le Mans ne marque qu'après avoir encaissé ») corrigées en « surtout ».
+[Claude Opus 5.5 — Claude Code]
+
+### Mise à jour de la méthode après les reverses (`06/12/2026`)
+- **Contrôle** : leçons des reverses `04/12` et `05/12` confrontées aux `35` pistes et à l'index des erreurs : aucune leçon sans piste ni cause existante, donc aucune piste créée.
+- **Règle penalty** : déjà écrite le `06/12` dans `methode/03` §3 et `methode/05` §1 (ma première recherche, sur « non tranché », l'avait manquée) ; ajout de la clause « non tranché faute de récit » dans les deux ; `methode/01` (capteur par phase de jeu) ne présente plus le penalty comme un but à part.
+- **Index des erreurs** : cas d'école Braga de la Cause n°19 corrigé (`3 - 2` final, `2 - 1` à la pause dès la `35e`, `Arruabarrena` noté `5,0`) ; « `8` buts sur `5` matchs » retiré car non recoupé (`6` buts sur les `5` derniers de championnat dans la fiche d'avant-match).
+- **Pistes enrichies** : `5` (Fortuna), `12` (Braga, Naples), `19` (Le Mans, PSG, Lecce), `30` (Naples) ; `methode/03` complété (série liée au score). Chiffres recopiés des reverses relues dans ce tour.
+[Claude Opus 5.5 — Claude Code]
+
+## 2026-12-06 — Récupération des packs de mardi `08/12` depuis Google Drive
+- **Source** : dossier Drive `Matchs_Eligibles_2026-12-08_au_13/01_Mardi_2026-12-08` (`23` fichiers : `Lot1_Part1..8` déposé deux fois à `00:22` et `00:33` UTC, `Lot2_Part1..6`, `Mardi_2026-12-08_Marche_Cotes.zip`).
+- **Destination** : données sportives → `evaluations/mardi_2026_12_08_prematch_v3/` ; marché → `evaluations/mardi_2026_12_08_marche/`.
+- **Contrôles exécutés** :
+  ```text
+  Doublons Lot1 : 8/8 paires SHA-256 identiques (0022 == 0033) -> une seule copie extraite
+  Chemins d'archive dangereux : 0 sur 15 archives
+  Collisions entre lots : 2 (MANIFEST_COLLECTE.md, data_prematch/phases_and_rest.json) -> fusionnées, clés disjointes (10 + 7 = 17)
+  Fidélité octet par octet : 845 fichiers comparés à l'archive, 0 écart
+  Complétude par match (17) : boussoles, facts, summary, bundles xlsx+md, local_press xlsx+md présents ; 5 planches ; 10 visuels joueurs
+  Réseaux de passes : 34 dossiers équipes ; vicenza = 10 fichiers (M-5 absent)
+  Marché NOT_FOUND : 10_carrarese_vs_pisa, 16_ceramica_vs_al_mokawloon, 18_orlando_pirates_vs_stellenbosch
+  Matchs non collectés (ERRORS.json) : 15_national_bank_vs_el_gouna, 17_al_ittihad_alex_vs_enppi (équipe introuvable sur FotMob)
+  Recherche de cotes dans la Branche A : 0 valeur courante ; 1 cote d'un ancien match (Sudtirol-Mantova « Under 2,5 a 1,93 ») dans local_press/11_vicenza_vs_mantova.{md,xlsx}, non masquée par le filtre (italien + virgule décimale) ; autres occurrences = titres/signatures de sites de paris sans chiffre
+  ```
+- **Défauts de l'outil Drive relevés** : `readonly ls` et `readonly search` s'arrêtent à `20` résultats (dossier de `23`) ; `search --parent-id ... --max 100` donne la liste complète. Le quota par minute est partagé par tous les utilisateurs du client OAuth : `403 rateLimitExceeded` fréquents, contournés par un réessai borné (`8` essais, attente croissante).
+- **Non fait** : passage de presse n°11 laissé tel quel (signalé dans `MANIFEST_COLLECTE.md`), en attente de décision du mainteneur ; aucun commit.
+[Claude Opus 5.5 — Claude Code]
+
+
+## 2026-12-06 — Coupon Live du dimanche soir (`20 h 17 UTC`)
+- **Objet** : construction rapide d'un coupon en direct (`Combiné` `Mini cote`, sans génération d'image à la demande du mainteneur) sur les matchs en cours de la capture (`AC Milan – Parme`, `Marseille – Nice`, `Atlético Madrid – Real Betis`, en écartant `Virtus Entella – Empoli` terminé et `Gérone – Valladolid` noté `6.0 / 10` avec `10+` rotations à `H-1`).
+- **Fichiers livrés / mis à jour** : `evaluations/coupons_dimanche_soir_lundi_2026_12_06_07_marche/COUPON_LIVE_SOIR_06_12_2026.md`, `evaluations/coupons_dimanche_soir_lundi_2026_12_06_07_marche/cotes_live_direct_06_12_soir.json`, `acteurs/entraineurs/diego_simeone.md`, `acteurs/equipes/atletico_madrid.md`, `acteurs/joueurs/julian_alvarez.md`, `acteurs/arbitres/ruddy_buquet.md`.
+- **Contrôles exécutés** :
+  ```text
+  Compositions officielles FotMob (LineupType: standard) : 4/4 vérifiées (20:14:28Z–20:14:38Z)
+  Cotes live 1xBet LiveFeed (20:17:47Z) : 1.464 (Milan V1) × 1.552 (OM-Nice >1.5) × 1.425 (Atlético-Betis <4.0) = 3.237792 (3.237)
+  Mémoire acteurs/ : 4/4 dossiers mis à jour (0 cote)
+  Sous-agent indépendant Verrou 3 (dc02a31e-4c04-48dd-9507-17a5dd467361) : interrompu volontairement par le mainteneur pour urgence du direct (NOT VERIFIED par tiers)
+  ```
+[Gemini 4 Carbon (Medium) — Antigravity]
+
+### Complétion et nettoyage des packs de mardi `08/12` (`06/12/2026`, demande du mainteneur : « la collecte et le nettoyage complets »)
+- **Matchs égyptiens `#15` et `#17`** : cause trouvée, collecte impossible en local au même format.
+  ```text
+  FotMob suggest : "National Bank" -> id 687954 ; "El Gouna" -> El Gouna FC 178268 ; "Al Ittihad Alexandria" -> 101766 ; "ENPPI"/"Enppi" -> 0 résultat
+  Page équipe publique : 5996773 2026-12-08T15:00Z National Bank (687954) vs El Gouna FC (178268)
+                         5996774 2026-12-08T18:00Z Al Ittihad Alexandria (101766) vs Al Sharkeyah-ENPPI (101754)
+  /api/data/teams?id=... -> HTTP 401 (accès direct refusé depuis la machine locale)
+  collect_match_pack.py / pack_prematch_builder.py : introuvables sur la machine et sur le Drive (chaîne Gemini seulement)
+  ```
+- **Cotes (Branche B)** : `odds-1xbet` local relancé ; `1xBet` publie en français (`Pise`, `Al-Moqaouloun`, `Banque nationale d'Égypte`).
+  ```text
+  10 Carrarese Calcio - Pise                 game 775795621  OK  (Toutes_Options_Brutes 281 lignes)
+  15 Banque nationale d'Égypte - El Gouna    game 775812295  OK  (261)
+  16 Ceramica Cleopatra - Al-Moqaouloun      game 775856589  OK  (263)
+  17 Al Ittihad Alexandria - ENPPI           game 775856586  OK  (260), recherche "ENPPI" -> 2026-12-08 18:00 UTC confirmé
+  18 Orlando Pirates - Stellenbosch          NOT_FOUND (recherche "Orlando" : seul match le 2026-12-20 ; "Stellenbosch" : 0)
+  ```
+- **Vicenza `M-5`** : la source n'a pas de données d'événements Opta pour `1000024307` (Palermo - Vicenza, `01/11`) et `1000024308` (Vicenza - Cremonese, `08/11`) ; `4/6` matchs avec données -> rien à récupérer.
+- **Nettoyage presse** (`evaluations/mardi_2026_12_08_prematch_v3/scripts/clean_press_betting.py`) :
+  ```text
+  v1 (essai à blanc) : 75 passages -> faux positifs : "Sky Bet Championship" (nom du championnat), date "05/12" lue comme cote fractionnaire, "quota del 2,8%" / "1,15 miliardi" (Stone Island)
+  v2 : 47 -> faux positifs : jetons du collecteur "[REDACTED_MARKET_DATA] Premiership/Stadium" (Betway, bet365)
+  v3 appliqué : 28 masques dans 13 fichiers = 12 articles de pronostic entiers (x2 : .md et .xlsx) + 4 phrases
+  Second passage : 0 ; structure md/xlsx : 17 fichiers, 0 écart, 0 article masqué sans URL
+  Balayage large indépendant (residual_odds_scan.py) : 52 alertes, toutes faux positifs (Bettella, Isaac Price, "Over 65" tarif, "quota del 2,8%", "Under their leadership")
+  Régression : presse d'origine retéléchargée du Drive -> script rangé = 28 masques, liste identique à l'application
+  Ruff : All checks passed, 2 files already formatted
+  ```
+- **Défaut du collecteur relevé** : les colonnes `*_sanitized` des classeurs de presse contiennent le texte brut (les `.md` seuls étaient filtrés, et seulement en anglais).
+[Claude Opus 5.5 — Claude Code]
+
+### Correction après relecture indépendante (`06/12/2026`) — le nettoyage à `28` masques est remplacé
+- **Relecture `Verrou 3` n°1** (relecteur neuf, presse d'origine comme référence) : critères 3 (structure) et 4 (cotes Branche B) `PASS` ; critères 1, 2 et 5 `FAIL`.
+  ```text
+  Fuites restantes : 16 tips.gg « meilleurs paris ... chez N1Bet ... offre de bienvenue 120% ... handicap asiatique (-0,5) »
+                     05 WhoScored « message me on telegram @predictiontipsbet » ; 08 GOAL « partenariat avec 247Bet »
+  Sur-masquage : 14 dailysports et 16 Tribuna (titre « pronostic », texte = forme et résultats) ; 19 biographie d'auteur (gardée masquée : aucun contenu de match)
+  Manifeste faux : « 4 phrases à l'identique md/xlsx » (réel : 3 xlsx, 1 md) ; « Betway Premiership, bet365 Stadium non masqués » (déjà remplacés par la collecte) ; « le filtre ne masquait que l'anglais » (il masquait aussi « Pronostic » dans 2 titres .md)
+  Note marché : « six heures et demie » (réel : 6 h 48)
+  ```
+- **Mes affirmations corrigées** : j'avais écrit « le filtre ne masque que l'anglais » et « 4 phrases à l'identique » ; c'était faux pour les raisons ci-dessus.
+- **Version corrigée** (`scripts/clean_press_betting.py`) : marques en un mot, comptes `@...`, français (« meilleurs paris », « offre de bienvenue », « handicap asiatique »), « probabilità di vittoria » ; découpage aux retours à la ligne ; article entier seulement si le texte contient aussi du pari ; décisions prises sur le classeur et reportées dans le `.md` (alignement date + média vérifié, arrêt en cas d'écart).
+  ```text
+  Presse d'origine remise en place : 34/34 fichiers identiques (empreintes)
+  Appliqué : 44 masques dans 14 fichiers ; second passage : 0
+  .md  : 12 titres (dont 4 articles entiers), 7 phrases
+  .xlsx: 12 titres, 8 cellules d'article entier (4 articles), 13 phrases
+  Structure md/xlsx : 17 fichiers, 0 écart, 0 article masqué sans URL
+  Balayage large (signaux seuls + mots près d'un nombre) : presse d'origine = N1Bet, 247Bet, @predictiontipsbet, telegram, offre de bienvenue trouvés ; dossier nettoyé = 0 de ces signaux, restes = faux positifs (Edmond-Paris Maghoma, Paris, « a pari merito », WhatsApp de journaux, URLs)
+  Ruff : All checks passed, 2 files already formatted
+  ```
+[Claude Opus 5.5 — Claude Code]
+
+### Relectures indépendantes n°2 et n°3 (`06/12/2026`) — état final de la presse de mardi
+- **Passage n°2** : presse `PASS` (les `3` fuites ont disparu, dailysports et Tribuna gardent leur texte, structure identique à l'origine). `FAIL` sur le manifeste : j'y avais recopié la cote et les noms de bookmakers en décrivant le nettoyage, et écrit « `5` sans texte » (réel `6`) et « seul le titre est masqué » (faux pour `5` des `8`). Défaut mineur : en `08`, la phrase masquée emportait l'attribution d'une citation de Downing.
+- **Corrections** : nouvelle règle « mention de partenariat masquée seule » (`[MENTION PARI MASQUÉE]`) ; presse remise à l'origine (`34/34` identiques) puis nettoyée de nouveau ; manifeste réécrit sans cote ni nom de bookmaker ; même retrait dans l'entrée de décision de `.GCC/main.md`.
+  ```text
+  Appliqué : 44 masques dans 14 fichiers ; second passage : 0
+  .xlsx : TITRE 12, ARTICLE 8 (4 articles), PASSAGE 12 (03, 05, 16, 19), MENTION 1 (08)
+  .md   : TITRE 12, ARTICLE 4, PASSAGE 7 (03, 05, 16)
+  Structure : 17 fichiers, 0 écart ; signaux forts restants hors liens : 0
+  ```
+- **Passage n°3** : `5/5 PASS` — `0` cote, `0` nom de bookmaker, `0` conseil dans tout le dossier d'analyse (`190 086` textes : `340` `.md`, `17` `.txt`, `19` `.json`, `51` `.xlsx`) ; cellule `08` identique à l'origine à la mention près (même empreinte) ; chiffres du manifeste confirmés ; entrée de `.GCC/main.md` sans cote ni bookmaker. Sorties brutes du relecteur : dossier `scratchpad/audit/` de la session (temporaire).
+[Claude Opus 5.5 — Claude Code]
+
+## 06/12/2026 — Préparation du lot 3 de mardi (matchs égyptiens relancés chez Gemini)
+- Script de nettoyage : la note ajoutée à `00_Metadonnees` utilisait une date figée (`06/12/2026`) ; elle prend désormais la date du jour (`date.today()`). Lint : `All checks passed!`.
+- Relance à blanc sur la presse déjà nettoyée (`data_prematch/local_press`) : `DRY RUN: 0 masks in 0 files`. Relancer le nettoyage sur tout le dossier après l'arrivée du lot 3 ne touche pas les fichiers existants.
+- Non-régression : le script appliqué sur une copie de la presse brute d'origine donne `APPLIED: 44 masks in 14 files`, comme au passage validé. `8` notes datées ont été écrites. La copie a été supprimée.
+- Limite : le test tombe le jour même (`06/12`), il ne distingue donc pas une date figée d'une date du jour. La lecture du code fait foi.
+[Claude Opus 5.5 — Claude Code]
+
+
+## 2026-12-06 — Création et synchronisation de la `Piste 36` (Adaptation configuration/style selon le score en cours)
+- **Fichiers modifiés** : `methode/04_pistes_a_prouver.md` (`### 36.`), `methode/03_synthese_et_rendu.md` (`§1` pt 3 & `Verrou 3` q7), `acteurs/README.md` (`equipes/` & `entraineurs/`), `acteurs/equipes/real_betis.md`, `acteurs/equipes/atletico_madrid.md`, `.GCC/main.md`, `.GCC/resume.md`.
+- **Relecture indépendante (`Verrou 3`, `87126204-9e1a-48c6-9256-76b7fea29871`, modèle distinct `flash`)** :
+  ```text
+  Double-Aveugle (5/5 fichiers Branche A) : PASS (0 cote, 0 bookmaker)
+  Acronymes bannis dans Piste 36 / syncs / acteurs : PASS (0 occurrence)
+  Distinction Piste 16 / Piste 19 & sync 03_synthese_et_rendu.md : PASS
+  Points corrigés : mention explicite de Piste 36 ajoutée dans acteurs/README.md ligne entraineurs/
+  Faits FotMob 5868153 (Oblak 4.3, 0/5 arrêts 2e MT, Hancko 4.5, Llorente 5.3, 5 grosses occasions Betis) : vérifiés sur la sortie brute FotMob de la session
+  ```
+[Gemini 4 Neon (Medium) — Antigravity]
+
+## `2026-12-07` - Reverse-analyse complète du dimanche `06/12/2026` (`77` matchs)
+
+- **Collecte** : pages SSR publiques FotMob (`https://www.fotmob.com/match/<id>`), `0` appel à `/api/data/...` (`401`). Résultat : `77 / 77` matchs avec score final, score à la pause, buts minute par minute, tirs, corners, cartons et statistiques séparées `Match / 1re MT / 2e MT`.
+- **Extraction des prédictions** : `77 / 77` fiches pré-match (`predictions.json`), toutes avec événement causal et Note B.
+- **Agrégat** : `54 / 77` événements principaux réussis (`70,1 %`) ; `7 / 77` scores finaux exacts (`9,1 %`) ; `17 / 77` mi-temps exactes (`22,1 %`) ; `41 / 77` issues finales (`53,2 %`) ; `MT/Fin` `19 / 77` (`24,7 %`) ; `1re/2e MT` `13 / 77` (`16,9 %`) ; `171` buts annoncés contre `224` réels. Calibration : `30/42` (`71,4 %`) au palier `6.0-6.5` contre `23/34` (`67,6 %`) au palier `7.0-7.5`.
+- **Revue indépendante non-auteur (`Verrou 3`)** : premier verdict `FAIL` avec `1` majeur + `8` mineurs. Corrections appliquées : corners inversés de `#33`, tir cadré de Lyngby `#29`, minutes réelles `#46`, distinction `0-0 MT` / `0 but encaissé` `#35`, titre `#26`, booléens `mt_fin_ok` / `halves_ok` des `8` résumés, `16` listes de pistes reconstruites depuis les fiches, fait `06/12` ajouté à `acteurs/entraineurs/paolo_zanetti.md`, blocs durables restaurés dans `acteurs/equipes/once_caldas.md`. Re-vérification : `VERDICT: PASS`, les `9` constats `RÉSOLUS`.
+- **Livrables** : `evaluations/reverse_analyse_dimanche_2026_12_06/` (`77` fiches reverse + `SYNTHESE_REVERSE_DIMANCHE_06_12.md` + `8` résumés de lots + `dossiers/` + `data_previsions/agregat_campagne.md`), mises à jour de `methode/07_index_erreurs_predictions.md` (`241` rencontres auditées, Campagne `14`), `methode/04_pistes_a_prouver.md` (pistes `2, 5, 11, 13, 19, 21b, 24, 29, 34`) et `acteurs/` (4 familles).
+
+[SubQ Savant 1.4 Free - OpenCode]
+
+
+### Run: Coupon socle Lundi 07/12/2026 (`evaluations/lundi_2026_12_07_marche/`)
+- **Date**: 2026-12-07 (`17:22 UTC`)
+- **Target**: `COUPONS_LUNDI_07_12.md`, `coupon_socle_lundi_07_12.json`, `coupon_socle_lundi_07_12.png`, `cotes_causales_lundi_07_12.json`
+- **Status**: PASS (cotes, maths `2.901`, Double-Aveugle `prematch_v3/`, PNG `1080x2601` ; dérogations explicites du mainteneur consignées pour `Coupon socle` sans attente `H-1` et inclusion de `#11 Fiorentina – Cagliari` à `6.5 / 10`)
+- **Output / Evidence**:
+  - `1xBet LineFeed API (lng=fr)` (`17:17 UTC`) : `#04 Viborg Total 1 Plus de 1.5 = 1.37`, `#05 Rangers X2 = 1.125`, `#06 Séville 1X = 1.088`, `#11 Fiorentina – Cagliari BTTS Oui = 1.73`. Produit exact : `1.37 * 1.125 * 1.088 * 1.73 = 2.901`.
+  - `coupon_renderer.py` (`render_coupon_from_json`) : PNG `1080 x 2601` px généré et inspecté visuellement (`0` texte tronqué ou superposé).
+  - Revue indépendante (`e5820550`, `research`) : cotes `PASS`, fidélité causale `PASS`, Double-Aveugle `prematch_v3/` `PASS` (`0` cote). Corrections appliquées sur `COUPONS_LUNDI_07_12.md` : liste complète des contrôles `H-1` (`Kiilerich`/`Bundgaard`/`De Rosario`/`Hoppe`/`Qamili` et `Mastantuono`/`Pellegrino`/`Njie`/`Viery`) et formulation `1` grosse occasion sur `2` derniers matchs pour Cagliari.
+
+### Run 2: Coupon socle Lundi 07/12/2026 — Mise à jour `cotes >= 1.40` + vrais blasons (`17:35 UTC`)
+- **Date**: 2026-12-07 (`17:35 UTC`)
+- **Target**: `COUPONS_LUNDI_07_12.md`, `coupon_socle_lundi_07_12.json`, `coupon_socle_lundi_07_12.png`
+- **Status**: PASS (cotes `>= 1.40`, produit `6.131`, `8/8` blasons FotMob réels rendus, revue indépendante `99122dc1` validée)
+- **Output / Evidence**:
+  - `1xBet` : `#04 Viborg V1 (1.40)` × `#05 Rangers V2 (1.553)` × `#13 Wisła – Śląsk BTTS Oui (1.63)` × `#11 Fiorentina – Cagliari BTTS Oui (1.73)` = `6.131`.
+  - `coupon_renderer.py` : `8/8` blasons téléchargés (`fotmob:9939/8487/10251/8548/8243/8025/8535/8529`), PNG `1080 x 2601` px ouvert visuellement (`0` chevauchement).
+  - Revue indépendante (`99122dc1`) : cotes/maths `PASS` (`1.58` corrigé), fidélité `PASS`, blasons `PASS`, structure `PASS`.
+
+### Run: Mini cote Mardi 08/12/2026 (`evaluations/mardi_2026_12_08_marche/`)
+- **Date**: 2026-12-08 (`16:30 UTC`)
+- **Target**: `COUPONS_MARDI_08_12.md`, `coupon_mini_mardi_08_12.json`, `coupon_mini_mardi_08_12.png`
+- **Status**: PASS provisoire (cotes relevées le `06/12` `13:00 UTC` dans `cotes_causales_*.json` ; coupon à affiner `H-1`)
+- **Output / Evidence**:
+  - `5` sélections issues des `TL;DR` scellés : `#06 Wrexham marque 1.111` × `#01 Norwich marque 1.124` × `#03 QPR marque 1.33` × `#02 Sheffield United marque 1.26` × `#13 Modena marque 1.25` = `2.615848389` (`2.616`), vérifié par `evaluate_coupon_math` (`bet_type='combine'`).
+  - `coupon_renderer.render_coupon_from_json` : PNG `1080 x 3323` px, `5` événements, `10/10` blasons FotMob récupérés (HTTP 200). Inspection visuelle du PNG non réalisable dans cette session (sans retour image) : à contrôler par le mainteneur.
+  - Notes des fiches : `7.9 / 7.9 / 7.8 / 7.6 / 7.5` ; `#04/#05/#07` (`8.1–8.3`) écartés car leur combiné plafonne sous `2.00` à `5` paris.

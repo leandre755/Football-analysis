@@ -1,6 +1,6 @@
 # Olympique Lyonnais — Équipe
 
-- **Contexte actuel** : Ligue 1 (`Carlos Vicens`) *(mis à jour le `2026-11-29`)*
+- **Contexte actuel** : Ligue 1 (`Carlos Vicens`) *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Transition tactique fragile en `3-4-3` sans vrai avant-centre** : lorsqu'il manque un point de fixation dans la surface et les titulaires axiaux (`Clinton Mata`, `Tyler Morton`), l'équipe garde la possession mais peine à convertir en grosses occasions (`1` grosse occasion contre Lillestrøm, `1` contre Monaco, `0.77` attendu hors penalty en `4` titularisations de `Khalis Merah`).

@@ -1,6 +1,6 @@
 # Bailey Peacock-Farrell — Joueur
 
-- **Contexte actuel** : `Blackpool` (`League One`, `2026/2027`), poste : **gardien de but** *(mis à jour le `2026-12-01`)*
+- **Contexte actuel** : Blackpool · League One · Gardien de but *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Gardien de gros arrêts sur une équipe qui concède** : `+0,80`, `+1,96`, `+0,26`, `-0,60` buts évités sur la fenêtre du pack, soit environ `+2,4` cumulés, avec un grand match contre Leicester (`+1,96`).

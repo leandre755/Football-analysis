@@ -1,6 +1,12 @@
 # Sam Allison — Arbitre
 
-- **Contexte actuel** : Championship *(mis à jour le `2026-12-04`)*
+- **Contexte actuel** : Championship *(mis à jour le `2026-12-06`)*
+
+## Traits durables observés
+- **Profil chiffré relevé avant le `04/12/2026`** (fiche d'avant-match) : `43` matchs, `3,33` cartons jaunes par match, `1` rouge, `2` penalties.
+
+## Tendances temporaires (à re-vérifier avant chaque match)
+- Aucune tendance établie : un seul match observé.
 
 ## Journal des matchs marquants
 - **`04/12/2026` — Sheffield United `1 - 1` West Ham United (après match)** : jaunes `2 - 4`, fautes `11 - 15`, expulsions `1` (rouge direct à `Tanganga`, `70e`, pour comportement violent face à `Castellanos`, décision contestée par `Wilder`), penalties tirés `0` (domicile - extérieur). Un seul jaune avant la pause (`Engels`, `45e+2`). Sans arbitrage vidéo, deux buts contestés validés : hors-jeu probable de `Bamford` (`12e`), main probable de `Souček` (`55e`).

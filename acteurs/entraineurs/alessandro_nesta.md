@@ -1,6 +1,6 @@
 # Alessandro Nesta — Entraîneur
 
-- **Contexte actuel** : Avellino, Serie B ITA *(mis à jour le `2026-11-30`)*
+- **Contexte actuel** : Avellino, Serie B ITA *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Bloc pragmatique + transitions rapides** (`Piste 25`) : construit sur une structure disciplinée puis accélère vers ses deux attaquants de référence (`Cheddira`, `Russo`) — jamais de recherche du `0 - 0` stérile en déplacement.

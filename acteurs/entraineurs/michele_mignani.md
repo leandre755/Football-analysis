@@ -1,6 +1,6 @@
 # Michele Mignani — Entraîneur
 
-- **Contexte actuel** : Catanzaro, Serie B ITA *(mis à jour le `2026-11-30`)*
+- **Contexte actuel** : Catanzaro, Serie B ITA *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Verticalité et banc efficace** (`Piste 25`) : a rendu à Catanzaro une capacité à faire la différence depuis la touche (`Mosti`, `Buso`, `Pecorino` marquants depuis le banc).

@@ -1,6 +1,6 @@
 # Patrick Sequeira — Joueur
 
-- **Contexte actuel** : Casa Pia AC · Liga Portugal · Gardien de but *(mis à jour le `2026-12-01`)*
+- **Contexte actuel** : Casa Pia AC · Liga Portugal · Gardien de but *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Gardien très sollicité en surrégime récurrent (`Ligne 5`)** : multiplie les arrêts décisifs et maintient Casa Pia à flot sur penalty comme dans le jeu.

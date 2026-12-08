@@ -1,6 +1,6 @@
 # Crewe Alexandra — Équipe
 
-- **Contexte actuel** : League Two (`2026/2027`), entraîneur `Lee Bell`, schémas `4-2-3-1` / `4-1-3-2` *(mis à jour le `2026-12-01`)*
+- **Contexte actuel** : League Two anglaise (`Lee Bell`, `4-3-1-2` attendu), `9e` avec `27` points *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Entame très lente à domicile** : `1` but marqué pour `5` encaissés en `1re` mi-temps sur `5` réceptions, puis `7 : 4` après le repos ; il renverse presque tout en seconde période.

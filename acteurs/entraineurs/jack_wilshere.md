@@ -1,6 +1,6 @@
 # Jack Wilshere — Entraîneur
 
-- **Contexte actuel** : `Luton Town` (`League One`, `2026/2027`, en poste sur `>= 16` matchs) *(mis à jour le `2026-12-01`)*
+- **Contexte actuel** : `Luton Town` (`League One`, `2026/2027`, en poste sur `>= 16` matchs) *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - Jeu offensif assumé en `4-1-4-1`, très régulier à l'extérieur (`8/8` déplacements en marquant).

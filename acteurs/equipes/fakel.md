@@ -1,6 +1,6 @@
 # Fakel Voronezh — Équipe
 
-- **Contexte actuel** : Premier League russe (`Khasanbi Bidzhiev`, `5-3-2`) *(mis à jour le `2026-11-29`)*
+- **Contexte actuel** : Premier League russe (`Khasanbi Bidzhiev`, `5-3-2`) *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Bloc bas impuissant à domicile et effondrement en `2e` mi-temps** : `0` victoire en `8` réceptions (`0 - 3 - 5`, `4 : 13`, `62 %` sans marquer), avec seulement `1` but inscrit pour `8` encaissés après la pause chez lui (`1 : 8`).

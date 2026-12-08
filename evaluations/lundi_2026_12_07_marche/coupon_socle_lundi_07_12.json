@@ -1,0 +1,65 @@
+{
+  "coupon_type": "Coupon socle",
+  "bet_type": "combine",
+  "created_at_utc": "2026-12-07T17:32:00Z",
+  "theme": "light",
+  "sort_by_probability": true,
+  "bets": [
+    {
+      "sport_competition": "Football · Danemark. Superligaen",
+      "league_badge": "Superligaen",
+      "kickoff_utc": "07.12.2026 (18:00)",
+      "home_team": "Viborg",
+      "away_team": "Sønderjyske",
+      "home_logo": "fotmob:9939",
+      "away_logo": "fotmob:8487",
+      "selection_label": "1X2 : V1 (Victoire Viborg)",
+      "selection_subtitle": "Temps réglementaire",
+      "odd": 1.40,
+      "note_b": 7.0,
+      "status": "accepte"
+    },
+    {
+      "sport_competition": "Football · Écosse. Premiership",
+      "league_badge": "Premiership",
+      "kickoff_utc": "07.12.2026 (20:00)",
+      "home_team": "Hibernian",
+      "away_team": "Rangers",
+      "home_logo": "fotmob:10251",
+      "away_logo": "fotmob:8548",
+      "selection_label": "1X2 : V2 (Victoire Rangers)",
+      "selection_subtitle": "Temps réglementaire",
+      "odd": 1.553,
+      "note_b": 7.0,
+      "status": "accepte"
+    },
+    {
+      "sport_competition": "Football · Pologne. Ekstraklasa",
+      "league_badge": "Ekstraklasa",
+      "kickoff_utc": "07.12.2026 (18:00)",
+      "home_team": "Wisła Płock",
+      "away_team": "Śląsk Wrocław",
+      "home_logo": "fotmob:8243",
+      "away_logo": "fotmob:8025",
+      "selection_label": "Les deux équipes marquent : Oui",
+      "selection_subtitle": "Temps réglementaire",
+      "odd": 1.63,
+      "note_b": 6.5,
+      "status": "accepte"
+    },
+    {
+      "sport_competition": "Football · Italie. Serie A",
+      "league_badge": "Serie A",
+      "kickoff_utc": "07.12.2026 (19:45)",
+      "home_team": "Fiorentina",
+      "away_team": "Cagliari",
+      "home_logo": "fotmob:8535",
+      "away_logo": "fotmob:8529",
+      "selection_label": "Les deux équipes marquent : Oui",
+      "selection_subtitle": "Temps réglementaire",
+      "odd": 1.73,
+      "note_b": 6.5,
+      "status": "accepte"
+    }
+  ]
+}

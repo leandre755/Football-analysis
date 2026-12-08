@@ -1,6 +1,6 @@
 # Elia Caprile — Joueur
 
-- **Contexte actuel** : Cagliari · Serie A · Gardien de but *(mis à jour le `2026-11-29`)*
+- **Contexte actuel** : Cagliari · Serie A · Gardien de but *(mis à jour le `2026-12-07`)*
 
 ## Traits durables observés
 - **Gardien à haut volume d'arrêts dans un bloc bas** : régulièrement sollicité dans sa surface et capable de pics d'arrêts spectaculaires à domicile.

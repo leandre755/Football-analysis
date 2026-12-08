@@ -1,0 +1,20 @@
+# Fiche 1 : Top Rated (Joueurs les mieux notés de la saison)
+
+**Championnat** : [Super League](https://www.fotmob.com) · Double-Aveugle (`0` cote)
+**Périmètre ciblé (`2` équipes · `35` joueurs)** : [Basel](https://www.xgstat.com/teams/basel/squad) · [Servette](https://www.xgstat.com/teams/servette/squad)
+**Fenêtre** : `Over this season` · *Qui sont les joueurs les plus performants cette saison ?*
+
+Classe les joueurs du périmètre sélectionné ayant obtenu la meilleure note moyenne sur la saison. Les barres **Rating form** montrent les 5 derniers matchs, tandis que **xGI**, **G+A** et **Δ** mesurent la contribution offensive cumulée.
+
+## Tableau récapitulatif des 8 joueurs
+
+| # | Joueur | Club | Poste | Note | Rating form | xGI | G+A | Δ |
+|---:|---|---|---|---:|---|---:|---:|---:|
+| `1` | [Marco Burch](https://www.xgstat.com/players/marco-burch) | Servette (`SER`) | CB | `7.9` | `7.9 → 7.2 → 8.4 → 8.1 → 7.6` | `0.5` | `1` | `+0.5` |
+| `2` | [Téo Allix](https://www.xgstat.com/players/teo-allix) | Servette (`SER`) | RB,CB | `7.5` | `6.0 → 6.0 → 7.5 → 0.0 → 0.0` | `0.0` | `0` | `-` |
+| `3` | [Kingstone Mutandwa](https://www.xgstat.com/players/kingstone-mutandwa) | Servette (`SER`) | ST | `7.5` | `8.1 → 8.2 → 6.1 → 0.0 → 0.0` | `1.6` | `2` | `+0.4` |
+| `4` | [Pedro Naressi](https://www.xgstat.com/players/pedro-naressi) | Servette (`SER`) | CDM,CM | `7.4` | `7.6 → 6.9 → 8.1 → 6.7 → 7.3` | `0.4` | `1` | `+0.6` |
+| `5` | [Steve Rouiller](https://www.xgstat.com/players/steve-rouiller) | Servette (`SER`) | CB | `7.3` | `8.3 → 7.5 → 7.6 → 6.8 → 7.1` | `0.4` | `1` | `+0.6` |
+| `6` | [Bradley Mazikou](https://www.xgstat.com/players/bradley-mazikou) | Servette (`SER`) | LB,CB,RB | `7.3` | `7.1 → 8.2 → 7.2 → 6.7 → 0.0` | `0.2` | `0` | `−0.2` |
+| `7` | [Akpe Victory](https://www.xgstat.com/players/akpe-victory) | Basel (`BAS`) | CB | `7.2` | `7.9 → 6.9 → 6.8 → 7.1 → 7.2` | `1.0` | `0` | `−1.0` |
+| `8` | [Léo Besson](https://www.xgstat.com/players/leo-besson) | Servette (`SER`) | GK | `7.2` | `7.7 → 6.7 → 0.0 → 0.0 → 0.0` | `0.0` | `0` | `-` |

@@ -1,6 +1,6 @@
 # Blackpool — Équipe
 
-- **Contexte actuel** : League One (`2026/2027`), entraîneur intérimaire `Steve Thompson`, schémas `4-1-3-2` / `4-4-2` *(mis à jour le `2026-12-01`)*
+- **Contexte actuel** : League One (`2026/2027`), nouvel entraîneur `Travis Binnion` (nommé les `04–05/12`, après l'intérim de `Steve Thompson`), schémas `4-1-3-2` / `4-4-2` *(mis à jour le `2026-12-06`)*
 
 ## Traits durables observés
 - **Réceptions animées et forte dépendance aux ballons arrêtés** : avait marqué dans `8/8` réceptions avant le `01/12` (série stoppée à `0 - 2` contre Luton sans `Jerry Yates`), `35,7 %` des buts marqués et encaissés chez soi avant le `01/12` naissaient sur coups de pied arrêtés, tout en concédant un fort volume d'occasions (`4,9` corners obtenus pour `6,2` concédés avant le `01/12`).

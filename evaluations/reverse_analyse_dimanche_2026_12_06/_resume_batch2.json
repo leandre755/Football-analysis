@@ -1,0 +1,462 @@
+{
+  "batch": 2,
+  "matchs": [
+    {
+      "num": "11",
+      "fichier_reverse": "11_reverse_salisbury_vs_blackpool.md",
+      "event": "Blackpool marque au moins un but",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "0 - 1",
+      "mt_exact": false,
+      "fin_annonce": "1 - 2",
+      "fin_reelle": "0 - 3",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / V2",
+      "mt_fin_reel": "V2 / V2",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / V2",
+      "halves_reelles": "V2 / V2",
+      "halves_ok": false,
+      "note_b": 7.0,
+      "causes": [
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "16",
+        "21b",
+        "22",
+        "24",
+        "29"
+      ],
+      "lecon": "Un écart de trois étages pèse aussi sur la mi-temps : on ne renverse pas le favori au final en gardant le 0-0 de la même boussole, et une série de buts tous en 2e MT est une habitude, pas un mécanisme.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Salisbury",
+          "fait": "06/12/2026, FA Cup : 17 tirs et 1,46 xG à domicile contre Blackpool (D3) mais 0 but ; volume amateur stérile contre un gardien professionnel."
+        },
+        {
+          "type": "joueur",
+          "nom": "Bailey Peacock-Farrell",
+          "fait": "06/12/2026 : titulaire en FA Cup à Salisbury, 5 tirs cadrés stoppés, cage inviolée (0-3)."
+        },
+        {
+          "type": "entraineur",
+          "nom": "Travis Binnion",
+          "fait": "06/12/2026 : premier match de coupe comme entraîneur de Blackpool, victoire 3-0 à Salisbury avec Casey et Yates titulaires."
+        }
+      ]
+    },
+    {
+      "num": "12",
+      "fichier_reverse": "12_reverse_afc_fylde_vs_luton.md",
+      "event": "Luton marque avant la pause",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 1",
+      "mt_reel": "1 - 2",
+      "mt_exact": false,
+      "fin_annonce": "0 - 2",
+      "fin_reelle": "2 - 4",
+      "fin_exact": false,
+      "mt_fin_annonce": "V2 / V2",
+      "mt_fin_reel": "V2 / V2",
+      "mt_fin_ok": true,
+      "halves_annonce": "V2 / V2",
+      "halves_reelles": "V2 / V2",
+      "halves_ok": true,
+      "note_b": 6.0,
+      "causes": [
+        "2",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "16",
+        "19",
+        "21b",
+        "26"
+      ],
+      "lecon": "En coupe, une composition « probable » n'est pas une composition : cinq changements suffisent à faire tomber le clean sheet et la gestion ; et un plancher à 0 sur deux matchs muets est une habitude, pas un mécanisme.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "AFC Fylde",
+          "fait": "06/12/2026 : 2 buts, 5 grosses occasions et 1,78 xG contre Luton (D3) en FA Cup, malgré la 5e division."
+        },
+        {
+          "type": "entraineur",
+          "nom": "Jack Wilshere",
+          "fait": "06/12/2026 : rotation de 5 titulaires en FA Cup (Keeley, Ashby, Odoffin, Donley, Marshall) et victoire 4-2 à Fylde."
+        },
+        {
+          "type": "joueur",
+          "nom": "Jordan Clark",
+          "fait": "06/12/2026 : but à la 11e à Fylde, le plus rapide du match."
+        }
+      ]
+    },
+    {
+      "num": "13",
+      "fichier_reverse": "13_reverse_crewe_vs_plymouth.md",
+      "event": "Crewe Alexandra marque au moins un but",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 1",
+      "mt_reel": "1 - 0",
+      "mt_exact": false,
+      "fin_annonce": "1 - 1",
+      "fin_reelle": "3 - 2",
+      "fin_exact": false,
+      "mt_fin_annonce": "V2 / X ou V2 / V1",
+      "mt_fin_reel": "V1 / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "V2 / V1",
+      "halves_reelles": "V1 / X",
+      "halves_ok": false,
+      "note_b": 7.5,
+      "causes": [
+        "7",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "26",
+        "29",
+        "31",
+        "34"
+      ],
+      "lecon": "Un gardien annoncé n'est pas le gardien qui joue : relire l'alerte sur la feuille officielle. Et 35 tirs pour 2 buts ne gagnent pas une coupe quand deux rouges cassent la fin de match.",
+      "acteurs": [
+        {
+          "type": "joueur",
+          "nom": "Matús Holícek",
+          "fait": "06/12/2026 : égalisation à la 85e contre Plymouth, puis Crewe gagne 3-2 en prolongation."
+        },
+        {
+          "type": "equipe",
+          "nom": "Plymouth Argyle",
+          "fait": "06/12/2026 : 35 tirs, 17 corners et 2 rouges (Ibrahim 90+7, Oseni 120+2) pour une défaite 2-3 après prolongation à Crewe."
+        },
+        {
+          "type": "joueur",
+          "nom": "James Storer",
+          "fait": "06/12/2026 : gardien titulaire de coupe à Crewe (3 buts encaissés) alors que Murphy Cooper était annoncé."
+        }
+      ]
+    },
+    {
+      "num": "14",
+      "fichier_reverse": "14_reverse_plymouth_parkway_vs_barnet.md",
+      "event": "Barnet gagne le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": true,
+      "fin_annonce": "0 - 2",
+      "fin_reelle": "0 - 1",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / V2",
+      "mt_fin_reel": "X / V2",
+      "mt_fin_ok": true,
+      "halves_annonce": "X / V2",
+      "halves_reelles": "X / V2",
+      "halves_ok": true,
+      "note_b": 7.5,
+      "causes": [
+        "3"
+      ],
+      "pistes_trompeuses": [
+        "26"
+      ],
+      "lecon": "La domination se mesure en occasions, pas en buts : 3,11 xG et 20 corners pour 1 but à la 112e ; contre un bloc amateur, la variante 0-1 est souvent le scénario central.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Barnet",
+          "fait": "06/12/2026 : 30 tirs, 20 corners et 3,11 xG contre Plymouth Parkway mais un seul but (112e) en FA Cup."
+        },
+        {
+          "type": "joueur",
+          "nom": "Charlie Lakin",
+          "fait": "06/12/2026 : but de la victoire 0-1 à la 112e à Plymouth Parkway."
+        },
+        {
+          "type": "equipe",
+          "nom": "Plymouth Parkway",
+          "fait": "06/12/2026 : 0 tir cadré, 0,19 xG, 25% de possession mais 0-0 tenu 90 minutes contre Barnet (D4)."
+        }
+      ]
+    },
+    {
+      "num": "17",
+      "fichier_reverse": "17_reverse_sydney_fc_vs_melbourne_victory.md",
+      "event": "Sydney FC marque en 2e mi-temps",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "0 - 2",
+      "mt_exact": false,
+      "fin_annonce": "1 - 1",
+      "fin_reelle": "2 - 2",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / X",
+      "mt_fin_reel": "V2 / X",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / X",
+      "halves_reelles": "V2 / V1",
+      "halves_ok": false,
+      "note_b": 6.8,
+      "causes": [
+        "13",
+        "18"
+      ],
+      "pistes_trompeuses": [
+        "21b"
+      ],
+      "lecon": "Quand deux paragraphes de la fiche contredisent le score choisi, c'est le score qui doit céder : le 0-0 à la pause a survécu malgré l'« embuscade » annoncée. Et une régression de surrégime n'est pas un mécanisme daté.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Sydney FC",
+          "fait": "06/12/2026 : revenue de 0-2 à 2-2 contre Melbourne Victory avec deux buts à 90+1 et 90+4 ; 69% de possession mais 0,74 xG."
+        },
+        {
+          "type": "equipe",
+          "nom": "Melbourne Victory",
+          "fait": "06/12/2026 : 0-2 à la pause à Sydney sur 0,31 xG, puis rejoint 2-2 ; ne tient toujours pas ses avances."
+        },
+        {
+          "type": "joueur",
+          "nom": "Guillermo May",
+          "fait": "06/12/2026 : but à la 39e à Sydney."
+        }
+      ]
+    },
+    {
+      "num": "18",
+      "fichier_reverse": "18_reverse_ried_vs_wsg_tirol.md",
+      "event": "les deux équipes marquent",
+      "event_verdict": "Réussite",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "1 - 1",
+      "mt_exact": false,
+      "fin_annonce": "2 - 1",
+      "fin_reelle": "4 - 2",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "X / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "V1 / X ou V1 / V1",
+      "halves_reelles": "X / V1",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "8",
+        "9"
+      ],
+      "pistes_trompeuses": [
+        "19"
+      ],
+      "lecon": "Un plafond de buts ne tient pas quand le gardien adverse est annoncé en régression : la régression fait justement sauter le plafond ; et un score MT jamais observé chez soi ne se retient pas par confort.",
+      "acteurs": [
+        {
+          "type": "joueur",
+          "nom": "Salko Hamzić",
+          "fait": "06/12/2026 : 4 buts encaissés à Ried après +1,77 buts évités annoncés : régression du surrégime."
+        },
+        {
+          "type": "equipe",
+          "nom": "Ried",
+          "fait": "06/12/2026 : 4-2 contre WSG Tirol avec trois buts entre la 61e et la 67e ; 2,02 xG, 2,98 xGOT."
+        },
+        {
+          "type": "joueur",
+          "nom": "Isaac Kiese Thelin",
+          "fait": "06/12/2026 : but à la 32e à domicile contre WSG."
+        }
+      ]
+    },
+    {
+      "num": "19",
+      "fichier_reverse": "19_reverse_wolfsberger_ac_vs_austria_lustenau.md",
+      "event": "au moins 3 buts dans le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "2 - 1",
+      "mt_exact": false,
+      "fin_annonce": "2 - 1",
+      "fin_reelle": "5 - 1",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "V1 / V1",
+      "mt_fin_ok": true,
+      "halves_annonce": "V1 / X ou V1 / V1",
+      "halves_reelles": "V1 / V1",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "7",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "21b",
+        "29",
+        "34"
+      ],
+      "lecon": "Un plafond « jamais deux buts chez lui » tombe quand l'adversaire est réduit à dix ; et la surperformance de finition change de camp : un gardien en surrégime n'est pas un mur garanti.",
+      "acteurs": [
+        {
+          "type": "joueur",
+          "nom": "Donis Avdijaj",
+          "fait": "06/12/2026 : doublé (27e, 46e) pour le WAC contre Lustenau (5-1)."
+        },
+        {
+          "type": "joueur",
+          "nom": "Niklas Ramsbacher",
+          "fait": "06/12/2026 : doublé (84e, 90+2) contre Lustenau."
+        },
+        {
+          "type": "joueur",
+          "nom": "Seydou Diarra",
+          "fait": "06/12/2026 : rouge à la 37e à 1-1 à Wolfsberg ; Lustenau s'effondre 1-5."
+        }
+      ]
+    },
+    {
+      "num": "20",
+      "fichier_reverse": "20_reverse_sturm_graz_vs_austria_wien.md",
+      "event": "au moins 3 buts dans le match",
+      "event_verdict": "Échec",
+      "mt_annonce": "1 - 1",
+      "mt_reel": "0 - 0",
+      "mt_exact": false,
+      "fin_annonce": "2 - 1",
+      "fin_reelle": "1 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / V1 ou V1 / V1",
+      "mt_fin_reel": "X / V1",
+      "mt_fin_ok": true,
+      "halves_annonce": "X / V1 ou V1 / V1",
+      "halves_reelles": "X / V1",
+      "halves_ok": true,
+      "note_b": 6.5,
+      "causes": [
+        "3",
+        "19"
+      ],
+      "pistes_trompeuses": [
+        "1",
+        "13",
+        "24"
+      ],
+      "lecon": "Deux séries de cages inviolées à zéro ne fabriquent pas des buts ; et une moyenne gonflée par un 6-1 doit être écartée partout, y compris du résumé.",
+      "acteurs": [
+        {
+          "type": "equipe",
+          "nom": "Sturm Graz",
+          "fait": "06/12/2026 : 19 tirs mais 4 cadrés et 1,80 xG pour un 1-0 contre Austria Wien ; but de Diakité à la 75e."
+        },
+        {
+          "type": "equipe",
+          "nom": "Austria Wien",
+          "fait": "06/12/2026 : 1 seul tir cadré et 0 tir en 1re MT à Graz (défaite 0-1)."
+        },
+        {
+          "type": "joueur",
+          "nom": "Oumar Diakité",
+          "fait": "06/12/2026 : but à la 75e contre Austria Wien."
+        }
+      ]
+    },
+    {
+      "num": "21",
+      "fichier_reverse": "21_reverse_bucaramanga_vs_millonarios.md",
+      "event": "moins de 3 buts dans le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": true,
+      "fin_annonce": "1 - 1",
+      "fin_reelle": "1 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / X ou V1 / X",
+      "mt_fin_reel": "X / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / X ou V1 / X",
+      "halves_reelles": "X / V1",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "18"
+      ],
+      "pistes_trompeuses": [
+        "2",
+        "19"
+      ],
+      "lecon": "Le score le plus probable de la boussole n'est pas une lecture : 1-1 masquait un attaquant local efficace et un visiteur muet dehors ; et un gardien en déficit n'est pas une garantie de buts encaissés.",
+      "acteurs": [
+        {
+          "type": "joueur",
+          "nom": "Cristopher Fiermarín",
+          "fait": "06/12/2026 : cage inviolée contre Millonarios (1-0) après -3,63 buts évités annoncés : un soir inverse le bilan."
+        },
+        {
+          "type": "joueur",
+          "nom": "Javier Burrai",
+          "fait": "06/12/2026 : 1 but encaissé à Bucaramanga malgré +1,66 annoncé."
+        },
+        {
+          "type": "joueur",
+          "nom": "Luciano Pons",
+          "fait": "06/12/2026 : but à la 50e, seul but du match contre Millonarios."
+        }
+      ]
+    },
+    {
+      "num": "22",
+      "fichier_reverse": "22_reverse_deportivo_cali_vs_america_de_cali.md",
+      "event": "l'América de Cali ne perd pas",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "2 - 1",
+      "mt_exact": false,
+      "fin_annonce": "0 - 0",
+      "fin_reelle": "2 - 2",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / X",
+      "mt_fin_reel": "V1 / X",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / X puis X / V2",
+      "halves_reelles": "V1 / V2",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": [
+        "7",
+        "13",
+        "18"
+      ],
+      "pistes_trompeuses": [
+        "1",
+        "24",
+        "29"
+      ],
+      "lecon": "Un 0-0 à la pause ne se choisit pas quand la fiche écrit que le receveur marque tôt chez lui ; et une série par mi-temps doit être appliquée à la bonne mi-temps.",
+      "acteurs": [
+        {
+          "type": "joueur",
+          "nom": "Rafael Carrascal",
+          "fait": "06/12/2026 : second jaune à la 43e à Cali ; l'América tient 2-2 à dix."
+        },
+        {
+          "type": "joueur",
+          "nom": "Adrián Ramos",
+          "fait": "06/12/2026 : égalisation à la 54e à Cali (2-2)."
+        },
+        {
+          "type": "equipe",
+          "nom": "América de Cali",
+          "fait": "06/12/2026 : 2-2 à Cali avec 36% de possession et un rouge ; invaincue sur les 2 H2H de la saison."
+        }
+      ]
+    }
+  ]
+}
