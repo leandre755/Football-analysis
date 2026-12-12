@@ -68,7 +68,7 @@ Une série de mi-temps (« `13` buts sur `18` en seconde période ») ne dit pas
 | Ligne 1 | À affiner | Arsenal n'a pas tenu son domicile (`2 - 4`) malgré `4` marqués à `1` encaissé avant le match ; le Real a marqué `4` dehors. |
 | Ligne 2 | À affiner | La série madrilène continue (`4` buts), mais la panne de finition d'Arsenal ne s'est pas vue en première période (`2` buts sur `3` cadrés). |
 | Ligne 4 | À affiner | Le premier vrai déplacement du Real (`top 20`) se solde par `4` buts marqués : la correction sur son bilan était trop prudente dans le sens inverse. |
-| Ligne 5 | Juste | Aucun gardien en état de grâce : `Courtois` concède `2` buts sur `3` cadrés, `Raya` `4` sur `6` cadrés en première période. |
+| Ligne 5 | Juste | Aucun gardien en état de grâce : `Courtois` concède `2` buts sur `3` cadrés, `Raya` `4` sur `5` tirs cadrés en première période. |
 | Ligne 6 | À affiner | Les absences annoncées sont réelles (`Saka`, `Zubimendi`), mais le onze réel diffère : `Hincapié` et `Tzolis` titulaires, `Eze` et `Havertz` sur le banc sans entrer ; `Diomande` titulaire au Real. |
 | Ligne 7 | À affiner | Corners `9 - 4` : l'avantage Arsenal à domicile indicatif est net, mais obtenu surtout après la pause (`6 - 1`) quand il courait après le score. |
 | Piste 11 | À affiner | Arsenal a gaspillé en seconde période (`10` tirs, `0` cadré), mais converti en première (`2` buts sur `3` cadrés). |

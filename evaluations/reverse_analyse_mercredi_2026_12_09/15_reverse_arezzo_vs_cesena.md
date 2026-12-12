@@ -38,8 +38,8 @@
 
 ### 3.2 Ce qui a tenu
 
-- **L'événement « plus de `1,5` buts »** : trois buts dès la `35e` puis le but de la `89e` — le total dépasse le seuil porté par les deux défenses qui concèdent et les deux gardiens en surrégime annoncés. La fréquence de départ (`≈72 %`) et les causes du jour se sont retrouvées.
-- **La fragilité défensive aretine en première période** : Arezzo, qui encaissait `11` buts en `7` réceptions, concède bien le premier but ; mais il marque aussi deux fois, ce que la fiche réservait au scénario `1 - 0` en variante.
+- **L'événement « plus de `1,5` buts »** : deux buts à la `35e` (`29e` et `35e`) puis le but de la `89e` — le total dépasse le seuil porté par les deux défenses qui concèdent et les deux gardiens en surrégime annoncés. La fréquence de départ (`≈72 %`) et les causes du jour se sont retrouvées.
+- **La fragilité défensive aretine en première période** : Arezzo, qui encaissait `11` buts en `7` réceptions, concède bien le premier but ; mais il marque aussi deux fois, alors que la fiche ne réservait qu'un seul but aretin dans sa variante `1 - 0` (« `1 - 0` Arezzo seulement si Cesena reste sur ses `2` blanchissages extérieurs et que `Nunziante` tient »).
 - **Le banc d'impact aretin** : le but de la `89e` par l'entrant `Olivieri` est exactement le type d'événement que la `Ligne 6` devait lire — la fiche citait `Olivieri` sur le banc attendu sans le retenir comme levier.
 
 ### 3.3 Pourquoi `2 - 1` pour Arezzo et pas `1 - 2` pour Cesena
@@ -51,7 +51,7 @@
 
 ### 3.4 Hasard ou lisible avant le match ?
 
-- **Lisible** : la première période ouverte (deux défenses qui concèdent, deux attaques qui créent au moins une grosse occasion par match), la faiblesse de conversion des deux côtés en première période (`4` grosses occasions manquées aretines rien qu'avant la pause), et la présence d'`Olivieri` sur le banc aretin étaient tous dans les données avant le coup d'envoi.
+- **Lisible** : la première période ouverte (deux défenses qui concèdent), et la présence d'`Olivieri` sur le banc aretin étaient dans les données avant le coup d'envoi.
 - **Hasard** : le but de la `89e` par un entrant de la `83e`, et le choix de `Seculin` plutôt que `Nunziante` dans les buts aretins — la fiche ne pouvait pas savoir avant la feuille officielle quel gardien jouerait, mais elle aurait dû écrire que toute sa lecture `Ligne 5` dépendait de `Nunziante` titulaire.
 
 ## 4. Ce que la note aurait dû dire

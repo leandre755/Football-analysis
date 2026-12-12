@@ -21,7 +21,7 @@
 
 - **Buts** : `24'` Reeco Hackett (Lincoln, situation `ThrowInSetPiece` au brut) ; `44'` Freddie Draper (Lincoln, situation `SetPiece` au brut).
 - **Occasions (domicile - extérieur)** : buts attendus `1,21 - 0,58` (`1re` MT `0,47 - 0,30`, `2e` MT `0,74 - 0,28`), tirs `15 - 12` dont cadrés `8 - 3`, grosses occasions `3 - 0`, ballons touchés dans la surface adverse `22 - 13`, possession `35 % - 65 %`. Création : Stoke a eu le ballon (`65 %`) mais n'a produit aucune grosse occasion sur tout le match (`0,19` but attendu cadré) ; Lincoln, avec `35 %` de possession, a produit `3` grosses occasions et `8` tirs cadrés. Conversion : avant la pause, Lincoln compte `2` grosses occasions dont `1` manquée, donc `1` seule convertie au compteur des grosses occasions sur la période — et `1` seule sur ses `3` grosses occasions du match (`2` manquées) ; ses deux buts, en coups de pied arrêtés (`Hackett` en `ThrowInSetPiece`, `Draper` en `SetPiece` au brut), ne sont pas à lire comme deux conversions de grosses occasions en jeu courant ; Stoke n'a converti aucune de ses rares situations, dont `0` grosse occasion.
-- **Corners et discipline** : corners `2 - 9` (`1re` MT `0 - 3`, `2e` MT `2 - 6`), cartons jaunes `1 - 3` (`18'` Bosun Lawal, `55'` Jack McGlynn, `73'` Svante Ingelsson ; `77'` Ben House, `90+1'` Alan Sheehan), rouges `0 - 0`, fautes `9 - 14`.
+- **Corners et discipline** : corners `2 - 9` (`1re` MT `0 - 3`, `2e` MT `2 - 6`), cartons jaunes `1 - 3` (`18'` Bosun Lawal, `55'` Jack McGlynn, `73'` Svante Ingelsson ; `77'` Ben House, `90+1'` Alan Sheehan, entraîneur de Lincoln — le dossier en compte `1` pour le domicile au total, son avertissement en sus), rouges `0 - 0`, fautes `9 - 14`.
 
 ## 2. Composition et lecture d'entraîneur
 
@@ -39,7 +39,7 @@
 ### 3.2 Ce qui a tenu
 
 - **Le déficit de finition de `House`** (`Piste 21b`) : l'attaquant lincolnien en déficit (`0` but sur `0,99` avant le match) n'a pas marqué ; les buts sont venus de `Hackett` (`+0,8` de surperformance annoncé) et de `Draper`.
-- **La lecture du banc lincolnien sur le couloir** : `Hackett`, désigné comme le seul Lincoln en forme de finition, ouvre le score à la `24e` sur un tir classé `ThrowInSetPiece` au brut (`0,158` attendu), et `Draper` marque à la `44e` sur un tir classé `SetPiece` (`0,021`) : ce sont des coups de pied arrêtés, pas des conversions de jeu courant lues comme une forme de finition.
+- **Les deux buteurs lincolniens titulaires** : `Hackett`, désigné comme le seul Lincoln en forme de finition, ouvre le score à la `24e` sur un tir classé `ThrowInSetPiece` au brut (`0,158` attendu), et `Draper` marque à la `44e` sur un tir classé `SetPiece` (`0,021`) : ce sont des coups de pied arrêtés, pas des conversions de jeu courant lues comme une forme de finition.
 
 ### 3.3 Pourquoi `2 - 0` pour Lincoln et pas `1 - 2` pour Stoke
 
@@ -77,9 +77,9 @@ Quand un nouvel entraîneur est nommé quatre jours avant le match, les séries 
 | Piste 21b | Trompeur | `Hirst` (`+2,0`) ne marque pas et sort à la `61e` ; les buts viennent de `Hackett` (`+0,8`, juste sur ce point) et de `Draper`, cité parmi les finisseurs lincolniens en déficit avant le match. |
 | Piste 29 | Trompeur | Le refus du `0 - 0` à la pause au motif que Stoke marque tôt (`6/9`) et que Lincoln cède tôt (`6/9`) est démenti : pause à `2 - 0` pour le receveur. |
 | Piste 32 | Trompeur | Le croisement « couloir droit fort de Stoke contre couloir droit poreux de Lincoln » ne produit aucune grosse occasion stokeoise (`0` sur tout le match). |
-| Piste 34 | Trompeur | Le repère « corners de Lincoln en hausse après la pause si Stoke mène » ne se réalise pas : Stoke ne mène jamais, et ses propres corners montent (`2 - 6` en seconde période) sans danger. |
+| Piste 34 | Trompeur | Piste annoncée en observation pure : la condition « Stoke mène à la pause » ne s'est pas réalisée (Lincoln mène `2 - 0` à la pause), donc la hausse conditionnée des corners de Lincoln n'est pas jugée ; seul le repère total indicatif annoncé (`6 - 5` en faveur de Lincoln) est jugé ici — il est manqué et inversé (corners réels `2 - 9`). |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : Ligne 3 (cloison vérifiée) ; pistes 2, 5, 6, 11, 12, 14, 16, 17, 18, 19 (Lincoln jamais menée : condition non réalisée), 20, 21a, 22, 23, 24, 30, 31, 33 et 36 (sans annonce chiffrée vérifiable ce soir-là, ou simple observation).
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : Ligne 3 (cloison vérifiée) ; pistes 2, 5, 6, 11, 12, 14, 16, 17, 18, 19 (Lincoln jamais menée : condition non réalisée), 20, 21a, 22, 23, 24, 30, 31, 33 et 36 (sans annonce chiffrée vérifiable ce soir-là, ou simple observation) ; piste 8 (allumée faiblement au pré-match, sans annonce vérifiable ce soir-là).
 - **Pistes 25 et 35** : voir la section `2`.
 
 [Muse Ember 1.1 Free — OpenCode]

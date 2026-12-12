@@ -69,9 +69,11 @@ Deux scores exacts ne valent pas un découpage juste : additionner les habitudes
 | Ligne 2 | Juste | L'Atlético continue de marquer (`Grimaldo`) ; le PSV, annoncé en déficit de finition, égalise quand même à la `86e`. |
 | Ligne 4 | Juste | La correction sur les bilans faussés des deux côtés est confirmée par un match fermé à `1 - 1`. |
 | Ligne 5 | À affiner | Les gardiens neutres annoncés n'ont concédé qu'`1` but chacun malgré `2,09` attendu madrilène ; la conversion madrilène est restée en panne (`2` grosses occasions manquées). |
-| Ligne 6 | À affiner | `Hancko`, `Hjulmand` et `David` attendus titulaires sont remplaçants côté Atlético ; `Kostić` remplaçant au PSV. Les entrants du PSV ont pesé sur la fin. |
+| Ligne 6 | À affiner | `Hancko`, `Hjulmand` et `David` attendus titulaires sont remplaçants côté Atlético ; `Kostić` remplaçant au PSV. L'égalisation vient du titulaire `Pepi` (à la `86e`, tir `FastBreak` au brut), sans lien établi au dossier avec les changements des `67e` et `77e`. |
 | Ligne 7 | À affiner | Corners `3 - 4` : l'avantage PSV indicatif ne se voit pas au total. |
 | Piste 5 | Juste | L'Atlético, annoncé en baisse en `2e` MT à `72 h` du `5 - 6`, n'a marqué aucun but après le repos (`0,58` attendu). |
+| Piste 11 | À affiner | Le volume madrilène (`15` tirs, `2,09` attendu) n'a produit aucun but en jeu courant — seul le penalty de `Grimaldo` à la `20e` — pendant que le PSV marque à la `86e` pour `0,86` attendu au total : le volume seul ne lisait pas la conversion. |
+| Piste 12 | À affiner | L'efficacité inverse les étiquettes annoncées : le PSV en sous-performance cumulée (`4` buts sur `~7,2` attendus) convertit à la `86e`, pendant que l'Atlético annoncé normal (`6` sur `6,2`) ne convertit aucune de ses `3` grosses occasions en jeu courant (`2` manquées). |
 | Piste 13 | À affiner | Le `0 - 1` à la pause annoncé se produit, mais la seconde période « plus active » est madrilène en tirs (`8`) sans but, et PSV en buts. |
 | Piste 19 | Juste | Le PSV mené a poussé et égalisé en fin de match (`Pepi` à la `86e`) comme annoncé. |
 | Piste 24 | À affiner | Le `0 - 0` de `1re` MT jugé plausible (`30 %`) tombe à la `20e`, mais la seconde période est restée fermée jusqu'à la `86e`. |

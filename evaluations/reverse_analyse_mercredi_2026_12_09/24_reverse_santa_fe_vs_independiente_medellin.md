@@ -27,7 +27,7 @@
 
 - **Santa Fe (`Pablo Repetto`, `4-4-2`)** : `Andrés Mosquera` ; `Luis Palacios`, `Emanuel Olivera`, `Víctor Moreno`, `Helibelton Palacios` ; `Emerson Rodríguez`, `Daniel Torres`, `Jhojan Torres`, `Omar Fernández` ; `Nahuel Lautaro Bustos`, `Franco Fagúndez`. Écart majeur avec l'attendu : le gardien annoncé est `Weimar Asprilla`, presque non mesuré ; c'est en fait `Andrés Mosquera` qui garde — le gardien que la fiche mesurait à `+1,44` sur ses autres matchs — et il garde sa cage inviolée. `Asprilla` est remplaçant inutilisé. `Fagúndez`, annoncé gaspilleur (`-0,3` sur `17` tirs), débute et ouvre le score à la `54e`. Entrées : `Maximiliano Lovera` pour `Omar Fernández` (`65e`, sorti sur blessure), `Hugo Rodallega` pour `Fagúndez` (`74e`, buteur à `90+1'`), `Christian Mafla` pour `Emerson Rodríguez` (`75e`), `Ewil Murillo` pour `Nahuel Lautaro Bustos` (`84e`).
 - **Independiente Medellín (`Luis Perea`, `4-4-2` réel comme le disait la mémoire acteurs, `4-2-3-1` annoncé par le pack)** : `Eder Chaux` ; `Halam Loboa`, `Joaquín Varela`, `Alfonso Simarra`, `Esneyder Mena` ; `Juan Córdoba`, `Baldomero Perlaza`, `Agustín Martegani`, `Jeison Medina` ; `Juan Quintero`, `Jackson Martínez`. Les suspensions annoncées se confirment : `Luis Escorcia` et `Frank Fabra` sont absents, la défense est bien recomposée. `Chaux`, en surrégime annoncé (`+2,33`), débute et reçoit un carton à la `45e`. Entrées : `John Montaño` pour `Juan Córdoba` (`67e`), `Yony González` pour `Jackson Martínez` (`79e`), `Léider Berrío` pour `Agustín Martegani` (`80e`), `Keiner Klinger` pour `Halam Loboa` (`89e`).
-- **Lecture** : la fiche lisait `Mosquera` comme le gardien de référence et `Asprilla` comme l'inconnu annoncé titulaire. Le soir venu, c'est le gardien connu qui joue : la cage santaféenne tient, et le `0` but visiteur annoncé ne se produit pas.
+- **Lecture** : la fiche lisait `Mosquera` comme le gardien de référence et `Asprilla` comme l'inconnu annoncé titulaire. Le soir venu, c'est le gardien connu qui joue : la cage santaféenne tient, et le but habituel visiteur annoncé ne se produit pas — Medellín finit à `0` but.
 
 ## 3. Pourquoi ça a tenu, pourquoi ça a manqué
 
@@ -58,7 +58,7 @@
 
 ## 4. Ce que la note aurait dû dire
 
-La Note B `7,5 / 10` sur « Santa Fe marque » était bien calibrée : partie d'un but marqué dans `6` de ses `7` réceptions (`14` buts au total) et d'un Medellín encaissant dans `8` de ses `10` déplacements, décotée pour `Chaux` en surrégime et la finition santaféenne irrégulière — exactement les deux faits du match, une première période sans but puis deux buts après. En revanche, le score central a surjoué le but medellinois habituel et le but santaféen avant la pause : avec `Mosquera` gardien connu et `3` grosses occasions annoncées des deux côtés du bilan, un `2 - 0` ou un `1 - 0` santaféen aurait mieux décrit la distribution que le `2 - 1` mécanique inverse de la mi-temps.
+La Note B `7,5 / 10` sur « Santa Fe marque » était bien calibrée : partie d'un but marqué dans `6` de ses `7` réceptions (`14` buts au total) et d'un Medellín encaissant dans `8` de ses `10` déplacements, décotée pour `Chaux` en surrégime et la finition santaféenne irrégulière — exactement les deux faits du match, une première période sans but puis deux buts après. En revanche, le score central a surjoué le but medellinois habituel et le but santaféen avant la pause : avec `Mosquera` gardien connu, un `2 - 0` ou un `1 - 0` santaféen aurait mieux décrit la distribution que le `2 - 1` mécanique inverse de la mi-temps.
 
 ## 5. Leçon
 
@@ -69,11 +69,11 @@ Quand la fiche hésite entre deux gardiens et choisit le moins connu comme titul
 | Repère | Verdict | Ce que le match a montré |
 | :--- | :---: | :--- |
 | Ligne 1 | Juste | Santa Fe confirme sa force à domicile (`2 - 0`, cage inviolée) ; Medellín perd dehors avec `0` but. |
-| Ligne 2 | Juste | Santa Fe enchaîne une `5e` victoire dans sa série sans défaite, qui passe à `7` matchs (dont `5` victoires) ; sur les `6` derniers matchs glissants, il ne compte que `4` victoires ; Medellín retombe après sa victoire contre Nacional. |
+| Ligne 2 | Juste | Santa Fe enchaîne une `5e` victoire dans sa série sans défaite, qui passe à `7` matchs (dont `5` victoires) ; sur les `6` plus récents de cette série, il compte `4` victoires et `2` nuls ; Medellín retombe après sa victoire contre Nacional. |
 | Ligne 5 | À affiner | `Fagúndez`, annoncé en déficit (`-0,3`), marque le premier but ; `Chaux` (`+2,33`) retient une mi-temps puis concède deux fois ; `Mosquera` tient sa cage. |
 | Ligne 6 | Trompeur | Gardien annoncé `Asprilla` : c'est `Mosquera` qui joue. Suspensions medellinoises (`Escorcia`, `Fabra`) bien réelles des deux côtés du bilan. |
 | Ligne 7 | À affiner | Corners `9 - 3` en faveur de Santa Fe, au-dessus de l'équilibre annoncé ; l'essentiel avant la pause (`6 - 2`). |
-| Piste 1 | Juste | La défense medellinaise sans ses latéraux suspendus concède `2,08` attendus et `3` grosses occasions. |
+| Piste 1 | Juste | La défense medellinaise, sans son latéral suspendu `Fabra` ni `Escorcia` suspendu, concède `2,08` attendus et `3` grosses occasions. |
 | Piste 2 | À affiner | Les duels directs fermés (`1 - 0` dans les deux sens cette saison) se confirment à la pause (`0 - 0`), pas au final. |
 | Piste 13 | À affiner | Medellín sprinte d'entame sans créer de grosse occasion ; Santa Fe use avant la pause sans marquer — les profils décrivent la création, pas le timing des buts. |
 | Piste 19 | À affiner | Mené `1 - 0` puis `2 - 0`, Medellín ne réagit pas ; Santa Fe, lui, ne s'ouvre pas après l'avantage. |

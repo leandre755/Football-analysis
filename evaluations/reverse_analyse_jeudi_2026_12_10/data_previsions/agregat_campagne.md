@@ -38,6 +38,7 @@
 - `Piste 34` : `5` matchs · événements `4` réussites / `1` échecs
 - `Piste 29` : `4` matchs · événements `3` réussites / `1` échecs
 - `Piste 13` : `3` matchs · événements `3` réussites / `0` échecs
+- `Piste 23` : `1` matchs · événements `0` réussites / `1` échecs
 - `Piste 32` : `1` matchs · événements `0` réussites / `1` échecs
 - `Piste 24` : `1` matchs · événements `1` réussites / `0` échecs
 - `Piste 7` : `1` matchs · événements `1` réussites / `0` échecs

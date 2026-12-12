@@ -77,7 +77,7 @@ Quand une équipe sort de deux matchs sans marquer, sa fréquence « marque à d
 | Piste 24 | Juste | Le `0 - 0` à la pause, donné plausible à `28 %`, se réalise — et dure jusqu'au bout. |
 | Piste 29 | Trompeur | Entame « verrou frais » lue comme `1 - 0` à la pause parce que Modern marque chez lui : `0 - 0` réel des deux côtés. |
 | Piste 31 | Trompeur | Le déficit du gardien visiteur annoncé comme levier de but local : `Shaaban` termine à cage inviolée. |
-| Piste 34 | À affiner | Rythme corners en seconde période (`2 - 0`) plus faible que l'observation, faute d'urgence des deux côtés. |
+| Piste 34 | Rien à juger | Observation pure en pré-match, sans prédiction ferme à juger ; rythme corners en seconde période (`2 - 0`). |
 
 - **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3 et 4 (cloison, pondération) ; pistes 1, 2, 5, 6, 7, 8, 11, 12, 14, 16, 17, 18, 19, 20, 21a, 22, 23, 25, 30, 32, 33 et 36, qualitatives, sans effet chiffré ou sans onze pour les appliquer.
 - **Pistes 25 et 35** : voir la section `2` (entraîneurs inconnus avant le match ; les hommes réels y sont jugés).

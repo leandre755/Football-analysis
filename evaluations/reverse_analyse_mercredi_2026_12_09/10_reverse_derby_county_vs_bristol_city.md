@@ -74,11 +74,12 @@ Quand le plancher adverse repose sur une série d'encaissements construite contr
 | Ligne 7 | Juste | Corners `8 - 3` pour Derby, avantage dans les deux périodes, comme annoncé. |
 | Piste 1 | À affiner | La défense derbyshire recomposée ne commet aucune des erreurs annoncées (`0` but concédé) ; la défense visiteuse à trois centraux concède les trois buts, sans penalty. |
 | Piste 13 | Trompeur | « Derby cède avant la pause » (`6/9` à domicile) ne se produit pas : Derby mène `1 - 0` à la pause. |
-| Piste 19 | Trompeur | La condition « Derby menée s'effondre » n'est jamais réalisée (Derby mène dès la `19e`) ; annoncée des deux côtés, elle ne se vérifie pas. |
+| Piste 19 | Trompeur | Clause testée annoncée au pré-match : « si Derby mène, Bristol poussera » — Derby mène `1 - 0` à la pause, mais Bristol ne pousse pas en `2e` MT (`0,51` attendu, `0` grosse occasion). La condition « Derby menée s'effondre », elle, n'est jamais réalisée. |
 | Piste 21b | Trompeur | Les buts ne viennent pas des surperformeurs cités (`Brewster`, `Wallace`) mais de `Fraulo`, `Clark` et de l'entrant `Szmodics` ; `Twine` finit sans marquer. |
 | Piste 24 | Trompeur | Le mécanisme du `0 - 0` écarté au motif que les deux gardiens ne peuvent pas tout tenir se vérifie à moitié : Derby garde sa cage, Bristol finit à `0`. |
 | Piste 29 | Trompeur | Le refus du `0 - 0` à la pause au motif que Derby cède tôt (`2/9` pauses vierges) est démenti dans le sens du score : pause à `1 - 0` pour le receveur, pas `0 - 1`. |
 | Piste 32 | À affiner | Bristol a produit ses trois grosses occasions du premier acte, puis plus rien après le repos (`0` en seconde période) ; le dossier et le brut ne donnent ni couloir ni passeur pour ces tirs (`Twine`, `Ballard`, `Yah`, `Tanner`, `Knight`, `Adebayo`), et `Cardines` n'a pris aucun tir du match. |
+| Piste 34 | À affiner | L'avantage corners de Derby est tenu au total (`8 - 3`, `4 - 1` puis `4 - 2`), mais la bascule conditionnée à Bristol menant à la pause ne s'est pas réalisée : Derby menait `1 - 0`, donc la hausse des corners de l'équipe menée n'a pas été testée. |
 
 - **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : Ligne 3 (cloison vérifiée) ; pistes 2, 5, 6, 7, 8, 11, 12, 14, 16, 17, 18, 20, 21a, 22, 23, 30, 31, 33 et 36 (sans annonce chiffrée vérifiable ce soir-là, ou condition de score non réalisée).
 - **Pistes 25 et 35** : voir la section `2`.

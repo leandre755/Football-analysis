@@ -18,22 +18,22 @@
 `V1` : l'équipe à domicile devant ; `X` : égalité ; `V2` : l'équipe visiteuse devant.
 
 - **Buts** : `50'` Emil Riis Jakobsen (Leicester) ; `68'` Conor Chaplin (Leicester).
-- **Occasions (domicile - extérieur)** : buts attendus `1,52 - 0,60` (`1re` MT `0,18 - 0,09`, `2e` MT `1,33 - 0,51`), tirs `11 - 7` dont cadrés `7 - 1`, grosses occasions `1 - 2` dont manquées `0 - 2`, possession `61 % - 39 %`, ballons touchés dans la surface adverse `16 - 17`. La création de première période est quasi nulle des deux côtés (`2` tirs à `1`, `0` cadré). La conversion de seconde période est locale : Leicester marque `2` fois sur `9` tirs, Sheffield ne convertit aucune de ses `2` grosses occasions du match.
+- **Occasions (domicile - extérieur)** : buts attendus `1,52 - 0,60` (`1re` MT `0,18 - 0,09`, `2e` MT `1,33 - 0,51`), tirs `11 - 7` dont cadrés `7 - 1`, grosses occasions `1 - 2` dont manquées `0 - 2`, possession `61 % - 39 %`, ballons touchés dans la surface adverse `16 - 17`. La création de première période est quasi nulle des deux côtés (`2` tirs à `1`, `0` cadré). La conversion de seconde période est locale : Leicester marque `2` fois sur `9` tirs, dont le but de `Chaplin` à la `68e` classé `FromCorner` au dossier/brut (l'action au-delà de l'origine du corner — passeur, couloir, déroulé — n'y est pas décrite et reste non tranchée), Sheffield ne convertit aucune de ses `2` grosses occasions du match.
 - **Corners et discipline** : corners `3 - 3` (`1re` MT `0 - 0`, `2e` MT `3 - 3`), cartons jaunes `3 - 1`, rouges `0 - 0`, fautes `18 - 6`.
 
 ## 2. Composition et lecture d'entraîneur
 
 - **Leicester (`Russell Martin`, `3-4-2-1`)** : onze très différent du onze probable du pack. `Harry Souttar` débute alors qu'il était absent du groupe annoncé, `Will Alves` débute alors qu'il était prévu sur le banc, et `Luke Thomas` ne figure ni dans le onze ni sur le banc du dossier. `Alex McCarthy`, `Warren O'Hora`, `John Lundstram` et `Emil Riis Jakobsen` sont bien titulaires. Le premier remplacement local n'arrive qu'à la `78e` (`Olabade Aluko`, sorti sur blessure, remplacé par `Memeh Caleb Okoli`), après les deux buts ; `Conor Chaplin` sort à la `85e`, `Will Alves` à la `90+1e`.
-- **Sheffield Wednesday (`Dave Challinor`, `3-4-3`)** : `Louie Barry` ne figure ni dans le onze ni sur le banc du dossier, alors que la fiche le donnait titulaire probable avec une cheville incertaine à vérifier. `Liam Cooper` et `Di'Shon Bernard` ne débutent pas (`Ricardo Santos` est aligné avec `Gabriel Otegbayo` et `Sil Swinkels`), `Billy Mitchell` est sur le banc et entre à la `81e`, et `Jamal Lowe` débute au lieu d'être la réserve prévue, avant de sortir à la `70e` dans un triple changement avec `Davis Keillor-Dunn` et `Gabriel Otegbayo`.
+- **Sheffield Wednesday (`Dave Challinor`, `3-4-3`)** : `Louie Barry` ne figure ni dans le onze ni sur le banc du dossier, alors que la fiche le donnait titulaire probable avec une cheville incertaine à vérifier. `Liam Cooper` et `Di'Shon Bernard` ne débutent pas (`Ricardo Santos` est aligné avec `Gabriel Otegbayo` et `Sil Swinkels`), `Billy Mitchell` est sur le banc et entre à la `81e`, et `Jamal Lowe` débute au lieu d'être la réserve prévue, avant de sortir à la `70e` dans un quadruple changement visiteur, avec `Davis Keillor-Dunn`, `Gabriel Otegbayo` et `Callum Slattery` remplacés à la même minute.
 - **Lecture d'entraîneur (Piste 35)** : chez Martin, l'entame sécurisée puis l'accélération après la pause se sont vues dans le score (`0 - 0` puis `2 - 0`), mais par les titulaires (`Riis` à la `50e`, `Chaplin` à la `68e`), pas par un banc qui n'entre qu'à la `78e`. Chez Challinor, le plan annoncé reposait sur les transitions rapides de `Barry` et `Keillor-Dunn` : sans `Barry`, et avec `Keillor-Dunn` remplacé à la `70e`, ce plan n'a produit qu'`1` tir cadré sur tout le match.
 
 ## 3. Pourquoi ça a tenu, pourquoi ça a manqué
 
 ### 3.1 Comment le match s'est réellement joué
 
-1. **Une première période fermée malgré l'annonce d'ouverture** : Leicester `2` tirs pour `0,18` but attendu, Sheffield `1` tir pour `0,09`, aucun tir cadré d'aucun côté, aucun corner. Les surfaces sont pourtant visitées (`3` et `4` ballons touchés), mais aucun tir ne sort de cette première période.
-2. **Leicester débloque tôt après la pause** : à la `50e`, `Riis` marque enfin après son long déficit de finition annoncé avant le match ; à la `68e`, `Chaplin` double la mise. La seconde période locale est à `9` tirs dont `7` cadrés pour `1,33` but attendu.
-3. **Sheffield ne convertit pas** : `6` tirs en seconde période, `1` seul cadré, et ses `2` grosses occasions du match (toutes en seconde période) sont manquées. Le triple changement de la `70e` ne change ni le volume cadré ni le score.
+1. **Une première période fermée malgré l'annonce d'ouverture** : Leicester `2` tirs pour `0,18` but attendu, Sheffield `1` tir pour `0,09`, aucun tir cadré d'aucun côté, aucun corner. Les surfaces sont pourtant visitées (`3` et `4` ballons touchés), mais aucun tir cadré ne sort de cette première période (`2` tirs locaux et `1` visiteur au total, `0` cadré des deux côtés, `0` corner).
+2. **Leicester débloque tôt après la pause** : à la `50e`, `Riis` marque enfin après son long déficit de finition annoncé avant le match ; à la `68e`, `Chaplin` double la mise sur une situation `FromCorner` au dossier/brut (l'action au-delà de l'origine du corner n'y est pas décrite et reste non tranchée). La seconde période locale est à `9` tirs dont `7` cadrés pour `1,33` but attendu.
+3. **Sheffield ne convertit pas** : `6` tirs en seconde période, `1` seul cadré, et ses `2` grosses occasions du match (toutes en seconde période) sont manquées. Le quadruple changement de la `70e` ne change ni le volume cadré ni le score.
 
 ### 3.2 Ce qui a tenu
 
@@ -54,7 +54,7 @@
 
 ## 4. Ce que la note aurait dû dire
 
-La Note B `7,3 / 10` pour « au moins un but avant la pause » était trop haute. La fréquence de départ retenue (`72 %`) comptait les matchs où un but tombe avant la pause sur ces terrains, mais ce soir les conditions vérifiables penchaient déjà vers la fermeture : Leicester muet avant la pause un match sur trois chez lui, entame de Martin prudente, et le porteur du sprint visiteur (`Barry`) seulement « probable » avec une cheville à revérifier. La Note A `4,5` savait que la boussole de score était plate (`36 / 36 / 29` à la pause) ; la Note B aurait dû retirer davantage pour l'incertitude de composition et arriver autour de `6,5 / 10`, sans transformer le `0 - 0` en scénario central mais sans l'écarter.
+La Note B `7,3 / 10` pour « au moins un but avant la pause » était trop haute. La fréquence de départ retenue (`72 %`, fréquence habituelle d'au moins un but avant la pause — distincte de l'échantillon local de `14/17` matchs avec but avant la pause, cause du jour que la pré-match n'a pas recomptée parce que la boussole (`77-78 %`) le prenait déjà en compte) était trop généreuse pour ce soir, où les conditions vérifiables penchaient déjà vers la fermeture : Leicester muet avant la pause un match sur trois chez lui, entame de Martin prudente, et le porteur du sprint visiteur (`Barry`) seulement « probable » avec une cheville à revérifier. La Note A `4,5` savait que la boussole de score était plate (`36 / 36 / 29` à la pause) ; la Note B aurait dû retirer davantage pour l'incertitude de composition et arriver autour de `6,5 / 10`, sans transformer le `0 - 0` en scénario central mais sans l'écarter.
 
 ## 5. Leçon
 
@@ -77,6 +77,7 @@ Une entame annoncée ouverte doit vérifier ce soir la présence des porteurs du
 | Piste 21a | Juste | Annonce vérifiable « `4` cartons ou plus » : exactement `4` jaunes (`3 - 1`), avec des fautes très asymétriques (`18 - 6`). |
 | Piste 21b | À affiner | `Riis` retrouve la finition à la `50e` comme dans la branche `2 - 1` annoncée, mais `Keillor-Dunn` et `Lowe`, titulaires, ne convertissent aucune occasion franche. |
 | Piste 22 | À affiner | Sheffield sans avant-centre de métier ne met qu'`1` tir cadré ; Leicester, avec `Souttar` présent contrairement à l'attente, tient sa cage inviolée. |
+| Piste 23 | Trompeur | L'annonce vérifiable « l'avantage corners de Leicester tient donc » ne se réalise pas : corners `3 - 3` au total (`0 - 0` puis `3 - 3` par mi-temps), sans avantage local dans aucune période. |
 | Piste 24 | Juste | Aucun `0 - 0` final n'était retenu : le match finit à `2 - 0`, avec deux buts après la pause. |
 | Piste 25 | À affiner | Martin garde son banc jusqu'à la `78e` (blessure) et marque avant par ses titulaires ; Challinor change à la `70e` sans effet au score. |
 | Piste 29 | Trompeur | Porte « ET » refusée et aucun `0 - 0` à la pause retenu : `0 - 0` réel, avec `0,27` but attendu cumulé en première période. |

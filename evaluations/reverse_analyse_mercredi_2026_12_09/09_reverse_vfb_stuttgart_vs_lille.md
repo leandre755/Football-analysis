@@ -26,7 +26,7 @@
 ## 2. Composition et lecture d'entraîneur
 
 - **VfB Stuttgart (`Sebastian Hoeneß`, `4-2-3-1`)** : le système réel est un `4-2-3-1` et non le `3-4-1-2` attendu. `Hendriks`, listé par la fiche parmi les `6` indisponibles défensifs, est titulaire au centre de la défense ; `Jeltsch`, aussi listé indisponible, est sur le banc et entre à la `59e`. `Leweling` et `Prömel`, annoncés titulaires, sont sur le banc (`Leweling` entre à la `46e`, `Prömel` n'entre pas) ; `El Khannouss` débute bien, `Stiller` et `Undav` aussi. Remplacements : `46'` `Demirović → Dženan Pejčinović` et `Vagnoman → Jamie Leweling` (à la pause, sur le score de `0 - 1`) ; `59'` `Al Dakhil → Finn Jeltsch` ; `70'` `Führich → Leo Sauer` et `Undav → Tiago Tomás`.
-- **Lille (`Davide Ancelotti`, `4-3-3`)** : `Özer` garde bien sa place malgré son déficit annoncé (`-3,14`). `Goffi` annoncé titulaire est absent de la feuille réelle ; `Cossier` débute à sa place. `Ethan Mbappé` annoncé titulaire est sur le banc sans entrer ; `Diaoune` et `Ueda` débutent devant. Remplacements : `79'` `Haraldsson → Maurits Kjærgaard` ; `85'` `Ueda → Gaëtan Perrin` et `Perraud → Calvin Verdonk` ; `89'` `Diaoune → Olivier Giroud`.
+- **Lille (`Davide Ancelotti`, `4-3-3`)** : `Özer` garde bien sa place malgré son déficit annoncé (`-3,14`). `Goffi` annoncé titulaire est sur le banc sans entrer ; `Cossier` débute à sa place. `Ethan Mbappé` annoncé titulaire est sur le banc sans entrer ; `Diaoune` et `Ueda` débutent devant. Remplacements : `79'` `Haraldsson → Maurits Kjærgaard` ; `85'` `Ueda → Gaëtan Perrin` et `Perraud → Calvin Verdonk` ; `89'` `Diaoune → Olivier Giroud`.
 - **Lecture** : la lecture d'entraîneur (`Piste 35`) avait bien vu la défense stokoise démontée et le gardien lillois en déficit, mais la feuille réelle contredit une partie de la liste d'absents (`Hendriks` titulaire, `Jeltsch` entrant) et change le système des deux côtés. Stuttgart, mené dès la `3e`, a changé tout son front à la pause et à la `70e` sans jamais cadrer un tir.
 
 ## 3. Pourquoi ça a tenu, pourquoi ça a manqué
@@ -77,9 +77,8 @@ Quand la fiche écrit que l'état de sa propre défense « plafonne la prédicti
 | Piste 24 | Trompeur | Le `0 - 0` à la pause jugé plausible (`36 %`) tombe à la `3e`. |
 | Piste 29 | Trompeur | Le `1 - 0` Stuttgart à la pause retenu en refusant le `0 - 0` est inversé : `0 - 1` Lille. |
 | Piste 31 | À affiner | Le `0 %` de centres captés d'`Özer` était la statistique d'avant-match ; le dossier du match ne contient aucun compteur de centres captés sur cette rencontre (Stuttgart : `0` tir cadré), donc ce fait de match n'est pas établi, mais Stuttgart ne cadre rien : le duel aérien n'a pas eu lieu sur le cadre. |
-| Piste 36 | À affiner | Stuttgart menant « baisse » annoncé ne s'est pas produit puisqu'il n'a jamais mené ; Lille menée à Arsenal « s'effondre » ne s'est pas reproduite ici. |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : Ligne 3 (cloison vérifiée) ; pistes 1 (la défense a cédé, jugée en Ligne 5 et §3.3), 2, 5, 6, 7, 8, 14, 16, 17, 18, 20, 21a, 21b (jugée en Piste 11), 22, 23, 25, 30, 32, 33 et 34.
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : Ligne 3 (cloison vérifiée) ; pistes 1 (la défense a cédé, jugée en Ligne 5 et §3.3), 2, 5, 6, 7, 8, 14, 16, 17, 18, 20, 21a, 21b (jugée en Piste 11), 22, 23, 25, 30, 32, 33 et 34 ; piste 36 (conditions de score non réalisées : Stuttgart n'a jamais mené, et Lille n'a jamais été menée — elle menait `0 - 1` dès la `3e`).
 - **Pistes 25 et 35** : voir la section `2`.
 
 [Muse Ember 1.1 Free — OpenCode]

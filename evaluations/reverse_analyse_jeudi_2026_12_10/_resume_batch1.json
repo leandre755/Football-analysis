@@ -20,7 +20,7 @@
       "halves_ok": true,
       "note_b": 7.3,
       "causes": ["2", "13"],
-      "pistes_trompeuses": ["29", "32", "34"],
+      "pistes_trompeuses": ["23", "29", "32", "34"],
       "lecon": "Une entame annoncée ouverte doit vérifier ce soir la présence des porteurs du sprint : sans Barry, la série d'entame rapide de Sheffield ne vaut rien, et l'entame sécurisée de Leicester — déjà documentée chez elle — produit le 0 - 0 que la porte « ET » avait refusé.",
       "acteurs": [
         {"type": "joueur", "nom": "Louie Barry", "fait": "Absent de la feuille le 10/12/2026 (cheville incertaine avant le match) ; Sheffield Wednesday ne produit qu'1 tir en 1re MT sans lui."},
@@ -101,7 +101,7 @@
       "note_b": 7.4,
       "causes": ["13", "19"],
       "pistes_trompeuses": ["13", "29", "34"],
-      "lecon": "Un verrou d'entame qui tient sur les 30 premières minutes ne protège pas la pause entière : quand les deux finisseurs décisifs sont l'un en surperformance (Moura) et l'autre en déficit corrigible (Núñez), la fenêtre 31'-45+' doit porter le score de mi-temps autant que le 0 - 0 initial.",
+      "lecon": "Un verrou d'entame présenté comme tenant sur les 30 premières minutes ne protège même pas ces 30 minutes quand une touche arrêtée adverse y marque (Moura à la 25e, situation ThrowInSetPiece, action au-delà de l'origine non décrite et donc non tranchée) ; la fenêtre 31'-45+' ne couvre alors que le second but de la période (Núñez à la 44e). Quand les deux finisseurs décisifs sont l'un en surperformance (Moura) et l'autre en déficit corrigible (Núñez), le score de mi-temps doit donc intégrer dès l'entame les coups de pied arrêtés adverses, pas seulement la réserve de fin de première période.",
       "acteurs": [
         {"type": "joueur", "nom": "Hugo Moura", "fait": "Ouvre le score à la 25e le 10/12/2026 pour Al-Fayha à Al Diriyah (1 - 1), premier but visiteur avant la pause de la série annoncée."},
         {"type": "joueur", "nom": "Darwin Núñez", "fait": "Égalise à la 44e le 10/12/2026 pour Al Diriyah malgré un déficit de finition (-1,5) avant le match."}
@@ -136,7 +136,7 @@
     },
     {
       "fiche": "06_assiout_petroleum_vs_zed",
-      "fichier_reverse": "06_assiout_petroleum_vs_zed.md",
+      "fichier_reverse": "06_reverse_assiout_petroleum_vs_zed.md",
       "event": "Moins de 2,5 buts dans le match (2 buts maximum)",
       "event_verdict": "Réussite",
       "mt_annonce": "0 - 0",
@@ -154,7 +154,7 @@
       "note_b": 7.0,
       "causes": ["1", "5", "19"],
       "pistes_trompeuses": ["29", "34"],
-      "lecon": "Quand un gardien en lourd déficit est nommé avant le match comme condition de dépassement du plafond adverse, sa titularisation probable doit porter le score central : ici, Amgad Youssef titulaire valait un 0 - 1 à la pause et un 0 - 2 final, pas seulement une variante en bord de fiche.",
+      "lecon": "Quand un gardien en lourd déficit est nommé avant le match comme condition de dépassement du plafond adverse en jeu courant, sa titularisation probable doit porter au moins le 0 - 1 à la pause en score central : ici, Amgad Youssef titulaire valait ce 0 - 1 par le but de jeu courant de la 17e, pas seulement une variante en bord de fiche. Le 0 - 2 final, lui, passe par un penalty converti à la 49e dont l'action productrice n'est pas décrite dans les sources lues (donc non tranchée) : il ne se déduit pas du seul déficit du gardien et doit rester séparé du volume d'occasion de jeu courant.",
       "acteurs": [
         {"type": "joueur", "nom": "Amgad Youssef", "fait": "Titulaire dans les buts d'Asyut le 10/12/2026 malgré -2,66 buts évités cumulés avant le match ; concède 2 buts contre ZED (0 - 2)."},
         {"type": "joueur", "nom": "Marwane Hajij", "fait": "Marque à la 17e le 10/12/2026 pour ZED à Asyut, premier but de ZED avant la pause à l'extérieur sur la série annoncée."}
@@ -180,7 +180,7 @@
       "note_b": 6.5,
       "causes": ["2", "3"],
       "pistes_trompeuses": ["34"],
-      "lecon": "Quand une équipe privée de ses trois producteurs conserve le volume (17 tirs) mais perd toute occasion nette (0 grosse occasion), le volume ne doit plus porter le but visiteur central : la variante où l'adversaire marque sur sa première vraie occasion et tient le score devient le scénario à mettre en tête.",
+      "lecon": "Quand une équipe privée de ses trois producteurs conserve le volume (17 tirs) mais perd toute occasion nette (0 grosse occasion), le volume ne doit plus porter le but visiteur central : la variante où l'adversaire ouvre le score sur une séquence précise — ici les deux tirs ThrowInSetPiece de la 50e (Fayez sur le poteau, puis Tweneboah buteur ; action au-delà de l'origine de la touche non décrite, donc non tranchée) — et tient ensuite le score devient le scénario à mettre en tête, sans la présenter comme une conversion de jeu courant.",
       "acteurs": [
         {"type": "joueur", "nom": "P. Tweneboah", "fait": "Marque à la 50e le 10/12/2026, seul but du match pour Abu Qair Semad contre Smouha (1 - 0)."},
         {"type": "joueur", "nom": "Mohamed Shika", "fait": "Titulaire dans les buts d'Abu Qair le 10/12/2026 alors que la fiche pré-match le donnait suspendu ; cage inviolée contre Smouha."},
@@ -189,7 +189,7 @@
     },
     {
       "fiche": "08_ghazl_el_mahalla_vs_al_ahly",
-      "fichier_reverse": "08_ghazl_el_mahalla_vs_al_ahly.md",
+      "fichier_reverse": "08_reverse_ghazl_el_mahalla_vs_al_ahly.md",
       "event": "Al Ahly marque au moins 1 but",
       "event_verdict": "Réussite",
       "mt_annonce": "0 - 1",

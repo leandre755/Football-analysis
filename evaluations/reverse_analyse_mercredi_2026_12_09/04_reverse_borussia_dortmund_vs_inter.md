@@ -27,7 +27,7 @@
 
 - **Borussia Dortmund (`Niko Kovač`, `3-4-2-1`)** : charnière annoncée bien présente (`Gadou`, `Mane`, `Schlotterbeck`), mais le milieu réellement aligné diffère : `Nwaneri` et `Chukwuemeka` débutent à la place de `Jobe Bellingham` et `Fábio Silva`, tous les deux sur le banc et entrés à la `60e`. Surtout, `Maximilian Beier` — listé par la fiche parmi les `9` indisponibles — figure sur la feuille, entre à la `59e` pour `Bensebaini` et marque le but de la victoire à `90+5'`. Remplacements : `59'` `Bensebaini → Beier` ; `60'` `Nwaneri → Fábio Silva` ; `60'` `Chukwuemeka → Jobe Bellingham` ; `90+3'` `Ryerson → Jan-Luca Riedl`.
 - **Inter (`Cristian Chivu`, `3-5-2`)** : `Thuram` débute en pointe aux côtés de `Lautaro`, à la place d'`Esposito` attendu titulaire (`Esposito` entre à la `64e` pour `Thuram`). `Zieliński`, titulaire, sort sur blessure à la `24e` pour `Aleksandar Stanković`. Remplacements : `24'` `Zieliński → Stanković` (sur blessure) ; `64'` `Thuram → Esposito` ; `64'` `Diouf → Djed Spence` ; `90'` `Barella → Luis Henrique` ; `90'` `Dimarco → Henrikh Mkhitaryan`.
-- **Lecture** : la lecture d'entraîneur (`Piste 35`) avait bien vu les deux blocs à trois et les gardiens en surrégime, mais la feuille réelle contenait deux cadres déclarés absents (`Beier` côté Dortmund) ou remplaçants (`Thuram` titulaire côté Inter) — exactement le type d'écart qu'une lecture `H-1` aurait dû reprendre. Le banc de Dortmund a décidé le match : `Beier` entré à la `59e` marque à `90+5'`.
+- **Lecture** : la lecture d'entraîneur (`Piste 35`) avait bien vu les deux blocs à trois et les gardiens en surrégime, mais la feuille réelle contenait un cadre déclaré absent (`Beier` côté Dortmund) et un poste de pointe différent de l'attendu (`Thuram` titulaire côté Inter, `Esposito` attendu entré à la `64e`) — exactement le type d'écart qu'une lecture `H-1` aurait dû reprendre. Le banc de Dortmund a décidé le match : `Beier` entré à la `59e` marque à `90+5'`.
 
 ## 3. Pourquoi ça a tenu, pourquoi ça a manqué
 
@@ -45,7 +45,7 @@
 ### 3.3 Pourquoi `0 - 1` à la pause et pas `0 - 0`
 
 - **La porte `ET` du `0 - 0` était fragile et la fiche le savait** (`Cause n°13`) : Dortmund `2/2` à domicile en Europe, mais Inter `0/2` à l'extérieur pour les pauses vierges — la conjonction ne tenait que sur un seul des deux parcours. La fiche a quand même mis `0 - 0` en central et rangé le `0 - 1` en alternative explicite ; le but de `Dimarco` à la `44e` a tranché pour l'alternative.
-- **Création et conversion séparées en première période** : Dortmund a eu la possession (`65 %`) mais produit `0,12` attendu ; l'Inter a produit `0,50` attendu sur un seul tir cadré — celui du but. Le `0 - 0` n'a tenu que faute de tir cadré des deux côtés jusqu'à la `44e`.
+- **Création et conversion séparées en première période** : Dortmund a eu la possession (`65 %`) mais produit `0,12` attendu ; l'Inter a produit `0,50` attendu sur un seul tir cadré — celui du but. Le `0 - 0` a tenu jusqu'à la `44e` faute de conversion des tirs cadrés de la période, pas faute de tir cadré des deux côtés : le tir cadré domicile de la `3e` (`Chukwuemeka`) est arrêté, et le premier tir cadré converti est le but de `Dimarco` à la `44e`.
 - **Pourquoi le final tient malgré le retard** : mené, Dortmund a poussé à domicile comme annoncé par la `Piste 19` — `Guirassy` sur penalty à la `63e` — faute non décrite, part non tranchée — puis l'entrant `Beier` en jeu courant à `90+5'` — pendant que l'Inter, annoncé capable de fermer à cinq devant un score acquis (`Piste 16`), a perdu ses trois grosses occasions de `2e` MT.
 
 ### 3.4 Hasard ou lisible avant le match ?
@@ -78,6 +78,7 @@ Quand la porte `ET` du `0 - 0` ne tient que sur un des deux parcours (ici `0/2` 
 | Piste 19 | Juste | Dortmund mené s'est ouvert et a renversé le match (`2 - 0` en `2e` MT) comme annoncé. |
 | Piste 24 | Trompeur | Le `0 - 0` à la pause jugé plausible (`31 %` en boussole citée par la fiche) tombe à la `44e`. |
 | Piste 29 | Trompeur | Le `0 - 0` central retenu sur une conjonction fragile (`Inter 0/2` dehors) est démenti par le but de `Dimarco`. |
+| Piste 33 | Trompeur | L'Inter, annoncé pouvant verrouiller à cinq, a concédé `2` buts en `2e` MT (`63e`, `90+5'`) après avoir mené `0 - 1` à la pause. |
 
 - **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : Ligne 3 (cloison vérifiée) ; pistes 1 (les deux défenses ont concédé, sans annonce chiffrée distincte), 2, 6, 7, 8, 14, 17, 18, 20, 21a, 21b (jugée en Ligne 5 et Piste 11), 22, 23, 25, 30, 31, 32, 34 et 36.
 - **Pistes 25 et 35** : voir la section `2`.

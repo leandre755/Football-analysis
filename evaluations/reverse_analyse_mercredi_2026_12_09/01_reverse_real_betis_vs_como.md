@@ -39,7 +39,7 @@
 
 ### 3.2 Ce qui a tenu
 
-- **La correction de la Ligne 4 sur les adversaires** : la fiche notait que les `5` matchs européens des deux équipes s'étaient joués contre des rangs `27` à `36` et que ce soir était leur première confrontation de niveau équivalent. C'est exactement ce qui s'est produit : les bilans bruts (`10` et `20` buts) ne se sont pas prolongés.
+- **La correction de la Ligne 4 sur les adversaires** : la fiche notait que les `5` matchs européens des deux équipes s'étaient joués presque uniquement contre des rangs `27` à `36` et que ce soir était leur première confrontation de niveau équivalent. C'est exactement ce qui s'est produit : les bilans bruts (`10` et `20` buts) ne se sont pas prolongés.
 - **Le mécanisme du `0 - 0` à la pause béticois** (`3/5` entames fermées, bloc qui ferme l'entame) : il s'est réalisé, mais la fiche l'a rangé en simple variante parce que Como marquait avant la pause dans `4` de ses `5` matchs.
 
 ### 3.3 Pourquoi `0 - 0` et pas « les deux équipes marquent »
@@ -59,7 +59,7 @@ La Note B `7,2` sur « les deux équipes marquent » comptait deux fois la même
 
 ## 5. Leçon
 
-Quand les deux séries ont été construites contre des rangs `27` à `36`, le premier match entre deux équipes de niveau équivalent ne prolonge pas la série : il la teste. Si la fiche écrit elle-même « premier vrai duel » et « surrégime à corriger », la prédiction ne peut pas encaisser le bonus de la série en plus de celui de la boussole — elle doit partir de la fréquence habituelle et laisser le `0 - 0` en scénario central quand une des deux entames ferme documentée (`3/5`) est présente ce soir.
+Quand les deux séries ont été construites presque uniquement contre des rangs `27` à `36`, le premier match entre deux équipes de niveau équivalent ne prolonge pas la série : il la teste. Si la fiche écrit elle-même « premier vrai duel » et « surrégime à corriger », la prédiction ne peut pas encaisser le bonus de la série en plus de celui de la boussole — elle doit partir de la fréquence habituelle et laisser le `0 - 0` en scénario central quand une des deux entames ferme documentée (`3/5`) est présente ce soir.
 
 ## 6. Critères et pistes, un par un
 
@@ -73,6 +73,7 @@ Quand les deux séries ont été construites contre des rangs `27` à `36`, le p
 | Ligne 7 | À affiner | Corners `6 - 5` : l'avantage béticois indicatif est là, mais Como en a pris `5` contre `2,0` de moyenne annoncée. |
 | Piste 1 | Trompeur | Les défenses recomposées des deux côtés n'ont concédé ni erreur couverte ni penalty : `0 - 0`. |
 | Piste 5 | Trompeur | Betis, annoncé plus lent après le repos `3` jours après le `5 - 6`, n'a rien concédé en seconde période. |
+| Piste 8 | À affiner | Arbitre annoncé à `10` rouges et `9` penaltys sur `33` matchs : aucun rouge ni penalty ce soir (`7` jaunes au total), sans bascule par l'arbitrage. |
 | Piste 11 | Juste | `24` tirs pour `3` cadrés et `0,08` cadré visiteur : le volume était bien trompeur. |
 | Piste 13 | Trompeur | Le conflit annoncé tranché par « Como ouvre avant la pause » ne s'est pas produit : `0 - 0` à la pause. |
 | Piste 21b | Trompeur | La conversion annoncée « très nettement » favorable à Como (`Douvikas` entrant à la `60e`) n'a produit aucun but ; `1` grosse occasion manquée de chaque côté. |

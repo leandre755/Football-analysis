@@ -62,7 +62,7 @@ La Note B `7,9 / 10` partait de « Granada a marqué dans ses `7` réceptions, T
 
 ## 5. Leçon
 
-Une série parfaite à domicile ne vaut que si l'on sait qui la produit. Ici, les `7` réceptions granadines marquées tenaient à un circuit avec `Gumbau` titulaire et à un gardien irréel ; le soir où le créateur est remplaçant et le système change, la série s'arrête net. Quand la fiche écrit une condition H-1 chiffrée, la relire à la sortie des compositions et réécrire le scénario entier si elle se réalise — sinon la note mesure la cohérence du texte, pas la chance de l'événement.
+Une série parfaite à domicile ne vaut que si l'on sait qui la produit. Ici, les `7` réceptions granadines marquées tenaient à un circuit avec `Gumbau` titulaire ; le soir où le créateur est remplaçant et le système change, la série s'arrête net. Quand la fiche écrit une condition H-1 chiffrée, la relire à la sortie des compositions et réécrire le scénario entier si elle se réalise — sinon la note mesure la cohérence du texte, pas la chance de l'événement.
 
 ## 6. Critères et pistes, un par un
 
@@ -80,7 +80,7 @@ Une série parfaite à domicile ne vaut que si l'on sait qui la produit. Ici, le
 | Piste 24 | À affiner | Le `0 - 0` final, écarté parce qu'« aucun `0 - 0` » des deux côtés cette saison, n'arrive pas non plus — mais le `0 - 2` visiteur non plus n'était pas dans les variantes. |
 | Piste 29 | Trompeur | Tenerife classée « fragile d'entame » marque à la `10e` ; le `1 - 0` à la pause retenu contre le `0 - 0` de Boussole est inversé en `0 - 1`. |
 | Piste 31 | Trompeur | Le face-à-face de gardiens annoncé (`Flores` en surrégime, `Martín` en déficit) se joue à l'envers sur le terrain : cage visiteuse inviolée, cage locale battue deux fois. |
-| Piste 34 | À affiner | Rythme corners visiteur en `2e` MT (`3 - 4`) conforme à l'observation, sans prédiction ferme à juger. |
+| Piste 34 | Rien à juger | Observation pure en pré-match, sans prédiction ferme à juger ; rythme corners visiteur en `2e` MT (`3 - 4`). |
 
 - **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3 et 4 (cloison, pondération sans annonce propre) ; pistes 2, 5, 6, 7, 8, 11, 12, 14, 17, 18, 19, 20, 21a, 22, 23, 25, 30, 32, 33 et 36, écrites de façon qualitative ou sans effet chiffré dans le dossier.
 - **Pistes 25 et 35** : voir la section `2` (profils d'entraîneurs non documentés ; la bascule de système et de onze y est jugée).
