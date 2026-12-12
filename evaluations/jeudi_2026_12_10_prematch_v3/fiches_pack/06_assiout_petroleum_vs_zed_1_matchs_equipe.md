@@ -1,0 +1,16 @@
+﻿# Pack Matchs_Equipe - 06_assiout_petroleum_vs_zed
+
+## 1. Onglet `Matchs_Equipe`
+| match_id | date_utc | competition | domicile_exterieur | adversaire | rang_adversaire | score_mt | score_fin | buts_jeu_courant | buts_cpa | buts_penalty | cartons_rouges | xG | xGA | npxG | PPDA | Field_Tilt_% | xT | passes_progressives | SCA | GCA | duels_aeriens_% | provenance |
+| ---: | :--- | :--- | :--- | :--- | ---: | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
+| 5996725 | 2026-09-15T14:00:00Z | Premier League | Asyut Petroleum (Domicile) | Modern Sport FC | 7 | 0-1 | 0-2 | 0 | 0 | 0 | 1 | 0.44 | 1.21 | 0.44 | 4.77 | 42.1 | 1.22 | 68 | 14 | 0 | 54.2 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996725) |
+| 5996724 | 2026-09-17T14:00:00Z | Premier League | ZED FC (Domicile) | Olympic El Qanah FC | 17 | 0-0 | 2-1 | 2 | 0 | 0 | 1 | 0.89 | 1.33 | 0.89 | 2.97 | 45.7 | 1.53 | 86 | 22 | 3 | 35.0 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996724) |
+| 5996734 | 2026-10-12T14:00:00Z | Premier League | ZED FC (ExtÃ©rieur) | Al Mokawloon Al Arab | 6 | 0-0 | 1-1 | 1 | 0 | 0 | 1 | 1.53 | 0.47 | 1.53 | 2.39 | 51.9 | 1.73 | 73 | 26 | 2 | 50.0 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996734) |
+| 5996738 | 2026-10-13T14:00:00Z | Premier League | Asyut Petroleum (ExtÃ©rieur) | Abo Qir Semad | 19 | 0-0 | 2-1 | 2 | 0 | 0 | 0 | 0.79 | 1.21 | 0.79 | 6.17 | 51.5 | 1.58 | 62 | 17 | 4 | 66.7 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996738) |
+| 5996745 | 2026-10-20T14:00:00Z | Egyptian Premier League | Asyut Petroleum (Domicile) | Zamalek SC | 2 | 0-1 | 0-1 | 0 | 0 | 0 | 0 | 0.92 | 1.31 | 0.92 | 4.38 | 37.0 | 1.11 | 61 | 19 | 0 | 47.6 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996745) |
+| 5996749 | 2026-10-20T14:00:00Z | Premier League | ZED FC (Domicile) | Modern Sport FC | 7 | 2-1 | 3-2 | 3 | 0 | 0 | 0 | 0.92 | 1.00 | 0.92 | 2.46 | 49.5 | 1.33 | 60 | 25 | 4 | 41.3 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996749) |
+| 5996756 | 2026-10-30T15:00:00Z | Premier League | Asyut Petroleum (Domicile) | El Gouna FC | 20 | 0-1 | 1-1 | 1 | 0 | 0 | 0 | 0.57 | 1.46 | 0.57 | 2.81 | 52.6 | 2.16 | 76 | 15 | 2 | 59.3 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996756) |
+| 5996760 | 2026-10-31T18:00:00Z | Premier League | ZED FC (ExtÃ©rieur) | Ceramica Cleopatra | 4 | 0-0 | 1-2 | 1 | 0 | 0 | 0 | 1.61 | 1.09 | 1.61 | 3.76 | 42.5 | 1.87 | 53 | 28 | 2 | 33.3 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996760) |
+| 5996765 | 2026-11-24T15:00:00Z | Premier League | ZED FC (Domicile) | Abo Qir Semad | 19 | 0-0 | 0-0 | 0 | 0 | 0 | 0 | 0.55 | 1.44 | 0.55 | 3.79 | 54.1 | 1.63 | 89 | 15 | 0 | 76.0 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996765) |
+| 5996766 | 2026-11-24T18:00:00Z | Premier League | Asyut Petroleum (ExtÃ©rieur) | Al Masry SC | 8 | 0-1 | 0-2 | 0 | 0 | 0 | 0 | 0.57 | 0.51 | 0.57 | 6.72 | 46.4 | 1.40 | 71 | 19 | 0 | 53.1 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996766) |
+

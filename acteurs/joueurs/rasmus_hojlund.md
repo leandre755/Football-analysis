@@ -13,3 +13,4 @@
 ## Journal des matchs marquants
 - **`05/12/2026` — Napoli vs Lecce (avant-match)** : titulaire attendu, il affronte un Lecce qui concède `3.43` grosses occasions par déplacement et un `Falcone` en déficit : l'occasion de mettre fin à sa dette.
 - **`06/12/2026` — Napoli `0 - 1` Lecce ([reverse](../../evaluations/reverse_analyse_samedi_2026_12_05/02_reverse_napoli_vs_lecce.md))** : `4` tirs, aucun cadré ; surpris par un centre de `Lang` vers la `30e`. Toujours en dette de finition.
+Avant-centre : `2,42` buts attendus sans but sur la série avant le `08/12`, `6,0` de note contre Sassuolo ; panne de finition documentée.

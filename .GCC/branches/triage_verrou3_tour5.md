@@ -1,0 +1,16 @@
+# Triage coordinateur - defauts Verrou 3 tour 5 (05-08)
+
+Tous CONFIRME sauf mention. Verifier aux sources brutes avant application, corriger toutes les occurrences, ne jamais changer une prediction pour faire coller une addition.
+
+- 05 n1 : Piste 29 L116 - « au moins un but en 1re MT dans 3/4 receptions » melange buts marques et encaisses. Sur les 4 receptions (MT 0-2, 1-0, 0-2, 0-0) : encaisse avant la pause 2/4, marque 1/4, au moins un but quel qu'il soit 3/4. Ecrire exactement, et dire ce que ca change a la lecture de fragilite.
+- 05 n2 : TL;DR L223 contre Synthese §1 L197 - la variante `2 - 2` (si Petrojet convertit ses demi-occasions comme contre Wadi Degla) existe en §1 mais disparait du TL;DR ; la variante `0 - 2` est seule. Aligner le TL;DR sur les variantes reellement nommees en §1 (ou retirer `2 - 2` des deux endroits si sa cause n'est pas assez ecrite).
+- 06 n3 : Garde-fou L150 - refuser `0 - 0` sans examiner `N-1 = 0` alors que la boussole le met au niveau du score central (`0 - 0` 15-17 % contre `0 - 1` 17-18 %) et que les planchers sont `0`/`0`. Examiner honnetement le `0 - 0` (Asyut sans marquer 3/5 chez lui, ZED 1/5 dehors avec un 0-0 reel a Wadi Degla) : justifier pourquoi il est refuse, ou l'integrer comme variante.
+- 07 n4 : Tactique §3 L140 - « Smouha a concede un penalty en M-1 » : c'est FAUX, Smouha a MARQUE un penalty (bundle 5996764 : buts_penalty 1 pour Smouha ; phases : for.penalty 1, against.penalty 0). Corriger.
+- 07 n5 : Ligne 6 L66 - le regroupement « meilleurs chiffres » pour les 3 absents est faux pour Attidjikou Samadou (avec : npxG 1,71 / xGA 0,47 ; sans : 0,91 / 0,39) : sans lui la creation BAISSE meme si l'encaisse s'ameliore. Ecrire joueur par joueur honnetement.
+- 07 n6 : Piste 29 L94 - « Smouha n'ayant jamais brise une premiere mi-temps vierge (1 seul but marque, 0 encaisse) » : ce seul but a justement brise un 0-0 (Smouha-Ghazl MT 1-0). Reformuler (ex. : Smouha n'a marque qu'une fois avant la pause en 9 matchs, et n'a rien encaisse).
+- 07 n7 (bloquant) : Note B §1 L163 - le point de depart doit etre (76 + 44)/2 = 60 %, soit 6,0, et non 6,5. Avec les memes causes (+0,5), la Note B tombe a 6,5 (« Piegeux / partage ») et non 7,0 (« Lisible sous reserve »). Corriger le calcul, la note, le palier et TOUTES les mentions (TL;DR, §5, titres).
+- 07 n8 : TL;DR §3 L199 - « Smouha 6 buts en 9 matchs, 0 encaisse avant la pause » : Smouha a marque 1 but avant la pause en 9 matchs ; le 0 encaisse est un chiffre defensif qui ne prouve pas sa pauvrete offensive en 1re MT. Reformuler sans surinterpreter.
+- 08 n9 : Ligne 2 L56 - « Al Ahly a deux fois moins cree que Modern Sport tout en gagnant » : 0,92 contre 1,35 = rapport 1,47, pas 2. Corriger.
+- 08 n10 : Piste 31 L117 - `PPDA 4,55` est un match A DOMICILE contre Olympic (21/10), pas un deplacement. Les deplacements du pack valent 4,39 (Zamalek) et 3,14 (Modern Sport). Corriger.
+- 08 n11 : Synthese §1 L194 - « marque tard comme contre Ittihad et Petrojet » : contre Ittihad les 2 buts sont en 31'-45' (avant la pause) ; seuls ceux contre Petrojet sont tardifs. Corriger.
+- 08 n12 : TL;DR L221 contre Synthese §1 L194 - la variante `1 - 1` (si Ghazl trouve la phase ou Al Ahly est fragile, CPA/penaltys) existe en §1 et disparait du TL;DR. Aligner (ou la retirer des deux endroits si sa cause n'est pas assez ecrite).

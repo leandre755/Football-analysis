@@ -1682,3 +1682,97 @@
   - `5` sélections issues des `TL;DR` scellés : `#06 Wrexham marque 1.111` × `#01 Norwich marque 1.124` × `#03 QPR marque 1.33` × `#02 Sheffield United marque 1.26` × `#13 Modena marque 1.25` = `2.615848389` (`2.616`), vérifié par `evaluate_coupon_math` (`bet_type='combine'`).
   - `coupon_renderer.render_coupon_from_json` : PNG `1080 x 3323` px, `5` événements, `10/10` blasons FotMob récupérés (HTTP 200). Inspection visuelle du PNG non réalisable dans cette session (sans retour image) : à contrôler par le mainteneur.
   - Notes des fiches : `7.9 / 7.9 / 7.8 / 7.6 / 7.5` ; `#04/#05/#07` (`8.1–8.3`) écartés car leur combiné plafonne sous `2.00` à `5` paris.
+
+### Run: Coupon LDC Mardi 08/12/2026 - A 20:00 UTC (evaluations/mardi_2026_12_08_ucl_marche/)
+- **Date**: 2026-12-08 (19:44 UTC)
+- **Target**: COUPONS_LDC_MARDI_08_12.md, coupon_mini_ldc_08_12.json, coupon_mini_ldc_08_12.png
+- **Status**: PASS provisoire (compositions officielles FotMob verifiees 19:44 UTC pour les 7 matchs de 20:00 ; cotes 1xBet relevees en direct 19:44 UTC ; visuel non relisibile a l'oeil dans cette session)
+- **Output / Evidence**:
+  - Cotes 1xBet GetGameZip : #07 Over 1.5 = 1.083, #05 Roma total >0.5 = 1.06, #08 AEK total >0.5 = 1.185, #04 Over 2.5 = 1.449, #06 Over 2.5 = 1.326 ; produit 2.613753 (2.614) verifie par evaluate_coupon_math.
+  - Compositions H-1 : conditions des fiches remplies partout (Raphinha, Malen/Soulé, Jović/Majer, Dembélé/Hakimi, Bruno/Cunha titulaires) ; ecartes #03 (1X a 1.017) et #09 (BTTS 1.32, note la plus basse).
+### Run: Grosse cote LDC Mardi 08/12/2026 - Systeme 4/5 (19:51 UTC)
+- **Target**: coupon_grosse_ldc_08_12.json, coupon_grosse_ldc_08_12.png (section ajoutee a COUPONS_LDC_MARDI_08_12.md)
+- **Status**: PASS provisoire (5/5 cotes >= 1.60, systeme 4/5, 5 variantes, multiplicateur affiche 11.796 ; Roma et Barcelone ecartes faute de ligne fidele >= 1.60 couvrant le score central)
+- **Output / Evidence**: AEK Over 2.5 = 1.748, Villa Over 3.5 = 2.137, Man Utd Over 3.5 = 1.877, Bayern Over 3.5 = 1.671, Naples Over 3.5 = 1.858 (1xBet 19:44 UTC) ; produit 5/5 = 21.77.
+### Run: Verrou 3 UCL 08/12/2026 (ses_da8d867f5ffe0HdhtOtx5tuwpk)
+- **Verdict**: FAIL (71 constats : 8 MAJEURS + 1 systemique ; criteres 2 structure, 3 Double-Aveugle et 6 creation/conversion sans ecart)
+- **MAJEURS**:  1 Sabah encaisse 14 buts (fiche en ecrit 16) ;  3 Slavia = 0V 1N 4D (1 point, fiche 2 nuls/2 points) ;  5 Sporting = 3V 1N 1D 10 points (fiche 2V 1N 2D 7 points) + inversion Roma menee 2-0 a Manchester (elle menait 2-0) + Verrou 2 Real MT 1-1 (pas 2-0) ;  7 City encaisse 4/5 et marque 5/5 (TL;DR inverse) ;  8 Galatasaray 2 cages inviolees (fiche 1) ;  9 Sommer bilan positif contredit par la Note B ; systemique : chiffres etendus sans « contre qui » ni retrait des cadors (TL;DR des 9 fiches).
+- **Decision**: les 9 fiches pre-match restent intactes (coup d'envoi passe, reecriture post-match interdite) ; les constats sont consignes ici et dans la reverse-analyse a venir. Corrige immediatement : cteurs/equipes/sabah_fk.md (16 -> 14 buts).
+- **Reste a faire**: fiches acteurs manquantes (inigo_perez, aldas_dambrauskas, jindrich_trpisovsky, martin_demichelis, marko_nikolic ; 21 joueurs cites dans les fiches) — a completer en memoire, sans toucher aux fiches scellees.
+### Run: Reverse-analyse UCL 08/12/2026 (evaluations/reverse_analyse_ucl_2026_12_08/)
+- **Date**: 2026-12-08 (22:17 UTC)
+- **Status**: terminee (9 fiches + synthese ; index  7 : 250 rencontres, Campagne 15)
+- **Output / Evidence**: evenements 5/9 (55,6 %) contre frequence habituelle 64,9 % ; scores finaux exacts 1/9, mi-temps 3/9, MT/Fin 2/9, 1re/2e MT  /9 ; paliers limpide 1/2, lisible 4/7 ; cups : Mini perdue (3/5 jambes), Grosse perdue (2/5, besoin 4/5). Decision mainteneur Regle 0 (cote < 1,40 interdite, anti-empilement, contre-courant) inscrite dans methode/06 + journalisee dans .GCC/main.md.
+### Run: Verification Seaglass Alpha Free de la reverse UCL 08/12 (`ses_da83fa565ffe8Z2z2bpEGJSofg`)
+- **Verdict**: FAIL sur le critere 7 uniquement (2 octets NUL dans l'entree Campagne 15 de `methode/07`, introduits par les echappements PowerShell) ; criteres 1 a 6 PASS (comptes `5/9`, `1/9`, `3/9`, `2/9`, paliers, coupons, Regle 0, 5 fiches verifies par un sous-agent non-auteur sur `opencode/seaglass-alpha-free`).
+- **Corrections appliquees apres verdict**: NUL remplaces par des accents graves puis segment reecrit (`08/12/2026`, lien [`06`]) ; verdicts `1re/2e MT` corriges dans les fiches reverse `02` (juste: `V1/X`), `03` (`V2/X`), `04` (`V1/V2`), `06` (`V1/V2`) et compteurs `1re/2e MT` `0/9 -> 1/9` dans la synthese et la Campagne 15 ; minute `95e -> 90e+5` dans la fiche `01` ; seuils Grand volume (>= 1.40) et Règle 6 (`cote libre` supprime) alignes sur la Regle 0 dans `methode/06` ; titre de section de `methode/07` aligne sur les causes `1` a `20`.
+### Run: Verification Seaglass passe 2 - corrections restantes (`ses_da4f2625effe4XtnbMucqnffYs`)
+- **Verdict**: FAIL residuel apres corrections passe 1 : ligne Buts de la synthese fausse (annonces 31 / reels 35, pas 25 / 31), palier lisible 74,4 % non reproduit depuis les notes imprimees (52,0/7 = 74,3 %), formulation Mini, statut Cause 20, titre section 2 de `methode/06`, exemple Chaine 1.25.
+- **Corrections appliquees**: synthese (Buts 31/35 et 3,89/match ; 74,3 % avec note sur les decompositions internes des fiches scellees #01/#05/#07 ; formulation Mini 2/5 gagnantes) ; `methode/07` (Cause 20 reverse confirme) ; `methode/06` (titre section 2, Chaine 1.40-1.55). Les decompositions de notes des fiches pre-match scellees ne sont pas reecrites (consignees) ; le ticket Mini historique sous 1.40 reste un fait passe, la Regle 0 vaut pour les coupons futurs.
+### Run: Verification Seaglass passe 3 - FAIL residuel corrige
+- **Verdict**: 6/7 PASS ; FAIL sur l'exemple Chaine `~1.35` (sous le plancher 1.40) + annexes (exemple `1.07-1.19` ligne 49 de `methode/06`, phrase `#05 a 2,5 attendus` dans la synthese, progression des buts de la fiche reverse `08`).
+- **Corrections**: `methode/06` (`~1.45`, plage `1.40-1.55`) ; synthese reverse (`#05` a `3,27` attendus dans sa boussole, `#04` predit a plus de `2,5`) ; fiche reverse `08` (progression chronologique corrigee : 1-0, 1-1, 1-2, 2-2, 2-3, 3-3). Restent documentes sans reecriture : decompositions de notes des fiches pre-match scellees (`#01/#05/#07`, ecart 0,1) et ticket Mini historique sous 1.40 (deja joue, Regle 0 applicable aux futurs coupons).
+### Run: Verification Seaglass passe 4 - erreurs de calcul du guide corrigees
+- **Verdict**: points 1-3 PASS ; point 4 FAIL sur des erreurs preexistantes de la Regle 7 de `methode/06` (retours plein pot des systemes 2/3, 3/4, 4/5 ; condition generale anti-faux-gain ; seuil Patent ; compte Chaine ~1.45 ; titre « 5 formats » pour 6 formats).
+- **Corrections**: `methode/06` : titre Regle 4 en 6 formats ; condition generale `c^k (N-k)/N >= 1` ; `3,03x` a `3/3` (2/3) ; `4,91x` a `4/4` (3/4) ; `5,06x` a `5/5` (4/5) ; compte Chaine `~3,05` apres 3 succes a `~1.45` ; seuil Patent `>= 2.00` a `2/3`. Relecture par un sous-agent neuf demandee.
+### Run: Verification Seaglass passe 5 - incoherences de formulation du guide corrigees
+- **Verdict**: chiffres des systemes desormais justes ; restaient des formulations preexistantes (phrase par paire du 2/3, seuil Patent affiche 1.85 en tete de cellule, harmonisation `>`/`>=` anti-faux-gain, exemple Chaine sans reinvestissement explicite, bande 1.40-1.45 de la Regle 7, liste Regle 5 sans le Socle, titre « 5 formats » corrige passe 4).
+- **Corrections**: `methode/06` : Règle 0 (24-37 % et ~1.61² ≈ 2.59) ; intros anti-faux-gain harmonisees en `retour total >= mise totale` ; phrase des paires du 2/3 reformulee ; interdiction Systemes sous 1.45 explicitee face a la Regle 0 ; Chaine avec reinvestissement integral ; liste Regle 5 completee par le Coupon socle ; cellule Patent ouverte a >= 2.00. Passe de cloture demandee.
+### Run: Verification Seaglass passe de cloture (`ses_da4a6220fffelt7QlUCTjU3Nz2`)
+- **Verdict**: points 1 a 7 PASS ; point 8 FAIL sur deux formulations (portee de la formule anti-faux-gain limitee au `Systeme k/N`, et `benefice net` du `Simples (multi)` qui designe en fait un retour total de `1,20x`).
+- **Corrections**: `methode/06` (portee explicitee `Systeme k/N` a mises egales, `Chanceux`/`Patent` calcule variante par variante ; `Simples (multi)` : retour total `1,20x`, benefice net `0,20x`). Micro-passe de confirmation lancee.
+### Run: Verification Seaglass micro-passe finale - incoherences restantes du guide corrigees
+- **Verdict**: points 1-2 PASS ; point 3 FAIL sur 5 incoherences preexistantes du guide (2/3 recommande en Grosse cote a 3 paris, seuil 4/5 a 1.50 sans le plancher Grosse 1.60, mecanique Chaine contradictoire avec son exemple, securisation du Pari conditionnel sans condition sur o1, plage Chanceux ambigue avec trou 1.85-1.90).
+- **Corrections**: `methode/06` (2/3 hors Grosse cote ; plancher Grosse rappele pour le 4/5 ; Chaine revenue a la mecanique additive `1,00 + 3 x 0,45 = 2,35` ; condition `(1-f) x o1 >= 1.00` du Pari conditionnel ; Chanceux `>= 1.90` sans trou). Micro-passe de confirmation lancee.
+### Run: Verification Seaglass micro-passe v2 - deux formulations restantes corrigees
+- **Verdict**: 5 corrections PASS ; balayage FAIL sur deux formulations (recommandation `2/3` pour Grosse cote en ligne `Systeme`, et `3 ou 4 Grosses cotes hautes` du Chanceux, incompatibles avec le minimum de 4 paris de la Grosse cote).
+- **Corrections**: `methode/06` ligne Systeme (2/3 declare hors format Grosse cote) et ligne Chanceux (Grosse cote de 4 selections hautes). Micro-passe de cloture lancee.
+### Run: Verification Seaglass cloture v3 - ligne Chanceux corrigee
+- **Verdict**: point 1 PASS ; point 2 FAIL sur le scenario Chanceux (« 2 paris sur 3 tombent » incompatible avec 4 selections, plus un `)**` orphelin) ; balayage sans autre incoherence.
+- **Correction**: `methode/06` ligne Chanceux (scenario « 3 paris sur 4 tombent », parenthesis fermees). Verification courte de cloture seulement si le mainteneur la redemande.
+### Run: Verification Seaglass finale - PASS
+- **Verdict**: PASS sur la ligne Chanceux (formulation, parenthesage et seuil `>= 1.90` verifies). L'ensemble des passes Seaglass (7 au total : reverse complete x2, cibles guide x4, confirmation ligne) se conclut par des deliverables corriges et reverifies. Restent documentes sans reecriture : decompositions de notes des fiches pre-match scellees (#01/#05/#07, ecart 0,1) et ticket Mini historique sous 1.40 (deja joue avant la Regle 0).
+## 09/12/2026 (20:05 UTC) - Variantes causales (rappel du mainteneur : "on ne joue pas au loto")
+- 03 Arsenal-Real : variantes reecrites avec mecanisme nomme (repli d'Arsenal quand il mene + 2e MT du Real ; but precoce de Mbappe + empilement de Mourinho ; Courtois + crise de finition). Scores non soutenus retires.
+- 14 Verona-Avellino : variantes reecrites de la meme facon ; 1-0 Verona retire car Avellino a marque dans ses 7 deplacements.
+- Regle ajoutee dans methode/03_synthese_et_rendu.md (ligne 83).
+- Restant : meme passe a faire sur les variantes "si le match s'emballe" des fiches 01, 06, 08 et 10 lors de leur relecture H-1.
+[SubQ Savant 1.4 Free - OpenCode]
+
+## 09/12/2026 (20:20 UTC) - Variantes deductives, 2e passe (07, 08, 01, 05, 06, 10)
+- 08 PSV-Atletico : 2-1 retire. Scenario = 0-1 MT, 1-1 fin : le PSV egalise, il ne gagne pas. Gardes : 0-0 si Oblak tient ; 0-1/0-2 si le PSV ne convertit pas.
+- 07 Liverpool-Porto : 3-1 retire (aucun fait ne documente un effondrement de Porto ; Diogo Costa +2,08, 2 matchs recents fermes). 1-2 garde uniquement avec sa cause ecrite (Pepê/Borja Sainz derriere la ligne haute, Verrou 1). 2-2 garde avec Alisson en deficit.
+- 01 Betis-Como, 05 LASK-Fener, 06 Lens-Bodo, 10 Derby-Bristol : causes vagues "si le match s'emballe" remplacees par des mecanismes nommes.
+- Principe rappele : enquetes deductives = 1 scenario (le coupable), et une exception seulement si un fait nomme l'autre coupable.
+[SubQ Savant 1.4 Free - OpenCode]
+
+## 10/12/2026 - Reverse 09/12 : collecte complete obligatoire
+- REVERSE_ANALYSE_2026_12_09.md reecrite avec xG/xGA, tirs cadres, grosses occasions, corners et cartons integres des le depart (API FotMob 401 -> pages publiques, aucun contournement).
+- Regle : c'est la DERNIERE reverse livree "fade" (resume au score). Les prochaines collectent TOUTES les metriques disponibles AVANT redaction.
+- Mesures : 14/22 evenements (63,6%), 3/22 scores exacts, 4/22 MT exactes, 5/22 MT/Fin ; 5 echecs sur 8 = lecture de creation erronee, 2 = conversion, 1 = CPA/defense.
+[SubQ Savant 1.4 Free - OpenCode]
+
+## 10/12/2026 - Integration des remarques du mainteneur dans la methode
+- methode/03 : variantes a cause nommee obligatoire (TTL;DR + regles de redaction) ; suppression de "Estimation de bon sens sur 10 matchs" (synthese = 3 blocs).
+- methode/05 : reverse = Branche A pure (zero cote/coupon/section marche) ; collecte COMPLETE des metriques (xG/xGA, tirs cadres, grosses occasions, corners, cartons, gardien) AVANT redaction.
+[SubQ Savant 1.4 Free - OpenCode]
+
+## 2026-12-10 - Campagne jeudi 10/12 (pre-match) [SubQ Savant 1.4 Free - OpenCode]
+- Pack fourni par le mainteneur :  3_Jeudi_2026-12-10-...zip -> 20 sous-archives, 8 matchs eligibles ( 1- 8), marche garde scelle a part.
+- iches_pack/ : 40 fiches (5 onglets x 8 matchs) extraites des bundles par script.
+- Visuels  6_boussole_scores.png /  7_indice_niveau.png regeneres sans reseau via evaluations/jeudi_2026_12_10_prematch_v3/scripts/regen_visuals.py (fonctions du depot sur les records de summary_*.json).
+  - VERIFICATION de parite numerique contre oussoles_*.md du pack : PARITE NUMERIQUE OK sur 8/8 matchs ( 1 a  8).
+  - CLI match-visuals indisponible : API FotMob 401 et cache absent (guide GUIDE_ACCES_FOTMOB_1XBET.md respecte, aucun contournement).
+
+## 2026-12-10 - Verrou 3 tour 1 (relecteurs neufs, modele different des auteurs) [SubQ Savant 1.4 Free - OpenCode]
+- Fiches  1- 4 : 14 defauts releves (dont 2 bloquants : additions de Note B). Tous corriges par le coordinateur (notes B de  1 et  3 rederivees, chiffres et ordres de scores corriges). Fiche  4 corrigee par script sur les lignes exactes.
+- Fiches  5- 8 : 24 defauts releves (dont 9 bloquants : chiffres de Ligne 1, Note B incoherentes, series erronees). Consignes dans .GCC/branches/defauts_verrou3_tour1_05_08.md, correction deleguee a un correcteur non auteur.
+- Regle appliquee : chaque tour de relecture est confie a un sous-agent NEUF jusqu'a zero defaut (methode/03 Verrou 3 question n°8).
+## 2026-12-10 - Boucle Verrou 3 (tours successifs, relecteurs neufs) [SubQ Savant 1.4 Free - OpenCode]
+- Tour 1 : 14 defauts (01-04) + 24 (05-08). Corriges.
+- Tour 2 : 10 (01-04) + 10 (05-08). Corriges.
+- Tour 3 : 19 (01-04) + 15 (05-08). Triage dans .GCC/branches/triage_verrou3_tour3.md, corriges.
+- Tour 4 : 25 (01-04) + 8 (05-08). Triage 	riage_verrou3_tour4.md, corriges + passe systematique de convention des scores (89 inversions corrigees).
+- Tour 5 : 5 (01-04) + 12 (05-08). Corriges (Note B de  7 passee a 6,5, palier Piegeux).
+- Tour 6 : en cours.
+- Regle appliquee : chaque tour est confie a des relecteurs NEUFS, modele different des auteurs (DeepSeek V4.1 Flash Free puis Muse Ember 1.1 Free).

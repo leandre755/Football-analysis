@@ -1,0 +1,14 @@
+﻿## Onglet 1. `Matchs_Equipe`
+| match_id | date_utc | competition | domicile_exterieur | adversaire | rang_adversaire | score_mt | score_fin | buts_jeu_courant | buts_cpa | buts_penalty | cartons_rouges | xG | xGA | npxG | PPDA | Field_Tilt_% | xT | passes_progressives | SCA | GCA | duels_aeriens_% | provenance |
+| ---: | :--- | :--- | :--- | :--- | ---: | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
+| 5967144 | 2026-11-07T14:00:00Z | Serie B | Arezzo (ExtÃ©rieur) | Juve Stabia | 16 | 0-1 | 0-1 | 0 | 0 | 0 | 0 | 1.53 | 1.17 | 1.53 | 3.13 | 62.1 | 2.59 | 70 | 28 | 0 | 64.5 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5967144) |
+| 5967142 | 2026-11-07T14:00:00Z | Serie B | Cesena (Domicile) | Catanzaro | 15 | 0-0 | 1-0 | 1 | 0 | 0 | 0 | 1.23 | 0.69 | 1.23 | 4.19 | 55.2 | 1.53 | 66 | 21 | 2 | 71.4 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5967142) |
+| 5967158 | 2026-11-20T19:30:00Z | Serie B | Cesena (ExtÃ©rieur) | Hellas Verona | 13 | 1-0 | 2-0 | 1 | 0 | 1 | 0 | 1.09 | 1.35 | 0.30 | 4.11 | 48.4 | 1.35 | 57 | 9 | 4 | 56.2 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5967158) |
+| 5967149 | 2026-11-22T16:15:00Z | Serie B | Arezzo (Domicile) | Padova | 14 | 1-0 | 1-1 | 1 | 0 | 0 | 0 | 0.78 | 0.68 | 0.78 | 6.55 | 42.7 | 1.58 | 68 | 27 | 2 | 51.7 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5967149) |
+| 5967160 | 2026-11-24T19:00:00Z | Serie B | Cesena (Domicile) | Ascoli | 4 | 1-0 | 5-1 | 5 | 0 | 0 | 0 | 2.43 | 1.39 | 2.43 | 5.92 | 41.6 | 1.53 | 44 | 38 | 7 | 44.4 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5967160) |
+| 5967165 | 2026-11-25T19:00:00Z | Serie B | Arezzo (ExtÃ©rieur) | Mantova | 3 | 0-1 | 0-3 | 0 | 0 | 0 | 0 | 1.33 | 3.08 | 1.33 | 3.88 | 48.7 | 1.43 | 72 | 21 | 0 | 41.9 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5967165) |
+| 1000024312 | 2026-11-28T16:15:00Z | Serie B | Cesena (ExtÃ©rieur) | Vicenza | 19 | 1-0 | 1-1 | 1 | 0 | 0 | 0 | 0.96 | 1.25 | 0.96 | 3.38 | 58.3 | 2.79 | 81 | 38 | 2 | 63.2 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/1000024312) |
+| 5967169 | 2026-11-29T18:30:00Z | Serie B | Arezzo (Domicile) | Pisa | 7 | 1-0 | 1-0 | 1 | 0 | 0 | 0 | 0.96 | 1.42 | 0.96 | 6.07 | 28.1 | 0.96 | 41 | 26 | 2 | 57.1 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5967169) |
+| 5967185 | 2026-12-05T14:00:00Z | Serie B | Arezzo (ExtÃ©rieur) | Modena | 2 | 0-1 | 0-3 | 0 | 0 | 0 | 0 | 0.56 | 1.74 | 0.56 | 3.29 | 45.8 | 1.44 | 62 | 23 | 0 | 30.0 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5967185) |
+| 5967180 | 2026-12-05T14:00:00Z | Serie B | Cesena (Domicile) | Carrarese | 5 | 0-2 | 0-2 | 0 | 0 | 0 | 1 | 1.33 | 2.03 | 1.33 | 2.62 | 72.0 | 1.53 | 64 | 29 | 0 | 66.7 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5967180) |
+

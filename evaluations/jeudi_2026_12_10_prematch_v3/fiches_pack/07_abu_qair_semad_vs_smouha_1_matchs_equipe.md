@@ -1,0 +1,16 @@
+﻿# Pack Matchs_Equipe - 07_abu_qair_semad_vs_smouha
+
+## 1. Onglet `Matchs_Equipe`
+| match_id | date_utc | competition | domicile_exterieur | adversaire | rang_adversaire | score_mt | score_fin | buts_jeu_courant | buts_cpa | buts_penalty | cartons_rouges | xG | xGA | npxG | PPDA | Field_Tilt_% | xT | passes_progressives | SCA | GCA | duels_aeriens_% | provenance |
+| ---: | :--- | :--- | :--- | :--- | ---: | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
+| 5996722 | 2026-09-14T14:00:00Z | Premier League | Smouha SC (ExtÃ©rieur) | Tala'ea El Gaish | 15 | 0-0 | 1-0 | 1 | 0 | 0 | 0 | 1.00 | 0.47 | 1.00 | 2.28 | 61.1 | 2.09 | 83 | 19 | 2 | 51.4 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996722) |
+| 5996727 | 2026-09-15T17:00:00Z | Premier League | Abo Qir Semad (ExtÃ©rieur) | Al Ahly SC | 3 | 0-1 | 0-2 | 0 | 0 | 0 | 0 | 0.55 | 1.98 | 0.55 | 5.52 | 42.4 | 1.56 | 52 | 16 | 0 | 71.4 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996727) |
+| 5996737 | 2026-10-12T17:00:00Z | Egyptian Premier League | Smouha SC (Domicile) | Ghazl Al Mahalla | 13 | 1-0 | 1-0 | 1 | 0 | 0 | 0 | 0.91 | 0.39 | 0.91 | 5.58 | 37.1 | 2.01 | 70 | 22 | 2 | 58.8 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996737) |
+| 5996738 | 2026-10-13T14:00:00Z | Premier League | Abo Qir Semad (Domicile) | Asyut Petroleum | 18 | 0-0 | 1-2 | 1 | 0 | 0 | 0 | 1.21 | 0.79 | 1.21 | 2.97 | 48.5 | 2.67 | 76 | 27 | 2 | 33.3 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996738) |
+| 5996742 | 2026-10-19T14:00:00Z | Premier League | Smouha SC (ExtÃ©rieur) | El Gouna FC | 20 | 0-0 | 2-0 | 2 | 0 | 0 | 0 | 0.81 | 0.38 | 0.81 | 2.56 | 60.2 | 2.18 | 86 | 32 | 4 | 66.0 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996742) |
+| 5996743 | 2026-10-19T17:00:00Z | Premier League | Abo Qir Semad (ExtÃ©rieur) | Al Masry SC | 8 | 0-0 | 1-1 | 1 | 0 | 0 | 0 | 0.64 | 1.74 | 0.64 | 6.63 | 54.2 | 1.51 | 58 | 15 | 2 | 48.8 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996743) |
+| 5996759 | 2026-10-31T15:00:00Z | Premier League | Abo Qir Semad (Domicile) | Ghazl Al Mahalla | 13 | 0-1 | 0-1 | 0 | 0 | 0 | 0 | 1.66 | 0.77 | 1.66 | 4.18 | 58.4 | 2.65 | 81 | 32 | 0 | 48.9 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996759) |
+| 5996761 | 2026-10-31T18:00:00Z | Egyptian Premier League | Smouha SC (ExtÃ©rieur) | Petrojet-Suez | 14 | 0-0 | 1-1 | 1 | 0 | 0 | 0 | 1.71 | 0.47 | 1.71 | 3.03 | 51.0 | 2.75 | 116 | 27 | 2 | 51.2 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996761) |
+| 5996765 | 2026-11-24T15:00:00Z | Premier League | Abo Qir Semad (ExtÃ©rieur) | ZED FC | 11 | 0-0 | 0-0 | 0 | 0 | 0 | 0 | 1.44 | 0.55 | 1.44 | 8.42 | 45.9 | 1.76 | 60 | 13 | 0 | 24.0 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996765) |
+| 5996764 | 2026-11-24T15:00:00Z | Premier League | Smouha SC (Domicile) | National Bank | 9 | 0-0 | 1-1 | 0 | 0 | 1 | 1 | 1.15 | 1.28 | 0.36 | 5.37 | 35.5 | 1.28 | 49 | 11 | 2 | 56.0 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996764) |
+

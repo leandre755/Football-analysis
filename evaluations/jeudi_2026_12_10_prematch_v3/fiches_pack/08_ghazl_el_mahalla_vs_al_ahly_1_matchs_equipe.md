@@ -1,0 +1,16 @@
+﻿# Pack Matchs_Equipe - 08_ghazl_el_mahalla_vs_al_ahly
+
+## 1. Onglet `Matchs_Equipe`
+| match_id | date_utc | competition | domicile_exterieur | adversaire | rang_adversaire | score_mt | score_fin | buts_jeu_courant | buts_cpa | buts_penalty | cartons_rouges | xG | xGA | npxG | PPDA | Field_Tilt_% | xT | passes_progressives | SCA | GCA | duels_aeriens_% | provenance |
+| ---: | :--- | :--- | :--- | :--- | ---: | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
+| 5996727 | 2026-09-15T17:00:00Z | Premier League | Al Ahly SC (Domicile) | Abo Qir Semad | 19 | 1-0 | 2-0 | 2 | 0 | 0 | 0 | 1.98 | 0.55 | 1.98 | 1.90 | 57.6 | 1.71 | 59 | 39 | 4 | 28.6 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996727) |
+| 5996731 | 2026-09-16T17:00:00Z | Premier League | Ghazl Al Mahalla (Domicile) | Zamalek SC | 2 | 0-0 | 0-1 | 0 | 0 | 0 | 0 | 0.66 | 1.26 | 0.66 | 7.81 | 38.7 | 1.56 | 60 | 21 | 0 | 61.1 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996731) |
+| 5996733 | 2026-10-11T17:00:00Z | Premier League | Al Ahly SC (ExtÃ©rieur) | Zamalek SC | 2 | 1-0 | 2-0 | 2 | 0 | 0 | 0 | 0.78 | 0.53 | 0.78 | 4.39 | 48.4 | 1.19 | 67 | 28 | 4 | 50.0 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996733) |
+| 5996737 | 2026-10-12T17:00:00Z | Egyptian Premier League | Ghazl Al Mahalla (ExtÃ©rieur) | Smouha SC | 10 | 0-1 | 0-1 | 0 | 0 | 0 | 0 | 0.39 | 0.91 | 0.39 | 4.31 | 62.9 | 1.73 | 91 | 19 | 0 | 41.2 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996737) |
+| 5996748 | 2026-10-21T14:00:00Z | Egyptian Premier League | Ghazl Al Mahalla (Domicile) | Al Ittihad Alexandria | 5 | 2-0 | 2-1 | 2 | 0 | 0 | 0 | 1.22 | 0.93 | 1.22 | 3.58 | 50.7 | 2.50 | 73 | 27 | 4 | 50.0 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996748) |
+| 5996750 | 2026-10-21T17:00:00Z | Premier League | Al Ahly SC (Domicile) | Olympic El Qanah FC | 17 | 2-1 | 3-3 | 3 | 0 | 0 | 0 | 0.96 | 0.42 | 0.96 | 4.55 | 43.5 | 1.37 | 62 | 21 | 4 | 58.3 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996750) |
+| 5996754 | 2026-10-29T14:00:00Z | Premier League | Al Ahly SC (ExtÃ©rieur) | Modern Sport FC | 7 | 1-0 | 1-0 | 1 | 0 | 0 | 0 | 0.91 | 1.34 | 0.91 | 3.14 | 44.0 | 1.82 | 65 | 32 | 2 | 75.0 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996754) |
+| 5996759 | 2026-10-31T15:00:00Z | Premier League | Ghazl Al Mahalla (ExtÃ©rieur) | Abo Qir Semad | 19 | 1-0 | 1-0 | 1 | 0 | 0 | 0 | 0.77 | 1.66 | 0.77 | 3.45 | 41.6 | 1.35 | 60 | 18 | 2 | 53.2 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996759) |
+| 5996763 | 2026-11-23T18:00:00Z | Premier League | Al Ahly SC (Domicile) | Pyramids FC | 1 | 0-1 | 0-2 | 0 | 0 | 0 | 0 | 1.04 | 1.19 | 1.04 | 3.97 | 55.8 | 1.42 | 79 | 19 | 0 | 57.1 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996763) |
+| 5996771 | 2026-11-25T18:00:00Z | Premier League | Ghazl Al Mahalla (Domicile) | Petrojet-Suez | 14 | 0-0 | 2-0 | 2 | 0 | 0 | 0 | 1.70 | 0.79 | 1.70 | 3.29 | 52.8 | 1.84 | 78 | 31 | 4 | 62.5 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996771) |
+

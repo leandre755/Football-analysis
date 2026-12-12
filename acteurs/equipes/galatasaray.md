@@ -15,3 +15,4 @@
 - **`30/11/2026` — Beşiktaş `1 - 1` Galatasaray** : but de `Barış Alper Yılmaz` (`17e`), sans avant-centre de métier.
 - **`07/11/2026` — Galatasaray `4 - 3` Amed** : mène `3 - 0`, encaisse deux buts en trois minutes.
 - **`04/12/2026` — Galatasaray `3 - 2` Rizespor (après match)** : pause `2 - 0`, en `4-2-3-1`, ballon `56 %` ; tirs `14 - 13`, cadrés `5 - 7`, buts attendus `2,11 - 2,72`, corners `7 - 5` (domicile - extérieur) ; buts : `10e` Barış Alper Yılmaz, `27e` Barış Alper Yılmaz (penalty), `63e` Emrecan Bulut, `65e` Deniz Gül, `74e` Gennaro Borrelli.
+- **`08/12/2026` — AEK Athens vs Galatasaray (Ligue des Champions, analyse pré-match)** : `3` victoires européennes de suite mais `+4,49` buts au-dessus de ses attendus (`9` buts pour `4,51` attendus) : surrégime appelé à retomber. Sans `Osimhen` ni `Leão` (blessés), l'attaque change de visage. Invaincu sur les `10` derniers matchs toutes compétitions (presse).

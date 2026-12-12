@@ -62,4 +62,4 @@ Pour chaque match retenu, reprendre la condition écrite dans sa fiche ; si elle
 - **Millwall – Sheffield United (`19 h 45` UTC, `H-1` à `18 h 45`)** : vérifier si Sheffield aligne cinq défenseurs, si `Peck` est titulaire, et si `Bamford` et `Ayew` sont absents ensemble.
 - **Réserves à réévaluer à `H-1`** : `Swansea marque` (`1.079`), `West Bromwich marque` (`1.041`), `Birmingham marque` (`1.045`), `West Ham marque` (`1.123`) — notes `7,5` à `8,3`, à réintégrer seulement si le format le permet avec les cotes relevées à ce moment.
 
-[SubQ Savant 1.4 Free — OpenCode]
+[Muse Ember 1.1 Free — OpenCode]

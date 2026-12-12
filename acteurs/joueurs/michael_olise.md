@@ -11,3 +11,4 @@
 ## Journal des matchs marquants
 - **`31/10/2026`, Bayern `2 - 2` Dortmund** : `2.08` but attendu pour Bayern (au match).
 - **`04/12/2026` — Bayern München `1 - 0` Paderborn (après match)** : but à la `11e`.
+Ailier droit : `2` buts, `0,55` passe attendue et `15` actions créatrices contre Bodø/Glimt ; `12` courses progressives. Cœur de l'attaque bavaroise, frein majeur des corners quand il manque (`4` corners à Hambourg contre `8,6` de moyenne).

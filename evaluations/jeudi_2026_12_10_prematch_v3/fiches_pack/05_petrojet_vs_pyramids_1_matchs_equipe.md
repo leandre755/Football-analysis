@@ -1,0 +1,16 @@
+﻿# Pack Matchs_Equipe - 05_petrojet_vs_pyramids
+
+## 1. Onglet `Matchs_Equipe`
+| match_id | date_utc | competition | domicile_exterieur | adversaire | rang_adversaire | score_mt | score_fin | buts_jeu_courant | buts_cpa | buts_penalty | cartons_rouges | xG | xGA | npxG | PPDA | Field_Tilt_% | xT | passes_progressives | SCA | GCA | duels_aeriens_% | provenance |
+| ---: | :--- | :--- | :--- | :--- | ---: | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
+| 5996729 | 2026-09-16T14:00:00Z | Premier League | Petrojet-Suez (ExtÃ©rieur) | El Gouna FC | 20 | 2-0 | 2-1 | 2 | 0 | 0 | 0 | 0.94 | 1.54 | 0.94 | 5.50 | 45.1 | 1.21 | 51 | 24 | 3 | 38.3 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996729) |
+| 5996730 | 2026-09-17T17:00:00Z | Premier League | Pyramids FC (ExtÃ©rieur) | Al Sharkeyah-ENPPI | 12 | 0-0 | 2-1 | 2 | 0 | 0 | 0 | 1.93 | 1.36 | 1.93 | 2.52 | 58.7 | 2.21 | 84 | 31 | 4 | 47.1 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996730) |
+| 5996736 | 2026-10-12T17:00:00Z | Premier League | Pyramids FC (Domicile) | Ceramica Cleopatra | 4 | 3-1 | 4-1 | 4 | 0 | 0 | 0 | 1.99 | 0.75 | 1.99 | 5.06 | 46.8 | 1.45 | 52 | 35 | 8 | 45.5 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996736) |
+| 5996741 | 2026-10-13T17:00:00Z | Egyptian Premier League | Petrojet-Suez (Domicile) | Wadi Degla FC | 16 | 0-2 | 2-2 | 2 | 0 | 0 | 0 | 2.19 | 1.10 | 2.19 | 1.86 | 51.9 | 2.05 | 64 | 40 | 4 | 53.3 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996741) |
+| 5996747 | 2026-10-20T17:00:00Z | Premier League | Pyramids FC (ExtÃ©rieur) | Tala'ea El Gaish | 15 | 2-1 | 4-1 | 3 | 0 | 1 | 0 | 2.42 | 1.17 | 1.63 | 3.04 | 69.4 | 2.25 | 80 | 40 | 4 | 37.0 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996747) |
+| 5996751 | 2026-10-21T17:00:00Z | Premier League | Petrojet-Suez (ExtÃ©rieur) | Ceramica Cleopatra | 4 | 0-1 | 0-2 | 0 | 0 | 0 | 0 | 0.64 | 2.02 | 0.64 | 4.97 | 51.5 | 1.50 | 49 | 16 | 0 | 52.5 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996751) |
+| 5996755 | 2026-10-29T17:00:00Z | Egyptian Premier League | Pyramids FC (Domicile) | Wadi Degla FC | 16 | 1-1 | 2-1 | 2 | 0 | 0 | 0 | 1.89 | 1.30 | 1.89 | 2.38 | 60.4 | 2.69 | 79 | 38 | 2 | 71.4 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996755) |
+| 5996761 | 2026-10-31T18:00:00Z | Egyptian Premier League | Petrojet-Suez (Domicile) | Smouha SC | 10 | 0-0 | 1-1 | 1 | 0 | 0 | 0 | 0.47 | 1.71 | 0.47 | 4.89 | 49.0 | 1.30 | 49 | 21 | 2 | 48.8 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996761) |
+| 5996763 | 2026-11-23T18:00:00Z | Premier League | Pyramids FC (ExtÃ©rieur) | Al Ahly SC | 3 | 1-0 | 2-0 | 1 | 0 | 1 | 0 | 1.19 | 1.04 | 0.41 | 3.06 | 44.2 | 1.40 | 82 | 13 | 3 | 42.9 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996763) |
+| 5996771 | 2026-11-25T18:00:00Z | Premier League | Petrojet-Suez (ExtÃ©rieur) | Ghazl Al Mahalla | 13 | 0-0 | 0-2 | 0 | 0 | 0 | 0 | 0.79 | 1.70 | 0.79 | 4.36 | 47.2 | 1.61 | 68 | 21 | 0 | 37.5 | FotMob SSR + Opta PerformFeeds F24 (https://www.fotmob.com/match/5996771) |
+
