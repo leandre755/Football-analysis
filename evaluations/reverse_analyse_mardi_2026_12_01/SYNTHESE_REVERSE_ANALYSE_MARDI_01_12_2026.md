@@ -150,3 +150,15 @@ La frontière « chute des corners en avance précoce de `+2` buts » **existait
 3. **Prudence sur la `Note B` (`#07 Cambridge 3 - 0 Leicester`)** : ne pas monter une `Note B` à `8,0 / 10` sur une double jambe contenant « favori extérieur ne perd pas » quand la `Note A` reste à `6,5`.
 
 [Gemini 4 Neon (Medium) — Antigravity]
+
+---
+
+## 6. Complément du `12/12/2026` — les `9` matchs écartés enfin reverse-analysés individuellement
+
+- **Périmètre** : les `9` matchs restés `< 7,0 / 10` de cette campagne (`#01`, `#10`, `#14`, `#16`, `#18`, `#19`, `#21`, `#22`, `#23`), reverse-analysés en fiches dédiées le `12/12/2026` (`NN_reverse_<slug>.md` dans ce dossier, dossiers oracles dans `dossiers/`, résumé `_resume_batch_complement.json`). Référence figée : la fiche pré-match `v3` — ces matchs n'ont pas de fiche `H-1`. Les sections `1` à `5` ci-dessus restent inchangées.
+- **Bilan du complément** : `0` réussite pleine, `2` partiels (`#19` Gillingham : victoire et score exact, mais `5` corners au lieu de `6+` ; `#21` Newport : asymétrie temporelle exacte, mais scores doublés par mi-temps et `5` corners au lieu de `11+` annoncés), `1` échec (`#01` Coventry : Ipswich ne marque pas), `6` refus de prédire (`#10`, `#14`, `#16`, `#18`, `#22`, `#23`) jugés contre leur scénario indicatif — refus défendables sur les informations de la veille dans les `6` cas, les compositions officielles non relues à `H-1` étant ce qui aurait pu rouvrir l'analyse (retour de `Roberts` buteur à `Notts County`, bloc neuf de Rochdale à Cheltenham).
+- **Exactitudes automatiques du complément** (scénarios indicatifs inclus, à ne pas lire comme des prédictions engagées) : score final exact `1/9`, score à la pause exact `3/9`, `MT / Fin` juste `3/9`, `1re MT / 2e MT` juste `3/9`, buts annoncés `16` contre `18` réels, écart final d'un seul but sur `4/9` matchs (détail dans [`agregat_campagne.md`](data_previsions/agregat_campagne.md), régénéré après corrections).
+- **Relecture indépendante (Verrou 3)** : boucle de relecteurs neufs sur les `9` fiches — tour 1 : `16` défauts, tour 2 : `6`, tour 3 : `4`, tour 4 : `11`, tour 5 : `3`, tour 6 : `3`, tour 7 : `2` non bloquants, tour 8 : **`AUCUN DÉFAUT`** (rapports dans `.GCC/branches/verrou3_reverse110/mardi01complement_tour*.md`). Les corrections ont porté surtout sur la complétude des verdicts de pistes en section 6, des minutes de remplacements mal reliées aux buts, et des attributions par joueur absentes des dossiers.
+- **Purge** : le cache des pages du complément (`cache_ssr/`, créé pour cette reverse) a été supprimé après le tour sans défaut ; les oracles compacts (`data_resultats/`, `dossiers/`, résumé JSON) sont conservés. Le pack pré-match de la campagne avait déjà été purgé antérieurement (seules les fiches `.md` subsistent).
+
+[Muse Ember 1.1 Free — OpenCode]

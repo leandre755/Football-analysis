@@ -71,11 +71,11 @@ Un plafond « jamais plus d'un but dehors » peut tenir exactement sans que le s
 | Piste 16 | Juste | Padova en `3-5-2` bas tient longtemps (`1,84` but attendu concédé sur `25` tirs locaux) mais concède trois buts, dont deux après le repos. |
 | Piste 19 | À affiner | Benevento menant après le repos ne laisse plus filer son avance ce soir-là : il porte le score à `3 - 1` au lieu de concéder l'égalisation tardive annoncée comme risque. |
 | Piste 29 | Trompeur | Benevento « sprinter d'entame » devait mener à la pause ; il est tenu `1 - 1` à la pause, Padova marquant à la `27e` sur ses deux tirs de la période. |
-| Piste 31 | À affiner | Annonce : la seule porte de Padova est un gardien de Benevento qui arrête peu de centres. Padova marque bien avant la pause, mais le dossier ne décrit pas l'action du but de `Di Mariano` : le mécanisme « centres » reste non vérifié. |
+| Piste 31 | À affiner | Annonce : la seule porte de Padova est un gardien de Benevento qui arrête peu de centres. Padova marque bien avant la pause, mais le but de `Di Mariano` à la `27'` est classé en jeu courant au brut (`RegularPlay`, sans côté ni passeur donnés) — ce qui n'exclut pas un centre en jeu courant — donc le mécanisme « centres » reste non vérifié. |
 | Piste 32 | À affiner | Annonce : Padova attaque par sa droite contre le côté de `Beruatto`. Padova marque à la `27e`, puis ne tire que quatre fois après le repos ; l'action du but n'est pas décrite dans le dossier. |
 | Piste 34 | Juste sur le match, trompeur par période | Corners `6 - 5` au total pour Benevento comme annoncé sur le match ; par période, la `1re` MT est `5 - 1` pour Benevento, pas `V2 / V1` annoncé. |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 2, 3, 4, 5 et 7 au-delà du rythme de corners ci-dessus ; pistes 1, 5, 7, 12, 17, 18, 21b, 22, 24, 30, 33 et 36.
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 2, 3, 4, 5 et 7 au-delà du rythme de corners ci-dessus ; pistes 1, 2, 5, 6, 7, 8, 12, 14, 17, 18, 20, 21a, 21b, 22, 23, 24, 30, 33 et 36.
 - **Pistes 25 et 35** : voir la section `2`.
 
 [Muse Ember 1.1 Free — OpenCode]

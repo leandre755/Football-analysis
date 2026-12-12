@@ -27,7 +27,7 @@
 
 - **Wrexham (`Phil Parkinson`, `3-4-2-1`)** : `Imray` et `Thomason` débutent comme pistons de remplacement annoncés, sans `Kaboré` dans le dossier ; `Cacace` figure sur le banc publié, sans entrer. `Thomason` marque à la `61e`. `Moore`, point d'appui annoncé, débute puis sort à la `73e` sans marquer, comme sa série « vers le bas » l'indiquait. `Ekomié`, latéral gauche du onze, marque à la `89e`.
 - **Charlton Athletic (`Nathan Jones`, `5-3-2`)** : le système réel est un bloc à cinq, pas le `4-1-4-1` bas annoncé. `Grant` et `Kelman` débutent, puis sortent à la `59e` pour `Campbell` et `Godden` ; aucun ne marque. Charlton ne tire que `3` fois sur tout le match.
-- **Lecture** : les changements de Charlton à la `59e` n'ont pas produit l'égalisation de fin de match annoncée par la Piste 36 ; ils ont précédé de deux minutes le but de `Thomason`.
+- **Lecture** : les changements de Charlton à la `59e` ont été faits à `0 - 0`, avant le premier but du match à la `61e` : la condition de la Piste 36 (« Charlton mené change tôt ») n'était donc pas réalisée à ce moment-là, et ces entrées ne testent pas son annonce d'un but visiteur en fin de match. Elles ont précédé de deux minutes le but de `Thomason`.
 
 ## 3. Pourquoi ça a tenu, pourquoi ça a manqué
 
@@ -44,7 +44,7 @@
 ### 3.3 Pourquoi `2 - 0` après un `0 - 0`, et pas `1 - 0` à la pause
 
 - **Création** : Wrexham ne crée que `0,37` but attendu avant le repos, avec une grosse occasion manquée. Son ouverture du score avant la pause annoncée par le jeu long vers `Moore` ne s'est pas produite : `Moore` ne marque pas et sort à la `73e`.
-- **Conversion** : les deux buts locaux viennent de `Thomason` et `Ekomié`, pas des remises de `Moore` ni d'une balle arrêtée. Wrexham convertit `0,70` but attendu de `2e` MT en deux buts, pendant que Charlton finit à `0,11` but attendu sur tout le match. Le but tardif de Charlton attendu par la Piste 36 ne vient pas : Charlton ne totalise qu'`1` tir cadré sur le match (`1re` MT `0`, `2e` MT `1`), sans que le dossier attribue ce tir à un entrant ou à un titulaire.
+- **Conversion** : le but de `Thomason` à la `61e` est classé `FromCorner` dans les données brutes liées, et `Moore`, encore sur le terrain jusqu'à sa sortie à la `73e`, ne permet donc pas d'exclure ses remises ; le but d'`Ekomié` est classé en jeu courant. Wrexham convertit `0,70` but attendu de `2e` MT en deux buts, pendant que Charlton finit à `0,11` but attendu sur tout le match. La Piste 36 ne peut pas être jugée sur ce match : son annonce était conditionnelle à Charlton mené, or ses changements de la `59e` ont été faits à `0 - 0`, avant le premier but à la `61e` (voir §6). Charlton ne totalise d'ailleurs qu'`1` tir cadré sur le match (`1re` MT `0`, `2e` MT `1`), sans que le dossier attribue ce tir à un entrant ou à un titulaire.
 - **Pourquoi l'événement n'a pas échoué** : il fallait un but de Wrexham chez lui contre une équipe qui, selon la fiche, n'avait gardé sa cage inviolée dans aucun de ses neuf déplacements. Même avec une `1re` MT à `0,37` but attendu, la `2e` MT locale produite par les mêmes joueurs a suffi.
 
 ### 3.4 Hasard ou lisible avant le match ?
@@ -58,7 +58,7 @@ La Note B `7,9 / 10` sur « Wrexham marque » était bien calibrée pour l'évé
 
 ## 5. Leçon
 
-Quand la boussole donne déjà le `0 - 0` à la pause comme score individuel fréquent et que l'équipe locale marque surtout après le repos, écarter explicitement ce `0 - 0` au profit d'un but d'entame par le jeu long coûte le score de mi-temps, même quand l'événement principal passe. Ici, les deux buts viennent de joueurs de couloir du onze de départ, pas du mécanisme d'entame annoncé.
+Quand la boussole donne déjà le `0 - 0` à la pause comme score individuel fréquent et que l'équipe locale marque surtout après le repos, écarter explicitement ce `0 - 0` au profit d'un but d'entame par le jeu long coûte le score de mi-temps, même quand l'événement principal passe. Ici, le premier but local est classé `FromCorner` dans les données brutes liées, avec `Moore` encore sur le terrain jusqu'à la `73e`, donc le mécanisme d'entame annoncé tel quel n'est pas établi, sans que les remises de `Moore` soient exclues pour autant.
 
 ## 6. Critères et pistes, un par un
 
@@ -73,9 +73,8 @@ Quand la boussole donne déjà le `0 - 0` à la pause comme score individuel fr�
 | Piste 29 | Trompeur | Le `0 - 0` à la pause, donné à `31` à `35 %` en boussole puis écarté, se réalise exactement. |
 | Piste 32 | Trompeur | Le couloir fort annoncé pour Charlton à droite ne produit aucun tir cadré visiteur avant la pause, et un seul sur tout le match. |
 | Piste 34 | À affiner | Corners `7 - 3` au total pour Wrexham comme annoncé sur le match ; la `1re` MT est partagée `1 - 1`, pas `V1 / V1` par période. |
-| Piste 36 | Trompeur | Charlton mené devait changer tôt et marquer en fin de match par ses remplaçants ; ses entrées de la `59e` ne marquent pas, et Wrexham marque deux fois après le repos. |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 2, 3, 4, 5 et 7 au-delà du rythme de corners ci-dessus ; pistes 5, 12, 16, 17, 18, 19, 30, 31 et 33.
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 2, 3, 4, 5 et 7 au-delà du rythme de corners ci-dessus ; pistes 2, 5, 6, 7, 8, 12, 14, 16, 17, 18, 19, 20, 21a, 22, 23, 24, 30, 31, 33 et 36 ; pour la piste 36, la condition « Charlton mené change tôt » ne s'est pas réalisée au moment des entrées de la `59e`, faites à `0 - 0` avant le premier but du match à la `61e` au dossier.
 - **Pistes 25 et 35** : voir la section `2`.
 
 [Muse Ember 1.1 Free — OpenCode]

@@ -1,4 +1,4 @@
-# Agrégat automatique — mardi 01/12/2026 — complément des 9 matchs écartés (les 15 autres fiches H-1 restent dans la synthèse existante)
+# Agrégat automatique — mardi 01/12/2026 complement (9 matchs ecartes)
 
 ## Chiffres automatiques (prédit figé vs réel collecté)
 

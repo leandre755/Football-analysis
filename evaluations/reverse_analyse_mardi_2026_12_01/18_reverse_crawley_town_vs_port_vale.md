@@ -35,18 +35,17 @@
 
 1. **Première période sans tir local** : Crawley ne tire aucune fois avant la pause (`0` tir, `0,00` but attendu), Port Vale tire `5` fois, cadre `3` fois et marque par `Headley` à la `38e`.
 2. **Seconde période à sens unique** : Port Vale tire `13` fois, cadre `4` fois, marque par `Dempsey` à la `55e` puis par l'entrant `Lynch` à la `68e`. Crawley tire `3` fois sans cadrer (`0,14` but attendu sur tout le match).
-3. **Fin sans réaction** : Crawley change à la `60e` (`Orsi`, `Morgan`, `Watson` entrent) sans jamais toucher le cadre ; les trois buts visiteurs tombent avant la `68e`.
+3. **Fin sans réaction** : Crawley change à la `60e` (`Orsi`, `Morgan`, `Watson` entrent) sans jamais toucher le cadre ; les trois buts visiteurs tombent au plus tard à la `68e`.
 
 ### 3.2 Ce qui a tenu
 
 - **Le refus de prédire** : aucun levier ferme avant match ne survit à ce déroulé — le match bascule à l'opposé du léger avantage descriptif local, avec un écart de création de `0,14` à `2,28` buts attendus.
-- **La stérilité offensive de Crawley** : `0,28` puis `0,49` but attendu créé sur les deux derniers matchs avant ce soir ; ce soir-là, `0,14` au total et `0` tir cadré. Le manque d'automatismes offensifs annoncé par `Blackwell` avant match se confirme de la pire manière.
-- **La fatigue du `3e` match en `8` jours côté Crawley** : un bloc qui ne tire pas une seule fois en première période et ne cadre jamais est cohérent avec une équipe en survie, même si la cause première reste l'écart de qualité d'occasions du soir.
+- **La stérilité offensive de Crawley** : `0,28` puis `0,49` but attendu créé sur les deux derniers matchs avant ce soir ; ce soir-là, `0,14` au total et `0` tir cadré. Le manque d'automatismes offensifs annoncé par `Blackwell` avant match visait l'association `Orsi`-`Aderoju`-`Morgan` en `3-4-1-2` ; ce soir-là, les trois ne sont jamais simultanément sur le terrain (`Morgan` remplace `Aderoju` à la `60e`, `Orsi` remplace `Duke-McKenna`), donc cette association précise n'est pas testée — seule la stérilité collective (`0,14` attendu, `0` tir cadré) est établie.
 
 ### 3.3 Pourquoi `0 - 3` et pas `1 - 0`
 
 - **Création et conversion sont toutes les deux visiteuses.** Port Vale crée `2,28` buts attendus avec `3` grosses occasions dont `2` manquées, pour `7` tirs cadrés et `3` buts. Crawley ne crée rien (`3` tirs, `0` cadré, `0` grosse occasion) : il n'y a aucune conversion locale à juger, faute de situation cadrée.
-- **La série extérieure de Port Vale ne se prolonge pas ce soir-là, et la fiche en donnait elle-même le moteur.** Avant match, Port Vale était à `0 - 1 - 6` dehors avec `0,43` but par match et aucune cage inviolée ; mais son onze du soir réunit `Watters`, `Hernández` et `Headley` — le trio que la fiche désignait comme porteur de sa finition récente à domicile (`+0,70`). Le blocbas de Crawley, sans un seul tir avant la pause, laisse `25` touches visiteuses dans sa surface : la cause de la série extérieure (une attaque qui ne produit pas dehors) ne tient plus quand l'adversaire ne sort jamais de sa moitié.
+- **La série extérieure de Port Vale ne se prolonge pas ce soir-là, et la fiche en donnait elle-même le moteur.** Avant match, Port Vale était à `0 - 1 - 6` dehors avec `0,43` but par match et aucune cage inviolée ; mais son onze du soir réunit `Watters`, `Hernández` et `Headley` — le trio que la fiche désignait comme porteur de sa finition récente sur ses `5` derniers matchs, tous lieux confondus (`+0,70`). Le blocbas de Crawley, sans un seul tir avant la pause, laisse `25` touches visiteuses dans sa surface : la cause de la série extérieure (une attaque qui ne produit pas dehors) ne tient plus quand l'adversaire ne sort jamais de sa moitié.
 - **Le surrégime de `Mannone` ne tient pas un troisième match.** Annoncé à `+3,30` buts évités sur `5` matchs après deux `0 - 0` miraculeux (`4,06` attendus concédés en `180` minutes pour `0` but pris), il concède `3` buts sur `7` tirs cadrés ce soir-là, pour `1,56` but attendu cadré concédé. Ce n'est pas un soir de gardien isolé : c'est la régression vers le volume subi (`18` tirs, `25` touches dans la surface) que la fiche décrivait elle-même comme angle mort.
 - **Causes n°19 et n°5** : la série `0 - 1 - 6` dehors de Port Vale a été prolongée sans vérifier que son trio offensif complet était aligné contre le bloc le plus passif du lot, et la forme récente de `Mannone` a été lue comme une protection durable alors qu'elle reposait sur `4,06` attendus concédés en deux matchs.
 
@@ -68,14 +67,14 @@ Un gardien en surrégime (`+3,30` sur `5` matchs) porté par des scores `0 - 0` 
 | Repère | Verdict | Ce que le match a montré |
 | :--- | :---: | :--- |
 | Ligne 1 | Trompeur | Crawley faible à domicile et Port Vale sans victoire dehors se neutralisaient sur le papier : Port Vale gagne `0 - 3` dehors, Crawley ne tire pas avant la pause. |
-| Ligne 2 | À affiner | L'invincibilité récente de Crawley (`4` matchs sans défaite avant ce soir) s'effondre à la première exposition convertie ; Port Vale marque dehors comme il ne l'avait pas fait sur ses `7` voyages précédents. |
+| Ligne 2 | À affiner | L'invincibilité récente de Crawley (`5` matchs sans défaite avant ce soir selon l'énumération pré-match après Shrewsbury — nuls à Tranmere, Barnet et Exeter, victoires à Oldham et Fleetwood ; bilan pré-match `2 - 3 - 1`) s'effondre à la première exposition convertie ; Port Vale marque `3` buts dehors, alors qu'il n'avait inscrit que `3` buts en `7` voyages avant ce soir (`0,43`/m). |
 | Ligne 5 | Trompeur | `Mannone` (`+3,30` avant match) concède `3` buts sur `7` tirs cadrés ; `Maroši` garde sa cage inviolée sans aucun tir cadré local à arrêter. |
 | Ligne 6 | À affiner | `Mannone` titulaire comme exigé au point de contrôle, mais dispositif en `4-4-2` et non en `3-4-1-2` ; `Richards` sort sur blessure à la `4e`. |
 | Piste 1 | Trompeur | Les deux faiblesses de contexte ne s'annulent pas : l'une des deux équipes produit `18` tirs et `25` touches dans la surface adverse. |
 | Piste 13 | Trompeur | Ni les `0 - 0` à la pause de Crawley ni l'explosion seulement après la pause de Port Vale ne se reproduisent : Port Vale mène à la pause et marque dans les deux périodes. |
-| Piste 21b | À affiner | La finition locale déjà négative à Crawley (`-1,90` avant match) se confirme par `0` tir cadré ; les finisseurs visiteurs annoncés (`Watters`, `Hernández`, `Headley`) sont à l'origine des occasions, et l'entrant `Lynch` marque. |
+| Piste 21b | À affiner | La finition locale déjà négative à Crawley (`-1,90` avant match) se confirme par `0` tir cadré ; `Headley` marque à la `38e`, mais le deuxième but vient de `Dempsey` à la `55e`, hors du trio annoncé, et l'entrant `Lynch` marque à la `68e` ; `Watters` et `Hernández` ne marquent pas. |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3, 4 et 7 ; pistes 5, 8 et 14.
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3, 4 et 7 ; pistes 5 (condition du même onze non réalisée : `4-4-2` réel avec `Orsi` et `Morgan` sur le banc entrés à la `60e`, non le `3-4-1-2` de repli), 8 et 14 (association `Orsi`-`Aderoju`-`Morgan` jamais simultanément sur le terrain ce soir-là : `Morgan` remplace `Aderoju` à la `60e` pendant qu'`Orsi` remplace `Duke-McKenna` ; l'annonce de la Piste 14 n'est donc pas testée — rien à juger).
 - **Piste 16** : condition non réalisée à Crawley (le `4-4-2` réel n'est pas le passage à trois axiaux décrit avant match), rien à juger sur l'annonce faite.
 - **Pistes 25 et 35** : non appliquées dans la fiche pré-match, rien à juger.
 

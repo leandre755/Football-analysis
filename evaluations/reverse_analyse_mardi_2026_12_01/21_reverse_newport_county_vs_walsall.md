@@ -48,7 +48,7 @@
 
 - **Les scores sont décalés d'exactement un but par équipe et par mi-temps.** La fiche plafonnait chaque équipe à `1` but par mi-temps dans son découpage (`1 - 0` puis `0 - 1`) : le réel double chaque tranche (`2 - 0` puis `0 - 2`). Newport marque un second but avant la pause à la `43e` (`Adu-Poku`) ; Walsall marque deux fois après la pause (`Crew` `62e`, `Dallas` `70e`). C'est le plafond réflexe à un but par mi-temps (**Cause n°9**) qui resserre le score annoncé, alors que les deux mécanismes temporels étaient déjà écrits à pleine force.
 - **Le volume de corners s'effondre.** La fiche annonçait `11+` corners probables à partir de `6,1` obtenus par Newport chez lui et `6,1` concédés par Walsall dehors, plus les coups francs d'un arbitre à `27,85` fautes par match. Le réel donne `5` corners au total (`4 - 1`), et seulement `1` corner visiteur malgré `73 %` de possession sur le match et `10` tirs en seconde période. Deux moteurs manquent le soir venu : `Aaron Lewis`, tireur de coups de pied arrêtés de Newport, est absent de la feuille ; et Newport, devant `2 - 0` dès la `43e`, ne produit plus qu'`1` corner après la pause. C'est la **Cause n°11** : une avance précoce obtenue coupe le siège par les ailes qui devait produire les corners.
-- **Création et conversion se séparent par mi-temps.** En première période, Newport crée `2,37` attendus et convertit `2` de ses `3` tirs cadrés (dont `2` grosses occasions manquées) ; Walsall ne crée rien (`0,00`, `0` tir). En seconde période, Walsall crée `1,27` attendu et convertit ses `2` grosses occasions cadrées décisives (`Crew`, `Dallas`) ; Newport ne cadre plus. Le nul final tient à deux conversions efficaces en première période côté local, puis à une remontée visiteuse complète après la pause.
+- **Création et conversion se séparent par mi-temps.** En première période, Newport crée `2,37` attendus et convertit `2` de ses `3` tirs cadrés ; au dossier, `2` de ses `4` grosses occasions sont manquées. Walsall ne crée rien (`0,00`, `0` tir). En seconde période, Walsall crée `1,27` attendu et marque `2` buts (`Crew`, `Dallas`) ; au dossier, `1` de ses `2` grosses occasions est manquée. Newport ne cadre plus. Le nul final tient à deux conversions efficaces en première période côté local, puis à une remontée visiteuse complète après la pause.
 - **Cause n°18** s'ajoute sur le score final : le `1 - 1` central, construit comme le partage moyen entre deux invaincus de leur contexte, ne laisse aucune place au `2 - 2` que les deux profils temporels produisent quand ils se réalisent à pleine intensité.
 
 ### 3.4 Hasard ou lisible avant le match ?
@@ -69,14 +69,16 @@ Une asymétrie temporelle juste dans son sens peut être fausse dans son amplitu
 | Repère | Verdict | Ce que le match a montré |
 | :--- | :---: | :--- |
 | Ligne 1 | À affiner | Newport marque toujours chez lui et Walsall reste invaincu dehors (nul `2 - 2`), mais les deux défenses concèdent deux fois chacune, bien au-delà des `6` buts encaissés en `8` matchs de chaque série. |
-| Ligne 2 | Juste | Newport marque `2+` buts encore une fois ; Walsall réagit après la pause comme sur ses derniers matchs, sans garder sa cage inviolée. |
+| Ligne 2 | À affiner | Newport marque `2+` buts encore une fois et Walsall réagit après la pause comme sur ses derniers matchs, mais la série des `2` cages inviolées récentes de Walsall s'arrête dès la `1re` période : `2` buts concédés avant la pause. |
 | Ligne 5 | À affiner | `Ward` (`+5,52` avant match) concède `2` buts sur `3` tirs cadrés en première période ; `Wright` ne concède rien en première période puis `2` buts sur `4` tirs cadrés en seconde. |
+| Ligne 6 | À affiner | `Biggins` titulaire et `Gwengwe` entrant à la `78e` lèvent l'absence de `M-1` côté Newport, mais `Etete` et `Lewis` ne figurent ni au onze ni sur le banc ; côté Walsall, `Ward`, `Smith`, `Pressley`, `Crew` et `Dallas` sont titulaires comme annoncés dans l'ossature quasi complète. |
 | Ligne 7 | Trompeur | Corners totaux `5` (`4 - 1`) contre `11+` annoncés ; `1` seul corner visiteur malgré `73 %` de possession. |
 | Piste 1 | À affiner | Les deux invaincus de leur contexte restent invaincus (Newport chez lui, Walsall dehors), mais le nul se fait à `2 - 2`, pas dans un match fermé. |
+| Piste 8 | À affiner | Les `15 - 15` fautes réelles totalisent `30` fautes, au-dessus des `27,85` annoncées avant match, mais le dossier ne documente ni coups francs excentrés ni penalty : le nombre de fautes se réalise, son exploitation en coups de pied arrêtés ne se vérifie pas dans les `5` corners au total. |
 | Piste 13 | Juste | L'inversion temporelle se réalise à l'identique : Newport `2 - 0` en première période, Walsall `0 - 2` en seconde. |
 | Piste 21b | Trompeur | `Pressley`, moteur de finition annoncé (`5` buts sur les `5` derniers matchs), ne marque pas ; les buts viennent de `Bamba` et `Adu-Poku`, puis de `Crew` et `Dallas`. |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3, 4 et 6 ; pistes 5, 8 et 14 (les `27,85` fautes par match annoncées de l'arbitre ne produisent que `15 - 15` fautes réelles et aucun penalty).
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3 et 4 ; pistes 5 et 14.
 - **Pistes 25 et 35** : non appliquées dans la fiche pré-match, rien à juger.
 
 [Muse Ember 1.1 Free — OpenCode]

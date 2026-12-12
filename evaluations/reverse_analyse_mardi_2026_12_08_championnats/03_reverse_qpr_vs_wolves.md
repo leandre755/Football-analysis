@@ -19,7 +19,7 @@
 
 `V1` : l'équipe à domicile devant ; `X` : égalité ; `V2` : l'équipe visiteuse devant.
 
-- **Buts** : `81'` Ladislav Krejcí (Wolves).
+- **Buts** : `81'` Ladislav Krejcí (Wolves, sur corner, classé `FromCorner` au brut).
 - **Occasions (domicile - extérieur)** : création — buts attendus `1,74 - 1,17` (`1re` MT `0,66 - 0,79`, `2e` MT `1,08 - 0,38`), tirs `12 - 12` dont cadrés `4 - 4`, grosses occasions `3 - 2`, grosses occasions manquées `3 - 1`, possession `56 % - 44 %`, ballons touchés dans la surface adverse `23 - 15`. Conversion — QPR manque ses trois grosses occasions et finit à `0` but malgré `1,74` but attendu ; Wolves marque l'unique but du match à la `81e` sur sa seule grosse occasion de `2e` MT.
 - **Corners et discipline** : corners `7 - 5` (`1re` MT `4 - 1`, `2e` MT `3 - 4`), cartons jaunes `0 - 1`, rouges `0 - 0`, fautes `10 - 11`.
 
@@ -50,7 +50,7 @@
 ### 3.4 Hasard ou lisible avant le match ?
 
 - **Lisible** : le frein de conversion était écrit dans la fiche elle-même pour `Smyth` et `Chair`. La prédiction « QPR marque » reposait donc sur la balle arrêtée, alors que la défense de Wolves concernée et son absent annoncé (`Djiga`) ne tenaient pas le soir même.
-- **Hasard** : le but de `Krejcí` à la `81e`, joueur annoncé « vers le bas » en finition, sur une `2e` MT où Wolves ne produit que `0,38` but attendu. Sans ce but, le match restait un `0 - 0` sans vainqueur au score, mais l'événement QPR aurait quand même échoué.
+- **Hasard** : le but de `Krejcí` à la `81e` est classé sur corner au brut (`FromCorner`, sans couloir ni tireur donnés) — Wolves gagne donc sur corner, pendant que la voie de balle arrêtée de QPR échoue (`7` corners sans but) — joueur annoncé « vers le bas » en finition, sur une `2e` MT où Wolves ne produit que `0,38` but attendu. Sans ce but, le match restait un `0 - 0` sans vainqueur au score, mais l'événement QPR aurait quand même échoué.
 
 ## 4. Ce que la note aurait dû dire
 
@@ -70,13 +70,12 @@ Quand la condition de création est pompée contre le bas du tableau et que la c
 | Piste 1 | Trompeur | Le côté ouvert de Wolves annoncé sans `Djiga` ne s'ouvre pas : `Djiga` joue, et QPR ne marque pas. |
 | Piste 12 | Juste | Le manque de finition de QPR (`Smyth`, `Chair`) se réalise : trois grosses occasions manquées, `0` but. |
 | Piste 13 | Trompeur | QPR devait fermer sa `2e` MT chez lui et Wolves dominer les siennes ; QPR produit `1,08` but attendu après le repos sans marquer, Wolves marque mais ne domine pas (`0,38`). |
-| Piste 19 | Trompeur | QPR mené à la pause devait revenir après le repos grâce aux changements de `Stéphan` ; il n'est pas mené à la pause (`0 - 0`) et ses changements de la `68e` à la `73e` ne produisent aucun but. |
 | Piste 21b | Trompeur | `Krejcí`, annoncé « vers le bas », marque le seul but du match à la `81e` ; `Smyth` et `Chair`, annoncés en dessous, ne marquent pas. |
 | Piste 29 | À affiner | Le `0 - 0` à la pause est écarté dans la fiche : il se réalise (`0 - 0`), même si le but de Wolves arrive ensuite. |
 | Piste 32 | Trompeur | Le couloir fort de QPR contre le côté le plus ouvert de Wolves ne produit aucun but local, `Djiga` étant présent. |
 | Piste 34 | Trompeur | Corners annoncés `1re / 2e MT V1 / V1` ; réel `7 - 5` au total, `4 - 1` en `1re` MT et `3 - 4` en `2e` MT pour Wolves, donc pas `V1 / V1` par période. |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 2, 3, 4 et 7 au-delà du rythme de corners ci-dessus ; pistes 5, 11, 16, 17, 18, 30, 31, 33 et 36.
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 2, 3, 4 et 7 au-delà du rythme de corners ci-dessus ; pistes 2, 5, 6, 7, 8, 11, 14, 16, 17, 18, 19, 20, 21a, 22, 23, 24, 30, 31, 33 et 36 ; pour la piste 19, la condition « QPR mené à la pause chez lui » ne s'est pas réalisée (pause `0 - 0` au dossier).
 - **Pistes 25 et 35** : voir la section `2`.
 
 [Muse Ember 1.1 Free — OpenCode]

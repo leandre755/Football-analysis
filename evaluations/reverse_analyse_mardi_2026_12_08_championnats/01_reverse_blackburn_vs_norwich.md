@@ -12,7 +12,7 @@
 | Repère | Prédit | Réel | Verdict |
 | :--- | :--- | :--- | :---: |
 | Score à la pause | `0 - 1` | `0 - 1` | Juste |
-| Score final | `1 - 2` (central), variante `2 - 2` | `2 - 2` | Raté sur le central, juste sur la variante |
+| Score final | `1 - 2` (central), variante `2 - 2` si deuxième but en contre quand Norwich pousse | `2 - 2` | Raté sur le central ; score de la variante atteint, condition de la variante non réalisée |
 | `MT / Fin` | `V2 / V2` | `V2 / X` | Raté |
 | `1re MT / 2e MT` séparées | `V2 / X` | `V2 / V1` | Raté |
 | **Prédiction principale : Norwich City marque** | Note B `7,9 / 10` | `2` buts marqués | **RÉUSSITE** |
@@ -39,8 +39,8 @@
 
 ### 3.2 Ce qui a tenu
 
-- **Norwich marque, et mène à la pause `0 - 1`** : le mécanisme d'avant-match — pressing haut et attaque par la gauche dans un `4-2-3-1` complet, face à une défense de Blackburn privée de son gardien titulaire et de `Carter` — s'est vu en `1re` MT (`1,00` but attendu contre `0,19`).
-- **La variante `2 - 2` était écrite** : « si Blackburn marque une deuxième fois quand Norwich pousse ». Blackburn a bien marqué deux fois en `2e` MT, quand Norwich reculait (`40 %` de possession après la pause).
+- **Norwich marque, et mène à la pause `0 - 1`** : le mécanisme d'avant-match — pressing haut et attaque par la gauche dans un `4-2-3-1` complet, face à une défense de Blackburn privée de son gardien titulaire et de `Carter` — s'est vu en `1re` MT (`1,00` but attendu contre `0,19`). Le but de `Darling` à la `5e` est classé sur corner au brut (`FromCorner`, sans couloir ni tireur donnés), ce qui réalise, dans son type, la voie « balle arrêtée ou centre » annoncée contre `Pears`.
+- **La variante `2 - 2` : score atteint, condition non réalisée** : la fiche écrivait « si Blackburn marque une deuxième fois en contre quand Norwich pousse ». Blackburn a bien marqué deux fois en `2e` MT, mais le second but de `Baradji` à la `72e` est classé `RegularPlay` au brut, pas `FastBreak`, et Norwich reculait ce soir-là (`40 %` de possession et `0,09` but attendu après la pause) plutôt qu'il ne poussait : seul le score `2 - 2` est atteint, pas la variante dans sa condition.
 
 ### 3.3 Pourquoi `2 - 2` et pas `1 - 2`
 
@@ -50,7 +50,7 @@
 
 ### 3.4 Hasard ou lisible avant le match ?
 
-- **Lisible** : la marque de Norwich en `1re` MT et la variante `2 - 2` étaient écrites dans la fiche, avec la condition « Blackburn marque une deuxième fois quand Norwich pousse ».
+- **Lisible** : la marque de Norwich en `1re` MT était écrite dans la fiche ; la variante `2 - 2` l'était aussi, mais avec la condition « Blackburn marque une deuxième fois en contre quand Norwich pousse » — condition que le soir n'a pas réalisée (voir §3.2), seul le score `2 - 2` l'a été.
 - **Hasard** : deux buts de Blackburn à deux minutes d'intervalle, dont un buteur entré trois minutes plus tôt. Le renversement tardif de période n'était pas chiffrable avant le coup d'envoi ; la fiche l'avait d'ailleurs mis en variante, pas en central.
 
 ## 4. Ce que la note aurait dû dire
@@ -71,13 +71,13 @@ Quand un favori extérieur mène `2 - 0` à la `50e` mais ne crée plus rien apr
 | Piste 1 | Juste | Défense de Blackburn recomposée (`Pears`, `Litherland - McLoughlin`, sans `Carter`) : Norwich marque dès la `5e`. |
 | Piste 5 | Trompeur | Norwich devait être plus frais en fin de match grâce à des changements plus tôt ; après la pause, Norwich ne crée que `0,09` but attendu et Blackburn marque deux fois. |
 | Piste 12 | Juste | La finition de Norwich, grippée contre les blocs bas selon la fiche, a converti deux fois sur `1,09` but attendu ce soir-là. |
-| Piste 19 | Trompeur | Norwich menant à la pause dehors devait encore marquer après le repos ; il marque une fois à la `50e`, puis concède deux buts et ne crée plus. |
+| Piste 19 | Juste | Norwich menant à la pause dehors marque encore à la `50e`, puis concède les buts de la `70e` et de la `72e` sans fermer le match, comme annoncé (« un but de Norwich ne ferme pas le match »). |
 | Piste 21b | À affiner | `Darling` et `McLean` marquent ; `Kvistgaarden`, annoncé en dessous, ne marque pas et sort à la `61e`. |
 | Piste 29 | Juste | Le `0 - 0` à la pause est écarté et Norwich mène bien `0 - 1` à la pause. |
-| Piste 31 | À affiner | Norwich marque tôt face à `Pears`, mais le déroulé du dossier ne décrit pas l'action des buts : la voie « centres » reste non vérifiée. |
+| Piste 31 | Juste | Norwich marque tôt face à `Pears` : le but de `Darling` à la `5e` est classé sur corner au brut (`FromCorner`, sans couloir ni tireur donnés), ce qui réalise la branche « balle arrêtée ou centre » annoncée avant-match. |
 | Piste 34 | Trompeur | Corners annoncés `V2 / V2` ; réel `1re` MT `0 - 1` puis `2e` MT `6 - 0`, donc `V2 / V1` sur les périodes et `6 - 1` pour Blackburn au total. |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 2, 3, 4 et 7 au-delà du rythme de corners ci-dessus ; pistes 2, 6, 8, 13, 14, 16, 17, 18, 20, 21a, 22, 23, 24, 30, 32, 33 et 36.
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 2, 3, 4 et 7 au-delà du rythme de corners ci-dessus ; pistes 2, 6, 7, 8, 11, 13, 14, 16, 17, 18, 20, 21a, 22, 23, 24, 30, 32, 33 et 36.
 - **Pistes 25 et 35** : voir la section `2`.
 
 [Muse Ember 1.1 Free — OpenCode]

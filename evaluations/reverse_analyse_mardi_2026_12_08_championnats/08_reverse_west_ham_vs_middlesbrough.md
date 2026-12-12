@@ -72,11 +72,12 @@ Quand la seule voie de but écrite est une balle arrêtée et que la fiche nomme
 | Piste 19 | Trompeur | West Ham mené à la pause sous `Parker` devait égaliser après le repos (`5` buts pour `0` dans ces cas selon la fiche) ; il ne marque pas et concède un second but à la `63e`. |
 | Piste 21b | Trompeur | Les têtes annoncées sur corners (`Mavropanos`, `Souček`) ne marquent pas ; les buts du match sont ceux de `Lankshear` et `Joseph` pour Middlesbrough. |
 | Piste 29 | Juste | Le `0 - 0` à la pause est écarté et Middlesbrough mène bien `0 - 1` à la pause. |
-| Piste 32 | À affiner | La droite de Middlesbrough contre la gauche de West Ham était annoncée dangereuse, et Middlesbrough mène à la pause, mais le dossier ne décrit pas l'action ni le couloir du but de `Lankshear` à la `41'`, donc le lien reste non tranché ; Middlesbrough compte aussi ses deux grosses occasions comme manquées, aucune convertie dans ce compteur. |
+| Piste 31 | À affiner | Activée pour Boro avant-match (`Hermansen` ne stoppe que `0` à `8,3 %` des centres annoncés, droite de Boro vers `Lankshear` et `Conway`) : le but de `Lankshear` à la `41'` est classé coup franc au brut (`FreeKick`), donc sa nature en coup de pied arrêté est connue, mais ni un centre ni le couloir ne sont donnés au brut. |
+| Piste 32 | À affiner | La droite de Middlesbrough contre la gauche de West Ham était annoncée dangereuse, et Middlesbrough mène à la pause, mais le but de `Lankshear` à la `41'` est classé coup franc au brut (`FreeKick`), donc sa nature en coup de pied arrêté est connue sans que le couloir soit donné, donc le lien au couloir annoncé reste non tranché ; Middlesbrough compte aussi ses deux grosses occasions comme manquées, aucune convertie dans ce compteur. |
 | Piste 34 | À affiner | Corners `6 - 2` au total pour West Ham comme annoncé sur le match ; la répartition annoncée `V2 / V1` par période ne se réalise pas (`5 - 0` puis `1 - 2`). |
 | Piste 36 | Trompeur | Annonce : mené, `Parker` fait entrer des attaquants vers la `57e`-`60e` et pousse jusqu'à l'égalisation. Réel : entrées à la `62e`, poussée en volume, aucun but, et but adverse à la `63e`. |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 2, 3, 4, 5 et 7 au-delà du rythme de corners ci-dessus ; pistes 1, 5, 7, 12, 16, 17, 18, 30, 31 et 33.
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 2, 3, 4, 5 et 7 au-delà du rythme de corners ci-dessus ; pistes 1, 2, 5, 6, 7, 8, 12, 14, 16, 17, 18, 20, 21a, 22, 23, 24, 30 et 33.
 - **Pistes 25 et 35** : voir la section `2`.
 
 [Muse Ember 1.1 Free — OpenCode]

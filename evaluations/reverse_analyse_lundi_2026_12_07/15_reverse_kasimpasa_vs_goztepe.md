@@ -34,7 +34,7 @@
 ### 3.1 Comment le match s'est réellement joué
 
 1. **Première mi-temps visiteuse en création, vierge au score** : Göztepe envoie `2` grosses occasions avant la pause et les manque toutes les deux, pour `0,57` but attendu et aucun tir cadré sur la période selon le découpage du dossier. Kasımpaşa répond par `3` tirs cadrés sur `6` tirs, pour `0,38` cadré attendu, sans marquer.
-2. **Kasımpaşa ouvre après le repos** : `Diarra` marque à la `55e` sur la seule grosse occasion locale du match. Le local ne tire ensuite plus que `3` fois en `2e` mi-temps, dont `1` cadré, et subit les `9` tirs visiteurs de la seconde période.
+2. **Kasımpaşa ouvre après le repos** : `Diarra` marque à la `55e` sur la seule grosse occasion locale du match. Sur l'ensemble de la `2e` mi-temps, le local ne tire que `3` fois, dont `1` cadré — le dossier ne découpe pas les tirs par minute, donc aucun segment postérieur à la `55e` n'est établi — et subit les `9` tirs visiteurs de la seconde période.
 3. **Le banc visiteur égalise tard** : `André`, entré à la `68e`, marque à la `88e`. Göztepe termine avec `4` grosses occasions pour `1` but, Kasımpaşa avec `1` grosse occasion convertie : le `1 - 1` tient par l'efficacité locale autant que par la persévérance visiteuse.
 
 ### 3.2 Ce qui a tenu
@@ -72,7 +72,7 @@ Un score exact juste ne valide pas chaque verrou du scénario : ici, le `0 - 0` 
 | Ligne 5 | À affiner | `Özçimen`, annoncé en avantage (`+1,43`), concède le but de `Diarra` à la `55e` sur la seule grosse occasion locale ; `Gianniotis`, bien titulaire au poste incertain, concède à la `88e` après `3` cadrés visiteurs en `2e` mi-temps. |
 | Ligne 6 | À affiner | Les contradictions d'indisponibles se résolvent dans le sens retenu avant le match des deux côtés, mais le gardien local réel est `Gianniotis` et non `Ali Yanar` annoncé. |
 | Ligne 7 | Trompeur | Avantage local léger annoncé aux corners : réel `2 - 5` pour le visiteur, avec `0 - 3` en `2e` mi-temps pour Göztepe. |
-| Piste 1 | À affiner | La défense locale remaniée annoncée tient jusqu'à la `88e` avant l'égalisation d'`André` ; le trio axial visiteur habituel concède une fois à la `55e`. |
+| Piste 1 | À affiner | La défense locale remaniée annoncée tient jusqu'à la `88e` avant l'égalisation d'`André` ; le trio réellement aligné côté visiteur (`Altıkardeş`, `Sonko Sundberg`, `Bokélé` — et non le socle annoncé `Altıkardeş`–`Yıldırım`–`Godói`) concède une fois à la `55e`, avant les entrées de `Godói` à la `85e` et d'`Ege Yıldırım` à la `86e`. |
 | Piste 13 | Juste | Les deux équipes font, comme sur leur fenêtre, la différence après le repos : `0 - 0` en `1re` mi-temps puis `1 - 1` en `2e` mi-temps, avec des buts aux `55e` et `88e`. |
 | Piste 16 | À affiner | Le bloc visiteur à trois freine bien le siège local (`9` tirs pour Kasımpaşa), mais Göztepe pousse ensuite avec `9` tirs en `2e` mi-temps et `22` touches dans la surface adverse au total. |
 | Piste 19 | Juste | Göztepe, déjà capable de revenir après un but concédé sur la fenêtre, égalise à la `88e` par son entrant `André` après le `0 - 1` de `Diarra` à la `55e`. |
@@ -81,7 +81,7 @@ Un score exact juste ne valide pas chaque verrou du scénario : ici, le `0 - 0` 
 | Piste 29 | À affiner | Régime équilibré contre équilibré avec un `0 - 0` de pause jugé moins probable (`29 %` ajusté) : le `0 - 0` se produit, mais Göztepe s'en crée les moyens de le briser avant la pause. |
 | Piste 34 | Trompeur | Rythme de corners annoncé `V1 / V1` (`39 %`) au total : réel : égalité aux corners à la pause (`2 - 2`), avantage visiteur au total (`2 - 5`). |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : Ligne 3 ; pistes 2, 5, 6, 7, 8, 11, 12, 14, 17, 18, 20, 21a, 22, 23, 25, 30, 32, 33.
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : Ligne 3 ; pistes 2, 5, 6, 7, 8, 11, 12, 14, 17, 18, 20, 21a, 22, 23, 25, 30, 32 et 33 ; Piste 31 en « Rien à juger » : annonce sur les centres arrêtés par `Özçimen`, sans donnée de centres au dossier.
 - **Piste 35** : voir la section `2`.
 
 [Muse Ember 1.1 Free — OpenCode]

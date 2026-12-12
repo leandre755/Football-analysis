@@ -1,0 +1,16 @@
+# Verrou 3 — tour 6 — mardi 01/12/2026 complément (matchs écartés < 7,0/10)
+
+## Verdict général
+DÉFAUTS : 3
+
+## Défauts bloquants
+- [22_reverse_northampton_town_vs_fleetwood_town.md] section 3.2, ligne 43 — le mécanisme de l'effondrement local est dit se prolonger « à l'identique » avec « 9/11 reconduits sur un 3e match », sans que ce compte soit établi pour le onze du soir et en contradiction avec les retours constatés dans la même fiche — preuve : la fiche pré-match (Piste 5, lignes 73-75) définit les 9/11 comme les reconduits entre M-2 et M-1, avec un 11/11 seulement potentiel si Elliott Moore et Joe Wormleighton ne revenaient pas ; la fiche reverse (section 2, ligne 28) et le dossier montrent Moore et Wormleighton titulaires ce soir après leur absence du onze de M-1, et le dossier aligne aussi Tyrese Fornah titulaire alors que la fiche pré-match (ligne 8) le dit absent du onze à Walsall en M-1, donc au plus 8 titulaires du soir peuvent être reconduits du onze de M-1.
+
+## Défauts non bloquants
+- [18_reverse_crawley_town_vs_port_vale.md] section 3.2, ligne 43, contre section 6, ligne 77 — le « manque d'automatismes offensifs annoncé par Blackwell » est dit se confirmer, alors que la section 6 range la Piste 14 en Rien à juger sans l'expliquer, et que l'association visée avant match n'est pas testée ce soir-là — preuve : la fiche pré-match (Piste 14, ligne 78) vise l'association Orsi-Aderoju-Morgan dans le 3-4-1-2 ; la fiche reverse (section 2, ligne 28) et le dossier donnent un Crawley en 4-4-2 avec Aderoju et Duke-McKenna titulaires, Orsi et Morgan sur le banc entrés à la 60e, Morgan remplaçant Aderoju à la 60e pendant qu'Orsi remplace Duke-McKenna, donc le trio Orsi-Aderoju-Morgan n'est jamais simultanément sur le terrain.
+- [01_reverse_coventry_city_vs_ipswich_town.md] section 6, ligne 85 — la Piste 16 n'apparaît ni dans le tableau des verdicts ni dans la liste Rien à juger, alors que la section 6 explique les Pistes 17 et 18 de la même annonce groupée — preuve : la fiche pré-match (section 2, ligne 70) annonce « Piste 16, 17 et 18 : Pas de mutation en 5-4-1 passif », annonce sans effet prévu qui relève du Rien à juger au même titre que les Pistes 17 et 18 explicitées en section 6 de la fiche reverse.
+
+## Points vérifiés sans défaut
+- Scores à la pause et finaux, ordre domicile-extérieur, minutes et buteurs, corners, cartons, tirs, buts attendus par mi-temps et remplacements cités des 9 fiches ont été confrontés un par un aux dossiers reverse : les valeurs tiennent, y compris les entrées décisives (Hedges 71e/77e à Notts-Wimbledon, Thibaut 67e/85e à Accrington-Crewe, Lynch 46e/68e à Crawley-Port Vale, Middlemas 68e à Gillingham-Swindon).
+- Les refus de prédire des matchs écartés < 7,0/10 sont jugés contre le scénario indicatif de la fiche pré-match v3 sans être convertis en prédictions rétrospectives, et les deux événements partiels (Gillingham-Swindon corners 5 au lieu de 6+, Newport-Walsall asymétrie exacte mais corners 5 au lieu de 11+) dissèquent l'écart mi-temps par mi-temps en séparant création et conversion.
+- Le résumé de lot _resume_batch_complement.json a été confronté aux 9 fiches et aux dossiers pour les verdicts d'événement, scores annoncés/réels, causes, pistes trompeuses et faits acteurs : aucune divergence chiffrée ou de verdict hors les trois défauts ci-dessus.

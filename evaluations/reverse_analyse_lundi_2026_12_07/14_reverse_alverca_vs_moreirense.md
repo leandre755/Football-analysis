@@ -77,6 +77,7 @@ Refuser de prédire peut être la bonne décision sans que le scénario indicati
 | Piste 19 | À affiner | Mené `3 - 0`, Moreirense revient à `3 - 2` par `Vonić` à la `74e` avant le but local de la `79e` ; Alverca tient son avance initiale mais concède deux buts après le repos comme sur sa fenêtre. |
 | Piste 24 | Trompeur | Le `0 - 0` à la pause indicatif (`30 %`) tombe dès la `28e`, puis à la `36e` ; le `1 - 1` central d'observation est loin des `6` buts réels. |
 | Piste 29 | Trompeur | Le verrou frais visiteur annoncé ne se produit pas : `2 - 0` local à la pause, avec `1,00 - 0,14` en buts attendus de `1re` mi-temps. |
+| Piste 31 | À affiner | Voir la ligne Ligne 5 ci-dessus : `Mendes` en réussite concède `2` buts sur `4` tirs cadrés visiteurs, `Ferreira` neutre en concède `4` sur `6` tirs cadrés locaux — aucun des deux ne tient sa cage ce soir-là. |
 | Piste 34 | Trompeur | Corners `MT / Fin` annoncés `V1 / V1` (`49 %`) : réel `V2 / V2` (`0 - 3` à la pause puis `0 - 4` au total). |
 
 - **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : Ligne 3 et Ligne 4 ; pistes 2, 5, 6, 7, 8, 14, 16, 17, 18, 20, 21a, 21b, 22, 30, 32, 33.

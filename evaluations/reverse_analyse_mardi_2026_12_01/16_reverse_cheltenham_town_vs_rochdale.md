@@ -27,7 +27,7 @@
 
 - **Cheltenham Town (`Steve Cotterill`, `4-1-4-1`)** : `Wyll Stanway` est bien titulaire dans les buts. `Shaun McWilliams`, suspendu, est absent de la feuille comme annoncé. `Jake Evans`, auteur du but local, est titulaire et ne sort pas. Deux changements à la `43e`, juste avant la pause : `George Miller` sort pour `Ryan Broom`, `Kirsten Otchere` pour `Freddy Willcox`.
 - **Rochdale (`Carl Magnay`, `5-4-1`)** : le bloc tout neuf est bien reconduit pour ce `2e` match de l'intérimaire, avec `Sam Waller` dans les buts et `Aden Flint` sur le banc (entré à la `90+2e`). Les deux buteurs de première période, `Harvey Gilmour` et `Luke Hannant`, sont titulaires.
-- **Lecture** : la fiche posait comme inconnues la solidité extérieure du `5-4-1` (un seul match de référence, à domicile) et le remplacement de `McWilliams`. Le bloc tient ce soir-là dehors, et tient même sa cage inviolée en seconde période malgré `11` tirs locaux.
+- **Lecture** : la fiche posait comme inconnues la solidité extérieure du `5-4-1` (un seul match de référence, à domicile) et le remplacement de `McWilliams`. Le bloc tient ce soir-là dehors, et ne concède qu'un seul but en seconde période (`Evans`, `50e`) malgré `11` tirs locaux.
 
 ## 3. Pourquoi ça a tenu, pourquoi ça a manqué
 
@@ -35,13 +35,13 @@
 
 1. **Première période visiteuse à sens unique** : Rochdale produit `1,18` but attendu contre `0,08`, `2` grosses occasions à `0`, `8` touches dans la surface adverse à `2`. Cheltenham ne tire qu'`1` fois, sans cadrer. `Gilmour` marque à la `20e`, `Hannant` à la `38e`.
 2. **Réaction locale après la pause** : changements à la `43e`, puis but d'`Evans` à la `50e`. Cheltenham tire `11` fois en seconde période, cadre `5` fois, pour `1,20` but attendu cadré, sans marquer une seconde fois.
-3. **Fin de match contenue** : Rochdale ne tire que `3` fois après la pause, sans cadrer, et conserve le `1 - 2`. `Waller` ne concède aucun tir cadré en seconde période.
+3. **Fin de match contenue** : Rochdale ne tire que `3` fois après la pause, sans cadrer, et conserve le `1 - 2`. `Waller` concède `5` tirs cadrés en seconde période, dont le but d'`Evans` à la `50e`.
 
 ### 3.2 Ce qui a tenu
 
 - **Le refus de prédire** : le scénario indicatif `1 - 0` Cheltenham à la pause puis `1 - 1` final est exactement inversé à la pause (`0 - 2` Rochdale), et la seconde période locale (`1 - 0`) ressemble au retour annoncé davantage qu'au découpage prévu.
 - **La fragilité défensive locale derrière le bilan flatteur** : la fiche notait que le `5 - 1 - 2` à domicile de Cheltenham masquait `2,11` buts attendus concédés par réception. Rochdale produit `1,18` attendu dès la première période et marque deux fois avant la pause.
-- **Le bloc de `Magnay` en déplacement** : annoncé comme non mesurable sur un seul match à domicile, le `5-4-1` tient ce soir-là pour une première victoire extérieure du nouveau dispositif, confirmé par `0` tir cadré concédé en seconde période.
+- **Le bloc de `Magnay` en déplacement** : annoncé comme non mesurable sur un seul match à domicile, le `5-4-1` tient ce soir-là pour une première victoire extérieure du nouveau dispositif, malgré `5` tirs cadrés concédés en seconde période.
 
 ### 3.3 Pourquoi `1 - 2` et pas `1 - 1`
 
@@ -69,15 +69,18 @@ Quand une équipe change de dispositif et d'entraîneur, ses séries par mi-temp
 | :--- | :---: | :--- |
 | Ligne 1 | Trompeur | Cheltenham ne frappe pas tôt chez lui (`0` tir cadré en première période) ; Rochdale, poreux dehors avant le changement, mène `0 - 2` à la pause. |
 | Ligne 2 | À affiner | Le rebond de Cheltenham à Shrewsbury ne se prolonge pas à domicile ; Rochdale confirme son rebond sous `Magnay` avec un `2e` succès de suite. |
-| Ligne 5 | À affiner | `Stanway` concède `2` buts sur `2` tirs cadrés en première période ; `Waller` garde sa cage inviolée en seconde période malgré `5` tirs cadrés locaux. |
+| Ligne 5 | À affiner | `Stanway` concède `2` buts sur `2` tirs cadrés en première période ; `Waller` concède le but d'`Evans` (`50e`) sur `5` tirs cadrés locaux en seconde période, pendant que Cheltenham pousse (`11` tirs) sans égaliser. |
 | Ligne 6 | Juste | `McWilliams` suspendu absent, `Magnay` reconduit le `5-4-1` avec `Waller` et `Flint` sur le banc. |
 | Piste 7 | À affiner | Le choc `Magnay` se confirme dehors (`5-4-1`, victoire `1 - 2`), au-delà du seul match de référence à domicile. |
+| Piste 11 | À affiner | Le volume se sépare par mi-temps et par équipe : Cheltenham tire `11` fois en `2e` période pour `0,69` but attendu après la sortie de `Miller` à la `43e`, tandis que Rochdale marque `2` fois en `1re` période sur `4` tirs et `2` grosses occasions, sans but de `Brown` titulaire. |
+| Piste 12 | À affiner | Le déchet des avant-centres titulaires se lit au score ce soir-là : `Miller`, sorti à la `43e`, et `Brown` restent sans but, mais leurs équipes convertissent autrement — `Evans` à la `50e` pour Cheltenham, `Gilmour` et `Hannant` en `1re` période pour Rochdale. |
 | Piste 13 | Trompeur | L'asymétrie annoncée (Cheltenham fort en première mi-temps, Rochdale fragile) s'inverse entièrement avant la pause. |
 | Piste 16 | Juste | Le `5-4-1` tout neuf tient en déplacement et marque deux fois en première période, sur `2` tirs cadrés au total dans la période. |
 | Piste 19 | Trompeur | Cheltenham ne concède pas en seconde période (`88 %` avant match) : il y marque et n'y encaisse rien. |
 | Piste 21b | À affiner | Cheltenham convertit une fois sur `5` tirs cadrés en seconde période ; Rochdale convertit ses deux tirs cadrés de première période. |
+| Piste 24 | À affiner | Le `0 - 0` est écarté (`1 - 2`) par le premier motif : Rochdale produit `1,18` but attendu et marque deux fois en première période, contre les `2,11` attendus concédés à Cheltenham à domicile avant match ; le second motif ne se réalise pas, `Sam Mulhall` ne siffle aucun penalty ce soir-là. |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3, 4 et 7 ; pistes 1, 2, 5, 6, 8 (l'aléa arbitral et les rafales ne produisent ni penalty, ni exclusion, ni retournement vérifiable dans le déroulé lu), 14, 20, 21a et 22.
-- **Pistes 25 et 35** : non appliquées dans la fiche pré-match, rien à juger.
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3, 4 et 7 ; pistes 1, 2, 5, 6, 8 (l'aléa arbitral et les rafales ne produisent ni penalty, ni exclusion, ni retournement vérifiable dans le déroulé lu), 10, 14, 17, 18, 20, 21a, 22 et 25 (annonce limitée à la tension des deux entraîneurs, sans comportement précis — titulaire protégé, rotation ou minute de changement — vérifiable au dossier ; `Piste 10` hors duel européen inter-championnats, seul le trajet normal est annoncé ; `Piste 17` sans contrecoup post-trophée annoncé, condition non réalisée ; `Piste 18` sans mesure de couloirs ou de duels par joueur au dossier ce soir-là).
+- **Piste 35** : non appliquée dans la fiche pré-match, rien à juger.
 
 [Muse Ember 1.1 Free — OpenCode]

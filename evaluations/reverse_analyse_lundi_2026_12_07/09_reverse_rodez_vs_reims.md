@@ -40,7 +40,7 @@
 ### 3.2 Ce qui a tenu
 
 - **L'événement principal** : Reims, annoncée `5e` avec `21` points et un seul revers en `4` déplacements, ne perd pas et gagne même à l'extérieur. La condition « Rodez ne tient pas `90` minutes chez lui » se vérifie au moins offensivement : `0` but local malgré `1,12` but attendu cadré.
-- **L'avantage de création visiteur** : avant le match, le croisement attaque visiteuse contre défense locale donnait `2,1` attendus pour Reims. Ce soir, Reims produit bien davantage que Rodez (`1,55 - 0,73` en buts attendus, `19 - 11` en tirs), même si le total reste loin de `2,1` buts marqués.
+- **L'avantage de création visiteur** : avant le match, le croisement attaque visiteuse contre défense locale donnait `2,1` attendus pour Reims. Ce soir, Reims produit bien davantage que Rodez (`1,55 - 0,73` en buts attendus, `19 - 11` en tirs), même si le total reste loin des `2,1` buts attendus annoncés.
 - **La prudence de la note** : avec une Note B à `6,0 / 10` et une fourchette « Reims ne perd environ `6` à `7` fois sur `10` », l'événement passe sans que le scénario central (`1 - 1`) soit exact.
 
 ### 3.3 Pourquoi le score exact et les mi-temps ont manqué
@@ -78,6 +78,7 @@ Quand aucune composition n'est connue, une tendance de mi-temps à domicile (`Ro
 | Piste 19 | À affiner | Rodez, souvent fragile après le repos chez elle, n'encaisse rien en `2e` mi-temps mais ne réagit pas au score ; Reims tient son `0 - 1` comme annoncé dans son profil de solidité quand elle mène. |
 | Piste 24 | À affiner | Le `0 - 0` à la pause (`23 %` annoncé) ne se produit pas ; le match reste à un seul but, mais tôt et côté visiteur. |
 | Piste 29 | Trompeur | Régime équilibré annoncé avec `0 - 0` (`23 %`) et `1 - 0` (`19 %`) en tête à la pause : réel `0 - 1` dès la `31e`. |
+| Piste 31 | À affiner | Voir la ligne Ligne 5 ci-dessus : `Braat` en réussite (`+0,44`) encaisse à la `31e`, `Hülsmann` en déficit léger (`-0,35`) garde sa cage devant `1,12` attendu cadré local — l'avantage annoncé est inversé ce soir-là. |
 | Piste 34 | Trompeur | Corners `MT / Fin` annoncés `V1 / V1` (`40 %`) : réel : Rodez devant aux corners à la pause (`3 - 2`), égalité au total (`6 - 6`). |
 
 - **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : Ligne 3 ; pistes 1, 2, 5, 6, 7, 8, 14, 17, 18, 20, 21a, 21b, 22, 30, 32, 33.

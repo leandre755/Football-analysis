@@ -73,14 +73,15 @@ Une défense qui encaisse `7` buts en `1re` mi-temps sur `3` déplacements ne se
 | Ligne 6 | À affiner | `Grønning` est bien absent de la feuille, comme la branche pessimiste l'annonçait — mais Viborg domine la `1re` MT et garde sa cage sans lui. |
 | Ligne 7 | À affiner | Corners `6 - 5`, avantage local en `1re` MT (`3 - 1`) et visiteur en `2e` (`3 - 4`) : le partage par période annoncé se vérifie, le total (`11`) dépasse l'attendu (`9,72`). |
 | Piste 1 | À affiner | La charnière `Kirkegaard`–`Zaletel` du jour (`Zaletel` prend la place défensive de `Damkjer`, reculé au milieu à la place de `Grønning` ; il ne remplace pas le pivot) tient avant la pause (`0,05` cadré concédé) ; la perte de sentinelle se lit en possession de `2e` MT, pas au score. |
-| Piste 11 | À affiner | Viborg crée `5` grosses occasions et en manque `4` : la crise de finition persiste en volume, mais `2` conversions précoces suffisent à l'événement. |
-| Piste 12 | À affiner | Le rebond de finition local se produit avant la pause (`2` buts sur `3` grosses occasions) puis retombe (`0` but sur `2` grosses occasions en `2e` MT). |
+| Piste 11 | À affiner | Viborg crée `5` grosses occasions et en manque `4` : la crise de finition persiste en volume, mais les `2` buts précoces suffisent à l'événement. |
+| Piste 12 | À affiner | Le rebond de finition local se produit avant la pause (`2` buts en `1re` MT, dont au plus `1` grosse occasion convertie sur `3` au dossier — `2` manquées — l'autre but ne relevant pas du compteur de grosses occasions) puis retombe (`0` but sur `2` grosses occasions en `2e` MT). |
 | Piste 13 | Juste | Sønderjyske encaisse ses deux buts en `1re` MT, comme dans ses `3` déplacements précédents (`7` buts pris avant la pause) : le moteur d'entame fragile tient. |
 | Piste 19 | À affiner | Une fois mené, le visiteur ne s'effondre pas en `2e` MT (`0 - 0`, possession `61 %`) mais ne marque pas : la fragilité se lit en création stérile, pas en déroute. |
 | Piste 24 | Juste | Le `0 - 0` écarté avant le match ne se produit ni à la pause ni au final, comme annoncé. |
 | Piste 29 | Juste | `Verrou frais` local contre `Fragile d'entame` visiteur : l'entame est décisive (`2 - 0` en `34` minutes). |
+| Piste 18 | À affiner | L'annonce « Viborg presse chez lui » se vérifie en `1re` MT (visiteur limité à `3` tirs pour `0,09` but attendu avant la pause, cf. §3.2) ; le dossier ne segmente pas la pression par joueur sur l'ensemble du match, d'où « À affiner » plutôt qu'un renvoi en « Rien à juger » qui contredisait §3.2. |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3 et 4 (cloison et adversaires communs déjà payés par l'événement, sans annonce propre du soir) ; pistes 2, 5, 6, 7, 8, 14, 16, 17, 18, 20, 21a, 21b, 22, 25, 30, 31, 32, 33 et 34 (repos sans effet, pressions et duels sans conséquence vérifiable sur les buts, ou conditions non réalisées).
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3 et 4 (cloison et adversaires communs déjà payés par l'événement, sans annonce propre du soir) ; pistes 2, 5, 6, 7, 8, 14, 16, 17, 20, 21a, 21b, 22, 25, 30, 31, 32, 33 et 34 (repos sans effet, ou conditions non réalisées).
 - **Piste 35** : voir la section `2`.
 
 [Muse Ember 1.1 Free — OpenCode]

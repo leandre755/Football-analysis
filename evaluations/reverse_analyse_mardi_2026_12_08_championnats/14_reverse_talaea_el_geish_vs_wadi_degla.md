@@ -26,7 +26,7 @@
 ## 2. Composition et lecture d'entraîneur
 
 - **Tala'ea El Gaish (`Gomaa Mashhour`, `4-4-2`)** : entraîneurs et systèmes étaient `null` dans le pack ; la composition réelle donne `Omar Radwan` dans les buts (le gardien annoncé probable, avec qui l'équipe concède moins selon la fiche), `Mohareb` titulaire en attaque, `Ahmed Tarek` au milieu, et `Mohamed Atef` sur le banc, entré à la `57'`. Les deux ailiers annoncés en panne de finition (`Mohareb` `-1,3`, `Atef` `-1,1`) ne sont donc titulaires qu'à moitié : `Mohareb` débute et marque, `Atef` n'entre qu'en seconde période. Le système réel est un `4-4-2` à deux attaquants (`Omran`, `Mohareb`), que la fiche ne pouvait pas annoncer faute de données.
-- **Wadi Degla (`Mostafa Shebeita`, `5-4-1`)** : `Ibrahim El Bahnasi`, le milieu défensif suspendu annoncé, est bien absent du onze et du banc. L'équipe défend à cinq (`Abdin`, `Teka`, `Adly`, `Maher` devant `Hossam`) avec `Zeeka` buteur dès la `11'` — un joueur que la fiche ne citait pas parmi les buteurs réguliers (ses buteurs annoncés étaient les défenseurs `Omar Adly` et `Seif Teka`, tous deux titulaires ce soir sans marquer).
+- **Wadi Degla (`Mostafa Shebeita`, `5-4-1`)** : `Ibrahim El Bahnasi`, le milieu défensif suspendu annoncé, est bien absent du onze et du banc. L'équipe défend à cinq (`Abdin`, `Teka`, `Adly`, `Maher`, `Reda` devant `Hossam`) avec `Zeeka` buteur dès la `11'` — un joueur que la fiche ne citait pas parmi les buteurs réguliers (ses buteurs annoncés étaient les défenseurs `Omar Adly` et `Seif Teka`, tous deux titulaires ce soir sans marquer).
 - **Lecture** : les deux entraîneurs étaient inconnus avant le match ; les deux équipes réelles jouent bas et prudents (`5-4-1` contre `4-4-2`), avec `61 %` de possession pour Tala'ea mais `0` grosse occasion. La fiche avait raison de déclarer les entraîneurs `null` et de ne rien en déduire ; elle ne pouvait pas non plus annoncer le `5-4-1` visiteur.
 
 ## 3. Pourquoi ça a tenu, pourquoi ça a manqué
@@ -35,7 +35,7 @@
 
 1. **Wadi Degla marque tôt, Tala'ea égalise juste avant la pause** : `Zeeka` ouvre le score à la `11'`, dans la fenêtre d'entame annoncée pour Wadi Degla dehors (`4` buts avant la pause en `4` déplacements). Tala'ea égalise à la `45+1'` par `Mohareb`, son ailier annoncé en panne (`0` but pour `1,28` attendu avant ce soir), sur une première période où il n'a créé que `0,42` but attendu et `0` grosse occasion.
 2. **Seconde période sans but et sans occasion nette** : `0 - 0` après la pause, `0` grosse occasion de part et d'autre, `7` tirs pour Tala'ea et `5` pour Wadi Degla, aucun corner (`0 - 0`). Wadi Degla, qui « s'ouvre après la pause » selon la fiche (`1` but pour, `8` encaissés après le repos sur ses `6` derniers matchs), ne concède rien ce soir parce que Tala'ea ne crée toujours pas de vraie occasion (`0,38` attendu).
-3. **Fin sans deuxième but** : les remplacements tardifs (`Benbella`, `Ouro-Agoro`, `Boli` côté visiteur) ne changent pas le volume.
+3. **Fin sans deuxième but** : les remplacements tardifs (`Benbella` et `Ouro-Agoro` côté domicile, `Boli` côté visiteur) ne changent pas le volume.
 
 ### 3.2 Ce qui a tenu
 
@@ -45,13 +45,13 @@
 
 ### 3.3 Pourquoi `1 - 1` à la pause et au final, et pas `0 - 1`
 
-- **Le but égalisateur de `Mohareb` à la `45+1'` est le fait qui déplace tout**. La fiche écrivait la variante « `1 - 1` si Tala'ea égalise sur balle arrêtée quand Wadi Degla recule » — le scénario final exact, mais avec un timing différent : l'égalisation vient avant la pause, sur une action que le dossier ne décrit pas (0 grosse occasion pour Tala'ea en première période, donc un but sur une situation de qualité ordinaire convertie au-dessus de ses occasions). `Mohareb`, annoncé nettement sous ses occasions (`-1,3`), marque ce soir-là : c'est un soir de conversion, pas un changement de création, puisque la seconde période retombe à `0,38` but attendu et aucune grosse occasion.
+- **Le but égalisateur de `Mohareb` à la `45+1'` est le fait qui déplace tout**. La fiche écrivait la variante « `1 - 1` si Tala'ea égalise sur balle arrêtée quand Wadi Degla recule » — le score final de la variante (`1 - 1`) se réalise, mais ni son mécanisme ni son timing ne se réalisent tels quels : l'égalisation vient avant la pause et elle est classée en jeu courant au brut (`RegularPlay` pour `Mohareb`, sans couloir ni passeur donnés), donc pas sur balle arrêtée (0 grosse occasion pour Tala'ea en première période, donc un but sur une situation de qualité ordinaire convertie au-dessus de ses occasions). `Mohareb`, annoncé nettement sous ses occasions (`-1,3`), marque ce soir-là : c'est un soir de conversion, pas un changement de création, puisque la seconde période retombe à `0,38` but attendu et aucune grosse occasion.
 - **Wadi Degla n'a pas cédé après la pause, contrairement à son habitude**. Son mécanisme annoncé (« s'ouvre après la pause, même contre une équipe du bas », `8` buts encaissés en secondes périodes sur `6` matchs) supposait un adversaire capable de le punir. Or Tala'ea, même mené puis égalisé, n'a produit aucune grosse occasion en `90` minutes : le repli visiteur en `5-4-1` a donc tenu sans être testé. La fiche avait raison sur le risque (« si Tala'ea pousse plus que d'habitude, il peut marquer deux fois »), mais ce soir il n'a pas poussé plus : il a seulement converti une occasion ordinaire.
-- **Le seul but visiteur est venu d'un joueur non annoncé comme buteur régulier** : `Zeeka`, titulaire ce soir en `5-4-1`, marque à la `11'`. La fiche attendait un but de Wadi Degla sur balle arrêtée par un défenseur (`Omar Adly` `2` buts, `Seif Teka` `1`) ; le dossier ne décrit pas l'action du but de `Zeeka`, donc sa nature (jeu courant ou balle arrêtée) reste non tranchée ici.
+- **Le seul but visiteur est venu d'un joueur non annoncé comme buteur régulier** : `Zeeka`, titulaire ce soir en `5-4-1`, marque à la `11'`. La fiche attendait un but de Wadi Degla sur balle arrêtée par un défenseur (`Omar Adly` `2` buts, `Seif Teka` `1`) ; le but de `Zeeka` est classé en jeu courant au brut (`RegularPlay`, sans couloir ni passeur donnés), donc pas sur balle arrêtée comme attendu.
 
 ### 3.4 Hasard ou lisible avant le match ?
 
-- **Lisible** : la variante `1 - 1` était écrite dans la fiche, avec son mécanisme (« quand Wadi Degla recule »). Le scénario final exact était donc vu avant le match ; seul le moment de l'égalisation (`45+1'` au lieu d'après la pause) n'était pas annoncé.
+- **Lisible** : la variante `1 - 1` était écrite dans la fiche, avec son mécanisme (« quand Wadi Degla recule »). Le score final de la variante était donc vu avant le match, mais pas son mécanisme tel quel : l'égalisation est classée en jeu courant au brut (`RegularPlay` pour `Mohareb`), pas sur balle arrêtée, et le moment (`45+1'` au lieu d'après la pause) n'était pas annoncé.
 - **Hasard** : la conversion de `Mohareb` sur une première période à `0` grosse occasion pour son équipe. Avec `0,42` but attendu créé avant la pause, la probabilité d'égaliser avant le repos était faible ; le but vient d'une finition au-dessus des occasions annoncées, pas d'un volume nouveau.
 - **Non lisible** : les entraîneurs, systèmes et compositions étaient `null` dans le pack. Le `5-4-1` visiteur et le `4-4-2` local ne pouvaient pas être anticipés avant la feuille officielle.
 
@@ -61,7 +61,7 @@ La Note B `6,0 / 10` sur « Tala'ea ne marque pas plus d'un but » était honnê
 
 ## 5. Leçon
 
-Sur un match à données pauvres (entraîneurs, systèmes et compositions `null`), la prudence de la note est la bonne réponse — mais elle ne doit pas dispenser d'écrire le scénario complet : ici, la variante `1 - 1` était exacte au final et fausse seulement dans son timing. Quand le mécanisme de la variante est le même que celui du central (Wadi Degla recule après la pause), il faut dire à quelle minute ce recul peut payer, y compris avant le repos si l'équipe locale pousse en fin de première période. Un événement juste par conversion heureuse ne doit pas être lu comme une création validée.
+Sur un match à données pauvres (entraîneurs, systèmes et compositions `null`), la prudence de la note est la bonne réponse — mais elle ne doit pas dispenser d'écrire le scénario complet : ici, la variante `1 - 1` était exacte au score final seulement, fausse dans son mécanisme annoncé (balle arrêtée, alors que l'égalisation est classée en jeu courant au brut) et dans son timing (avant la pause). Quand le mécanisme de la variante est le même que celui du central (Wadi Degla recule après la pause), il faut dire à quelle minute ce recul peut payer, y compris avant le repos si l'équipe locale pousse en fin de première période. Un événement juste par conversion heureuse ne doit pas être lu comme une création validée.
 
 ## 6. Critères et pistes, un par un
 
@@ -75,7 +75,7 @@ Sur un match à données pauvres (entraîneurs, systèmes et compositions `null`
 | Piste 11 | Juste | Tala'ea tire (`13` fois) sans créer de vraie occasion (`0` grosse occasion), comme annoncé pour son attaque. |
 | Piste 12 | À affiner | Annonce : « Le rebond n'est pas attendu » après « `4` matchs sans but sur `6` » ; Tala'ea marque `1` fois (`Mohareb` `45+1'`) mais toujours avec `0` grosse occasion, donc pas de rebond en création, seul un but par conversion. |
 | Piste 13 | À affiner | Wadi Degla marque avant la pause comme annoncé, mais Tala'ea égalise aussi avant la pause ; après le repos, ni l'un ni l'autre ne marque, contrairement au risque de recul visiteur. |
-| Piste 19 | À affiner | Wadi Degla menant à la pause a été rejoint avant la pause, non après : son habitude de se faire rejoindre est confirmée, mais son timing est inversé. |
+| Piste 19 | À affiner | Wadi Degla, menant `1 - 0` en cours de première période, a été rejoint à la `45+1'` avant la pause (`1 - 1` à la pause), donc pas « menant à la pause » comme dans la condition annoncée : son habitude de se faire rejoindre se confirme, mais avant la pause et non après. |
 | Piste 21b | À affiner | `Mohareb`, annoncé nettement sous ses occasions, marque ce soir ; `Atef` n'entre qu'à la `57'` sans marquer. La forme de tir par tir du buteur local est inversée sur un match. |
 | Piste 24 | À affiner | Pas de `0 - 0` final, mais le verrou offensif de Tala'ea a bien tenu la seconde période à `0` but ; le `0 - 0` de pause écarté à raison, celui du match entier frôlé par une seule conversion. |
 | Piste 29 | À affiner | Un but avant la pause pour Wadi Degla était annoncé et réalisé (`11'`) ; mais la porte `ET` refusée ne prévoyait pas le but local avant la pause (`45+1'`). |

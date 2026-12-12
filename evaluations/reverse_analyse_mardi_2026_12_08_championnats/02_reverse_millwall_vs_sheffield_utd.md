@@ -44,12 +44,12 @@
 ### 3.3 Pourquoi `2 - 2` et pas `1 - 1`
 
 - **Création** : Millwall n'a créé qu'une grosse occasion sur tout le match, mais elle est convertie dès la `11e` ; sa `2e` MT ne produit que `0,39` but attendu malgré le `2 - 0` de `Servais`.
-- **Conversion** : Sheffield a manqué `1` de ses `2` grosses occasions de `2e` MT (une seule grosse occasion convertie dans ce compteur) et marqué son second but sur une autre situation (`Arblaster`, `Tanganga`). Le but de `Tanganga` vient d'ailleurs du joueur dont la fiche annonçait la suspension probable : la condition de conversion écrite avant le match était fausse sur ce point précis.
+- **Conversion** : Sheffield a manqué `1` de ses `2` grosses occasions de `2e` MT (une seule grosse occasion convertie dans ce compteur) et marqué ses deux buts sur corner, classés `FromCorner` au brut pour `Arblaster` à la `84e` et pour `Tanganga` à la `90+3'` (sans couloir ni tireur donnés au brut). Le but de `Tanganga` vient d'ailleurs du joueur dont la fiche annonçait la suspension probable : la condition de conversion écrite avant le match était fausse sur ce point précis, et le frein aux balles arrêtées annoncé avec son absence ne s'est pas réalisé.
 - **Pourquoi l'événement n'a pas échoué** : Sheffield a tiré `7` fois cadré et touché `38` fois la surface adverse. Même sans but d'entame, ce volume a fini par produire deux buts après la `84e`, quand Millwall, devant `2 - 0`, a cessé de créer (`1` tir cadré en `2e` MT sur `6` tirs).
 
 ### 3.4 Hasard ou lisible avant le match ?
 
-- **Lisible** : le fait que Sheffield marque dehors (`8` de ses `9` matchs selon la fiche) et que Millwall n'ait gardé aucune cage inviolée en six matchs étaient des mécanismes écrits, avec les mêmes joueurs offensifs annoncés.
+- **Lisible** : le fait que Sheffield marque dehors (`8` de ses `9` matchs selon la fiche) et que Millwall n'ait gardé aucune cage inviolée en six matchs étaient des mécanismes écrits, mais pas avec les mêmes joueurs offensifs annoncés : `Bamford`, finisseur annoncé, ne figure ni dans le onze ni sur le banc publié, et les buteurs sont `Arblaster` (`84'`) et `Tanganga` (`90+3'`), tandis qu’`Ayew` et `Brereton`, titulaires, ne marquent pas.
 - **Non lu** : la fiche attendait le but de Sheffield avant la pause par son couloir gauche. Le seul but de la `1re` MT est local, sur un tir unique. Et la condition « `Tanganga` probablement suspendu » était fausse : il a joué et marqué. C'est l'inverse d'une cause `n°2` classique : un cadre annoncé absent était présent.
 
 ## 4. Ce que la note aurait dû dire
@@ -70,12 +70,12 @@ Une condition de composition écrite (« probablement suspendu », « incertain 
 | Piste 13 | Trompeur | Sheffield devait marquer avant la pause dehors et s'effondrer en fin de match ; il ne crée que `0,22` but attendu avant le repos et marque deux fois après la `84e`. |
 | Piste 19 | Trompeur | Sheffield menant à la pause devait reculer et encaisser l'égalisation de Millwall ; il est mené `1 - 0` à la pause, puis `2 - 0`, et égalise lui-même en fin de match. |
 | Piste 29 | À affiner | Annonce d'un premier but plutôt tôt : réalisé à la `11e`, mais pour Millwall, pas pour Sheffield. |
-| Piste 31 | Non tranché | La voie de but de Sheffield par les centres de gauche de `Burrows` était annoncée sans restriction de mi-temps : elle ne peut donc pas être jugée sur la seule `1re` MT (`0,22` but attendu) ni sur les minutes `84e` et `90+3'` des buts visiteurs, dont le dossier ne décrit pas l'action — des buts tardifs peuvent venir de centres, donc la voie reste non tranchée. |
+| Piste 31 | À affiner | La voie de but de Sheffield par les centres de gauche de `Burrows` était annoncée sans restriction de mi-temps : les deux buts visiteurs (`Arblaster` `84'`, `Tanganga` `90+3'`) sont classés sur corner au brut (`FromCorner`), donc la voie centre-corner est décrite dans son type ; seuls le côté et le tireur restent inconnus au brut, ce qui laisse le lien « gauche de `Burrows` » non tranché. |
 | Piste 32 | Trompeur | Le duel annoncé « gauche de Sheffield contre droite poreuse de Millwall » ne produit aucun but visiteur avant la pause ; le seul but de la période est local à la `11e`. |
 | Piste 34 | Trompeur | Corners annoncés `MT / Fin V1 / V1` et `1re / 2e MT V1 / V1` ; réel `5 - 8` au total, `0 - 3` en `1re` MT et `5 - 5` en `2e` MT, donc pas `V1 / V1` ni au total ni par période. |
 | Piste 36 | Juste | Annonce pré-match : « Sheffield qui mène recule et subit ; Millwall qui mène recule aussi… le match bascule vers l'équipe menée en seconde période » ; Millwall menant `2 - 0` à la `73'`, l'égalisation visiteuse aux `84'` et `90+3'` réalise la clause « Millwall qui mène », l'équipe menée basculant le match en seconde période (la clause « Sheffield qui mène » n'a pas eu lieu, Sheffield n'ayant jamais mené). |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 2, 3, 4, 5 et 7 au-delà du rythme de corners ci-dessus ; pistes 5, 11, 12, 16, 17, 18, 21b, 22, 24, 30 et 33.
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 2, 3, 4, 5 et 7 au-delà du rythme de corners ci-dessus ; pistes 2, 5, 6, 7, 8, 11, 12, 14, 16, 17, 18, 20, 21a, 21b, 22, 23, 24, 30 et 33.
 - **Pistes 25 et 35** : voir la section `2`.
 
 [Muse Ember 1.1 Free — OpenCode]

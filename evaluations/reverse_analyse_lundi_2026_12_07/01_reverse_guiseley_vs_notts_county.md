@@ -53,7 +53,7 @@
 
 - **Lisible** : le gouffre de divisions, le `0 - 3` de `1re` MT comme issue du régime (Piste 26 de la fiche elle-même), la réaction de Guiseley après la pause (Piste 13).
 - **Non lu, parce que contredit dans la fiche** : le scénario central `0 - 0` MT a été choisi contre le mécanisme que la fiche avait écrit trois sections plus haut. L'indice observable avant le coup d'envoi existait donc — c'était le texte de la Piste 26.
-- **Hasard** : le doublé de `Wilson` en `2e` MT contre un professionnel en gestion, et le but de `Ness` à la `62e` entre les deux buts locaux. Le score exact `2 - 4` relève de cette exécution ; l'écart d'issue, non.
+- **Hasard** : le doublé de `Wilson` en `2e` MT contre un professionnel en gestion, et le but de `Ness` à la `62e`, après les deux buts locaux de `Wilson` (`51e`, `58e`). Le score exact `2 - 4` relève de cette exécution ; l'écart d'issue, non.
 
 ## 4. Ce que la note aurait dû dire
 
@@ -76,7 +76,7 @@ Quand une fiche écrit le mécanisme d'écrasement précoce d'un professionnel s
 | Piste 29 | Trompeur | Le régime d'entame « équilibré » des deux côtés est démenti : `11` tirs à `5` et `3` buts visiteurs avant la pause. |
 | Piste 35 | À affiner | Voir la section `2` : possession professionnelle juste, bloc amateur compact faux dès l'entame. |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 2 à 5 et 7 (séries et données non comparables ou absentes, comme la fiche le disait honnêtement) ; pistes 1, 2, 5, 6, 7, 8, 11, 12, 14, 17, 18, 19, 20, 21a, 21b, 22, 27, 28 et 30 (aucun onze, aucune donnée joueur ou gardien côté amateur pour les vérifier).
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 2 à 5 et 7 (séries et données non comparables ou absentes, comme la fiche le disait honnêtement) ; pistes 1, 2, 5, 6, 7, 8, 11, 12, 14, 17, 18, 19, 20, 21a, 21b, 22, 27, 28 et 30 à 34 (aucun onze, aucune donnée joueur ou gardien côté amateur pour les vérifier).
 - **Piste 35** : voir la section `2`.
 
 [Muse Ember 1.1 Free — OpenCode]

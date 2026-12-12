@@ -46,7 +46,7 @@
 ### 3.3 Pourquoi `1 - 1` et pas `0 - 0` ni `1 - 0`
 
 - **Le `0 - 0` à la pause tombe sur le retour d'un cadre.** La fiche posait comme condition `H-1` le retour des joueurs malades de Notts, avec comme conséquence possible une attaque relancée. `Roberts` est titulaire et marque à la `6e` : ce n'est pas un penalty de `Leigh Doughty` qui casse le `0 - 0`, contrairement au risque d'arbitre mis en avant avant match ; aucun penalty n'est sifflé ce soir-là.
-- **Création et conversion se séparent des deux côtés.** Notts crée `1,28` but attendu avec `2` grosses occasions et en manque `1`, mais ne convertit que l'occassion de `Roberts` en première période. Wimbledon ne crée que `0,38` but attendu, sans grosse occasion, mais convertit son unique situation cadrée de seconde période par un entrant. Le `1 - 1` tient donc à deux conversions efficaces sur un volume faible, pas à une domination.
+- **Création et conversion se séparent des deux côtés.** Notts crée `1,28` but attendu avec `2` grosses occasions et en manque `1`, mais ne convertit que l'occassion de `Roberts` en première période. Wimbledon ne crée que `0,38` but attendu, sans grosse occasion, mais convertit l'une de ses `2` situations cadrées de seconde période par un entrant. Le `1 - 1` tient donc à deux conversions efficaces sur un volume faible, pas à une domination.
 - **Cause n°2** : le retour de `Roberts`, cadre offensif absent du dernier onze, change l'entame locale. Sans fiche `H-1` pour ce match écarté, ce retour ne pouvait être lu que comme condition ouverte dans la v3, et c'est lui qui fait tomber le score indicatif de pause.
 
 ### 3.4 Hasard ou lisible avant le match ?
@@ -68,14 +68,16 @@ Quand un refus de prédire repose sur un cadre incertain revenu ou non, le score
 | :--- | :---: | :--- |
 | Ligne 1 | À affiner | Wimbledon ne s'effondre pas dehors comme le suggérait son `1 - 1 - 6` : bloc à cinq et `Bursik` tiennent après le `6e`. |
 | Ligne 2 | À affiner | Notts marque après `0` but sur `180` minutes grâce au retour de `Roberts` ; Wimbledon marque dehors par un entrant. |
-| Ligne 5 | À affiner | `Bursik` concède tôt mais tient ensuite (aucune grosse occasion concédée en seconde période) ; `Belshaw` ne concède qu'un tir cadré en seconde période. |
+| Ligne 5 | À affiner | `Bursik` concède tôt mais tient ensuite (aucune grosse occasion concédée en seconde période) ; `Belshaw` ne concède que `2` tirs cadrés en seconde période. |
 | Ligne 6 | À affiner | `Roberts` titulaire, `Kanu` suspendu absent, `Tsaroulla` entrant tardif : l'hémorragie offensive annoncée est réelle mais partiellement compensée. |
 | Piste 1 | À affiner | Défense visiteuse recomposée en `5-3-2` : un but concédé à la `6e`, puis bloc tenu. |
+| Piste 11 | À affiner | Le volume local rebondit dès le retour titulaire de `Roberts` (`1,28` but attendu sur le match, dont `0,90` et `2` grosses occasions en `1re` période, contre `0,19` au total sans lui à `M-1`), mais Wimbledon ne produit aucune grosse occasion (`0,38` attendu) malgré `Cornick` titulaire ensuite remplacé à la `71e`. |
+| Piste 12 | À affiner | Notts met fin à ses `0` but sur `180` minutes par le cadre revenu (`Roberts` buteur à la `6e`, `1` de ses `2` grosses occasions convertie et `1` manquée) ; côté Wimbledon, `Cornick` titulaire ne marque pas, mais l'entrant `Hedges` convertit à la `77e` sur les `2` tirs cadrés visiteurs de `2e` période. |
 | Piste 16 | À affiner | Le passage en bloc à cinq se confirme, mais en `5-3-2` à deux attaquants plutôt qu'en `5-4-1` attendu. |
-| Piste 24 | Trompeur | Les deux conditions du `0 - 0` (attaque locale amputée, gardiens solides) ne suffisent pas : `Roberts` marque à la `6e` en jeu ouvert, sans penalty. |
+| Piste 24 | Trompeur | La condition d'attaque locale amputée tombe avec le retour titulaire de `Roberts`, buteur à la `6e` et sans penalty : `Kanu` et `Cooper` restent absents, mais `Roberts` présent suffit à casser le `0 - 0` indiqué. |
 | Piste 25 | À affiner | `Jackson` corrige son bloc après `M-2` et fait entrer l'égalisation par `Hedges` (`71e` puis but à la `77e`) ; `Paterson` perd `Roberts` sur blessure à la `74e`. |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3, 4 et 7 ; pistes 2, 5, 6, 7, 8, 13, 14, 19, 20, 21a, 21b et 22 (la `Piste 8` arbitrale ne se réalise pas en penalty ni en exclusion : `0` penalty, `0` rouge, `1` jaune joueur visiteur).
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3, 4 et 7 ; pistes 2, 5, 6, 7, 8, 13, 14, 17, 18, 19, 20, 21a, 21b et 22 (`Piste 17` sans contrecoup post-trophée annoncé, condition non réalisée ; `Piste 18` sans mesure de profondeur axiale au dossier, le bloc réel étant en `5-3-2` plutôt qu'en `5-4-1` ; la `Piste 8` arbitrale ne se réalise pas en penalty ni en exclusion : `0` penalty, `0` rouge, `1` jaune joueur visiteur).
 - **Piste 35** : non appliquée dans la fiche pré-match, rien à juger.
 
 [Muse Ember 1.1 Free — OpenCode]

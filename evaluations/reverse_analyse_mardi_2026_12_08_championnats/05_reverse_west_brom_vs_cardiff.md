@@ -74,7 +74,7 @@ Quand une fiche écrit elle-même la variante qui correspond à son frein nommé
 | Piste 29 | Juste | Le `0 - 0` à la pause est écarté et West Brom mène bien `1 - 0` à la pause. |
 | Piste 34 | Trompeur | Corners annoncés `V1 / V1` ; réel `6 - 9` pour Cardiff, avec `2 - 7` en `1re` MT. |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 2, 3, 4, 5 et 7 au-delà du rythme de corners ci-dessus ; pistes 5, 11, 13, 16, 17, 18, 30, 31, 32, 33 et 36.
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 2, 3, 4, 5 et 7 au-delà du rythme de corners ci-dessus ; pistes 5, 6, 7, 8, 11, 13, 14, 16, 17, 18, 20, 21a, 22, 23, 24, 30, 31, 32, 33 et 36.
 - **Pistes 25 et 35** : voir la section `2`.
 
 [Muse Ember 1.1 Free — OpenCode]

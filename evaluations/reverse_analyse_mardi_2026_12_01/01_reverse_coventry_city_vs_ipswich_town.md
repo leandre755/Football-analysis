@@ -25,7 +25,7 @@
 
 ## 2. Composition et lecture d'entraîneur
 
-- **Coventry City (`Frank Lampard`, `4-2-3-1`)** : écart majeur avec le onze attendu sur la pointe. `Brandon Thomas-Asante` débute en avant-centre, pas `Sidiki Cherif` ; `Cherif` n'entre qu'à la `90+2e`, après les deux buts de `Thomas-Asante`. Le reste est conforme : `Rushworth` ; `van Ewijk`, `Thomas`, `Pinnock`, `Mfuni` ; `Torp`, `Grimes` ; `Sakamoto`, `Rudoni`, `Gboho` ; `Thomas-Asante`.
+- **Coventry City (`Frank Lampard`, `4-2-3-1`)** : écart majeur avec le onze attendu sur la pointe. `Brandon Thomas-Asante` débute en avant-centre, pas `Sidiki Cherif` ; `Cherif` n'entre qu'à la `90+2e`, après les deux buts de `Thomas-Asante`. Le reste est conforme, sauf au poste de latéral gauche où `Mfuni` débute à la place de `Jay Dasilva` attendu avant match (`Jay Dasilva` reste sur le banc) : `Rushworth` ; `van Ewijk`, `Thomas`, `Pinnock`, `Mfuni` ; `Torp`, `Grimes` ; `Sakamoto`, `Rudoni`, `Gboho` ; `Thomas-Asante`.
 - **Ipswich Town (`Gary O'Neil`, `4-2-3-1`)** : onze conforme à l'attendu (`Walton` ; `Ouattara`, `O'Shea`, `Diop`, `Davis` ; `Lukić`, `Palacios` ; `Fatawu`, `Enciso`, `Philogene-Bidace`, `Emersonn`). `Jaden Philogene-Bidace`, annoncé frais à gauche, sort à la `58e` pour `Jack Clarke` ; `Emersonn` sort à la `71e` pour `Zian Flemming`.
 - **Lecture** : la fiche attendait un plafond local bas parce que `Cherif` n'avait cadré aucun tir récent et qu'`Awoniyi` était absent. Le choix réel de `Lampard` remet un finisseur disponible dès le coup d'envoi, et c'est lui qui convertit les deux buts.
 
@@ -35,13 +35,13 @@
 
 1. **Première période dominée par Coventry en occasions** : `12` tirs à `6`, `4` grosses occasions à `1`, `14` ballons touchés dans la surface adverse à `5`. Ipswich tire `6` fois, cadre `2` fois, pour `0,62` but attendu en première période.
 2. **Ouverture à la `42e`** : `Thomas-Asante` marque avant la pause. L'égalité `1 - 1` attendue à partir des déplacements d'Ipswich ne vient pas.
-3. **Deuxième période sans cadré visiteur** : Ipswich a le ballon (`60 %` en seconde période) et obtient `6` corners, mais ne cadre aucun tir (`0` sur `7`). Coventry ajoute un second but par `Thomas-Asante` à la `88e`, sur un match où il a cadré `3` fois en seconde période.
+3. **Deuxième période sans cadré visiteur** : Ipswich a le ballon (`60 %` en seconde période) et obtient `6` corners, mais ne cadre aucun tir (`0` sur `7`). Coventry ajoute un second but par `Thomas-Asante` à la `88e`, dans une seconde période où l'équipe cadre `3` fois au total.
 
 ### 3.2 Ce qui a tenu
 
 - **La victoire serrée de Coventry en fin de match** : la seconde période `1 - 0` était écrite dans le découpage `X / V1` ; Coventry marque effectivement en seconde période, à la `88e`.
 - **Le volume visiteur en seconde période** : Ipswich reconduit presque tout son onze à `74,5` heures, comme prévu, et pousse après la pause (`6` corners, `19` touches dans la surface). La fatigue annoncée ne l'empêche pas de revenir dans le match territorialement, mais elle ne produit aucun tir cadré.
-- **La création de Coventry sans `Awoniyi`** : `21` tirs et `6` grosses occasions de jeu ouvert, portées par le milieu frais `Grimes - Torp` et par `Thomas-Asante` en pointe.
+- **La création de Coventry sans `Awoniyi`** : `21` tirs et `6` grosses occasions, portées par le milieu frais `Grimes - Torp` et par `Thomas-Asante` en pointe.
 
 ### 3.3 Pourquoi `2 - 0` et pas `2 - 1`
 
@@ -68,16 +68,21 @@ Un gardien en fort déficit et une défense sans cage inviolée ne produisent un
 | Repère | Verdict | Ce que le match a montré |
 | :--- | :---: | :--- |
 | Ligne 1 | Trompeur | `0 %` de cages inviolées des deux côtés sur le terrain du jour : Coventry garde la sienne, Ipswich reste sans marquer dehors ce soir-là. |
-| Ligne 2 | À affiner | Ipswich sans victoire confirmé, mais Coventry met fin à sa série de défaites en gagnant sans encaisser, par deux buts de son finisseur réel. |
+| Ligne 2 | À affiner | Ipswich sans victoire confirmé, mais Coventry gagne sans encaisser, par deux buts de son finisseur réel. |
 | Ligne 5 | Trompeur | `Rushworth` (`-6,30` avant match) ne concède aucun but ; `Walton` en concède `2` sur `8` tirs cadrés locaux. |
 | Ligne 6 | Trompeur | `Thomas-Asante` titulaire en pointe à la place de `Cherif` attendu ; `Philogene-Bidace` titulaire puis sorti à la `58e`, comme prévu côté Ipswich. |
 | Piste 1 | Trompeur | Défense recomposée locale et défense visiteuse sans cage inviolée : seule la visiteuse concède, et à deux reprises. |
 | Piste 5 | À affiner | Ipswich pousse après la pause malgré `10` titulaires reconduits, mais sans cadrer ; Coventry marque à la `88e`. |
+| Piste 11 | À affiner | Ipswich concède bien de vraies occasions ce soir-là (`6` grosses occasions créées par Coventry, avec `Thomas-Asante` titulaire réel en pointe), mais le blocage attendu sans `Awoniyi` contre un bloc fermé type Fulham (`0` grosse occasion des deux côtés ce jour-là) ne se reproduit pas face à Ipswich : Coventry marque `2` fois. |
+| Piste 12 | À affiner | La crise d'efficacité sans `Awoniyi` ne se prolonge pas en stérilité ce soir-là : Coventry manque `4` de ses `6` grosses occasions, mais le finisseur réel `Thomas-Asante` convertit `2` fois, là où `Cherif` attendu était annoncé sans tir cadré récent. |
 | Piste 13 | Trompeur | Ipswich n'a pas marqué en première période (`6` déplacements sur `6` avant ce match) et Coventry n'a rien concédé en seconde période (`83 %` avant ce match). |
 | Piste 19 | Trompeur | Coventry ne s'effondre pas après l'ouverture du score ; il mène de la `42e` à la fin et ajoute un but à la `88e`. |
 | Piste 21b | Trompeur | Les moteurs de finition visiteurs annoncés (`Enciso`, `Davis`, `Philogene-Bidace`) ne produisent aucun but ; le doublé vient de `Thomas-Asante`, non moteur attendu. |
+| Piste 22 | À affiner | Recomposition forcée sans `Awoniyi` confirmée, mais par un autre finisseur que celui annoncé : `Thomas-Asante` débute en pointe et marque aux `42e` et `88e`, `Cherif` n'entre qu'à la `90+2e` — la pesanteur attendue de `Cherif` titulaire n'est pas testée ce soir-là. |
+| Piste 24 | À affiner | Aucun `0 - 0` verrouillé ne se produit (`2 - 0`), mais le motif des `0 %` de cages inviolées des deux côtés sur le terrain du jour ne tient pas côté Coventry : `Rushworth` garde sa cage inviolée ce soir-là. |
+| Piste 25 | À affiner | Traits vérifiés à l'onze : `Lampard` titularise les cadres ménagés à Leeds (`Torp` et `Gboho` sortis à la `77e`, `Grimes` sorti à la `85e`) ; `O'Neil` reconduit l'onze attendu sans rotation d'entrée. Aucun effet propre n'est isolable au-delà de la Piste 5 déjà jugée. |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3, 4 et 7 ; pistes 2, 6, 7, 8, 14, 20 et 21a (`Piste 21a` sans annonce de carton ou de penalty vérifiable ce soir-là : `2` jaunes visiteurs, `0` penalty).
-- **Pistes 25 et 35** : non appliquées dans la fiche pré-match, rien à juger.
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3, 4 et 7 ; pistes 2, 6, 7, 8, 14, 16, 17, 18, 20 et 21a (`Piste 16` : annonce groupée « pas de mutation en `5-4-1` passif » sans effet prévu vérifiable, au même titre que les Pistes 17 et 18 explicitées ci-dessous ; `Piste 17` : aucun contrecoup post-trophée annoncé avant match, condition non réalisée ; `Piste 18` : le dossier ne donne aucune mesure de pressing ou de rétention pour `Enciso` ce soir-là ; `Piste 21a` sans annonce de carton ou de penalty vérifiable ce soir-là : `2` jaunes visiteurs, `0` penalty).
+- **Piste 35** : non appliquée dans la fiche pré-match, rien à juger.
 
 [Muse Ember 1.1 Free — OpenCode]

@@ -27,14 +27,14 @@
 
 - **Córdoba (`Iván Ania`, `4-3-3`)** : `Carracedo`, pourtant listé indisponible avant le match, débute et marque à la `90+8e`. En revanche `Dani Tasende`, le latéral gauche attendu mais aussi annoncé suspendu, n'est ni titulaire ni entré : `Carlos Albarrán` tient la défense à quatre de départ, et `Salim El Jebari`, attendu devant, reste sur le banc sans entrer. Le banc local pèse directement : `Kevin Medina` entre à la `67e` et marque à la `69e`.
 - **Las Palmas (`Albert Sánchez`, `4-1-4-1` réel, `4-4-2` attendu)** : la variante annoncée avant le match se réalise — `Kirian Rodríguez`, `Manu Fuster`, `Iván Jaime` et `Valentín Pezzolesi` débutent tous, alors que le onze attendu les laissait sur le banc. Le gardien est `José Antonio Caro`, et non `Adri Suárez` pourtant annoncé titulaire attendu ; `Giovanni Bonfanti`, attendu dans l'axe, ne figure pas parmi les titulaires réels. Le banc visiteur produit le seul but visiteur : `Ale García` entre à la `60e` et marque à la `66e`.
-- **Lecture d'entraîneur (Piste 35)** : la fiche d'avant-match avait bien écrit la condition — si les créateurs visiteurs débutent, le match change de visage. Elle s'est réalisée, mais le scénario associé (`2 - 2` possible) ne s'est pas suivi : avec ces mêmes créateurs titulaires, Las Palmas n'a tenu que jusqu'à la `66e` avant de concéder un nouveau but local à la `69'` (trois minutes après son but), puis un dernier à la `90+8'`. La bascule réelle vient des deux bancs (`Ale García` à la `60e`, `Kevin Medina` à la `67e`) et d'un Córdoba poussé en `2e` mi-temps (`23` ballons touchés dans la surface adverse après le repos), pas du seul onze visiteur.
+- **Lecture d'entraîneur (Piste 35)** : la fiche d'avant-match avait bien écrit la condition — si les créateurs visiteurs débutent, le match change de visage. Elle s'est réalisée, mais le scénario associé (`2 - 2` possible) ne s'est pas suivi : avec ces mêmes créateurs titulaires, Las Palmas, déjà menée `2 - 0` dès la `64e`, ramène le score à `2 - 1` à la `66e` ; ce `2 - 1` ne tient que trois minutes, avant un nouveau but local à la `69e` puis un dernier à la `90+8'`. La bascule réelle vient d'un Córdoba poussé en `2e` mi-temps (`23` ballons touchés dans la surface adverse après le repos), déjà devant à la `54e` avant les entrées d'`Ale García` à la `60e` et de `Kevin Medina` à la `67e`, pas du seul onze visiteur.
 
 ## 3. Pourquoi ça a tenu, pourquoi ça a manqué
 
 ### 3.1 Comment le match s'est réellement joué
 
 1. **Première période fermée malgré le ballon local** : Córdoba garde `59 %` du ballon mais ne tire que `4` fois pour `0,28` but attendu ; Las Palmas tire même davantage (`6` fois) et cadre davantage (`2` tirs cadrés contre `1`), sans marquer. Aucun but, et les corners sont déjà bloqués à `2 - 2`.
-2. **Bascule en quinze minutes après le repos** : les entrées d'`Ale García` (`60e`, visiteur) et la montée locale produisent cinq buts en `2e` mi-temps. Córdoba passe par Percan (`54'`, `64'`), concède la réaction d'`Ale García` à la `66e`, puis tue le match par `Kevin Medina` à la `69e`, entré deux minutes plus tôt.
+2. **Bascule en quinze minutes après le repos** : Córdoba ouvre la bascule dès la `54e` par Percan, avant l'entrée d'`Ale García` (`60e`, visiteur), et cinq buts tombent en `2e` mi-temps. Córdoba passe par Percan (`54'`, `64'`), concède la réaction d'`Ale García` à la `66e`, puis tue le match par `Kevin Medina` à la `69e`, entré deux minutes plus tôt.
 3. **Fin de match sans volume de corners malgré les tirs** : malgré `15` tirs locaux après le repos et `23` touches dans la surface adverse, Córdoba n'en tire qu'`1` corner en `2e` mi-temps. La domination se traduit en tirs et en touches dans la surface sans produire de corners — le dossier ne contient aucune donnée de zone de frappe, donc le partage axe/couloirs reste non tranché.
 
 ### 3.2 Ce qui a tenu
@@ -56,7 +56,7 @@
 
 ## 4. Ce que la note aurait dû dire
 
-La Note B `7,0 / 10` sur « Córdoba obtient au moins `6` corners » était trop haute. Elle partait de `11,3` corners par réception contre des adversaires de la fenêtre, avec un latéral gauche incertain et un bloc visiteur qui pouvait se resserrer en `4-1-4-1`. Le vrai point de départ aurait dû intégrer la série `16`, `11`, `7` déjà décroissante, l'absence effective de `Tasende` et le frein nommé dans la fiche (avance locale après le repos). À `3` corners réels, dont `1` seul en `2e` mi-temps pendant le siège, l'événement n'a pas seulement manqué : le mécanisme de couloirs ne s'est pas produit ce soir-là.
+La Note B `7,0 / 10` sur « Córdoba obtient au moins `6` corners » était trop haute. Elle partait de `11,3` corners par réception contre des adversaires de la fenêtre, avec un latéral gauche incertain et un bloc visiteur qui pouvait se resserrer (deux lignes de quatre / bloc bas annoncés avant le match, Piste 16 ; le `4-1-4-1` réel n'apparaît qu'à la composition du soir). Le vrai point de départ aurait dû intégrer la série `16`, `11`, `7` déjà décroissante et l'incertitude sur `Tasende` — absent effectif ce soir-là — sans compter le frein nommé dans la fiche, conditionné à un `2 - 0` dès la `1re` mi-temps, condition non réalisée (pause `0 - 0`, `2 - 0` seulement à la `64e`, sans horaire de corner au dossier). À `3` corners réels, dont `1` seul en `2e` mi-temps pendant le siège, l'événement n'a pas seulement manqué : le mécanisme de couloirs ne s'est pas produit ce soir-là.
 
 ## 5. Leçon
 
@@ -78,7 +78,7 @@ Une moyenne de corners ne vaut que si le couloir qui la produit est réellement 
 | Piste 16 | Trompeur | Le bloc visiteur réel est un `4-1-4-1` qui n'a concédé que `3` corners ; la mutation en bloc bas n'a pas gonflé les corners locaux comme annoncé. |
 | Piste 19 | À affiner | Las Palmas, menée `2 - 0`, revient à `2 - 1` à la `66e` par son entrant, puis concède à la `69e` et à la `90+8e` : réaction réelle mais non prolongée. |
 | Piste 22 | À affiner | Les entrées décident : `Ale García` (`60e`, buteur à la `66e`) côté visiteur, `Kevin Medina` (`67e`, buteur à la `69e`) côté local. |
-| Piste 24 | À affiner | Le `0 - 0` de pause se produit, mais pas le `1 - 1` de pause annoncé ; le `0 - 0` final central possible ne tient pas après cinq buts en `2e` mi-temps. |
+| Piste 24 | À affiner | Le `0 - 0` de pause se produit, mais pas le `1 - 1` de pause annoncé ; le `0 - 0` final, possible mais non central avant le match, ne tient pas après cinq buts en `2e` mi-temps. |
 | Piste 29 | À affiner | Entame équilibrée annoncée : `0 - 0` à la pause, puis explosion en `2e` mi-temps. Le régime d'entame ne ferme pas la seconde période. |
 
 - **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : Ligne 3 ; pistes 1 (la paire attendue `Bonfanti` – `Álex Suárez` n'est pas celle alignée), 2, 6, 7, 8, 14, 17, 18 (la condition « `Pezzolesi` ne joue pas » ne se réalise pas), 20, 21a, 21b.

@@ -73,15 +73,16 @@ Quand un plafond de buts repose sur un système (« le bloc à cinq limite les o
 | Ligne 6 | Trompeur | Vicenza n'aligne pas le `5-4-1` annoncé mais un `3-4-2-1` (ni `Papetti` ni `Corazza` titulaires) ; `Spinaccè`, annoncé probable en pointe, ne joue pas, `Vlahović` débute et fait un doublé. |
 | Ligne 7 | À affiner | Corners `4 - 6`, avantage Mantova sur le match comme projeté, mais la seconde période (`2 - 1`) inverse le rythme annoncé quand Mantova mène large. |
 | Piste 7 | Trompeur | L'effet « bloc à cinq » de `Dionigi` ne se voit pas : l'équipe joue à trois centraux et concède `2,34` buts attendus en première période, contre `0,96` et `2,44` sur `90` minutes lors de ses deux premiers matchs. |
-| Piste 11 | Juste | Mantova crée de vraies occasions : `9` grosses occasions, au-dessus de la fourchette annoncée (`2` à `3`). |
+| Piste 11 | À affiner | Le mécanisme est confirmé — Mantova crée de vraies occasions (`9` grosses occasions) — mais l'annonce chiffrée (`2` à `3` grosses occasions pour Mantova) n'est pas réalisée : le total réel (`9`, dont `7` en `1re` MT au dossier) la dépasse très largement au lieu de la tenir. |
 | Piste 13 | À affiner | Mantova marque bien avant la pause (fenêtre forte confirmée, mais `4` buts au lieu de `1`) ; sa fin de match fragile ne se traduit que par le contre-son-camp de la `90+1'`. |
 | Piste 16 | Trompeur | Le « bloc bas `5-4-1` » activé pour Vicenza n'est pas l'équipe alignée : c'est un `3-4-2-1`, et Mantova n'a pas eu à le déborder par les ailes. |
 | Piste 19 | Juste | Mantova en tête à la pause recule en seconde période (`0,57` attendu contre `1,16`), comme annoncé ; le score rend l'annonce sans effet sur l'issue. |
 | Piste 21b | À affiner | `Ilie`, annoncé au-dessus de ses occasions, marque à la `32'` en jeu ordinaire ; `Kouda`, annoncé au-dessus, marque à la `45+1'` sur penalty, dont l'action n'est pas décrite au dossier (part non tranchée pour la conversion en jeu ordinaire) ; `Vlahović`, annoncé en dessous, fait un doublé. |
 | Piste 29 | À affiner | Mantova devant à la pause était annoncé plus probable que le nul : réalisé, mais à `0 - 4` et non `0 - 1` — le régime d'entame était juste, son ampleur non. |
+| Piste 34 | À affiner | `MT / Fin` corners réalisé (`V2 / V2` : `2 - 5` à la pause, `4 - 6` au final) comme projeté, mais découpage `1re / 2e MT` annoncé `V2 / V2` non réalisé en `2e` MT (`2 - 1`, donc `V2 / V1`) quand Mantova mène large — voir aussi la ligne Ligne 7 ci-dessus. |
 | Piste 36 | À affiner | Un `0 - 1` à la pause « n'est pas une garantie de victoire large » : vrai en principe, sans objet ici puisque le match est plié à la pause. |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3 et 5 (cloison vérifiée ; le gardien `Gagno` sort blessé à `44'`, avant que sa forme réelle puisse être jugée) ; pistes 1, 2, 5, 6, 8, 12, 14, 17, 18, 20, 21a, 22, 23, 24, 30, 31, 32, 33 et 34.
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3 et 5 (cloison vérifiée ; le gardien `Gagno` sort blessé à `44'`, avant que sa forme réelle puisse être jugée) ; pistes 1, 2, 5, 6, 8, 12, 14, 17, 18, 20, 21a, 22, 23, 24, 30, 31, 32 et 33.
 - **Pistes 25 et 35** : voir la section `2` (lecture d'entraîneur en section `0` de la fiche : `Dionigi` ne reconduit pas le bloc à cinq annoncé ; `Modesto` titularise `Vlahović` et `Trimboli`, deux écarts non anticipés).
 
 [Muse Ember 1.1 Free — OpenCode]

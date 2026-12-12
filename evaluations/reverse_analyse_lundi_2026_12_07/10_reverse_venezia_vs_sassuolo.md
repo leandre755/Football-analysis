@@ -56,7 +56,7 @@
 
 ## 4. Ce que la note aurait dû dire
 
-La Note B `6,5 / 10` sur « Venezia marque en seconde mi-temps » était honnête pour l'événement, qui passe par les deux buts d'un entrant à la pause. Elle aurait dû être accompagnée d'un score de pause plus ouvert : avec Sassuolo et son trio offensif complet d'entrée, le `0 - 0` central était trop verrouillé. La note ne mesurait pas le risque d'un but visiteur avant la pause, alors que la fiche elle-même classait Sassuolo « fragile d'entame » dans le régime d'entame.
+La Note B `6,5 / 10` sur « Venezia marque en seconde mi-temps » était honnête pour l'événement, qui passe par les deux buts d'un entrant à la pause. Elle aurait dû être accompagnée d'un score de pause plus ouvert : avec Sassuolo et son trio offensif complet d'entrée, le `0 - 0` central était trop verrouillé. La note ne mesurait pas le risque d'un but visiteur avant la pause, alors que la fenêtre visiteuse comptait `2` buts marqués en `1re` mi-temps dehors, contre `5` encaissés.
 
 ## 5. Leçon
 

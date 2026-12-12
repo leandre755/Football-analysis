@@ -57,7 +57,7 @@
 
 ## 4. Ce que la note aurait dû dire
 
-La Note B `7,0 / 10` sur « Rangers ne perd pas » est bien calibrée, et même prudente au regard du déroulé : le visiteur a mené `2 - 0` et gagné malgré dix dernières minutes à dix. En revanche, le score central `0 - 2` aurait dû intégrer ce que la fiche savait du banc local et de la fin de match visiteuse : Hibernian ne marque pas après le repos chez elle sur `4` matchs, mais ce soir son onze recomposé et ses entrants offensifs (`Matondo`, `Klidje`) changeaient les conditions. Une hiérarchie `1 - 2` central / `0 - 2` en variante aurait mieux reflété le risque réel : un but local tardif sans conséquence sur l'événement.
+La Note B `7,0 / 10` sur « Rangers ne perd pas » est bien calibrée, et même prudente au regard du déroulé : le visiteur a mené `2 - 0` et gagné malgré près de vingt minutes à dix. En revanche, le score central `0 - 2` aurait dû intégrer ce que la fiche savait du banc local et de la fin de match visiteuse : Hibernian ne marque pas après le repos chez elle sur `4` matchs, mais ce soir son onze recomposé et ses entrants offensifs (`Matondo`, `Klidje`) changeaient les conditions. Une hiérarchie `1 - 2` central / `0 - 2` en variante aurait mieux reflété le risque réel : un but local tardif sans conséquence sur l'événement.
 
 ## 5. Leçon
 
@@ -74,6 +74,7 @@ Une habitude sur quatre matchs (« jamais un but après le repos à domicile »)
 | Ligne 6 | À affiner | `Newell` et `Boyle` sont bien absents côté local ; `Gassama`, annoncé blessé, débute côté visiteur : les deux contradictions du pack se résolvent en sens opposés. |
 | Piste 8 | À affiner | Aucun penalty sifflé malgré le profil `0,45`/match de `MacDermid` ; l'expulsion tardive de `Penrice` (`77e`) pèse sur la fin sans changer l'issue. |
 | Piste 11 | À affiner | Rangers crée énormément (`2,97` attendus, `19` tirs) mais ne cadre que `3` fois : la production annoncée est là, la conversion reste partielle. |
+| Piste 12 | À affiner | Voir la ligne Piste 11 ci-dessus : Rangers produit beaucoup (`2,97` attendus, `19` tirs) mais ne cadre que `3` fois pour `2` buts — la conversion modeste annoncée se vérifie, sans volume de frappes cadrées au niveau de la création. |
 | Piste 13 | Trompeur | Hibernian ne s'éteint pas après le repos : `1,08` attendu en `2e` MT contre `0,54` avant, et un but à la `90+6e`. |
 | Piste 19 | À affiner | Rangers mène et gère, réduit à dix il concède à la `90+6e` ; Hibernian réagit tardivement au lieu de ne pas réagir. |
 | Piste 21a | Trompeur | Le risque penalty annoncé (`MacDermid` à `0,45`/match) ne se matérialise pas : aucun penalty dans le déroulé. |

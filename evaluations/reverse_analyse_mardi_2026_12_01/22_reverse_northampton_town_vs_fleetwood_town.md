@@ -25,8 +25,8 @@
 
 ## 2. Composition et lecture d'entraîneur
 
-- **Northampton Town (`Chris Hogg`, `3-4-2-1`)** : les deux absences défensives de `M-1` sont levées — `Elliott Moore` et `Joe Wormleighton` sont bien titulaires ce soir. `Moore` est même averti à la `67e`. `Wormleighton` sort à la `81e` pour `Harvey Saunders`.
-- **Fleetwood Town (`Matt Lawlor`, `3-1-4-2`)** : `Shaun Rooney`, absent du dernier onze, est titulaire et joue tout le match d'après la feuille. `Jay Lynch` est bien titulaire dans les buts. `Mark Helm`, autre absent de `M-1`, ne figure ni dans le onze ni sur le banc du dossier. Les entrants de `Lawlor` (`Cannon` et `Coughlan` à la `73e`, `Cirino` à la `78e`, `Opoku` à la `81e`) arrivent après le but de `Bennett` à la `52e`.
+- **Northampton Town (`Chris Hogg`, `3-4-2-1`)** : les deux absences défensives de `M-1` sont levées — `Elliott Moore` et `Joe Wormleighton` sont bien titulaires ce soir. `Moore` est même averti à la `67e`. `Wormleighton` sort à la `81e` pour `Harvey Saunders`, et `Owen Dale` sort au même moment pour `Nathaniel Opoku`, entrant pour Northampton.
+- **Fleetwood Town (`Matt Lawlor`, `3-1-4-2`)** : `Shaun Rooney`, absent du dernier onze, est titulaire et joue tout le match d'après la feuille. `Jay Lynch` est bien titulaire dans les buts. `Mark Helm`, autre absent de `M-1`, ne figure ni dans le onze ni sur le banc du dossier. Les entrants de `Lawlor` (`Cannon` et `Coughlan` à la `73e`, `Cirino` à la `78e`) arrivent après le but de `Bennett` à la `52e`.
 - **Lecture** : les points de contrôle défensifs des deux camps se résolvent favorablement (`Moore` et `Wormleighton` reviennent, `Rooney` revient), mais le problème offensif local, lui, ne bouge pas : Northampton reste à `0,18` but attendu sur tout le match.
 
 ## 3. Pourquoi ça a tenu, pourquoi ça a manqué
@@ -40,7 +40,7 @@
 ### 3.2 Ce qui a tenu
 
 - **Le refus de prédire** : le `0 - 0` à la pause indicatif est exact, et l'issue finale reste dans le nuage annoncé avant match (`1 - 0`, `1 - 1`, `0 - 0`, `0 - 1` dans la boussole ajustée de la fiche).
-- **L'effondrement de création de Northampton** : `0,45` puis `0,15` but attendu sur les deux derniers matchs avant ce soir ; ce soir-là, `0,18` au total, `1` tir cadré, `0` corner. Le mécanisme (un bloc qui ne sort pas le ballon sous pression, avec `9/11` reconduits sur un `3e` match) se prolonge à l'identique.
+- **L'effondrement de création de Northampton** : `0,45` puis `0,15` but attendu sur les deux derniers matchs avant ce soir ; ce soir-là, `0,18` au total, `1` tir cadré, `0` corner. Le mécanisme (un bloc qui ne sort pas le ballon sous pression) se prolonge ce soir-là — sans reconduction à l'identique du onze : `Moore`, `Wormleighton` et `Fornah`, absents du onze précédent, débutent ce soir, donc au plus `8` titulaires peuvent être reconduits du match précédent (les `9/11` de la fiche pré-match comptaient les reconduits entre `M-2` et `M-1`).
 - **La fraîcheur relative de Fleetwood** : après sa rotation du `25/11` en coupe, Fleetwood domine les surfaces (`17` touches contre `6`) et obtient `11` corners sans jamais être mis en danger dans son camp.
 
 ### 3.3 Pourquoi `0 - 1` et pas `1 - 1`
@@ -72,7 +72,7 @@ Un score descriptif ne doit jamais contredire le plancher posé deux paragraphes
 | Ligne 5 | Trompeur | `Lynch` (`-2,16` avant match) ne concède aucun but sur `1` tir cadré local ; `Jeacock` concède `1` but sur `2` tirs cadrés visiteurs. |
 | Ligne 6 | À affiner | Les retours de `Moore`, `Wormleighton` et `Rooney` se confirment au coup d'envoi ; `Helm` reste absent des deux camps de la feuille. Le retour défensif local ne relance pas l'attaque. |
 | Ligne 7 | Trompeur | Northampton obtient `0` corner au total contre `6` à `8` annoncés ; Fleetwood en obtient `11`, dont `8` en première période. |
-| Piste 13 | Juste | Northampton incapable de sortir son bloc se vérifie : `1` tir cadré, `0` corner, `6` touches dans la surface adverse sur tout le match. |
+| Piste 13 | À affiner | Volet Northampton confirmé : `1` tir cadré, `0` corner, `6` touches dans la surface adverse sur tout le match. Volet Fleetwood inversé : vainqueur `0 - 1` avec cage inviolée (`1` seul tir cadré local concédé), l'avantage est préservé faute de tirs de Northampton pour tester `Lynch`. |
 
 - **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3 et 4 ; pistes 1, 5, 8, 14 et 21b (la `Piste 5` fatigue est en revanche lisible dans la création locale, sans annonce de score vérifiable propre qui lui soit attachée au-delà de la `Ligne 2`).
 - **Pistes 25 et 35** : non appliquées dans la fiche pré-match, rien à juger.

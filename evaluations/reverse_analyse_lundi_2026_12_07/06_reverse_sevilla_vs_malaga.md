@@ -54,7 +54,7 @@
 
 - **Lisible** : la victoire sévillane large était dans les faits — Málaga sans victoire, `9 : 18` sur la saison, Sevilla capable de marquer `4` fois chez un `6e` la semaine précédente.
 - **Lisible mais lissé** : le plafond de buts sévillan à domicile (`1,0` par match) venait de `4` matchs dont deux dominations stériles (`2,32` attendus contre le Betis pour `1 - 1`, `1,6` contre Alavés pour `0 - 0`) : la création y existait déjà, la conversion non. Contre la défense la moins fermée du championnat, la conversion a suivi la création.
-- **Hasard** : le contre son camp de `Salas` à la `13e` (le seul « but » visiteur) et les entrants buteurs à `7` minutes (`Peque` : `74e` → `81e`) et `20` minutes (`Romero` : `65e` → `85e`) de leur entrée. Sans eux, le match finissait à `4 - 0` ou `5 - 1` — l'événement et l'écart de niveau ne devaient rien à ces deux faits.
+- **Hasard** : le contre son camp de `Salas` à la `13e` (le seul « but » visiteur) et les entrants buteurs à `7` minutes (`Peque` : `74e` → `81e`) et `20` minutes (`Romero` : `65e` → `85e`) de leur entrée. Sans eux, le match finissait à `4 - 1` — l'événement et l'écart de niveau ne devaient rien à ces deux faits.
 
 ## 4. Ce que la note aurait dû dire
 
@@ -75,7 +75,7 @@ Une moyenne domicile (`1,0` marqué) construite sur des dominations stériles co
 | Piste 11 | Trompeur | Málaga ne « surprend » pas : `0,37` attendu, `0` grosse occasion, `1` tir cadré au total ; son seul but est un contre son camp adverse, dont l'action n'est pas décrite au dossier. |
 | Piste 12 | Trompeur | La création malaguène annoncée possible ne se produit pas (`9` tirs, `2` après la pause, jamais cadrés dans le jeu). |
 | Piste 13 | À affiner | Les deux équipes se relâchent en fait dès la `1re` MT (`2 - 1` à la pause) ; la seconde période sévillane (`4 - 0`) dépasse le « buts tardifs » annoncé. |
-| Piste 19 | Trompeur | Málaga, capable de réaction contre l'Athletic (`1 - 4` MT → `4 - 3`), ne réagit pas : `2` tirs non cadrés après la pause à `2 - 1`. |
+| Piste 19 | Trompeur | Málaga, capable de réaction contre l'Athletic (`1 - 4` à la pause puis `3 - 4` au final, revenu de `1 - 4` à `3 - 4` en seconde période mais battu), ne réagit pas : `2` tirs non cadrés après la pause à `2 - 1`. |
 | Piste 29 | Trompeur | Le `Verrou frais` sévillan (`0 - 0` MT à `36 %`) tombe à la `8e` : ouverture `Vargas`, puis `2 - 1` avant la pause. |
 | Piste 34 | Juste | Corners `MT / Fin` annoncés `V1 / V1` (`48 %`) : réalisés (`V1` en `1re` MT `2 - 1`, `V1` au total `5 - 4`), et le volume réel (`9`) est proche de la boussole annoncée (`9,65`) — seuls les volumes par camp (`5 - 4` réels contre `5,82 - 3,83` annoncés) s'écartent. |
 

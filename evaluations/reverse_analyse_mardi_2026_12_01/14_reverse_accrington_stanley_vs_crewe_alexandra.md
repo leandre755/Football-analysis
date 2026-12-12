@@ -53,7 +53,7 @@
 ### 3.4 Hasard ou lisible avant le match ?
 
 - **Lisible** : `McNeill` comme finisseur visiteur principal, l'absence durable de `Woods`, et le risque de stérilité locale sans lui étaient écrits avant match.
-- **Hasard** : la conversion parfaite des deux grosses occasions visiteuses (`2` marquées sur `2`) contre `0` sur `2` à domicile, et le but de l'entrant à la `85e`. Le refus de prédire était justifié : les deux fragilités nommées avant match (gardien visiteur instable, attaque locale sans finisseur confirmé) se sont inversées sur le terrain — `Lawlor` tient, les attaquants locaux manquent tout.
+- **Hasard** : la conversion parfaite des deux grosses occasions visiteuses (`2` marquées sur `2`) contre `0` sur `2` à domicile, et le but de l'entrant à la `85e`. Le refus de prédire était justifié : la fragilité du gardien visiteur est démentie sur le terrain — `Lawlor` tient —, celle de l'attaque locale sans finisseur confirmé est confirmée — les attaquants locaux manquent tout.
 
 ## 4. Ce que la note aurait dû dire
 
@@ -71,12 +71,15 @@ Une habitude de match nul (`9` chacun) n'est pas un mécanisme : elle suppose qu
 | Ligne 2 | À affiner | Crewe sans succès sur `5` matchs gagne dehors par son finisseur ; Accrington reste sans victoire sans `Woods`. |
 | Ligne 5 | Trompeur | Les gardiens de Crewe cumulés en déficit avant match : `Lawlor` garde sa cage inviolée ; `Moulden` concède `2` buts sur `4` tirs cadrés. |
 | Ligne 6 | À affiner | `Walton` et `Gibson` titulaires comme espéré au retour possible, `Woods` toujours absent, `Lawlor` préféré à `Booth`. |
+| Piste 11 | À affiner | Le volume local reste trompeur sans `Woods` toujours absent (`13` tirs et `1,81` but attendu pour `0,99` but attendu cadré seulement) : les `2` vraies grosses occasions d'Accrington sont manquées contre Crewe, malgré le retour titulaire de `Walton`. |
+| Piste 12 | À affiner | La crise d'efficacité annoncée sans finisseur confirmé se confirme ce soir-là : Accrington manque ses `2` grosses occasions et reste à `0` but malgré `1,81` créé, avec `Walton` titulaire mais `Woods`, meilleur buteur avant blessure, toujours absent de la feuille. |
 | Piste 13 | Trompeur | Crewe n'est pas mené à la pause (contrairement à ses `5` derniers matchs) et ne « revient » pas : il mène de la `24e` à la fin. |
 | Piste 19 | Trompeur | Aucun partage des points : Crewe ne court pas après un score, Accrington ne force pas l'égalisation malgré `63 %` de possession. |
 | Piste 21b | À affiner | `McNeill` convertit comme annoncé ; côté Accrington, les deux grosses occasions manquées confirment le manque de finisseur sans `Woods`, malgré `1,81` attendu créé. |
+| Piste 24 | À affiner | Le `0 - 0` ne se produit pas (`0 - 2`), mais pas par la porosité annoncée des gardiens de Crewe : `Lawlor`, titulaire, garde sa cage inviolée face à `3` tirs cadrés locaux ; les deux buts viennent de la conversion visiteuse (`McNeill` à la `24e`, `Thibaut` à la `85e`) contre `2` grosses occasions locales manquées. |
+| Piste 25 | À affiner | L'entrant `Thibaut` marque à la `85e` après son entrée à la `67e`, mais dans un match déjà mené `1 - 0` par Crewe, non pour renverser la fin de rencontre. |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3, 4 et 7 ; pistes 1, 2, 5, 6, 7, 8, 14, 16 (Accrington n'aligne pas le `5-3-2` de `M-1`, condition non réalisée), 20, 21a et 22.
-- **Piste 25** : voir la section `2` (changements de `Lee Bell` : `Thibaut` buteur à la `85e` après son entrée à la `67e`).
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3, 4 et 7 ; pistes 1, 2, 5, 6, 7, 8, 10, 14, 16 (Accrington n'aligne pas le `5-3-2` de `M-1`, condition non réalisée), 17, 18, 20, 21a et 22 (`Piste 10` hors duel européen inter-championnats, deux clubs de League Two avec seul le trajet court annoncé ; `Piste 17` sans contrecoup post-trophée annoncé, condition non réalisée ; `Piste 18` sans mesure de duels ou de dribbles subis par joueur au dossier pour `Joe White` ce soir-là).
 - **Piste 35** : non appliquée dans la fiche pré-match, rien à juger.
 
 [Muse Ember 1.1 Free — OpenCode]

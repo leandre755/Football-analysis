@@ -1,0 +1,29 @@
+# Verrou 3 — tour 1 — mardi 01/12/2026 complément (matchs écartés < 7,0/10)
+
+## Verdict général
+DÉFAUTS : 16
+
+## Défauts bloquants
+- [10_reverse_notts_county_vs_afc_wimbledon.md] §3.3 l.49 — Wimbledon convertit « son unique situation cadrée de seconde période » alors qu'il cadre 2 fois en 2e MT — preuve : dossier, 2e MT `Tirs cadrés 1 - 2` (domicile - extérieur) ; la fiche elle-même §3.1 l.37 écrit « cadre ses 2 tirs en seconde période ».
+- [10_reverse_notts_county_vs_afc_wimbledon.md] §6, Ligne 5, l.71 — Belshaw « ne concède qu'un tir cadré en seconde période » — preuve : dossier, 2e MT tirs cadrés visiteurs = `2` (même contradiction interne avec §3.1 l.37).
+- [18_reverse_crawley_town_vs_port_vale.md] §6, Ligne 2, l.71 — « Port Vale marque dehors comme il ne l'avait pas fait sur ses 7 voyages précédents » alors qu'il y avait marqué 3 buts — preuve : fiche pré-match l.28, `7` matchs dehors : `3` buts marqués pour `13` encaissés (`0,43`/m).
+- [19_reverse_gillingham_vs_swindon_town.md] §2 l.28, §3.3 l.49-51 et §5 l.64 — arrêt de la production de corners daté « exactement » à la 65e et porté en Cause n°19 (sorties de Brophy/McManus/Eaves) sans qu'aucune minute de corner figure au dossier, qui ne donne que le découpage par mi-temps (1 corner local en 2e MT) — preuve : dossier, 2e MT `Corners 1 - 3` ; la chronologie à la 65e et la leçon qui en découle ne sont pas étayées par l'oracle.
+- [21_reverse_newport_county_vs_walsall.md] §3.3 l.51 — Walsall « convertit ses 2 grosses occasions cadrées décisives » en 2e MT alors qu'une des deux grosses occasions visiteuses est manquée — preuve : dossier, 2e MT `Grosses occasions 0 - 2 · Grosses occasions manquées 0 - 1` (2 buts marqués sur la période).
+- [22_reverse_northampton_town_vs_fleetwood_town.md] §2 l.29 — Nathaniel Opoku rangé parmi « les entrants de Lawlor » (Fleetwood) alors qu'il entre pour Northampton — preuve : dossier, remplacement `81` Owen Dale -> Nathaniel Opoku et banc domicile l.39 où figure Opoku (absent du banc Fleetwood l.42).
+- [23_reverse_oldham_athletic_vs_bristol_rovers.md] §3.2 l.42 — limogeage visiteur situé « la veille » du match du 01/12 — preuve : fiche pré-match l.9, Steve Evans (et Paul Raynor) ont quitté Bristol Rovers le 29/11/2026.
+
+## Défauts non bloquants
+- [01_reverse_coventry_city_vs_ipswich_town.md] §3.2 l.44 — « 6 grosses occasions de jeu ouvert » : le dossier donne 6 grosses occasions sans distinction jeu ouvert / coups de pied arrêtés — preuve : dossier, `Grosses occasions 6 - 1` seul.
+- [14_reverse_accrington_stanley_vs_crewe_alexandra.md] §6 l.79 — Piste 25 renvoyée à la section 2 sans verdict au tableau, alors que la fiche pré-match l'applique (l.74, changements massifs de Lee Bell pour renverser les fins de match) et que §3.2 l.44 la juge en substance — section 6 incomplète en forme.
+- [18_reverse_crawley_town_vs_port_vale.md] §3.3 l.49 — finition de Port Vale `+0,70` qualifiée de « récente à domicile » alors que la fiche pré-match la calcule sur les 5 derniers matchs, tous lieux confondus — preuve : fiche pré-match, Piste 21b l.80-82.
+- [18_reverse_crawley_town_vs_port_vale.md] §6, Piste 21b, l.76 — Watters, Hernández et Headley « à l'origine des occasions » : le dossier ne contient aucune statistique d'occasion par joueur (totaux équipe seuls) et les buts visiteurs sont signés Headley 38e, Dempsey 55e (hors trio) et Lynch 68e (entrant) — attribution non étayée par l'oracle.
+- [21_reverse_newport_county_vs_walsall.md] §6, Rien à juger, l.79 — Piste 8 classée « Rien à juger » mais jugée en parenthèse (« ne produisent que 15 - 15 fautes réelles ») : le total de 30 fautes dépasse la moyenne de l'arbitre annoncée avant match (27,85/m, fiche pré-match l.74) et le dossier ne documente ni coups francs excentrés ni penalty — classement et lecture incohérents.
+- [22_reverse_northampton_town_vs_fleetwood_town.md] §1 / JSON — `_resume_batch_complement.json` donne `fin_annonce: null` pour ce match alors que le tableau §1 de la fiche et le dossier donnent `1 - 1` indicatif ; le même lot remplit ce champ avec l'indicatif pour les Sans prédiction 14, 16 et 18.
+- [23_reverse_oldham_athletic_vs_bristol_rovers.md] §1 / JSON — `_resume_batch_complement.json` donne `fin_annonce: null` alors que le tableau §1 de la fiche et le dossier donnent `1 - 1` indicatif (même incohérence de lot qu'au n°22).
+- [23_reverse_oldham_athletic_vs_bristol_rovers.md] §2 l.29 et §6 Ligne 6 l.73 — l'écart Paul Raynor est limité au trio intérimaire attendu après le départ d'Evans, sans signaler que la fiche pré-match l.9 dit Raynor lui-même parti avec Evans le 29/11 : la contradiction dossier (`Paul Raynor` entraîneur, l.40) / pré-match est plus directe que présentée.
+- [23_reverse_oldham_athletic_vs_bristol_rovers.md] §3.3 l.51, §4 l.60, §5 l.64 — « les deux pires qualités de frappe du lot » : les valeurs -2,04 / -1,49 sont exactes (fiche pré-match l.80-81) mais le classement dans le lot ne figure ni dans la fiche pré-match ni dans le dossier (seul « pire gardien du lot » pour Young, fiche pré-match l.126) — superlatif non étayé.
+
+## Points vérifiés sans défaut
+- Les tableaux §1 des 9 fiches (scores pause/final, découpages MT/Fin et 1re/2e MT, minutes et buteurs, xG/xGOT et tirs par mi-temps, corners, cartons) ont été confrontés ligne à ligne aux dossiers : conformes, tout comme les compositions et remplacements de la section 2 hors l'erreur Opoku du n°22.
+- Symétrie tenue sur les 9 fiches : les scores exacts 19 et 21 (dont l'événement seulement « Partiel ») expliquent pourquoi la prédiction a tenu avant de disséquer l'écart ; les refus de prédire (10, 14, 16, 18, 22, 23) sont jugés contre leur scénario indicatif, but par but et mi-temps par mi-temps, sans conversion rétrospective en prédiction.
+- Le résumé JSON du lot est cohérent avec les fiches sur les verdicts, les découpages, la Note B, les causes et les acteurs des 9 matchs, hors les deux `fin_annonce: null` signalés pour 22 et 23.

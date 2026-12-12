@@ -25,16 +25,16 @@
 
 ## 2. Composition et lecture d'entraîneur
 
-- **Gillingham (`Gareth Ainsworth`, `3-4-2-1`)** : le `3-4-3` annoncé devient un `3-4-2-1` au coup d'envoi, avec `Freeman` et `Brophy` bien présents sur les côtés comme prévu. Les trois piliers de percussion sortent ensemble à la `65e` (`Eaves` pour `Goodwin`, `McManus` pour `Waldock`, `Brophy` pour `McCleary`) — exactement au moment où la production de corners s'arrête : `1` seul corner après la pause.
+- **Gillingham (`Gareth Ainsworth`, `3-4-2-1`)** : le `3-4-3` annoncé devient un `3-4-2-1` au coup d'envoi, avec `Freeman` et `Brophy` bien présents sur les côtés comme prévu. Les trois piliers de percussion sortent ensemble à la `65e` (`Eaves` pour `Goodwin`, `McManus` pour `Waldock`, `Brophy` pour `McCleary`), en seconde période où Gillingham n'obtient qu'`1` seul corner au total ; le dossier ne date pas ce corner, donc il ne permet pas de situer exactement l'arrêt de la production à la `65e`.
 - **Swindon Town (`Gavin Gunning`, intérim, `5-3-2`)** : le `2e` match de l'intérimaire se joue en `5-3-2` prudent, pas en `3-4-2-1`. `Connor Ripley` est bien titulaire ; `Ben Middlemas`, dont le retour était espéré, entre à la `68e` à la place de `Matthew Virtue`.
-- **Lecture** : la fiche avait posé `Ripley` (`+10,53` sur la saison) et l'intérim de `Gunning` comme les deux freins qui empêchaient un engagement ferme. Les deux freins opèrent jusqu'à la `87e` minute : le bloc tient, le gardien ne concède qu'un but tardif, et le volume de corners local s'effondre après les changements de la `65e`.
+- **Lecture** : la fiche avait posé `Ripley` (`+10,53` sur la saison) et l'intérim de `Gunning` comme les deux freins qui empêchaient un engagement ferme. Les deux freins opèrent jusqu'à la `87e` minute : le bloc tient, le gardien ne concède qu'un but tardif, et Gillingham n'obtient qu'`1` corner en seconde période, sans que le dossier ne le date par rapport aux changements de la `65e`.
 
 ## 3. Pourquoi ça a tenu, pourquoi ça a manqué
 
 ### 3.1 Comment le match s'est réellement joué
 
 1. **Première période à occasions gâchées** : Gillingham produit `1,05` but attendu, `2` grosses occasions manquées, `3` tirs cadrés à `0` pour Swindon, et `4` corners à `3`. Le `0 - 0` à la pause tient parce que la conversion locale manque, pas parce que Swindon contient sans occasion.
-2. **Seconde période qui s'éteint** : après les trois changements locaux à la `65e`, Gillingham ne produit plus que `0,45` but attendu et `1` corner. Swindon ne cadre que `2` fois en seconde période, pour `0,08` but attendu cadré au total.
+2. **Seconde période qui s'éteint** : sur l'ensemble de la période, Gillingham ne produit que `0,45` but attendu et `1` corner, avec trois changements locaux à la `65e` dont le dossier ne permet pas de caler exactement l'effet sur les corners. Swindon ne cadre que `2` fois en seconde période, pour `0,08` but attendu cadré au total.
 3. **But très tardif** : `Logan Dobbs` marque à la `87e` minute. Le score exact annoncé (`1 - 0` après un `0 - 0`) se réalise par le chemin le plus tardif possible.
 
 ### 3.2 Ce qui a tenu
@@ -46,9 +46,9 @@
 
 ### 3.3 Pourquoi l'événement est seulement partiel
 
-- **Le volume de corners ne suit pas.** Swindon concédait `9,0` corners par déplacement avant ce match, et la fiche en déduisait `6` à `9` corners locaux probables via les pistons `Freeman` et `Brophy`. Le réel donne `5 - 6`, avec seulement `1` corner local en seconde période. Le mécanisme change à la `65e` : `Brophy` et `McManus` sortent ensemble, et la machine à corners par les côtés s'éteint avant même le but de la `87e`.
+- **Le volume de corners ne suit pas.** Swindon concédait `9,0` corners par déplacement avant ce match, et la fiche en déduisait `6` à `9` corners locaux probables via les pistons `Freeman` et `Brophy`. Le réel donne `5 - 6`, avec seulement `1` corner local en seconde période. `Brophy` et `McManus` sortent ensemble à la `65e`, mais le dossier ne date pas ce corner de seconde période : il ne permet pas d'attribuer l'arrêt de la production à cette minute précise.
 - **Création et conversion se séparent des deux côtés.** Gillingham crée (`1,50` attendu, `2` grosses occasions) mais manque les deux siennes en première période et ne convertit que le tir de `Dobbs` à la `87e`, pour `0,57` attendu cadré. Swindon crée `0,92` attendu dont `0,74` avant la pause sans aucun tir cadré, puis `0,18` après — sa qualité de frappe déjà signalée avant match (`-2,69` sur les `5` derniers) se vérifie.
-- **Cause n°19** : les `9,0` corners concédés par déplacement de Swindon ont été prolongés comme un volume structurel, alors que leur moteur (des pistons locaux qui empilent les centres pendant `90` minutes) dépendait du maintien des mêmes hommes sur les côtés ; dès la `65e`, ce moteur sort du terrain.
+- **Cause n°19** : les `9,0` corners concédés par déplacement de Swindon ont été prolongés comme un volume structurel, alors que le dossier ne donne les corners locaux que par mi-temps (`4` en première période, `1` en seconde) et ne permet pas de dater l'arrêt de la production aux sorties de la `65e`.
 
 ### 3.4 Hasard ou lisible avant le match ?
 
@@ -61,21 +61,22 @@ La Note B `6,5 / 10` sur l'événement composé était cohérente avec le résul
 
 ## 5. Leçon
 
-Un événement composé à deux moitiés ne doit pas recevoir une note unique quand une moitié repose sur un mécanisme répété et l'autre sur une moyenne adverse : ici, la non-défaite tenait par la panne extérieure de Swindon, mais les corners locaux dépendaient de `Brophy` et `McManus` maintenus sur le terrain — sortis à la `65e`, le volume s'effondre à `1` corner en seconde période.
+Un événement composé à deux moitiés ne doit pas recevoir une note unique quand une moitié repose sur un mécanisme répété et l'autre sur une moyenne adverse : ici, la non-défaite tenait par la panne extérieure de Swindon, mais les corners locaux ne peuvent pas être datés aux sorties de `Brophy` et `McManus` à la `65e` : le dossier ne donne que `1` corner local en seconde période, sans minute.
 
 ## 6. Critères et pistes, un par un
 
 | Repère | Verdict | Ce que le match a montré |
 | :--- | :---: | :--- |
 | Ligne 1 | Juste | Swindon muet dehors confirmé (`0` but, `0` tir cadré avant la pause) ; Gillingham gagne enfin chez lui par `1 - 0`. |
-| Ligne 2 | Juste | La chute de Swindon se prolonge (`3e` défaite de suite avant ce match, défaite ce soir) ; Gillingham confirme son rebond extérieur récent par une victoire à domicile. |
+| Ligne 2 | Juste | La chute de Swindon se prolonge (`3e` défaite de suite avant ce match, défaite ce soir) ; Gillingham lève sa disette à domicile (sans victoire à Priestfield depuis le `19/09` selon la pré-match) par cette victoire à domicile, distincte de son rebond extérieur situé à Salford avant le match. |
 | Ligne 5 | À affiner | `Ripley` tient jusqu'à la `87e` face à `5` tirs cadrés, mais concède le but vainqueur ; `Wright` garde sa cage inviolée face à `2` tirs cadrés. |
+| Ligne 6 | À affiner | Noyau annoncé largement reconduit côté Gillingham (`Freeman` et `Brophy` titulaires, sortis à la `65e` avec `McManus`) en `3-4-2-1` plutôt qu'en `3-4-3` annoncé ; côté Swindon, `Ripley` est titulaire et l'incertitude `Middlemas` se lève par son entrée à la `68e`, mais le dispositif réel est un `5-3-2` prudent et non le `3-4-2-1` attendu avant match. |
 | Ligne 7 | Trompeur | Corners locaux `5` au total et `1` seul en seconde période, contre `6` à `9` annoncés à partir des `9,0` concédés par Swindon dehors. |
 | Piste 7 | À affiner | L'intérim de `Gunning` (`2e` match) tient défensivement en `5-3-2` jusqu'à la `87e`, sans marquer dehors comme avant son arrivée. |
 | Piste 13 | Trompeur | Swindon n'encaisse pas tôt sur phase arrêtée ou erreur d'alignement : le seul but tombe à la `87e`, après un `0 - 0` tenu une heure de plus que lors de ses deux défaites précédentes. |
 | Piste 21b | Juste | La qualité de frappe de Swindon reste mauvaise (`0,92` attendu, `0,08` cadré, `0` but) ; Gillingham manque ses `2` grosses occasions de première période avant de convertir tard. |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3, 4 et 6 ; pistes 1, 5, 8 et 14.
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3 et 4 ; pistes 1, 5, 8 et 14.
 - **Pistes 25 et 35** : non appliquées dans la fiche pré-match, rien à juger.
 
 [Muse Ember 1.1 Free — OpenCode]

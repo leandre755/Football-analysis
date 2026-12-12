@@ -46,7 +46,7 @@
 
 - **Création** : la création de Swansea en `1re` MT est quasi nulle (`0,10` but attendu, `0` tir cadré) malgré `64 %` de possession et `14` ballons touchés dans la surface adverse. Le pressing haut annoncé n'a pas créé avant la pause.
 - **Conversion** : Swansea manque `2` grosses occasions sur `3`, et son seul but vient du penalty du remplaçant entré à la `57e`, `Stewart`, à la `88e` (action non décrite au dossier : part de hasard/action non tranchée, pas une conversion de jeu ordinaire). À l'inverse, Bolton marque deux fois mais ne convertit qu'une seule de ses trois grosses occasions (`2` manquées dans le dossier), l'autre but venant d'une autre situation ; `Hardie` marque cinq minutes après son entrée. La fiche attendait des finisseurs de Swansea en forme (`Opoku`, `Vipotnik`, `Eom`) ; ce soir, aucun des trois titulaires ne marque en jeu ordinaire, et c'est `Stewart`, sur penalty, qui marque le seul but local — sans que ce penalty, dont l'action n'est pas décrite, prouve sa conversion en jeu ordinaire.
-- **Pourquoi l'événement n'a pas échoué** : il fallait un but de Swansea à un moment quelconque. Sa `2e` MT à `1,77` but attendu et `10` corners a fini par en produire un à la `88e`, mais le match était déjà perdu au score depuis la `79e`.
+- **Pourquoi l'événement n'a pas échoué** : il fallait un but de Swansea à un moment quelconque. Il vient à la `88e` du penalty de `Stewart` — action qui amène la faute non décrite au dossier, part de hasard/action non tranchée, pas une conversion de jeu ordinaire — et non d'une conversion du volume de la `2e` MT : le total de `1,77` but attendu de la période inclut d'ailleurs ce penalty lui-même (`0,79` but attendu au brut pour le tir de `Stewart` à la `88e`), donc il ne prouve pas que les `10` corners « en ont produit un ». Le but arrive alors que Bolton mène déjà `2 - 0` depuis la `79e`.
 
 ### 3.4 Hasard ou lisible avant le match ?
 
@@ -73,10 +73,10 @@ La possession et les corners ne sont pas une création : Swansea a `69 %` de bal
 | Piste 19 | Trompeur | Bolton, quel que soit le score de pause, devait céder après le repos ; menant `1 - 0`, il marque un second but à la `79e` et ne concède qu'à la `88e`. |
 | Piste 21b | Trompeur | Les finisseurs annoncés en forme (`Opoku`, `Vipotnik`, `Eom`) ne marquent pas en jeu ordinaire ; `Stewart`, annoncé `−1,6`, marque le seul but local sur penalty, dont l'action n'est pas décrite au dossier (part non tranchée) — ce but ne juge donc pas sa conversion en jeu ordinaire. |
 | Piste 29 | À affiner | Premier but avant la pause annoncé : réalisé à la `26e`, mais pour Bolton, pas pour Swansea. |
-| Piste 31 | À affiner | La voie de but de Bolton par les centres est annoncée ; Bolton marque bien, mais le dossier ne décrit pas l'action des buts, donc la nature centre ou non des buts de Bolton reste non tranchée, et Swansea concède `2` buts sur `6` tirs cadrés visiteurs. |
+| Piste 31 | À affiner | La voie de but de Bolton par les centres est annoncée ; Bolton marque bien, mais ses deux buts sont classés en contre-attaque au brut (`FastBreak` pour `Larrazabal` à la `26'` et pour `Hardie` à la `79'`, sans centre, couloir ni passeur donnés au brut), donc la nature centre ou non des buts de Bolton reste non tranchée, et Swansea concède `2` buts sur `6` tirs cadrés visiteurs. |
 | Piste 34 | Juste | Corners `14 - 3`, avantage Swansea dans les deux périodes (`4 - 0` puis `10 - 3`) comme annoncé sur le match par période. |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3, 4, 5 et 7 au-delà du rythme de corners ci-dessus ; pistes 1, 5, 11, 12, 16, 17, 18, 30, 32, 33 et 36.
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3, 4, 5 et 7 au-delà du rythme de corners ci-dessus ; pistes 1, 2, 5, 6, 8, 11, 12, 14, 16, 17, 18, 20, 21a, 22, 23, 24, 30, 32, 33 et 36.
 - **Pistes 25 et 35** : voir la section `2`.
 
 [Muse Ember 1.1 Free — OpenCode]

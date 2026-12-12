@@ -57,7 +57,7 @@
 
 ## 4. Ce que la note aurait dû dire
 
-La Note B `6,5 / 10` sur « les deux équipes marquent » était trop confiante pour deux équipes qui, sur la propre lecture de la fiche, créaient peu (`1,05` but attendu par réception pour Wisła, Śląsk sans grosse occasion sur son dernier match cité). L'argument « les deux défenses concèdent plus de `2,2` buts attendus » décrivait les volumes concédés avant les frappes, pas les buts que les attaques du soir allaient produire : Śląsk finit à `0,99` but attendu créé, et Wisła à `2,00` mais avec seulement `0,65` cadré attendu. Un score central de type `1 - 0` tardif, avec le `1 - 1` en variante plutôt qu'en centre, aurait mieux tenu compte de la pauvreté de création des deux camps et du risque de changement de système local.
+La Note B `6,5 / 10` sur « les deux équipes marquent » était trop confiante pour deux équipes qui, sur la propre lecture de la fiche, créaient peu (`1,05` but attendu par réception pour Wisła, Śląsk sans grosse occasion sur son dernier match cité). L'argument « les deux défenses concèdent plus de `2,2` buts attendus » décrivait les volumes concédés avant les frappes, pas les buts que les attaques du soir allaient produire : Śląsk finit à `0,99` but attendu créé, et Wisła à `2,00` mais avec seulement `0,65` cadré attendu. Un score central de type `1 - 0` tardif, avec le `1 - 1` en variante plutôt qu'en centre, aurait mieux tenu compte de la pauvreté de création des deux camps — sans invoquer de risque de changement de système local que rien n'annonçait avant le match (Wisła « stable », `Majewski` au jeu offensif jeune selon la fiche pré-match ; le passage en `5-4-1` du soir n'était pas une variante annoncée, cf. §3.4 de cette fiche).
 
 ## 5. Leçon
 
@@ -77,7 +77,7 @@ Une série de mi-temps ne vaut que dans le système qui l'a produite. Quand le r
 | Piste 8 | Juste | Match haché comme profilé : `26` fautes au total (`9 - 17`), `5` jaunes, aucun rouge, sous l'arbitrage de `Lasyk`. |
 | Piste 11 / 12 | À affiner | Les deux attaques créent peu en qualité cadrée malgré `22` tirs locaux : Wisła `0,65` cadré attendu pour `2,00` attendus, Śląsk `0,70` cadré attendu pour `0,99`. |
 | Piste 13 | À affiner | La seconde période plus animée attendue ne se réduit qu'à un seul but tardif ; la `1re` mi-temps locale fermée (`0 - 0`) contredit l'habitude d'encaisser avant la pause sur l'ancien système. |
-| Piste 19 | À affiner | Wisła réagit bien en `2e` mi-temps par le but d'`Akere` à la `74e` ; Śląsk ne montre aucune remontée après être mené, avec `0,33` but attendu après le repos malgré cinq changements tardifs. |
+| Piste 19 | À affiner | Wisła réagit bien en `2e` mi-temps par le but d'`Akere` à la `74e` ; Śląsk ne montre aucune remontée après être mené, avec `0,33` but attendu après le repos, malgré cinq changements entre la `66e` et la `80e` dont deux précèdent le but de la `74e` et trois le suivent à la `80e`. |
 | Piste 21a | Juste | Fautes nombreuses (`26` au total) sans sanction majeure au-delà de `5` jaunes ni rouge, cohérent avec le profil d'arbitre sifflant beaucoup avant le match. |
 | Piste 24 | À affiner | Le gardien visiteur en forme et les attaques pauvres rapprochent du `0 - 0`, mais un seul but tardif suffit à sortir du `0 - 0` final, sans aller jusqu'au `1 - 1` central. |
 | Piste 25 | À affiner | `Golem` verrouille à cinq comme attendu, mais `Majewski` ne joue pas le jeu offensif jeune décrit avant le match : il ferme à cinq et gagne `1 - 0`. |
