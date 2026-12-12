@@ -40,7 +40,7 @@
 ### 3.2 Ce qui a tenu
 
 - **L'événement principal et son finisseur** (`Ligne 1`, `Piste 21b`) : Ascoli a marqué dans ses `8` réceptions avant ce soir, et `Brunori`, annoncé au-dessus de ses occasions (`4` buts pour `3,18` attendus), marque dès la `13'`. La droite d'Ascoli, annoncée comme le couloir favorable, produit le volume attendu (`45` ballons dans la surface adverse).
-- **La réaction de Juve Stabia quand elle est menée** (`Piste 36`, `Ligne 5` de la fiche) : la fiche écrivait que Juve Stabia, mené à la pause dehors trois fois, avait marqué après le repos (`3` buts pour, `0` contre). Ce soir, mené `0 - 1` puis `2 - 2` puis `3 - 3` en cours de match, il marque à chaque fois en réponse — exactement le mécanisme annoncé, mais appliqué à un match entier et non à une fin de match.
+- **La réaction de Juve Stabia quand elle est menée** (`Piste 36`) : la fiche écrivait que Juve Stabia, mené à la pause dehors trois fois, avait marqué après le repos (`3` buts pour, `0` contre). Ce soir, mené `0 - 1` puis `2 - 2` puis `3 - 3` en cours de match, il marque à chaque fois en réponse — exactement le mécanisme annoncé, mais appliqué à un match entier et non à une fin de match.
 - **Les corners d'Ascoli** (`Ligne 7`) : `9 - 3` au total, avantage local comme projeté, sans qu'aucun but ne vienne directement d'un corner dans le déroulé du dossier.
 
 ### 3.3 Pourquoi `3 - 3` et pas `2 - 1`, et `1 - 1` à la pause et pas `1 - 0`

@@ -39,7 +39,7 @@
 ### 3.2 Ce qui a tenu
 
 - **Sheffield marque, et finit par égaliser** : l'événement annoncé à `7,6 / 10` se réalise, mais par le scénario inverse de celui écrit — pas un but d'entame par la gauche, mais deux buts de fin de match quand Millwall recule.
-- **La poussée de Sheffield en `2e` MT** : `10` tirs, `38` ballons touchés dans la surface adverse sur le match, et une égalisation à la `90+3'` correspondent à l'annonce « Sheffield recule puis subit » retournée en faveur du visiteur : c'est Millwall qui a subi la fin.
+- **La poussée de Sheffield en `2e` MT** : `10` tirs, `38` ballons touchés dans la surface adverse sur le match, et une égalisation à la `90+3'` correspondent à l'annonce de la Piste 36 pour l'équipe qui mène (« Millwall qui mène recule aussi ») : menant `2 - 0`, c'est Millwall qui a subi la fin.
 
 ### 3.3 Pourquoi `2 - 2` et pas `1 - 1`
 
@@ -73,8 +73,9 @@ Une condition de composition écrite (« probablement suspendu », « incertain 
 | Piste 31 | Non tranché | La voie de but de Sheffield par les centres de gauche de `Burrows` était annoncée sans restriction de mi-temps : elle ne peut donc pas être jugée sur la seule `1re` MT (`0,22` but attendu) ni sur les minutes `84e` et `90+3'` des buts visiteurs, dont le dossier ne décrit pas l'action — des buts tardifs peuvent venir de centres, donc la voie reste non tranchée. |
 | Piste 32 | Trompeur | Le duel annoncé « gauche de Sheffield contre droite poreuse de Millwall » ne produit aucun but visiteur avant la pause ; le seul but de la période est local à la `11e`. |
 | Piste 34 | Trompeur | Corners annoncés `MT / Fin V1 / V1` et `1re / 2e MT V1 / V1` ; réel `5 - 8` au total, `0 - 3` en `1re` MT et `5 - 5` en `2e` MT, donc pas `V1 / V1` ni au total ni par période. |
+| Piste 36 | Juste | Annonce pré-match : « Sheffield qui mène recule et subit ; Millwall qui mène recule aussi… le match bascule vers l'équipe menée en seconde période » ; Millwall menant `2 - 0` à la `73'`, l'égalisation visiteuse aux `84'` et `90+3'` réalise la clause « Millwall qui mène », l'équipe menée basculant le match en seconde période (la clause « Sheffield qui mène » n'a pas eu lieu, Sheffield n'ayant jamais mené). |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 2, 3, 4, 5 et 7 au-delà du rythme de corners ci-dessus ; pistes 5, 11, 12, 16, 17, 18, 21b, 22, 24, 30, 33 et 36.
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 2, 3, 4, 5 et 7 au-delà du rythme de corners ci-dessus ; pistes 5, 11, 12, 16, 17, 18, 21b, 22, 24, 30 et 33.
 - **Pistes 25 et 35** : voir la section `2`.
 
 [Muse Ember 1.1 Free — OpenCode]

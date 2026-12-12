@@ -34,7 +34,7 @@
 ### 3.1 Comment le match s'est réellement joué
 
 1. **Première période fermée malgré la possession visiteuse** : Modena a le ballon (`55 %`) mais ne tire que `2` fois, pour `0,34` but attendu et une grosse occasion manquée ; la Sampdoria tire `12` fois pour `0,72`, sans convertir. La pause est `0 - 0`, alors que la fiche attendait `1 - 0` pour la Sampdoria (« elle frappe tôt chez elle »).
-2. **Le but vient du joueur revenu et du banc frais** : `Insigne` entre à la pause, et `Delli Carri` — le joueur dont le retour était l'inconnue — marque à la `58'` sur une action que le dossier ne décrit pas plus précisément. La Sampdoria produit alors son meilleur quart d'heure (`1,18` but attendu en seconde période, `10` tirs).
+2. **Le but vient du joueur revenu et du banc frais** : `Insigne` entre à la pause, et `Delli Carri` — le joueur dont le retour était l'inconnue — marque à la `58'` sur une action que le dossier ne décrit pas plus précisément. La Sampdoria produit `1,18` but attendu sur l'ensemble de la seconde période (`10` tirs, total par mi-temps du dossier, sans part isolée après le but de la `58'`).
 3. **Modena ne pousse pas** : après le but, `7` tirs pour `0,22` but attendu et `0` grosse occasion. Le milieu technique visiteur garde le ballon (`63 %` après la pause) sans entrer dans la surface (`23` ballons touchés après la pause, mais seulement `1` tir cadré au total en seconde période).
 
 ### 3.2 Ce qui a tenu
@@ -77,7 +77,7 @@ Une série de secondes périodes (« `2` buts pour, `6` contre sous `D'Angelo` �
 | Piste 19 | Trompeur | Modena mené `0 - 1` en cours de match n'a pas marqué après le repos, contrairement à son historique annoncé (`8` buts pour `1` après la pause quand il est mené à la pause sur la saison). |
 | Piste 29 | Trompeur | Pause avec au moins un but annoncée plus probable que vierge (`0 - 0` ramené à `23 %`) : la pause est à `0 - 0`, sans qu'aucune équipe convertisse sa première période. |
 | Piste 32 | Trompeur | La droite de Modena (`Folino`) face à la gauche poreuse de la Sampdoria ne produit aucune occasion nette : `2` tirs en première période pour le visiteur. |
-| Piste 36 | Trompeur | La Sampdoria menant `1 - 0` après la pause ne recule pas sans contre-attaquer : elle produit `1,18` but attendu après le but et ne concède aucune grosse occasion. |
+| Piste 36 | Trompeur | La Sampdoria menant `1 - 0` après la pause ne recule pas sans contre-attaquer : elle produit `1,18` but attendu sur l'ensemble de la seconde période (total par mi-temps du dossier, sans part isolée après le but de la `58'`) et ne concède aucune grosse occasion en seconde période. |
 
 - **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3 et 5 (cloison vérifiée ; `Krastev` régulier annoncé, `5` tirs cadrés concédés pour `1` but est cohérent, sans annonce vérifiable propre) ; pistes 1, 2, 5, 6, 7, 8, 12, 14, 16, 17, 18, 20, 21a, 21b, 22, 23, 24, 30, 31, 33 et 34.
 - **Pistes 25 et 35** : voir la section `2` (lecture d'entraîneur en section `0` de la fiche : `D'Angelo` aligne un `4-4-2` avec `Delli Carri` de retour et `Insigne` sur le banc ; `Galloppa` titularise `Belotti` et `Chichizola`, deux écarts par rapport aux compositions FotMob annoncées).

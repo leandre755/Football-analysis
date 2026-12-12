@@ -53,7 +53,7 @@
 
 - **Lisible** : l'entame de Mantova (`7` buts avant la pause en `7` déplacements, premier but avant la pause `6` fois contre `0`), la perméabilité de Vicenza chez lui (`0,71` point par match, aucune feuille blanche, jamais mené à la pause chez lui `0-4-3`), et les `2,44` buts attendus concédés à Padova étaient tous écrits dans la fiche. Le `0 - 1` à la pause retenu sous-estimait sa propre preuve.
 - **Non lu à `H-1`** : le passage de Vicenza du `5-4-1` annoncé au `3-4-2-1` réel, et la titularisation de `Vlahović` à la place de `Spinaccè`, étaient lisibles à la sortie des compositions. La condition `H-1` de la fiche le demandait explicitement ; appliquée, elle aurait supprimé le plafond de `2` buts et ouvert le score de première période.
-- **Hasard** : la blessure de `Gagno` à la `44'`, après le `0 - 3`, ne change pas le cours du match ; le doublé de `Vlahović` en `8` minutes relève de l'exécution d'un joueur annoncé en dessous de ses occasions (`2` buts pour `2,35` attendus selon la fiche).
+- **Hasard** : la blessure de `Gagno` à la `44'`, après le `0 - 3`, ne change pas le cours du match ; le doublé de `Vlahović` en `8` minutes relève de l'exécution d'un joueur annoncé en dessous de ses occasions (`−0,7` en finition tir par tir selon la fiche).
 
 ## 4. Ce que la note aurait dû dire
 
@@ -78,7 +78,7 @@ Quand un plafond de buts repose sur un système (« le bloc à cinq limite les o
 | Piste 16 | Trompeur | Le « bloc bas `5-4-1` » activé pour Vicenza n'est pas l'équipe alignée : c'est un `3-4-2-1`, et Mantova n'a pas eu à le déborder par les ailes. |
 | Piste 19 | Juste | Mantova en tête à la pause recule en seconde période (`0,57` attendu contre `1,16`), comme annoncé ; le score rend l'annonce sans effet sur l'issue. |
 | Piste 21b | À affiner | `Ilie`, annoncé au-dessus de ses occasions, marque à la `32'` en jeu ordinaire ; `Kouda`, annoncé au-dessus, marque à la `45+1'` sur penalty, dont l'action n'est pas décrite au dossier (part non tranchée pour la conversion en jeu ordinaire) ; `Vlahović`, annoncé en dessous, fait un doublé. |
-| Piste 29 | À affiner | Mantova devant à la pause était annoncé plus probable que le nul : réalisé, mais à `0 - 4` et non `0 - 1` — la régime d'entame était juste, son ampleur non. |
+| Piste 29 | À affiner | Mantova devant à la pause était annoncé plus probable que le nul : réalisé, mais à `0 - 4` et non `0 - 1` — le régime d'entame était juste, son ampleur non. |
 | Piste 36 | À affiner | Un `0 - 1` à la pause « n'est pas une garantie de victoire large » : vrai en principe, sans objet ici puisque le match est plié à la pause. |
 
 - **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3 et 5 (cloison vérifiée ; le gardien `Gagno` sort blessé à `44'`, avant que sa forme réelle puisse être jugée) ; pistes 1, 2, 5, 6, 8, 12, 14, 17, 18, 20, 21a, 22, 23, 24, 30, 31, 32, 33 et 34.

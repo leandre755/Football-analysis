@@ -43,7 +43,7 @@
 | `n°19` habitude prise pour un mécanisme | **`4`** | `2 / 1` | Présente partout : verrou frais de Fulham prolongé sans son moteur écrit, série visiteuse d'Al-Ettifaq payée sur son taux plutôt que sur sa création, régime muet d'Al-Taawoun, habitude « marque toujours dehors » d'Al Diriyah étendue hors de son profil d'adversaire. |
 | `n°3` siège sans finition | `1` | `1 / 0` | Tottenham : `1` tir cadré sur `12`, `0` grosse occasion — le volume local ne valait pas le `1 - 0` annoncé. |
 | `n°12` mi-temps additionnées sans rétroaction | `1` | `1 / 0` | Tottenham–Fulham : le retour local après la pause tient au score créé à la pause, pas à une seconde période indépendante. |
-| `n°1` lecture incomplète des distributions | `1` | `1 / 0` | Le `4/6` de `0 - 0` à la pause de Fulham coexiste avec un bilan `1 : 1` aux buts : le `0 - 0` MT central était un score isolé, pas une issue majoritaire. |
+| `n°1` lecture incomplète des distributions | `1` | `1 / 0` | Le `4/6` de `0 - 0` à la pause de Fulham (`67 %`, issue majoritaire de sa distribution dehors en `1re` MT) coexiste avec un bilan `1 : 1` aux buts : la fiche a retenu le score isolé `0 - 0` sans peser que, sur les deux autres déplacements, un but était marqué ou encaissé avant la pause. |
 | `n°10` série brute sans pondération | `1` | `0 / 1` | Al-Ettifaq dehors : `5` adversaires de `6e` à `18e` sur `6` voyages. |
 | `n°2` feuille officielle / listes figées | `1` | `0 / 0` | Al-Taawoun–Abha : trois absents annoncés retrouvés sur la feuille ; le refus de prédire protège l'événement, pas le scénario indicatif. |
 
@@ -51,7 +51,7 @@
 
 ## 4. Ce que cette campagne change
 
-- **Le plafond de buts protège un total, pas un score** (fiche `01`) : une double amputation offensive justifie « moins de `2,5` buts » ; elle ne justifie pas le `1 - 0` du receveur sans finition, quand le seul but de jeu ouvert du soir tombe côté visiteur.
+- **Le plafond de buts protège un total, pas un score** (fiche `01`) : une double amputation offensive justifie « moins de `2,5` buts » ; elle ne justifie pas le `1 - 0` du receveur sans finition, quand le but visiteur de la `21e` tombe contre un Tottenham qui ne crée aucune grosse occasion de la soirée (le dossier ne classe ni ce but ni l'égalisation de la `60e` en jeu ouvert ou arrêté).
 - **Une série de conversion sans création ne porte pas un « les deux marquent »** (fiche `02`) : écrire le taux de conversion et la pondération des adversaires avant de payer la série au prix fort — la fiche les contenait déjà et a prédit l'inverse.
 - **Un refus de prédire doit écrire ses deux branches `H-1`** (fiche `03`) : absence confirmée → scénario fermé ; absents retrouvés sur la feuille → match ouvert. La branche réalisée ne se raconte qu'en corrélation, jamais en attribution causale individuelle sans action décrite au dossier.
 - **Le score central suit le profil de l'adversaire comparable** (fiche `04`) : « muet contre le top `5` » pesait plus lourd que « n'a jamais fait `0 - 0` dehors » ; la variante `3 - 0` était le scénario juste, relégué derrière le scénario faux.

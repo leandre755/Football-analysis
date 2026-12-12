@@ -1784,3 +1784,16 @@
 - Résolutions manuelles vérifiées (date + ligue + noms) : Getafe–Inter Club d'Escaldes = `6112476`, Iberia 1999–FK Crvena Zvezda (Étoile rouge de Belgrade) = `6112550`.
 - Mercredi 09/12 : les matchs 23/24 (00:30 UTC le 10/12) ressortent à `2 - 2` et `2 - 0` avec des buts après la pause, là où l'ancien relevé regroupé du 10/12 affichait `0 - 0` sans métriques — la refonte remplace ces valeurs, à signaler dans la synthèse.
 - Audit dossiers : `110` dossiers, `0` FT/HT null hors Orlando reporté ; prédictions extraites sur `110/110` fiches (2 champs `1re/2e MT` et quelques `MT / Fin` absents du parsing : la fiche pré-match reste la source de vérité pour les auteurs de lots).
+
+
+## 2026-12-12 - Règle de note corrigée + commit/push Reverse 110 [Muse Ember 1.1 Free — OpenCode]
+- Rappel du mainteneur : quand les données changent, on ne descend pas automatiquement la note ; la prédiction change et la note mesure la facilité de réalisation et la fluidité du scénario actuel.
+- Vérification : methode/03 §2 bis.3 disait déjà « jamais de baisse de note cosmétique » et §2 bis.4 « aucun plafond ni baisse automatique », mais « La note part de zéro » et « en général une inconnue affaiblit les causes... rapproche du point de départ » restaient ambiguës. Corrigé dans methode/03 (définition Note B §2 bis.3, réécriture complète §2 bis.3, ligne 3 des 4 lignes Note B §2 bis.4) : note réévaluée à neuf sur le scénario actuel, peut monter/baisser/rester égale, jamais par le seul fait du changement ; point de départ = fréquence du nouvel événement. methode/01 et methode/02 Ligne 7 déjà alignés ; AGENTS.md inchangé. Décision consignée dans .GCC/main.md.
+- Commit `b3142b6` poussé sur origin/main : `381` fichiers, `23055` insertions. Caches SSR (`cache_ssr/`, ~111 Mo) exclus du commit et ajoutés au .gitignore (pages brutes locales, purgées campagne par campagne après zéro défaut ; JSON compacts conservés). Le rapport jeudi03_final, arrivé pendant le commit, et les corrections de synthèse postérieures partiront au prochain commit.
+
+
+## 2026-12-12 - Campagne jeudi 03/12 close (Verrou 3 final sans défaut) + purge [Muse Ember 1.1 Free — OpenCode]
+- Fiches : boucle de relecteurs neufs — tour 1 : 18 défauts, tour 2 : 11, tour 3 : 3, tour 4 : 5, tour 5 : 3, tour 6 : AUCUN DÉFAUT (.GCC/branches/verrou3_reverse110/jeudi03_tour*.md).
+- Synthèse SYNTHESE_REVERSE_ANALYSE_JEUDI_03_12.md relue avec les fiches par un relecteur neuf : relecture finale 1 = 2 bloquants (synthèse seule : majorité 4/6 mal nommée, « but de jeu ouvert » non classé au dossier), corrigés par le coordinateur ; relecture finale 2 = AUCUN DÉFAUT (jeudi03_final2.md).
+- Purge campagne close : cache_ssr du dossier reverse supprimé le 12/12 (4,13 Mo) ; côté pré-match, aucun fichier brut ne subsiste (7 fichiers .md uniquement, purge antérieure). Oracles compacts conservés (data_resultats/, dossiers/, résumé JSON).
+- Commit de clôture à suivre dans le même envoi que les modifications courantes (règle note §03, inscription discipline du chiffre AGENTS/01/03, corrections mardi08 tour3, rapports Verrou 3).

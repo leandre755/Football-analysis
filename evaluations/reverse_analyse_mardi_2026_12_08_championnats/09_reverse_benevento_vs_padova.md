@@ -67,7 +67,7 @@ Un plafond « jamais plus d'un but dehors » peut tenir exactement sans que le s
 | Ligne 1 | Juste | Benevento marque trois fois chez lui et gagne ; Padova marque exactement un but dehors comme plafonné avant le match. |
 | Ligne 6 | Juste | `Artistico`, buteur absent annoncé, ne joue pas ; `Okereke` débute et marque deux fois. |
 | Piste 11 | Juste | Benevento crée de vraies occasions chez lui (`3` grosses occasions sur le match, `1` manquée, donc deux grosses occasions converties au plus dans ce compteur) et marque trois fois sur la soirée, le troisième but venant d'une autre situation. |
-| Piste 13 | À affiner | Benevento marque entre la `16e` et la `30e` selon sa tendance annoncée : ici ses buts de `1re` MT tombent à la `41e` après l'ouverture visiteuse à la `27e`, et il marque deux fois après le repos. |
+| Piste 13 | Trompeur | Annonces vérifiables manquées : Benevento ne marque pas entre la `16e` et la `30e` (son but de `1re` MT tombe à la `41e`, après l'ouverture visiteuse à la `27e`), le but de Padova ne vient pas « plutôt tard » (il tombe avant la pause), et la pause est `1 - 1`, pas un avantage Benevento. |
 | Piste 16 | Juste | Padova en `3-5-2` bas tient longtemps (`1,84` but attendu concédé sur `25` tirs locaux) mais concède trois buts, dont deux après le repos. |
 | Piste 19 | À affiner | Benevento menant après le repos ne laisse plus filer son avance ce soir-là : il porte le score à `3 - 1` au lieu de concéder l'égalisation tardive annoncée comme risque. |
 | Piste 29 | Trompeur | Benevento « sprinter d'entame » devait mener à la pause ; il est tenu `1 - 1` à la pause, Padova marquant à la `27e` sur ses deux tirs de la période. |

@@ -182,7 +182,7 @@ Pour ne jamais laisser passer un score « moyen par habitude » ni une mi-temps 
 
 ## 3. Règles de rédaction et de lisibilité
 
-Toute fiche d'analyse et toute synthèse comparative publiée dans `evaluations/` doit respecter ces règles de forme :
+Toute fiche d'analyse et toute synthèse comparative publiée dans `evaluations/` doit respecter ces règles de forme. La même discipline du chiffre vaut pour le raisonnement de l'agent et pour ses messages au mainteneur dès qu'une statistique de match y est citée (`12/12/2026`, rappel du mainteneur) : à chaque statistique, son pourquoi, son comment et ses moteurs (configuration, style, entraîneur, joueurs qui la produisent), contre qui elle a été obtenue et si cette cause tient encore ce soir-là — jamais une habitude prise pour un mécanisme, ni une statistique présentée comme quelque chose qui se reproduira toujours :
 
 - **Français naturel et phrases bien formées** : écrire pour un lecteur humain, pas pour un débogueur. Expliquer d'abord ce qui se passe sur le terrain avant d'appuyer avec des chiffres.
 - **Chiffres de preuve ciblés et mis en valeur** : ne citer que les chiffres qui prouvent vraiment l'argument, et les placer entre accents graves (ex. `` `1.9` `` but attendu hors penalty concédé par match contre `` `1.1` `` en championnat). Pas d'avalanche de décimales inutiles (`0.6842`) ni de tableaux noyés de statistiques secondaires.
