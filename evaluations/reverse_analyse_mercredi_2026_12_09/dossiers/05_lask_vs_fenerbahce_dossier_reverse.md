@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `2 - 2`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `26` E Mattéo Guendouzi (Goal) ; `58` D Samuel Adeniran (Goal) ; `76` E Mason Greenwood (Goal) ; `83` D Christoph Lang (Goal)
+- **Buts** : `26` E Mattéo Guendouzi (Goal, situation RegularPlay) ; `58` D Samuel Adeniran (Goal, situation RegularPlay) ; `76` E Mason Greenwood (Goal, situation RegularPlay) ; `83` D Christoph Lang (Goal, situation RegularPlay)
 - **Cartons** : `32` D Melayro Bogarde (Yellow) ; `37` D Alemão (Yellow) ; `45` D Yvan Dibango (Yellow) ; `62` E Emre Belözoğlu (Yellow) ; `79` E Mattéo Guendouzi (Yellow) ; `90 + 1` E Archie Brown (Yellow)
 - **Remplacements** : `46` D Yvan Dibango -> George Bello ; `46` D Moses Usor -> Saša Kalajdžić ; `68` E Dorgeles Nene -> Oğuz Aydın ; `68` E Vedat Muriqi -> Romelu Lukaku ; `72` D Robert Ljubičić -> Kryštof Daněk ; `75` E Mert Müldür -> Kojo Peprah Oppong ; `81` D Samuel Adeniran -> Christoph Lang ; `87` E Mason Greenwood -> İrfan Kahveci
 

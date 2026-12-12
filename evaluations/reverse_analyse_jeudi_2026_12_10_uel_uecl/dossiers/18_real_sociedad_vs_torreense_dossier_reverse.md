@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `3 - 2`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `43` E Jorge Aguirre (Goal) ; `67` E Malik Abubakari (Goal) ; `73` D Lucas Paes (Goal, csc) ; `75` D Takefusa Kubo (Goal) ; `86` D Orri Óskarsson (Goal)
+- **Buts** : `43` E Jorge Aguirre (Goal, situation FastBreak) ; `67` E Malik Abubakari (Goal, situation IndividualPlay) ; `73` D Lucas Paes (Goal, Own goal, situation FromCorner, csc) ; `75` D Takefusa Kubo (Goal, situation RegularPlay) ; `86` D Orri Óskarsson (Goal, situation RegularPlay)
 - **Cartons** : `38` D Beñat Turrientes (Yellow) ; `65` D Luka Sučić (Yellow) ; `66` E Alejandro Alfaro (Yellow) ; `74` E Amine Oudrhiri Idrissi (Yellow) ; `81` E Volnei (Yellow)
 - **Remplacements** : `46` D Arsen Zakharyan -> Orri Óskarsson ; `46` D Beñat Turrientes -> Luka Sučić ; `58` E Jorge Aguirre -> Malik Abubakari ; `63` E Manuel Pozo -> Jonathan Mutombo ; `65` D Gonçalo Guedes -> Dani Díaz ; `74` D Héctor Fort -> Pablo Marín ; `80` E João Marques -> Juan Alcedo ; `80` E David Bruno -> Musa Drammeh ; `80` E Amine Oudrhiri Idrissi -> André Simões ; `89` D Takefusa Kubo -> Jon Aramburu
 

@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 1` vs réel `1 - 1`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `70` E Hugo Álvarez (Goal) ; `74` D Igor Paixão (Goal)
+- **Buts** : `70` E Hugo Álvarez (Goal, situation RegularPlay) ; `74` D Igor Paixão (Goal, Penalty, situation Penalty)
 - **Cartons** : `52` D Tochukwu Nnadi (Yellow) ; `90 + 2` D Kelyann Bezahaf (Yellow) ; `90 + 4` E Javi Rueda (Yellow)
 - **Remplacements** : `46` E Borja Iglesias -> Ferrán Jutglà ; `46` E Williot Swedberg -> Hugo Álvarez ; `67` D Amine Harit -> Igor Paixão ; `67` D Nayef Aguerd -> Bamo Meïté ; `67` D Amine Gouiri -> Neal Maupay ; `79` E Sergio Carreira -> Javi Rueda ; `79` E Pablo Durán -> Andrés Antañón ; `83` D Keyliane Abdallah -> Timothy Weah ; `88` D Himad Abdelli -> Ugo Lamare El Kadmiri
 

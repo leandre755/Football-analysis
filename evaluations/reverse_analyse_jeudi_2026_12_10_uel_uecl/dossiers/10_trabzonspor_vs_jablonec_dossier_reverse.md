@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `2 - 0`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `34` D Paul Onuachu (Goal) ; `90 + 2` D Fabinho (Goal)
+- **Buts** : `34` D Paul Onuachu (Goal, situation FromCorner) ; `90 + 2` D Fabinho (Goal, Penalty, situation Penalty)
 - **Cartons** : `48` E Garang Kuol (Yellow) ; `84` E Dušan Pavlović (Yellow)
 - **Remplacements** : `46` D Mohamed Salah -> Benjamin Bouchouari ; `67` E Jan Suchan -> Antonín Růsek ; `67` E Lamin Jawo -> Sebastian Nebyla ; `67` D Ernest Muçi -> Tim Jabol-Folcarelli ; `67` D Noah Saviolo -> Sidny Lopes Cabral ; `78` E Richard Sedlácek -> Filip Zorvan ; `78` E Matěj Polidar -> Saidou Alioum ; `82` D Paul Onuachu -> Fabinho ; `82` D Batista Mendy -> Chibuike Nwaiwu ; `89` E Nelson Okeke -> Filip Novák
 

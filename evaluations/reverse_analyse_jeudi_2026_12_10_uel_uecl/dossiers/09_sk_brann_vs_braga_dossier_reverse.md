@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 1` vs réel `1 - 0`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `73` D Ulrik Mathisen (Goal)
+- **Buts** : `73` D Ulrik Mathisen (Goal, situation FromCorner)
 - **Cartons** : `33` D Neraysho Kasanwirjo (Yellow) ; `80` E Demir Tıknaz (Yellow) ; `82` D Kristall Ingason (Yellow)
 - **Remplacements** : `56` E Pau Víctor -> Denis Huseinbašić ; `68` E Fran Navarro -> Jovan Milošević ; `68` E Ricardo Horta -> Mario Dorgeles ; `77` D Eggert Guðmundsson -> Kristian Eriksen ; `81` E Gabri Martínez -> Gabriel Silva ; `81` E Demir Tıknaz -> Diego Rodrigues ; `85` D Niklas Castro -> Julian Lægreid ; `85` D Kristall Ingason -> Sævar Atli Magnússon
 

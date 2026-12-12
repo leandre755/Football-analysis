@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `2 - 0`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `54` D Franco Fagúndez (Goal) ; `90 + 1` D Hugo Rodallega (Goal)
+- **Buts** : `54` D Franco Fagúndez (Goal, situation RegularPlay) ; `90 + 1` D Hugo Rodallega (Goal, situation FastBreak)
 - **Cartons** : `34` D Franco Fagúndez (Yellow) ; `45` E Eder Chaux (Yellow) ; `45 + 2` D Emanuel Olivera (Yellow) ; `74` D Víctor Moreno (Yellow) ; `79` D Iván Scarpeta (Yellow)
 - **Remplacements** : `65` D Omar Fernández -> Maximiliano Lovera (sorti sur blessure) ; `67` E Juan Córdoba -> John Montaño ; `74` D Franco Fagúndez -> Hugo Rodallega ; `75` D Emerson Rodríguez -> Christian Mafla ; `79` E Jackson Martínez -> Yony González ; `80` E Agustín Martegani -> Léider Berrío ; `84` D Nahuel Lautaro Bustos -> Ewil Murillo ; `89` E Halam Loboa -> Keiner Klinger
 

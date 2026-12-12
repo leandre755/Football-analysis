@@ -20,7 +20,7 @@
 - **`MT / Fin` réel** : `V1 / V2` · **`1re MT / 2e MT` réels** : `V1 / V2` (`2e MT` : `0 - 2`)
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `6` D França (Goal) ; `32` E Noé Lebreton (Goal) ; `35` D Gabriel Brás (Goal, csc) ; `72` E Kaj Sierhuis (Goal) ; `89` E Bryan Linssen (Goal)
+- **Buts** : `6` D França (Goal, situation RegularPlay) ; `32` E Noé Lebreton (Goal, situation RegularPlay) ; `35` D Gabriel Brás (Goal, Own goal, csc) ; `72` E Kaj Sierhuis (Goal, situation FastBreak) ; `89` E Bryan Linssen (Goal, situation RegularPlay)
 - **Cartons** : `39` D Bruno Pereira (Yellow) ; `83` D Sandro Lima (Yellow) ; `85` E Noé Lebreton (Yellow) ; `90 + 1` E Yassin Moslih (Yellow)
 - **Remplacements** : `53` E Tjaronn Chery -> Kaj Sierhuis ; `60` E Clement Bischoff -> Kevin Kers ; `60` E Dušan Tadić -> Almugera Kabar ; `65` D Bruno Pereira -> Suren Grigoryan ; `65` D França -> Zhirayr Shaghoyan ; `65` D Kamo Hovhannisyan -> Hugo Oliveira ; `67` E Deveron Fonville -> Yassin Moslih ; `67` E Ahmetcan Kaplan -> Dennis Geiger ; `82` D Luís Felipe -> Alexandros Malis ; `87` D Artur Serobyan -> Benny
 

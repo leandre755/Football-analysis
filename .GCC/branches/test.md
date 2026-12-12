@@ -1797,3 +1797,9 @@
 - Synthèse SYNTHESE_REVERSE_ANALYSE_JEUDI_03_12.md relue avec les fiches par un relecteur neuf : relecture finale 1 = 2 bloquants (synthèse seule : majorité 4/6 mal nommée, « but de jeu ouvert » non classé au dossier), corrigés par le coordinateur ; relecture finale 2 = AUCUN DÉFAUT (jeudi03_final2.md).
 - Purge campagne close : cache_ssr du dossier reverse supprimé le 12/12 (4,13 Mo) ; côté pré-match, aucun fichier brut ne subsiste (7 fichiers .md uniquement, purge antérieure). Oracles compacts conservés (data_resultats/, dossiers/, résumé JSON).
 - Commit de clôture à suivre dans le même envoi que les modifications courantes (règle note §03, inscription discipline du chiffre AGENTS/01/03, corrections mardi08 tour3, rapports Verrou 3).
+
+
+## 2026-12-12 - Campagne lundi 07/12 close (Verrou 3 final sans défaut) + purge [Muse Ember 1.1 Free — OpenCode]
+- Fiches : boucle de relecteurs neufs jusqu'au tour 14 AUCUN DÉFAUT (.GCC/branches/verrou3_reverse110/lundi07_tour*.md) ; synthèse SYNTHESE_REVERSE_ANALYSE_LUNDI_07_12.md relue avec les fiches : finale 1 = 7 défauts (3 bloquants dans la synthèse), finale 2 = 1 non bloquant (comptage issue finale), finale 3 = 1 non bloquant (portée d'une phrase §3.1 fiche 02), finale 4 = AUCUN DÉFAUT.
+- Purge campagne close : cache_ssr du dossier reverse supprimé après le zéro défaut final ; côté pré-match, aucun fichier brut ne subsistait déjà (18 fichiers .md uniquement). Oracles compacts conservés (data_resultats/, dossiers/, résumés JSON).
+- Dossiers régénérés avec goalDescription et situations de tirs pour les campagnes non encore relues (mercredi09, jeudi10, UEL/UECL) après le tour 1 du mercredi 09/12 qui a relevé des penaltys jamais nommés faute de cette information dans les dossiers d'origine.

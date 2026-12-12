@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 2` vs réel `1 - 6`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `14` E Éderson (Goal) ; `38` E Jonathan Rowe (Goal) ; `53` E Charles De Ketelaere (Goal) ; `64` E Jonathan Rowe (Goal) ; `75` E Lazar Samardžić (Goal) ; `88` D Raivis Jurkovskis (Goal) ; `90 + 3` E Éderson (Goal)
+- **Buts** : `14` E Éderson (Goal, situation FastBreak) ; `38` E Jonathan Rowe (Goal, situation RegularPlay) ; `53` E Charles De Ketelaere (Goal, situation FastBreak) ; `64` E Jonathan Rowe (Goal, situation RegularPlay) ; `75` E Lazar Samardžić (Goal, situation RegularPlay) ; `88` D Raivis Jurkovskis (Goal, situation RegularPlay) ; `90 + 3` E Éderson (Goal, Penalty, situation Penalty)
 - **Cartons** : `38` E Sead Kolašinac (Yellow) ; `90 + 2` D Frenks Orols (Yellow)
 - **Remplacements** : `57` D Ahmed Ankrah -> Antonijs Černomordijs ; `57` D Maksims Toņiševs -> Reginaldo Ramires ; `57` E Davide Zappacosta -> Raoul Bellanova ; `57` E Eljif Elmas -> Nicola Zalewski ; `65` D Antonijs Černomordijs -> Baba Musah ; `67` E Gianluca Scamacca -> Lazar Samardžić ; `76` E Charles De Ketelaere -> Nikola Krstović ; `76` E Giorgio Scalvini -> Odilon Kossounou ; `80` D Orlando Galo -> Raivis Jurkovskis ; `80` D Meïssa Diop -> Coli Saco
 

@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 1` vs réel `0 - 5`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `37` E Beñat Gerenabarrena (Goal) ; `45 + 2` E Oihan Sancet (Goal) ; `64` E Iñigo Ruiz de Galarreta (Goal) ; `73` E Aymeric Laporte (Goal) ; `90 + 2` E Alex Berenguer (Goal)
+- **Buts** : `37` E Beñat Gerenabarrena (Goal, situation RegularPlay) ; `45 + 2` E Oihan Sancet (Goal, situation RegularPlay) ; `64` E Iñigo Ruiz de Galarreta (Goal, Header, situation FromCorner) ; `73` E Aymeric Laporte (Goal, Header, situation FromCorner) ; `90 + 2` E Alex Berenguer (Goal, situation RegularPlay)
 - **Cartons** : `44` D Unai López (Yellow) ; `44` E Beñat Gerenabarrena (Yellow) ; `84` E Jesús Areso (Yellow)
 - **Remplacements** : `26` E Peio Canales -> Oihan Sancet ; `26` E Yeray Álvarez -> Aymeric Laporte ; `26` E Yuri Berchiche -> Johaneko Louis-Jean ; `26` D Iván Balliu -> Andrei Rațiu ; `26` D Pedro Díaz -> Isi Palazón ; `26` D Mujaid Sadick -> Gnangoro Bouare ; `60` E Beñat Gerenabarrena -> Beñat Prados ; `60` E Oihan Sancet -> Alejandro Rego ; `60` E Robert Navarro -> Nico Williams ; `74` D Unai López -> Fran Pérez ; `75` E Iñigo Ruiz de Galarreta -> Mikel Jauregizar ; `75` D Jorge de Frutos -> Giorgi Tsitaishvili ; `81` E Iñaki Williams -> Nico Serrano ; `82` D Sergio Camello -> Randy Nteka ; `82` D Andrei Rațiu -> Iván Balliu ; `83` D Álvaro García -> Pedro Díaz
 

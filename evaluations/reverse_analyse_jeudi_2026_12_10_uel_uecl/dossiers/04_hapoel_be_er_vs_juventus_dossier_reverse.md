@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `0 - 2` vs réel `1 - 5`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `1` E Jeff Ekhator (Goal) ; `7` E Nicolás González (Goal) ; `32` E Randal Kolo Muani (Goal) ; `53` E Jeff Ekhator (Goal) ; `80` E Randal Kolo Muani (Goal) ; `87` D João Victor (Goal)
+- **Buts** : `1` E Jeff Ekhator (Goal, situation SetPiece) ; `7` E Nicolás González (Goal, situation RegularPlay) ; `32` E Randal Kolo Muani (Goal, situation RegularPlay) ; `53` E Jeff Ekhator (Goal, situation RegularPlay) ; `80` E Randal Kolo Muani (Goal, situation FastBreak) ; `87` D João Victor (Goal, situation RegularPlay)
 - **Cartons** : `57` D Miguel Vítor (Yellow)
 - **Remplacements** : `46` D Eliel Peretz -> Yonas Malede ; `60` D Miguel Vítor -> Djibril Diop ; `60` D Pedro Amador -> Matan Baltaxa ; `60` D Igor Zlatanović -> Javon East ; `63` E Gleison Bremer -> Lloyd Kelly ; `63` E Nicolás González -> Jérémie Boga ; `77` E Zeki Çelik -> Stefano Turco ; `77` E Andrea Cambiaso -> Filippo Pagnucco ; `81` D Mohammed Abu Rumi -> João Victor ; `86` E Jeff Ekhator -> Francisco Conceição
 

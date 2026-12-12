@@ -19,7 +19,7 @@
 
 `V1` : l'équipe à domicile devant ; `X` : égalité ; `V2` : l'équipe visiteuse devant.
 
-- **Buts** : `4'` Alisson Santana (Shakhtar) ; `55'` Marlon Gomes (Shakhtar) ; `59'` Luca Meirelles (Shakhtar). La variante `0 - 2` « si le banc stokeois apporte la finition » est dépassée de deux buts ; la variante `0 - 0` « si les gardiens sortent un grand match » ne s'est pas produite.
+- **Buts** : `4'` Alisson Santana (Shakhtar) ; `55'` Marlon Gomes (Shakhtar, sur corner — tête au brut) ; `59'` Luca Meirelles (Shakhtar). La variante `0 - 2` « si le banc stokeois apporte la finition » est dépassée de deux buts ; la variante `0 - 0` « si les gardiens sortent un grand match » ne s'est pas produite.
 - **Occasions (domicile - extérieur)** : buts attendus `0,51 - 2,29` (`1re` MT `0,13 - 0,90` avec `2 - 14` tirs et `0 - 4` cadrés ; `2e` MT `0,38 - 1,39` avec `6 - 6` tirs et `1 - 3` cadrés), tirs `8 - 20` dont cadrés `1 - 7`, grosses occasions `1 - 4` dont manquées `1 - 1`, ballons touchés dans la surface adverse `18 - 30`, possession `31 % - 69 %`. Création : Shakhtar a dominé la première période en volume (`14` tirs) quand Slovan n'en a eu que `2`. Conversion : les trois finisseurs alignés au lieu des absents ont marqué — `Alisson` à la `4e`, `Marlon Gomes` à la `55e`, `Meirelles` à la `59e` — pour `3,05` buts attendus cadrés, quand le gardien slovaque titulaire annoncé en déficit n'a rien arrêté de décisif.
 - **Corners et discipline** : corners `3 - 4` (`1re` MT `1 - 1`, `2e` MT `2 - 3`), cartons jaunes `0 - 1`, rouges `0 - 0`, fautes `9 - 11`.
 
@@ -34,7 +34,7 @@
 ### 3.1 Comment le match s'est réellement joué
 
 1. **Première période à sens unique** : Shakhtar tire `14` fois pour `0,90` but attendu (`1,13` cadrés) et marque dès la `4e` par `Alisson`. Slovan tire `2` fois sans cadrer.
-2. **Rupture en quatre minutes après le repos** : `Marlon Gomes` à la `55e` puis `Meirelles` à la `59e` portent le score à `0 - 3` ; Slovan répond par trois changements à la `60e` sans produire.
+2. **Rupture en quatre minutes après le repos** : `Marlon Gomes` à la `55e` sur corner puis `Meirelles` à la `59e` portent le score à `0 - 3` ; Slovan répond par trois changements à la `60e` sans produire.
 3. **Fin gérée** : la seconde période est plus équilibrée aux tirs (`6 - 6`) mais Shakhtar cadre encore `3` fois pour `1,91` cadré, et Slovan finit à `1` seul tir cadré et `0,42` cadré sans jamais faire trembler `Riznyk`.
 
 ### 3.2 Ce qui a tenu
@@ -44,14 +44,14 @@
 
 ### 3.3 Pourquoi `0 - 3` et pas `0 - 1`
 
-- **Le plafond à `1` but stokeois a été cassé par ses propres finisseurs inattendus** (`Cause n°19`, habitude prise pour un mécanisme) : la fiche plafonnait Shakhtar à `1` but parce qu'il restait muet depuis `3` matchs et perdait `3` attaquants — mais ces `0` buts venaient contre l'Inter, le Sporting et Fenerbahçe, et les finisseurs présents ce soir (`Alisson` en déficit de finition annoncé, `Meirelles`, `Marlon Gomes` en surrégime) ont converti dès la première incursion cadrée (`4e`).
+- **Le plafond à `1` but stokeois a été cassé par ses propres finisseurs inattendus** (`Cause n°19`, habitude prise pour un mécanisme) : la fiche plafonnait Shakhtar à `1` but parce qu'il restait muet depuis `3` matchs et perdait `3` attaquants — mais ces `0` buts venaient contre l'Inter, le Sporting et Fenerbahçe, et les finisseurs présents ce soir (`Alisson` en déficit de finition annoncé, `Meirelles`, `Marlon Gomes` — le surrégime chiffré à `2` buts pour `0,18` attendu portait sur `Mendoza`, pas sur `Marlon Gomes` —) ont converti dès la première incursion cadrée (`4e`).
 - **La seconde période prévue « nulle `0 - 0` » ne s'est pas verrouillée** (`Cause n°12`) : la fiche additionnait deux mi-temps fermées sans tenir compte de l'état ouvert par le but de la `4e` — mené tôt, Slovan n'a pas tenu son bloc bas (`0 - 2` à la `55e`, `0 - 3` à la `59e`) alors qu'il l'avait tenu à la pause dans ses deux dernières réceptions européennes.
 - **Pourquoi l'événement n'a pas échoué** : il fallait que Slovan marque ou tienne le nul. Slovan n'a cadré qu'`1` tir en `90` minutes (`0,42` cadré) face à un `Riznyk` en surrégime annoncé (`+2,32`) et une défense qui n'a jamais pris plus d'un but par match européen : le plancher défensif stokeois a tenu exactement comme annoncé.
 
 ### 3.4 Hasard ou lisible avant le match ?
 
 - **Lisible** : le `0 - 1` à la pause, la défaite slovaque et le déficit de `Popović` étaient tous écrits avec leurs causes.
-- **Hasard** : le doublé de rupture en `4` minutes (`55e`, `59e`) et le fait que `Marlon Gomes`, annoncé comme « mirage de finition » (`2` buts pour `0,18` attendu), marque ici aussi. Le volume stokeois (`20` tirs, `30` ballons dans la surface adverse) rendait un deuxième but lisible ; le troisième en quatre minutes relève de l'exécution.
+- **Hasard** : le doublé de rupture en `4` minutes (`55e`, `59e`) et le fait que `Mendoza`, annoncé comme « mirage de finition » (`2` buts pour `0,18` attendu), reste muet alors que `Marlon Gomes` marque ici aussi. Le volume stokeois (`20` tirs, `30` ballons dans la surface adverse) rendait un deuxième but lisible ; le troisième en quatre minutes relève de l'exécution.
 
 ## 4. Ce que la note aurait dû dire
 

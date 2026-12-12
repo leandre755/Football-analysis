@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `0 - 1`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `21` E Anderson Silva (Goal)
+- **Buts** : `21` E Anderson Silva (Goal, situation FastBreak)
 - **Cartons** : `9` E David Luiz (Yellow) ; `30` D Jeppe Kjær (Yellow) ; `50` E Alexandre Brito (Yellow) ; `57` D Martin Agnarsson (Yellow) ; `75` E Biel (Yellow) ; `86` E David Goldar (Yellow) ; `90 + 1` E Radosław Majecki (Yellow)
 - **Remplacements** : `63` D Mads Enggård -> Jacob Bergström ; `64` E Alexandre Brito -> Guga ; `64` E Lelê -> Quina ; `72` D Martin Agnarsson -> Max Nielsen
 

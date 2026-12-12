@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 1` vs réel `1 - 1`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `1` D Chico Banza (Goal) ; `7` E Mohamed Awad (Goal, csc)
+- **Buts** : `1` D Chico Banza (Goal, situation RegularPlay) ; `7` E Mohamed Awad (Goal, Own goal, situation RegularPlay, csc)
 - **Cartons** : `17` E Mostafa El Aash (Yellow) ; `47` E Karim El Eraki (Yellow) ; `48` E Abdellah Ziani (Yellow) ; `48` D Ahmed Rabie (Yellow) ; `51` D Ahmed Hossam (Yellow) ; `85` E Yassin El Mallah (Yellow)
 - **Remplacements** : `67` D Ahmed Sherif -> Naser Mansy ; `72` E Abdellah Ziani -> Kheir Eddine Toual ; `72` E Ameed Sawafta -> Yassin El Mallah ; `72` E Mohamed El Shamy -> Mounder Temine ; `78` D Mahmoud Bentayg -> Ahmed Esho ; `82` E Abderrahim Deghmoum -> Ali Sulieman ; `88` E Ahmed El Armouty -> Karim Bambo
 

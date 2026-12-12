@@ -325,9 +325,21 @@ def build_dossier(pred: dict, data: dict | None, prematch: pathlib.Path, reverse
     if pfin and ft:
         lines.append(f"- **Écart Fin** : annoncé `{pfin[0]} - {pfin[1]}` vs réel `{ft[0]} - {ft[1]}`")
     lines += ["", "## Buts, cartons et remplacements réels"]
-    lines.append("- **Buts** : " + (" ; ".join(
-        f"`{g.get('timeStr')}` {'D' if g.get('home') else 'E'} {g.get('player') or '?'} ({g.get('type')}{', csc' if g.get('ownGoal') else ''})"
-        for g in data.get("goals", [])) or "aucun"))
+    def goal_label(g):
+        # Description (penalty, coup franc...) et situation du tir buteur au brut,
+        # pour que les penaltys et coups de pied arrêtés ne soient jamais tus.
+        shot = next((s for s in data.get("shots", [])
+                     if s.get("min") == g.get("min") and s.get("type") in ("Goal", "goal")
+                     and (not s.get("player") or not g.get("player") or s.get("player") in str(g.get("player")))), None)
+        bits = [str(g.get("type") or "")]
+        if g.get("goalDescription"):
+            bits.append(str(g.get("goalDescription")))
+        if shot and shot.get("situation"):
+            bits.append(f"situation {shot.get('situation')}")
+        if g.get("ownGoal"):
+            bits.append("csc")
+        return f"`{g.get('timeStr')}` {'D' if g.get('home') else 'E'} {g.get('player') or '?'} ({', '.join(b for b in bits if b)})"
+    lines.append("- **Buts** : " + (" ; ".join(goal_label(g) for g in data.get("goals", [])) or "aucun"))
     lines.append("- **Cartons** : " + (" ; ".join(
         f"`{c.get('timeStr')}` {'D' if c.get('home') else 'E'} {c.get('player') or '?'} ({c.get('card') or c.get('type')})"
         for c in data.get("cards", [])) or "aucun"))

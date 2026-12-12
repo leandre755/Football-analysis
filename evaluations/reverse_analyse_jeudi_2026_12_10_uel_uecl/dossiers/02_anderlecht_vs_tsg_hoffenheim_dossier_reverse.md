@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 0` vs réel `1 - 4`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `22` E Adam Hložek (Goal) ; `29` E Fisnik Asllani (Goal) ; `43` E Fisnik Asllani (Goal) ; `56` E Fisnik Asllani (Goal) ; `90 + 2` D Ali Maamar (Goal)
+- **Buts** : `22` E Adam Hložek (Goal, situation RegularPlay) ; `29` E Fisnik Asllani (Goal, situation RegularPlay) ; `43` E Fisnik Asllani (Goal, situation RegularPlay) ; `56` E Fisnik Asllani (Goal) ; `90 + 2` D Ali Maamar (Goal, situation RegularPlay)
 - **Cartons** : `1` E Koki Machida (Yellow)
 - **Remplacements** : `46` D Danylo Sikan -> Enric Llansana ; `62` D Ludwig Augustinsson -> Jayden Seke ; `64` E Adam Hložek -> Tim Lemperle ; `64` E Adam Daghim -> Patrick Wimmer ; `72` D Mihajlo Cvetković -> Adriano Bertaccini ; `73` D Lukás Ambros -> Oliver Antman ; `73` E Koki Machida -> Robin Hranác ; `73` E Bambasé Conté -> Wouter Burger ; `79` E Fisnik Asllani -> Max Moerstedt ; `81` D Thelo Aasgaard -> Marco Kana
 

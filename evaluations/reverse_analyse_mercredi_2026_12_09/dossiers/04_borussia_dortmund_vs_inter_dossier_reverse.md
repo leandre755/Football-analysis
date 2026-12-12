@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `2 - 1`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `44` E Federico Dimarco (Goal) ; `63` D Serhou Guirassy (Goal) ; `90 + 5` D Maximilian Beier (Goal)
+- **Buts** : `44` E Federico Dimarco (Goal, situation RegularPlay) ; `63` D Serhou Guirassy (Goal, Penalty, situation Penalty) ; `90 + 5` D Maximilian Beier (Goal, situation RegularPlay)
 - **Cartons** : `42` E Manuel Akanji (Yellow) ; `45 + 2` D Joey Veerman (Yellow) ; `60` E Josep Martínez (Yellow) ; `61` E Nicolò Barella (Yellow)
 - **Remplacements** : `24` E Piotr Zieliński -> Aleksandar Stanković (sorti sur blessure) ; `59` D Ramy Bensebaini -> Maximilian Beier ; `60` D Ethan Nwaneri -> Fábio Silva ; `60` D Carney Chukwuemeka -> Jobe Bellingham ; `64` E Marcus Thuram -> Francesco Pio Esposito ; `64` E Andy Diouf -> Djed Spence ; `90` E Nicolò Barella -> Luis Henrique ; `90` E Federico Dimarco -> Henrikh Mkhitaryan ; `90 + 3` D Julian Ryerson -> Jan-Luca Riedl
 

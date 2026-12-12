@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 1` vs réel `2 - 3`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `11` D Muamer Tanković (Goal) ; `23` E Camilo Durán (Goal) ; `34` D Ewandro (Goal) ; `48` E Hyun-Jun Yang (Goal) ; `89` E Kasper Waarts Høgh (Goal)
+- **Buts** : `11` D Muamer Tanković (Goal, situation RegularPlay) ; `23` E Camilo Durán (Goal, situation RegularPlay) ; `34` D Ewandro (Goal, situation RegularPlay) ; `48` E Hyun-Jun Yang (Goal, situation RegularPlay) ; `89` E Kasper Waarts Høgh (Goal, Penalty, situation Penalty)
 - **Cartons** : `24` D Jure Balkovec (Yellow) ; `39` E Camilo Durán (Yellow)
 - **Remplacements** : `67` E Jota -> Sebastian Tounekti ; `68` E Alex Oxlade-Chamberlain -> Oliver Sørensen ; `74` D Muamer Tanković -> Angelos Neofytou ; `74` D Loïs Diony -> Andronikos Kakoullis ; `77` D Jaden Montnor -> Mihlali Mayambela ; `79` E Benjamin Nygren -> Luke McCowan ; `79` E Kieran Tierney -> Auston Trusty ; `82` E Camilo Durán -> Kasper Waarts Høgh
 

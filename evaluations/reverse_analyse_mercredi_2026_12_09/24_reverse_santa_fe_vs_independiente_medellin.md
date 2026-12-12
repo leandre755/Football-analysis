@@ -20,7 +20,7 @@
 `V1` : l'équipe à domicile devant ; `X` : égalité ; `V2` : l'équipe visiteuse devant.
 
 - **Buts** : `54'` Franco Fagúndez (Santa Fe) ; `90+1'` Hugo Rodallega (Santa Fe), entré à la `74e` pour le premier buteur.
-- **Occasions (domicile - extérieur)** : buts attendus `2,08 - 0,80` (`1re` MT `1,40 - 0,52`, `2e` MT `0,68 - 0,28`), buts attendus sur cadrés `2,52 - 0,57`, tirs `14 - 9` dont cadrés `6 - 4`, grosses occasions `3 - 0` dont manquées `3 - 0`, possession `48 % - 52 %`, touches dans la surface adverse `26 - 19`. Santa Fe crée trois grosses occasions et les marque toutes à terme ; Medellín n'en crée aucune.
+- **Occasions (domicile - extérieur)** : buts attendus `2,08 - 0,80` (`1re` MT `1,40 - 0,52`, `2e` MT `0,68 - 0,28`), buts attendus sur cadrés `2,52 - 0,57`, tirs `14 - 9` dont cadrés `6 - 4`, grosses occasions `3 - 0` dont manquées `3 - 0`, possession `48 % - 52 %`, touches dans la surface adverse `26 - 19`. Santa Fe crée trois grosses occasions et les manque toutes au compteur du dossier (`3` grosses occasions, `3` manquées) ; ses deux buts ne sont pas des grosses occasions converties (`Fagúndez` `0,095` attendu, `Rodallega` `0,036` en situation `FastBreak` au brut) ; Santa Fe a aussi manqué le penalty de `Fagúndez` à `45+1'` (tir arrêté, l'action de la faute n'est pas décrite dans les sources lues, sa part reste non tranchée) ; Medellín n'en crée aucune.
 - **Corners et discipline** : corners `9 - 3` (`1re` MT `6 - 2`, `2e` MT `3 - 1`), jaunes `4 - 1`, rouges `0 - 0`, fautes `24 - 7`.
 
 ## 2. Composition et lecture d'entraîneur
@@ -33,9 +33,9 @@
 
 ### 3.1 Comment le match s'est réellement joué
 
-1. **Une première période dominée mais `0 - 0`** : Santa Fe crée `1,40` but attendu, deux grosses occasions manquées, `6` corners ; Medellín crée `0,52` sans grosse occasion. Le gardien `Chaux` et la finition santaféenne retardent l'ouverture — `Fagúndez`, qui marquera à la `54e`, avait déjà eu ses situations.
+1. **Une première période dominée mais `0 - 0`** : Santa Fe crée `1,40` but attendu, deux grosses occasions manquées, `6` corners ; Medellín crée `0,52` sans grosse occasion. Le gardien `Chaux` et la finition santaféenne retardent l'ouverture — `Fagúndez`, qui marquera à la `54e`, manque notamment le penalty tiré à `45+1'` (tir arrêté, l'action de la faute n'est pas décrite dans les sources lues, sa part reste non tranchée), l'une des deux grosses occasions manquées de la période.
 2. **Santa Fe marque dès le retour des vestiaires** : `Fagúndez` ouvre le score à la `54e`, sur le premier but du match. Medellín ne crée ensuite aucune grosse occasion (`0,28` attendu en seconde période).
-3. **Le coup de grâce par l'entrant** : `Rodallega`, entré à la `74e` pour `Fagúndez`, marque à `90+1'`. Santa Fe finit à `2 - 0` avec trois grosses occasions créées et trois converties (dont celle du second but).
+3. **Le coup de grâce par l'entrant** : `Rodallega`, entré à la `74e` pour `Fagúndez`, marque à `90+1'`. Santa Fe finit à `2 - 0` avec trois grosses occasions créées et trois manquées au compteur du dossier ; ses deux buts ne sont pas des conversions de grosses occasions.
 
 ### 3.2 Ce qui a tenu
 
@@ -54,11 +54,11 @@
 ### 3.4 Hasard ou lisible avant le match ?
 
 - **Lisible** : Santa Fe à domicile valait `14 : 4`, Medellín encaissait `1,7` par déplacement et jouait avec une défense sans ses deux latéraux suspendus ; `Mosquera`, gardien mesuré de Santa Fe, était une information disponible dans la fiche elle-même, qui l'avait écarté au profit du titulaire annoncé `Asprilla`.
-- **Part de hasard** : deux grosses occasions manquées avant la pause ont décalé le premier but santaféen de `45'` à `54'`, ce qui fait rater le `1 - 0` à la pause sans toucher à l'événement. Le second but, à `90+1'` par un entrant, relève de l'exécution tardive.
+- **Part de hasard** : deux grosses occasions manquées avant la pause — dont le penalty manqué de `Fagúndez` à `45+1'` (l'action de la faute n'est pas décrite dans les sources lues, sa part reste non tranchée) — ont décalé le premier but santaféen de `45'` à `54'`, ce qui fait rater le `1 - 0` à la pause sans toucher à l'événement. Le second but, à `90+1'` par un entrant, relève de l'exécution tardive.
 
 ## 4. Ce que la note aurait dû dire
 
-La Note B `7,5 / 10` sur « Santa Fe marque » était bien calibrée : partie de `6` buts en `7` réceptions et d'un Medellín encaissant dans `8` de ses `10` déplacements, décotée pour `Chaux` en surrégime et la finition santaféenne irrégulière — exactement les deux faits du match, une première période sans but puis deux buts après. En revanche, le score central a surjoué le but medellinois habituel et le but santaféen avant la pause : avec `Mosquera` gardien connu et `3` grosses occasions annoncées des deux côtés du bilan, un `2 - 0` ou un `1 - 0` santaféen aurait mieux décrit la distribution que le `2 - 1` mécanique inverse de la mi-temps.
+La Note B `7,5 / 10` sur « Santa Fe marque » était bien calibrée : partie d'un but marqué dans `6` de ses `7` réceptions (`14` buts au total) et d'un Medellín encaissant dans `8` de ses `10` déplacements, décotée pour `Chaux` en surrégime et la finition santaféenne irrégulière — exactement les deux faits du match, une première période sans but puis deux buts après. En revanche, le score central a surjoué le but medellinois habituel et le but santaféen avant la pause : avec `Mosquera` gardien connu et `3` grosses occasions annoncées des deux côtés du bilan, un `2 - 0` ou un `1 - 0` santaféen aurait mieux décrit la distribution que le `2 - 1` mécanique inverse de la mi-temps.
 
 ## 5. Leçon
 
@@ -69,7 +69,7 @@ Quand la fiche hésite entre deux gardiens et choisit le moins connu comme titul
 | Repère | Verdict | Ce que le match a montré |
 | :--- | :---: | :--- |
 | Ligne 1 | Juste | Santa Fe confirme sa force à domicile (`2 - 0`, cage inviolée) ; Medellín perd dehors avec `0` but. |
-| Ligne 2 | Juste | Santa Fe enchaîne une `5e` victoire sur `6` sans défaite ; Medellín retombe après sa victoire contre Nacional. |
+| Ligne 2 | Juste | Santa Fe enchaîne une `5e` victoire dans sa série sans défaite, qui passe à `7` matchs (dont `5` victoires) ; sur les `6` derniers matchs glissants, il ne compte que `4` victoires ; Medellín retombe après sa victoire contre Nacional. |
 | Ligne 5 | À affiner | `Fagúndez`, annoncé en déficit (`-0,3`), marque le premier but ; `Chaux` (`+2,33`) retient une mi-temps puis concède deux fois ; `Mosquera` tient sa cage. |
 | Ligne 6 | Trompeur | Gardien annoncé `Asprilla` : c'est `Mosquera` qui joue. Suspensions medellinoises (`Escorcia`, `Fabra`) bien réelles des deux côtés du bilan. |
 | Ligne 7 | À affiner | Corners `9 - 3` en faveur de Santa Fe, au-dessus de l'équilibre annoncé ; l'essentiel avant la pause (`6 - 2`). |

@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `0 - 1` vs réel `1 - 0`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `50` D P. Tweneboah (Goal)
+- **Buts** : `50` D P. Tweneboah (Goal, situation ThrowInSetPiece)
 - **Cartons** : `5` D Ramez Milad (Yellow) ; `41` D Omar Ibrahim (Yellow) ; `45 + 3` D Mostafa Shehata (Yellow) ; `48` D Ahmed Awad (Yellow)
 - **Remplacements** : `46` D Omar Ibrahim -> Ahmed Khaled ; `46` E Hesham Balaha -> Marwan Hamdi ; `77` E Amr El Sisi -> Abdelrahman Amer ; `78` E Makarona -> Ahmed Saleh ; `78` D P. Tweneboah -> Zyad Farag ; `90 + 1` D Ali Hussein -> Mohamed Magdy ; `90 + 1` D Mohamed Ocha -> Mohamed Dabash
 

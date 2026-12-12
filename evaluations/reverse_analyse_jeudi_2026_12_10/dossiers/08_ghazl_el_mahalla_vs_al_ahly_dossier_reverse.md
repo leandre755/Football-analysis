@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `0 - 2` vs réel `1 - 2`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `11` D Ahmed Shousha (Goal) ; `15` E Ali Mahmoud (Goal) ; `69` E Zizo (Goal)
+- **Buts** : `11` D Ahmed Shousha (Goal, situation FromCorner) ; `15` E Ali Mahmoud (Goal, situation FreeKick) ; `69` E Zizo (Goal, situation RegularPlay)
 - **Cartons** : `57` D Yehia Zakaria (Yellow) ; `82` E Aqtay Abdallah (Yellow) ; `90 + 1` E Achraf Bencharki (Yellow) ; `90 + 2` D Ahmed El Aash (Yellow) ; `90 + 2` D Abdel Rahman Osama (Yellow) ; `90 + 4` D Ahmed Shousha (Yellow)
 - **Remplacements** : `34` D Abdel Kader Yehia -> Ahmed Etman (sorti sur blessure) ; `46` D Ahmed Yasser -> Abdel Rahman Emad ; `46` E Mahmoud Salah -> Zizo ; `60` E Karim Fouad -> Ahmed Koka ; `62` D Mohamed Ekbad -> Kibou Saïdi ; `80` E Hussein El Shahat -> Aqtay Abdallah ; `80` E Ali Mahmoud -> Emam Ashour (sorti sur blessure) ; `81` D Rached Arfaoui -> Bassam Walid ; `81` D Mory Touré -> Mohamed Armoosha ; `90 + 5` E Achraf Bencharki -> Mohamed Raafat
 

@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `1 - 0`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `45 + 1` D Samuele Mulattieri (Goal)
+- **Buts** : `45 + 1` D Samuele Mulattieri (Goal, situation RegularPlay)
 - **Cartons** : `26` D Nunzio Lella (Yellow) ; `61` D Marco Baroni (Yellow) ; `73` D Tobias Slotsager (Yellow) ; `88` D Kacper Sezonienko (Yellow)
 - **Remplacements** : `46` D Nunzio Lella -> Suat Serdar ; `46` D Dailon Livramento -> Abdou Harroui ; `61` E Raffaele Russo -> Tommaso Biasci ; `61` E Tommaso Cancellotti -> Emanuele Adamo ; `67` D Samuele Mulattieri -> Amin Sarr ; `70` E Walid Cheddira -> Luca Pandolfi ; `70` E Martin Palumbo -> Luca Di Maggio ; `74` D Amin Sarr -> Salvatore Cerbone (sorti sur blessure) ; `81` E Giacomo Faticanti -> Sebastiano Di Paolo ; `88` D Edoardo Iannoni -> Paweł Dawidowicz
 

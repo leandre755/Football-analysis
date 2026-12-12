@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `0 - 4`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `34` E Mark Brink (Goal) ; `45 + 4` E Ibrahim Adel (Goal) ; `68` E Hjalte Boe Rasmussen (Goal) ; `75` E Runar Robinsønn Norheim (Goal)
+- **Buts** : `34` E Mark Brink (Goal, situation SetPiece) ; `45 + 4` E Ibrahim Adel (Goal, Penalty, situation Penalty) ; `68` E Hjalte Boe Rasmussen (Goal, situation RegularPlay) ; `75` E Runar Robinsønn Norheim (Goal, situation RegularPlay)
 - **Cartons** : `15` D Dennis Hadžikadunić (Yellow) ; `24` E Noah Markmann (Yellow) ; `29` E Ibrahim Adel (Yellow) ; `45 + 1` D Michele Šego (Yellow) ; `45 + 2` D Dennis Hadžikadunić (YellowRed) ; `45 + 3` D Dario Marešić (Yellow)
 - **Remplacements** : `46` D Dalisson de Almeida -> Ron Raçi ; `46` D Marin Šotiček -> Adam Huram ; `54` E Noah Markmann -> Markus Walker ; `69` D Abdoulie Sanyang -> Dario Melnjak ; `69` D Michele Šego -> Carlos Martín ; `75` D Khalil Fayad -> Leander Dendoncker ; `76` E Justin Janssen -> Villum Berthelsen ; `76` E Juho Lähteenmäki -> Nicklas Røjkjær ; `76` E Ibrahim Adel -> Lamine Sadio ; `84` E Mark Brink -> Malte Heyde
 

@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 2` vs réel `1 - 0`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `71` D Frederik Emmery (Goal)
+- **Buts** : `71` D Frederik Emmery (Goal, situation FastBreak)
 - **Cartons** : `7` E Robin Pröpper (Yellow) ; `50` D Eric Kahl (Yellow) ; `59` D James Bogere (Yellow) ; `90` D Daníel Grétarsson (Yellow) ; `90 + 1` E Michał Rosiak (Yellow)
 - **Remplacements** : `62` E Younes Taha -> Kristian Hlynsson ; `62` D Gift Links -> Frederik Emmery ; `62` D James Bogere -> Stefen Tchamche ; `71` D Markus Solbakken -> Callum McCowatt ; `74` E Stav Lemkin -> Jordy Bawuah ; `78` E Krzysztof Kurowski -> Marko Pjaca ; `88` D Eric Kahl -> Daníel Grétarsson ; `88` D Jacob Andersen -> Rasmus Carstensen
 

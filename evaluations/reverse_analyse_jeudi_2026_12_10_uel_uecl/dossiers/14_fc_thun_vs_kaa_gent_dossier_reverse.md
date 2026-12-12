@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 1` vs réel `2 - 3`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `21` D Nils Reichmuth (Goal) ; `30` D Nils Reichmuth (Goal) ; `34` E Ibrahima Cisse (Goal) ; `36` E Tiago Araújo (Goal) ; `74` E Siebe van der Heyden (Goal)
+- **Buts** : `21` D Nils Reichmuth (Goal, situation RegularPlay) ; `30` D Nils Reichmuth (Goal, situation RegularPlay) ; `34` E Ibrahima Cisse (Goal, situation RegularPlay) ; `36` E Tiago Araújo (Goal, situation FastBreak) ; `74` E Siebe van der Heyden (Goal, situation FromCorner)
 - **Cartons** : `16` E Siebe van der Heyden (Yellow)
 - **Remplacements** : `46` D Justin Roth -> Mattias Käit ; `61` D Furkan Dursun -> Riccardo Braschi ; `61` E Ibrahima Cisse -> Josué Vergara ; `61` E Abdelkahar Kadri -> El Hadji Seck ; `71` D Nils Reichmuth -> Patrik Kristal ; `79` D Nico Maier -> Marc Gutbub ; `79` D Tom Strannegård -> Olivier Mambwa ; `79` E Matisse Samoise -> Gilles De Meyer ; `79` E Hyllarion Goore -> Matties Volckaert ; `90` E Tiago Araújo -> Abdoul Ayindé
 

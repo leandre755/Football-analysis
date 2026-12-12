@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `0 - 1` vs réel `1 - 1`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `25` D Benjamin Verbič (Goal) ; `48` E Jota Silva (Goal)
+- **Buts** : `25` D Benjamin Verbič (Goal, situation RegularPlay) ; `48` E Jota Silva (Goal, situation RegularPlay)
 - **Cartons** : `20` E Lorenzo Pirola (Yellow) ; `43` E Gelson Martins (Yellow) ; `62` D Łukasz Bejger (Yellow) ; `77` E Gustavo Sá (Yellow) ; `78` D Blaž Kramer (Yellow)
 - **Remplacements** : `58` D Benjamin Verbič -> Yaya Dukuly ; `70` D Armandas Kučys -> Blaž Kramer ; `73` E Roman Yaremchuk -> Armando González ; `73` E Gelson Martins -> Santiago Hezze ; `80` D Mario Kvesić -> Papa Daniel ; `80` D Matic Ivanšek -> Alpha Diounkou ; `81` D Veton Tusha -> Darko Hrka ; `83` E Nair Tiknizyan -> Bruno Onyemaechi ; `87` E Panagiotis Retsos -> Zinedin Smajlović
 

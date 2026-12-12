@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `4 - 1`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `22` E Faysal Chouaib (Goal) ; `54` D Ramón Terrats (Goal) ; `60` D Ramón Terrats (Goal) ; `63` D Enes Ünal (Goal) ; `72` D Zaid Abner Romero (Goal)
+- **Buts** : `22` E Faysal Chouaib (Goal, situation RegularPlay) ; `54` D Ramón Terrats (Goal, situation RegularPlay) ; `60` D Ramón Terrats (Goal, situation RegularPlay) ; `63` D Enes Ünal (Goal, situation RegularPlay) ; `72` D Zaid Abner Romero (Goal)
 - **Cartons** : `33` E Lamine Diaby (Yellow) ; `80` D Francho Serrano (Yellow)
 - **Remplacements** : `58` E Víctor Alonso -> Borja Arellano ; `64` E Robin Lafarge -> Domi Berlanga ; `73` E Faysal Chouaib -> Rafinha ; `73` E Jilmar Torres -> Marc Rodríguez ; `75` D Martín Satriano -> Borja Mayoral ; `75` D Mario Martín -> Nemanja Gudelj ; `75` D Andrés García -> Saba Sazonov ; `75` D Enes Ünal -> Johan Mojica ; `81` D Ramón Terrats -> Alberto Risco
 

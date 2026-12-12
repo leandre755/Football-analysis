@@ -50,7 +50,7 @@
 
 ### 3.4 Hasard ou lisible avant le match ?
 
-- **Lisible** : la domination territoriale catanzarese (`40` touches dans la surface contre `9`), la stérilité d'entame entelline (`0` tir avant la pause), et le risque que les deux gardiens tiennent la première période avant de retomber étaient tous dans les données. Le `0 - 0` à la pause était même la variante mécanique de la fiche (`1 - 0` seulement si `Del Frate` garde son surrégime et Entella reste stérile).
+- **Lisible** : la domination territoriale catanzarese (`40` touches dans la surface contre `9`), la stérilité d'entame entelline (`0` tir avant la pause), et le risque que les deux gardiens tiennent la première période avant de retomber étaient tous dans les données. Le `0 - 0` à la pause, jugé peu plausible par la fiche (`24 %` ajusté, `Piste 24`), s'est pourtant produit ; la variante conditionnée par le surrégime conservé de `Del Frate` — `1 - 0` seulement si `Del Frate` garde son surrégime et Entella reste stérile — portait sur le score final, pas sur la pause.
 - **Hasard** : le doublé d'`Iemmello` en cinq minutes après un match entier sans but, et le but de Corona sur le seul tir cadré entellin. Sans ces deux faits d'exécution, le `1 - 0` de la variante ou le `2 - 1` central tenaient.
 
 ## 4. Ce que la note aurait dû dire
@@ -68,7 +68,7 @@ Quand un gardien en surrégime tient une première période à sens unique (`8` 
 | Ligne 1 | Juste | Catanzaro marque à domicile pour la `7e` réception de suite (`3` buts) ; Entella ne marque qu'une fois dehors, sur son seul tir cadré, après une première période à `0` tir. |
 | Ligne 2 | À affiner | Catanzaro confirme sa série positive à domicile ; Entella, annoncée en crise de conversion, marque sur son unique tir cadré à la `81e`. |
 | Ligne 4 | À affiner | La pondération tenait pour la création des deux côtés, mais pas pour le résultat : Entella marque son but contre le cours (`0,53` attendu au total) et Catanzaro en met `3` sur `1,80` attendu. |
-| Ligne 5 | À affiner | `Del Frate` en surrégime tient la première période puis concède `3` buts sur `2,58` cadré après le repos ; `Pigliacelli` en surrégime concède `1` but sur le seul tir cadré adverse. |
+| Ligne 5 | À affiner | `Del Frate` en surrégime tient la première période puis concède `3` buts sur `2,04` cadré après le repos (`2,58` sur le match entier) ; `Pigliacelli` en surrégime concède `1` but sur le seul tir cadré adverse. |
 | Ligne 6 | Trompeur | `Pecorino`, moteur annoncé, est absent de la feuille ; `Iemmello`, annoncé en déficit sur le banc, débute et fait un doublé ; `Cuppone` entre à la `64e` sans marquer. |
 | Ligne 7 | Trompeur | Corners `3 - 1` au total (`4`), loin du repère `9 - 10` et du quasi-équilibre annoncés, malgré `40` touches catanzarese dans la surface adverse. |
 | Piste 13 | À affiner | Entella marque bien après le repos comme annoncé (`Corona` `81'`, son profil `5` buts sur `6` dehors après la pause), mais Catanzaro marque trois fois après le repos au lieu d'ouvrir avant la pause. |

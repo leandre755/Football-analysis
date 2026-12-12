@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 1` vs réel `3 - 0`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `12` D Gonçalo Ramos (Goal) ; `34` D Ardon Jashari (Goal) ; `38` D Francesco Camarda (Goal)
+- **Buts** : `12` D Gonçalo Ramos (Goal, situation RegularPlay) ; `34` D Ardon Jashari (Goal, situation RegularPlay) ; `38` D Francesco Camarda (Goal, situation RegularPlay)
 - **Cartons** : `87` E Tom Proctor (Yellow)
 - **Remplacements** : `9` E Noah Sadiki -> Trai Hume ; `46` D Strahinja Pavlović -> Sankhoun Diawara ; `66` E Wilson Isidor -> Timur Tuterov ; `66` E Jules Ahoka -> Chris Rigg ; `66` D Gonçalo Ramos -> Christian Pulisic ; `66` D Omari Hutchinson -> Diego Moreira ; `66` D Yunus Musah -> Luka Modrić ; `78` E Nilson Angulo -> Nordi Mukiele ; `78` E Chemsdine Talbi -> Tom Proctor ; `84` D Ardon Jashari -> Christian Comotto
 

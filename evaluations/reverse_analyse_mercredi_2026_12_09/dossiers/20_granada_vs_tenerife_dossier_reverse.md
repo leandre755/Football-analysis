@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `0 - 2`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `10` E Anes Krdžalić (Goal) ; `86` E Fabricio (Goal)
+- **Buts** : `10` E Anes Krdžalić (Goal, situation FastBreak) ; `86` E Fabricio (Goal, situation RegularPlay)
 - **Cartons** : `15` E Jorge Moreno (Yellow) ; `27` E David Rodríguez (Yellow) ; `49` E Christian Gomis (Yellow) ; `51` D Mario Jiménez (Yellow) ; `90 + 6` E Jesús Álvarez (Yellow)
 - **Remplacements** : `46` E Grant-Leon Ranos -> Christian Gomis ; `57` D Mario Jiménez -> Pedro Alemañ ; `57` D Dylan Rodriguez -> Gerard Gumbau ; `57` D Jorge Pascual -> Sergio Rodelas ; `69` E Juanjo -> Fabricio ; `69` E Nacho Gil -> Jesús Álvarez ; `75` D Rubén Alcaraz -> Chinaza Onouha ; `76` E Anes Krdžalić -> Mauro Pittón ; `85` E Gerard Valentín -> Noel López ; `85` D Pablo Jimenez -> Diego Hormigo (sorti sur blessure)
 

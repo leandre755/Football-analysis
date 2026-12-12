@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `1 - 0`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `90 + 4` D Joshua McPake (Goal)
+- **Buts** : `90 + 4` D Joshua McPake (Goal, situation RegularPlay)
 - **Cartons** : `43` E Bart Meijers (Yellow) ; `43` D Joshua McPake (Yellow) ; `72` E David Vuković (Yellow) ; `78` D Stuart Findlay (Yellow) ; `88` D Oisin McEntee (Yellow)
 - **Remplacements** : `6` E Luka Juričić -> Sandi Ogrinec ; `58` D Laurent Mendy -> Oisin McEntee ; `59` D Sabah Kerjota -> Sabri Guendouz ; `77` D Blair Spittal -> Tómas Magnússon ; `77` D Jordi Altena -> Rogers Mato ; `80` E Matej Deket -> Omar Sijarić ; `80` E Ante Roguljić -> Stojan Vranješ ; `83` D Pierre Landry Kaboré -> JJ Williams ; `90 + 1` E David Vuković -> Srdjan Grahovac
 

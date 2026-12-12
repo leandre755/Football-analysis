@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 1` vs réel `0 - 1`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `15` E Leandro Godoy (Goal)
+- **Buts** : `15` E Leandro Godoy (Goal, situation RegularPlay)
 - **Cartons** : `38` E Tamimou Ouorou (Yellow) ; `43` D Tommi Jyry (Yellow) ; `81` D Petteri Pennanen (Yellow) ; `83` E Ángelo Martino (Yellow) ; `84` E Joël Zwarts (Yellow) ; `84` D Petteri Pennanen (YellowRed) ; `90` E Teodor Ivanov (Yellow) ; `90 + 5` E James Eto'o (Yellow)
 - **Remplacements** : `62` D Piotr Parzyszek -> Jaime Moreno ; `62` D Clinton Antwi -> Jorginho ; `64` E Bruno Jordão -> Andrey Yordanov ; `64` E Tamimou Ouorou -> Teodor Ivanov ; `73` E Leandro Godoy -> Joël Zwarts ; `74` E Stefano Sensi -> Isaac Solet ; `82` D Valentín Gasc -> Arttu Heinonen ; `82` D Taneli Hämäläinen -> Saku Heiskanen ; `90 + 3` E Ioannis Pittas -> James Eto'o
 

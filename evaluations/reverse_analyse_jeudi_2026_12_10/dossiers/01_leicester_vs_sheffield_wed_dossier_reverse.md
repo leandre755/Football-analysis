@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `2 - 0`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `50` D Emil Riis Jakobsen (Goal) ; `68` D Conor Chaplin (Goal)
+- **Buts** : `50` D Emil Riis Jakobsen (Goal, situation RegularPlay) ; `68` D Conor Chaplin (Goal, situation FromCorner)
 - **Cartons** : `35` E Jamal Lowe (Yellow) ; `42` D Warren O'Hora (Yellow) ; `64` D Harry Howell (Yellow) ; `90 + 3` D Kamari Doyle (Yellow)
 - **Remplacements** : `70` E Jamal Lowe -> Harry Gray ; `70` E Gabriel Otegbayo -> Reece James ; `70` E Davis Keillor-Dunn -> Mason Burstow ; `70` E Callum Slattery -> Kieran Morrison ; `78` D Olabade Aluko -> Memeh Caleb Okoli (sorti sur blessure) ; `81` E Jordi Liongola -> Billy Mitchell ; `85` D Conor Chaplin -> Kamari Doyle ; `85` D Harry Howell -> Jayden Joseph ; `86` D Liam Cullen -> Louis Page ; `90 + 1` D Will Alves -> Ilari Kangasniemi
 

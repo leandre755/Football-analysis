@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `1 - 2`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `60` D Florian Wirtz (Goal) ; `80` E Pepê (Goal) ; `89` E Borja Sainz (Goal)
+- **Buts** : `60` D Florian Wirtz (Goal, situation FastBreak) ; `80` E Pepê (Goal, situation RegularPlay) ; `89` E Borja Sainz (Goal, situation FastBreak)
 - **Cartons** : `16` D Jérémy Jacquet (Yellow) ; `39` E Pablo Rosario (Yellow) ; `64` D Rio Ngumoha (Yellow) ; `74` E Jakub Kiwior (Yellow) ; `78` E Alberto Costa (Yellow) ; `90` E Borja Sainz (Yellow) ; `90` D Alisson Becker (Yellow)
 - **Remplacements** : `63` E William Gomes -> Oskar Pietuszewski ; `65` D Lewis Koumas -> Alexander Isak ; `65` D Rio Ngumoha -> Víctor Muñoz ; `73` D Bradley Barcola -> Cody Gakpo ; `76` E Samuel Aghehowa -> André Silva ; `76` E Gabriel Veiga -> Seko Fofana ; `77` E Zaidu Sanusi -> Martim Fernandes ; `84` D Alexis Mac Allister -> Dominik Szoboszlai ; `85` D Konstantinos Tsimikas -> Miloš Kerkez ; `85` E Pepê -> Borja Sainz
 

@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 2` vs réel `2 - 1`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `5` D Nathan Zohoré (Goal, csc) ; `37` E Lenny Joseph (Goal) ; `56` D Toon Raemaekers (Goal, csc)
+- **Buts** : `5` D Nathan Zohoré (Goal, Own goal, situation FromCorner, csc) ; `37` E Lenny Joseph (Goal, situation FromCorner) ; `56` D Toon Raemaekers (Goal, Own goal, situation RegularPlay, csc)
 - **Cartons** : `15` E Nathan Zohoré (Yellow) ; `59` D Yannick Agnero (Yellow) ; `64` E Nathan Zohoré (YellowRed) ; `80` D Mateusz Skrzypczak (Yellow) ; `81` E Ádám Nagy (Yellow) ; `81` D Radosław Murawski (Yellow) ; `87` D Gustav Berggren (Yellow) ; `90 + 3` E Matús Bero (Yellow)
 - **Remplacements** : `63` E Daniel Arzani -> Krisztián Lisztes ; `64` D Allahyar Sayyadmanesh -> Pablo Rodríguez ; `64` D Yannick Agnero -> Mikael Ishak ; `70` E Lenny Joseph -> Mariano Gómez ; `71` E Matús Bero -> Callum O'Dowda ; `71` D Patrik Wålemark -> Daniel Håkans ; `86` E Ádám Nagy -> Ádám Madarász ; `87` E Kristoffer Zachariassen -> Mark Kovacs
 

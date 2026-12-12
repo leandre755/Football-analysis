@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `3 - 1`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `55` D Mehdi Dorval (Goal) ; `79` D Pietro Iemmello (Goal) ; `81` E Giacomo Corona (Goal) ; `84` D Pietro Iemmello (Goal)
+- **Buts** : `55` D Mehdi Dorval (Goal, situation RegularPlay) ; `79` D Pietro Iemmello (Goal, situation RegularPlay) ; `81` E Giacomo Corona (Goal, situation RegularPlay) ; `84` D Pietro Iemmello (Goal, situation FastBreak)
 - **Cartons** : `43` E Lucas Felippe (Yellow) ; `51` D Franky Tchaouna (Yellow) ; `58` E Luca Vignali (Yellow) ; `77` D N'Dri Koffi (Yellow) ; `82` D Jacopo Petriccione (Yellow)
 - **Remplacements** : `64` E Marwane Kritta -> Francesco Mezzoni ; `64` E Lucas Felippe -> Luigi Cuppone ; `68` D Franck Tchaouna -> N'Dri Koffi ; `68` D Franky Tchaouna -> Nicola Mosti ; `74` D Ruggero Frosinini -> Marco Ruggero (sorti sur blessure) ; `80` E Luca Parodi -> Riccardo Turicchia ; `86` D Pietro Iemmello -> Gabriel Arditi ; `86` D Samuel Giovane -> Federico Di Francesco ; `90 + 1` E Luca Vignali -> Riccardo Brighenti ; `90 + 2` E Bernat Guiu -> Mattia Valori
 

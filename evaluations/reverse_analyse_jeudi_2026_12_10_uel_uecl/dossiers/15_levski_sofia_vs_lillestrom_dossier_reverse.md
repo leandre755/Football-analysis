@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 0` vs réel `3 - 3`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `7` D Sérginho (Goal) ; `21` E Thomas Lehne Olsen (Goal) ; `49` D Mehdi Moubarik (Goal) ; `71` E Ylldren Ibrahimaj (Goal) ; `76` E Gustav Kjølstad Nyheim (Goal) ; `89` D Kristian Dimitrov (Goal)
+- **Buts** : `7` D Sérginho (Goal, situation RegularPlay) ; `21` E Thomas Lehne Olsen (Goal, situation FromCorner) ; `49` D Mehdi Moubarik (Goal, situation ThrowInSetPiece) ; `71` E Ylldren Ibrahimaj (Goal, situation RegularPlay) ; `76` E Gustav Kjølstad Nyheim (Goal, situation RegularPlay) ; `89` D Kristian Dimitrov (Goal, situation FromCorner)
 - **Cartons** : `37` D Marko Grujić (Yellow) ; `48` E Ruben Gabrielsen (Yellow) ; `59` D Nikola Serafimov (Yellow) ; `90 + 5` E Stian Kristiansen (Yellow)
 - **Remplacements** : `27` E Thomas Lehne Olsen -> Eric Kitolano ; `65` D Armstrong Oko-Flex -> Asen Mitkov ; `77` D Marko Grujić -> Stivan Stoyanchov ; `77` D Maicon -> Álex Centelles ; `82` E Seun Akanji -> Fredrik Gulbrandsen ; `84` D Mehdi Moubarik -> David Kusso ; `84` D Everton Bala -> Juan Perea ; `90 + 2` E Camil Jebara -> Gustav Nordh
 

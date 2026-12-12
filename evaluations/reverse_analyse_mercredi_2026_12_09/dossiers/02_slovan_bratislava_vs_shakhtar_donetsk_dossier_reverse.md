@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `0 - 1` vs réel `0 - 3`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `4` E Alisson Santana (Goal) ; `55` E Marlon Gomes (Goal) ; `59` E Luca Meirelles (Goal)
+- **Buts** : `4` E Alisson Santana (Goal, situation RegularPlay) ; `55` E Marlon Gomes (Goal, Header, situation FromCorner) ; `59` E Luca Meirelles (Goal, situation RegularPlay)
 - **Cartons** : `44` E Alisson Santana (Yellow)
 - **Remplacements** : `60` D Suleiman Camara -> Tigran Barseghyan ; `60` D Rahim Ibrahim -> César Blackman ; `60` D Adam Griger -> Roman Čerepkai ; `67` E Gleiker Mendoza -> Newerton ; `73` D Artur Gajdoš -> Cristian Martínez ; `80` E Alisson Santana -> Isaque ; `80` E Yegor Nazaryna -> Prosper Obah ; `80` D Nino Marcelli -> Alexej Maroš ; `88` E Luca Meirelles -> Lassina Traoré ; `88` E Marlon Gomes -> Dmytro Kryskiv
 

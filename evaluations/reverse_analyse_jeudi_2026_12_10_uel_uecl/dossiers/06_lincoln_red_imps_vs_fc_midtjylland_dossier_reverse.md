@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `0 - 2` vs réel `0 - 4`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `17` E Friday Etim (Goal) ; `60` E Mileta Rajović (Goal) ; `80` E Rasmus Kristensen (Goal) ; `89` E Stanley Iheanacho (Goal)
+- **Buts** : `17` E Friday Etim (Goal, situation FastBreak) ; `60` E Mileta Rajović (Goal, situation RegularPlay) ; `80` E Rasmus Kristensen (Goal, situation FromCorner) ; `89` E Stanley Iheanacho (Goal, situation FastBreak)
 - **Cartons** : `26` E Ousmane Diao (Yellow) ; `32` E Victor Bak (Yellow) ; `53` E Abdou Aziz Ndiaye (Yellow)
 - **Remplacements** : `46` E Ousmane Diao -> Magnus Jensen ; `46` E Kjell Wätjen -> Hyun-Seok Hong ; `46` D Julliani Eersteling -> Ethan Jolley ; `46` E Mikel Gogorza -> Sofus Johannesen ; `56` E Abdou Aziz Ndiaye -> Rasmus Kristensen ; `68` D Mula -> Facundo Álvarez ; `68` D Kike Gómez -> Álvaro Romero ; `71` D Graeme Torrilla -> Joe ; `78` E Friday Etim -> Stanley Iheanacho ; `78` D Yussef Flalhi Idrissi -> Manu Toledano
 

@@ -19,8 +19,8 @@
 
 `V1` : l'équipe à domicile devant ; `X` : égalité ; `V2` : l'équipe visiteuse devant.
 
-- **Buts** : `44'` Dimarco (Inter) ; `63'` Guirassy (Dortmund) ; `90+5'` Beier (Dortmund, entré à la `59e`). L'alternative explicite du TL;DR — « `0 - 1` si l'Inter frappe tôt dehors » — est celle qui s'est réalisée à la pause, une minute avant la pause.
-- **Occasions (domicile - extérieur)** : buts attendus `1,89 - 1,73` (`1re` MT `0,12 - 0,50` avec `4 - 5` tirs et `1 - 1` cadrés ; `2e` MT `1,77 - 1,23` avec `5 - 6` tirs et `4 - 3` cadrés), tirs `9 - 11` dont cadrés `5 - 4`, grosses occasions `2 - 4` dont manquées `0 - 3`, ballons touchés dans la surface adverse `24 - 27`, possession `57 % - 43 %`. Création : l'Inter a eu les grosses occasions (`4`) surtout en seconde période (`3` en `2e` MT). Conversion : l'Inter n'en a converti qu'une sur ses quatre — celle de `Dimarco` à la `44e`, sur un tir cadré unique de la première période — puis a manqué ses trois grosses occasions du second acte ; Dortmund a converti ses deux grosses occasions, dont celle de l'entrant `Beier` à `90+5'`, pour `2,50` buts attendus cadrés.
+- **Buts** : `44'` Dimarco (Inter) ; `63'` Guirassy (Dortmund, sur penalty — faute non décrite au dossier, part non tranchée) ; `90+5'` Beier (Dortmund, entré à la `59e`). L'alternative explicite du TL;DR — « `0 - 1` si l'Inter frappe tôt dehors » — est celle qui s'est réalisée à la pause, une minute avant la pause.
+- **Occasions (domicile - extérieur)** : buts attendus `1,89 - 1,73` (`1re` MT `0,12 - 0,50` avec `4 - 5` tirs et `1 - 1` cadrés ; `2e` MT `1,77 - 1,23` avec `5 - 6` tirs et `4 - 3` cadrés), tirs `9 - 11` dont cadrés `5 - 4`, grosses occasions `2 - 4` dont manquées `0 - 3`, ballons touchés dans la surface adverse `24 - 27`, possession `57 % - 43 %`. Création : l'Inter a eu les grosses occasions (`4`) surtout en seconde période (`3` en `2e` MT). Conversion : l'Inter n'en a converti qu'une sur ses quatre — celle de `Dimarco` à la `44e`, sur un tir cadré unique de la première période — puis a manqué ses trois grosses occasions du second acte ; Dortmund marque deux fois : le penalty de `Guirassy` à la `63e` — l'action de la faute n'est pas décrite dans les sources lues, sa part reste non tranchée — puis le but en jeu courant de l'entrant `Beier` à `90+5'`, pour `2,50` buts attendus cadrés ; hors penalty, sa seule conversion de jeu courant est celle de `Beier`.
 - **Corners et discipline** : corners `4 - 6` (`1re` MT `1 - 2`, `2e` MT `3 - 4`), cartons jaunes `1 - 3`, rouges `0 - 0`, fautes `11 - 9`.
 
 ## 2. Composition et lecture d'entraîneur
@@ -34,7 +34,7 @@
 ### 3.1 Comment le match s'est réellement joué
 
 1. **Première période pauvre qui bascule à la `44e`** : Dortmund a le ballon (`65 %`) mais ne tire que `4` fois pour `0,12` attendu ; l'Inter cadre `1` fois et marque par `Dimarco` à la `44e`, juste avant la pause.
-2. **Deuxième période à deux buts de Dortmund** : l'Inter reste dangereux (`3` grosses occasions manquées en `2e` MT) mais `Guirassy` égalise à la `63e`, quatre minutes après l'entrée de `Beier` à la `59e`, puis `Beier` marque à `90+5'`.
+2. **Deuxième période à deux buts de Dortmund** : l'Inter reste dangereux (`3` grosses occasions manquées en `2e` MT) mais `Guirassy` égalise sur penalty à la `63e` — l'action de la faute n'est pas décrite dans les sources lues, sa part reste non tranchée — quatre minutes après l'entrée de `Beier` à la `59e`, puis `Beier` marque en jeu courant à `90+5'`.
 3. **Fin à `2 - 1`** : l'Inter, mené, ne trouve plus le cadre décisif malgré `1,23` attendu en seconde période mais seulement `0,20` cadré.
 
 ### 3.2 Ce qui a tenu
@@ -46,7 +46,7 @@
 
 - **La porte `ET` du `0 - 0` était fragile et la fiche le savait** (`Cause n°13`) : Dortmund `2/2` à domicile en Europe, mais Inter `0/2` à l'extérieur pour les pauses vierges — la conjonction ne tenait que sur un seul des deux parcours. La fiche a quand même mis `0 - 0` en central et rangé le `0 - 1` en alternative explicite ; le but de `Dimarco` à la `44e` a tranché pour l'alternative.
 - **Création et conversion séparées en première période** : Dortmund a eu la possession (`65 %`) mais produit `0,12` attendu ; l'Inter a produit `0,50` attendu sur un seul tir cadré — celui du but. Le `0 - 0` n'a tenu que faute de tir cadré des deux côtés jusqu'à la `44e`.
-- **Pourquoi le final tient malgré le retard** : mené, Dortmund a poussé à domicile comme annoncé par la `Piste 19` — `Guirassy` à la `63e` puis l'entrant `Beier` à `90+5'` — pendant que l'Inter, annoncé capable de fermer à cinq devant un score acquis (`Piste 16`), a perdu ses trois grosses occasions de `2e` MT.
+- **Pourquoi le final tient malgré le retard** : mené, Dortmund a poussé à domicile comme annoncé par la `Piste 19` — `Guirassy` sur penalty à la `63e` — faute non décrite, part non tranchée — puis l'entrant `Beier` en jeu courant à `90+5'` — pendant que l'Inter, annoncé capable de fermer à cinq devant un score acquis (`Piste 16`), a perdu ses trois grosses occasions de `2e` MT.
 
 ### 3.4 Hasard ou lisible avant le match ?
 

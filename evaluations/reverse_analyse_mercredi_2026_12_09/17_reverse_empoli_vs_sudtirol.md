@@ -13,7 +13,7 @@
 | :--- | :--- | :--- | :---: |
 | Score à la pause | `0 - 0` (TL;DR) ; variante du corps de fiche (section Verrou 2) : `0 - 1` | `0 - 0` | Réussite sur le TL;DR |
 | Score final | `1 - 2` (variantes `1 - 1`, `2 - 2`, `0 - 1`) | `0 - 2` | Raté |
-| `MT / Fin` | `X / V2` (dans les deux variantes) | `X / V2` | Réussite |
+| `MT / Fin` | `X / V2` (TL;DR ; la variante du corps `0 - 1` / `1 - 2` donne `V2 / V2`) | `X / V2` | Réussite |
 | `1re MT / 2e MT` séparées | `X / X` déclarée dans le TL;DR ; variante cohérente avec le couple TL;DR `0 - 0` / `1 - 2` : `X / V2` ; variante cohérente avec le couple du corps `0 - 1` / `1 - 2` : `X / X` | `X / V2` | Réussite sur la variante cohérente avec le TL;DR, raté sur la déclaration `X / X` |
 | **Prédiction principale : plus de `1,5` buts dans le match** | Note B `7,3 / 10` | `2` buts au total, tous du Südtirol après le repos | **RÉUSSITE** |
 
@@ -39,7 +39,7 @@
 ### 3.2 Ce qui a tenu
 
 - **L'événement « plus de `1,5` buts »** : les deux buts sud-tiroliens après le repos portent seuls le total à `2`, exactement sur le profil annoncé (« Südtirol marque `7` de ses `9` buts extérieurs après le repos », `Piste 13`).
-- **Le `0 - 0` à la pause du TL;DR** et le `MT / Fin` `X / V2` (les deux variantes de la fiche donnaient la même issue `X / V2`) se réalisent.
+- **Le `0 - 0` à la pause du TL;DR** et le `MT / Fin` `X / V2` du TL;DR se réalisent (la variante du corps, `0 - 1` / `1 - 2`, donnait `V2 / V2`).
 - **Le déficit du gardien empolais** : `Seghetti` (`-2,35` annoncé) concède `2` buts sur `1,57` cadré adverse en seconde période, dont les deux frappes de Mixtur.
 
 ### 3.3 Pourquoi `0 - 2` et pas `1 - 2`

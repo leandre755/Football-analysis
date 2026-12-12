@@ -42,10 +42,12 @@
 
 - `Piste 29` : `9` matchs · événements `7` réussites / `1` échecs
 - `Piste 34` : `6` matchs · événements `4` réussites / `1` échecs
+- `Piste 24` : `4` matchs · événements `3` réussites / `0` échecs
 - `Piste 13` : `4` matchs · événements `3` réussites / `0` échecs
-- `Piste 24` : `3` matchs · événements `3` réussites / `0` échecs
 - `Piste 21a` : `1` matchs · événements `1` réussites / `0` échecs
 - `Piste 11` : `1` matchs · événements `1` réussites / `0` échecs
+- `Piste 12` : `1` matchs · événements `1` réussites / `0` échecs
+- `Piste 19` : `1` matchs · événements `1` réussites / `0` échecs
 - `Piste 16` : `1` matchs · événements `0` réussites / `1` échecs
 - `Piste 25` : `1` matchs · événements `1` réussites / `0` échecs
 - `Piste 5` : `1` matchs · événements `0` réussites / `1` échecs

@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 0` vs réel `2 - 3`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `7` D Junior Kroupi (Goal) ; `17` E Christophe Kabongo (Goal) ; `40` D Amine Adli (Goal) ; `46` E Filip Prebsl (Goal) ; `66` E Tobiás Paliscák (Goal)
+- **Buts** : `7` D Junior Kroupi (Goal, situation FromCorner) ; `17` E Christophe Kabongo (Goal, situation RegularPlay) ; `40` D Amine Adli (Goal, situation RegularPlay) ; `46` E Filip Prebsl (Goal, situation RegularPlay) ; `66` E Tobiás Paliscák (Goal, situation RegularPlay)
 - **Cartons** : `85` D Amine Adli (Yellow) ; `86` E Florian Wiegele (Yellow) ; `87` E Sampson Dweh (Yellow)
 - **Remplacements** : `46` D Adam Smith -> Adrien Truffert ; `58` E Prince Adu -> Matěj Vydra ; `63` D Harold William -> James Hill ; `63` D Junior Kroupi -> Justin Kluivert ; `73` D Álvaro Rodríguez -> Evanilson ; `74` D Lewis Cook -> Alex Scott ; `74` E Tobiás Paliscák -> Jan Paluska ; `82` E Amar Memić -> Cheick Souaré ; `82` E Christophe Kabongo -> Denis Višinský
 

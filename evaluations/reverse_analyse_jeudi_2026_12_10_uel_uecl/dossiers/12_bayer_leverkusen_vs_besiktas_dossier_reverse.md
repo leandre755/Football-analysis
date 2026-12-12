@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `4 - 0`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `18` D Afonso Moreira (Goal) ; `55` D Christian Kofane (Goal) ; `86` D Jarell Quansah (Goal) ; `90 + 1` D Jarell Quansah (Goal)
+- **Buts** : `18` D Afonso Moreira (Goal, situation RegularPlay) ; `55` D Christian Kofane (Goal, situation RegularPlay) ; `86` D Jarell Quansah (Goal, situation FromCorner) ; `90 + 1` D Jarell Quansah (Goal, situation SetPiece)
 - **Cartons** : `40` E Fabio Miretti (Yellow) ; `40` D Aleix García (Yellow) ; `71` D Loïc Badé (Yellow)
 - **Remplacements** : `27` E Leandro Trossard -> İlhan Fakılı ; `46` D Guéla Doué -> Jarell Quansah ; `46` D Patrik Schick -> Christian Kofane ; `65` E Fabio Miretti -> Junior Olaïtan ; `65` E Taylan Bulut -> Yasin Özcan ; `65` E Ernest Poku -> Václav Černý ; `74` D Nathan Tella -> Jonas Hofmann ; `74` D Ibrahim Maza -> Malik Tillman ; `79` E Orkun Kökçü -> Semih Kiliçsoy ; `84` D Afonso Moreira -> Montrell Culbreath
 

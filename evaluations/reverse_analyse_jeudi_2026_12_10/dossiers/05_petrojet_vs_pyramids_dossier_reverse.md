@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 2` vs réel `0 - 2`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `6` E Mostafa Fathi (Goal) ; `45 + 1` E Youssef Obama (Goal)
+- **Buts** : `6` E Mostafa Fathi (Goal, situation ThrowInSetPiece) ; `45 + 1` E Youssef Obama (Goal, situation RegularPlay)
 - **Cartons** : `12` D Youssef Abdel-Tawab (Yellow) ; `18` E Youssef Obama (Yellow) ; `53` E Eyad El Askalany (Yellow)
 - **Remplacements** : `41` E Zalaka -> Mostafa Zico ; `46` D Youssef Abdel-Tawab -> Godwin Chika ; `46` D Mohamed Okasha -> Abdelrahman Ramadan ; `46` D Omar Diyaa -> Ahmed Yassin ; `57` E Youssef Obama -> Ahmed Abdelkader ; `57` E Mostafa Fathi -> Otta ; `57` E Ahmed Fawzi -> Nasser Maher ; `72` D Abubakar Liadi -> Samir Mohamed ; `74` E Odeh Fakhoury -> Mohamed El Gabbas ; `79` D Mohamed Ibrahim Dodo -> Mostafa El Gamal
 

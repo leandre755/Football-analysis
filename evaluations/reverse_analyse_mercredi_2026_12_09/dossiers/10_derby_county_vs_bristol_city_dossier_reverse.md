@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 2` vs réel `3 - 0`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `19` D Oscar Fraulo (Goal) ; `64` D Bobby Clark (Goal) ; `88` D Sammie Szmodics (Goal)
+- **Buts** : `19` D Oscar Fraulo (Goal, situation RegularPlay) ; `64` D Bobby Clark (Goal, situation RegularPlay) ; `88` D Sammie Szmodics (Goal, situation FastBreak)
 - **Cartons** : `42` E Noah Eile (Yellow) ; `90 + 2` D Eiran Cashin (Yellow)
 - **Remplacements** : `61` E Elijah Adebayo -> Sam Bell ; `61` E Gibson Yah -> Brian De Keersmaecker ; `65` D Patrick Agyemang -> Rhian Brewster ; `70` E Rob Dickie -> Jed Wallace ; `71` E Scott Twine -> Sam Greenwood ; `73` D Carlton Morris -> Sammie Szmodics ; `85` D Bobby Clark -> Lars-Jørgen Salvesen ; `85` D Ryan Hedges -> Eiran Cashin ; `85` E George Tanner -> Yu Hirakawa
 

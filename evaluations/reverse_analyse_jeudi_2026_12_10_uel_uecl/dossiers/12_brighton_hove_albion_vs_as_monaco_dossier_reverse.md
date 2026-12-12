@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `2 - 2`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `6` D Ibrahim Osman (Goal) ; `54` D Yasin Ayari (Goal) ; `73` E Edan Diop (Goal) ; `75` E Edan Diop (Goal)
+- **Buts** : `6` D Ibrahim Osman (Goal, situation RegularPlay) ; `54` D Yasin Ayari (Goal, situation RegularPlay) ; `73` E Edan Diop (Goal, situation RegularPlay) ; `75` E Edan Diop (Goal, situation RegularPlay)
 - **Cartons** : `67` D Olivier Boscagli (Yellow) ; `90 + 4` E Mamadou Coulibaly (Yellow)
 - **Remplacements** : `52` E Anis Soubeir -> Takumi Minamino ; `63` D Luka Vušković -> Pascal Struijk ; `63` D Pascal Groß -> Jaouen Hadjam ; `64` E Eric Dier -> Sadibou Sané ; `64` E Matthis Abline -> Edan Diop ; `64` E Lamine Camara -> Mamadou Coulibaly ; `75` D Georginio Rutter -> Charalampos Kostoulas ; `75` D Ibrahim Osman -> Diego Gómez ; `80` D Olivier Boscagli -> Maxim De Cuyper
 

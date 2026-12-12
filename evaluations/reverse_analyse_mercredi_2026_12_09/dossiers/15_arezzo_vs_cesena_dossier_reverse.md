@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 2` vs réel `2 - 1`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `29` E Matteo Guidi (Goal) ; `35` D Leonardo Mancuso (Goal) ; `89` D Marco Olivieri (Goal)
+- **Buts** : `29` E Matteo Guidi (Goal, situation RegularPlay) ; `35` D Leonardo Mancuso (Goal, Penalty, situation Penalty) ; `89` D Marco Olivieri (Goal, situation RegularPlay)
 - **Cartons** : `45 + 1` E Jacopo Gelli (Yellow) ; `66` E Marco Dalla Vecchia (Yellow) ; `84` D Shaka Mawuli (Yellow) ; `85` D Andrea Cagnano (Yellow)
 - **Remplacements** : `46` E Mark Natta -> Vittorio Magni ; `46` D Samuele Righetti -> Julián Illanes ; `57` E Xavello Druiventak -> Luca D'Andrea ; `57` E Matteo Francesconi -> Marco Dalla Vecchia ; `57` E Antonio Fiori -> Maat Caprini ; `65` D Emiliano Pattarello -> Camillo Tavernelli ; `66` D Alberto Cerri -> Pietro Cianci ; `78` D Mattia Viviani -> Shaka Mawuli ; `80` E Cristian Shpendi -> Alessandro Debenedetti ; `83` D Leonardo Mancuso -> Marco Olivieri
 

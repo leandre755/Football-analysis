@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `1 - 1`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `5` E Dereck Moncada (Goal) ; `10` D Andreas Cornelius (Goal)
+- **Buts** : `5` E Dereck Moncada (Goal, situation RegularPlay) ; `10` D Andreas Cornelius (Goal, situation RegularPlay)
 - **Cartons** : `34` E Yanis Cimignani (Yellow)
 - **Remplacements** : `14` D Andreas Cornelius -> Viktor Daðason (sorti sur blessure) ; `61` D William Clem -> Alex Král ; `61` D Rodrigo Huescas -> Birger Meling ; `61` E Beckham Castro -> Renato Steffen ; `76` D Thapelo Maseko -> Maher Carrizo ; `76` D Viktor Daðason -> Geovanni Vianney ; `76` E Dereck Moncada -> Albian Ajeti ; `86` E Daniel Dos Santos -> Elias Pihlström ; `86` E Yanis Cimignani -> Ahmed Kendouci ; `86` E Martim Marques -> Behruzjon Karimov
 

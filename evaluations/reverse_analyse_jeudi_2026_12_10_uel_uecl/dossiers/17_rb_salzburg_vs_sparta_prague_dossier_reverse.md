@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `1 - 0`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `43` D Nikolas Veratschnig (Goal)
+- **Buts** : `43` D Nikolas Veratschnig (Goal, situation RegularPlay)
 - **Cartons** : `20` E Tobias Guddal (Yellow) ; `74` E Matěj Ryneš (Yellow) ; `82` E Adam Karabec (Yellow) ; `87` D Bartosz Mazurek (Yellow)
 - **Remplacements** : `34` D Leandro Morgalla -> Nikolas Veratschnig ; `46` D Yorbe Vertessen -> Abubakr Barry ; `57` E Andy Irving -> Adam Karabec ; `57` E Matěj Jurásek -> Josimar Alcócer ; `57` E Tobias Guddal -> Matěj Ryneš ; `73` E Ki-Jana Hoever -> Pavel Kaderábek ; `75` D Karim Konaté -> Enrique Aguilar ; `84` E Jaroslav Zelený -> Matyás Vojta ; `85` D Edmund Baidoo -> Aboubacar Camara
 

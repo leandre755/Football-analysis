@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `2 - 2`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `3` D Joel Pohjanpalo (Goal) ; `14` E Adin Ličina (Goal) ; `64` D Dennis Tørset Johnsen (Goal) ; `86` E Tommaso Berti (Goal)
+- **Buts** : `3` D Joel Pohjanpalo (Goal, situation RegularPlay) ; `14` E Adin Ličina (Goal, situation RegularPlay) ; `64` D Dennis Tørset Johnsen (Goal, situation FastBreak) ; `86` E Tommaso Berti (Goal, situation RegularPlay)
 - **Cartons** : `14` E Fabio Pecchia (Yellow) ; `29` D Giangiacomo Magnani (Yellow) ; `58` D Filippo Ranocchia (Yellow) ; `75` E Jari Vandeputte (Yellow) ; `89` E Tommaso Barbieri (Yellow)
 - **Remplacements** : `62` D Hernani -> Antonio Palumbo ; `62` D Filippo Ranocchia -> Claudio Gomes ; `68` E Manuel De Luca -> Marco Nasti ; `68` E Adin Ličina -> Simone Lottici Tessadri ; `68` E Adrian Lickūnas -> Jari Vandeputte ; `68` D Mattia Perin -> Mattia Fortin (sorti sur blessure) ; `77` E Simone Pontisso -> Fabio Gerli ; `83` D Joel Pohjanpalo -> Alessandro Gabrielloni ; `83` D Dennis Tørset Johnsen -> Pietro Ceccaroni ; `90` E Federico Bonazzoli -> Gabriel Herzuah
 

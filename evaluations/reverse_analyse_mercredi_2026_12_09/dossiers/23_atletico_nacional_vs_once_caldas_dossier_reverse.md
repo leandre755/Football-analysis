@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 0` vs réel `2 - 2`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `52` E Dayro Moreno (Goal) ; `57` D Andrés Román (Goal) ; `73` E Michael Barrios (Goal) ; `90 + 4` D James Rodríguez (Goal)
+- **Buts** : `52` E Dayro Moreno (Goal, situation RegularPlay) ; `57` D Andrés Román (Goal, situation RegularPlay) ; `73` E Michael Barrios (Goal, situation RegularPlay) ; `90 + 4` D James Rodríguez (Goal, situation FromCorner)
 - **Cartons** : `34` E Andrés Correa (Yellow) ; `79` E Jaime Alvarado (Yellow) ; `90` E Juan Castaño (Yellow) ; `90` D Neider Parra (Yellow)
 - **Remplacements** : `46` D William Tesillo -> Andrés Reyes ; `56` D Marlos Moreno -> José Escorcia ; `67` E Pipe Gómez -> Helieyker Guzman ; `67` E Andrés Roa -> Mateo Zuleta ; `74` D Andrés Sarmiento -> Samuel Velásquez ; `74` D Emanuel Benitez -> Yeicar Perlaza ; `74` E Michael Barrios -> Jorman Beltrán ; `74` E Jader Quiñónes -> Juan Patiño ; `84` D César Haydar -> Kevin Parra ; `90 + 1` E Jaime Alvarado -> Andrés Colorado
 

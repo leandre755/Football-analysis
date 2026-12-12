@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 2` vs réel `4 - 0`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `20` D Florian Thauvin (Goal) ; `34` D Franjo Ivanović (Goal) ; `61` D Andrija Bulatović (Goal) ; `69` D Florian Thauvin (Goal)
+- **Buts** : `20` D Florian Thauvin (Goal, situation RegularPlay) ; `34` D Franjo Ivanović (Goal, Header, situation RegularPlay) ; `61` D Andrija Bulatović (Goal, situation RegularPlay) ; `69` D Florian Thauvin (Goal)
 - **Cartons** : `39` E Odin Lurås Bjørtuft (Yellow)
 - **Remplacements** : `64` E Sondre Auklend -> Joshua Kitolano ; `64` E Jens Petter Hauge -> Isak Dybvik Määttä ; `64` E Ola Brynhildsen -> Andreas Helmersen ; `66` D Andrija Bulatović -> Amadou Haidara ; `66` D Franjo Ivanović -> Abdallah Sima ; `66` D Jean-Clair Todibo -> Kyllian Antonio ; `77` D Saud Abdulhamid -> Ruben Aguilar ; `79` E Fredrik André Bjørkan -> Joel Mvuka ; `79` E Sondre Brunstad Fet -> Ulrik Saltnes ; `88` D Florian Thauvin -> Jonathan Gradit
 

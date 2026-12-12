@@ -45,7 +45,7 @@
 
 ### 3.3 Pourquoi Modern n'a pas marqué et pourquoi `0 - 0`
 
-- **Création sans grosses occasions** : Modern produit `1,31` but attendu en `14` tirs, mais `0` grosse occasion. Ce volume-là ne se convertit pas tout seul : les tirs sont pris de loin ou sous pression, et le seul finisseur en surrégime, `Mamdouh` (`5` buts pour `3,41` attendus avant le match), sort à la `76e` sans cadrer décisivement. Traduire `1,31` attendu en but sans regarder la qualité des situations était l'erreur centrale.
+- **Création sans grosses occasions** : Modern produit `1,31` but attendu en `14` tirs, mais `0` grosse occasion. Ce volume-là ne se convertit pas tout seul : les tirs ne produisent aucune grosse occasion au dossier — le brut ne donne ni distance ni pression pour ces tirs — et le seul finisseur en surrégime, `Mamdouh` (`5` buts pour `3,41` attendus avant le match), sort à la `76e` sans cadrer décisivement. Traduire `1,31` attendu en but sans regarder la qualité des situations était l'erreur centrale.
 - **Le moteur « `Mamdouh` en surrégime » s'est retourné** : la fiche écrivait elle-même que ce surrégime « s'arrête probablement », puis en faisait le plancher du but local. Un finisseur au-dessus de son attendu pendant `9` matchs n'est pas un mécanisme : c'est une déviation appelée à retomber, et elle est retombée au pire soir, sans relais — `Ali Fawzi`, annoncé en déficit (`-0,9`), ne crée pas non plus la différence.
 - **Le gardien en déficit a fait sa soirée** : `Shaaban` cumulait `-1,92` buts évités sur `5` matchs ; il garde sa cage sur `5` tirs cadrés (`1,14` attendu sur cadrés), soit une soirée au-dessus de sa moyenne. C'est le pendant de la **Cause n°5** : un gardien jugé sur un déficit récent fait un grand soir, et la fiche n'avait aucun frein écrit à ce scénario.
 - **El Qanah n'a rien produit de cadré** : `13` tirs, `0` cadré, `0,85` attendu dont `0,00` sur cadrés. Le but extérieur annoncé (`Abou Sena`, contres) n'a jamais existé — mais Modern n'a pas su en profiter pour ouvrir le score, ce qui laisse le `0 - 0` comme résultat d'une double stérilité.
@@ -57,7 +57,7 @@
 
 ## 4. Ce que la note aurait dû dire
 
-La Note B `7,4 / 10` partait de « Modern marque dans `3` de ses `4` réceptions, El Qanah encaisse dans `4` de ses `5` déplacements » (`7,8` de départ), puis retranchait `0,4`. Le départ ignorait que les deux derniers matchs de Modern étaient deux `0` but, et que son finisseur vivait au-dessus de son attendu. Une lecture honnête plaçait la note vers `6,0`–`6,5`, avec le `0 - 0` — déjà arrivé deux fois dans les séries des deux équipes — comme variante de tête et non comme absence du bas de page : la fiche écrivait « Pas de `0 - 0` », alors même que Modern venait de faire `0 - 0` à Tala'ea.
+La Note B `7,4 / 10` partait de « Modern marque dans `3` de ses `4` réceptions, El Qanah encaisse dans `4` de ses `5` déplacements » (`7,8` de départ), puis retranchait `0,4`. Le départ ignorait que les deux derniers matchs de Modern étaient deux `0` but, et que son finisseur vivait au-dessus de son attendu. Une lecture honnête plaçait la note vers `6,0`–`6,5`, avec le `0 - 0` — déjà arrivé deux fois dans les séries des deux équipes — comme variante de tête et non comme absence du bas de page : la fiche ne retenait aucun `0 - 0` final dans ses variantes — ses deux planchers de buts étant à `1` —, alors même que Modern venait de faire `0 - 0` à Tala'ea.
 
 ## 5. Leçon
 

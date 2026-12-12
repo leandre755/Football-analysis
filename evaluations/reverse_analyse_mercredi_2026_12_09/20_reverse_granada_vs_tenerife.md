@@ -25,7 +25,7 @@
 
 ## 2. Composition et lecture d'entraîneur
 
-- **Granada (`José Pacheta`, `4-4-2` réel, `4-3-3` annoncé)** : `Flores` ; `Sergio López`, `Gimber`, `Dembele`, `Pablo Jimenez` ; `Mario Jiménez`, `Alcaraz`, `Dylan Rodriguez`, `José Arnáiz` ; `Pascual`, `Alejandro Marqués`. Écarts majeurs avec le onze attendu : `Gerard Gumbau`, le métronome annoncé, est sur le banc et n'entre qu'à la `57e` ; `Bamba` est remplaçant inutilisé ; `Hormigo`, `Juanjo`, `Lama`, `Diallo`, `Alemañ`, `Rodriguez` et `Rodelas` attendus titulaires sont remplaçants ou absents du onze. `Jorge Pascual` débute bien, mais sort à la `57e` pour `Sergio Rodelas`. Autres entrées : `Mario Jiménez` remplacé par `Pedro Alemañ` (`57e`), `Rubén Alcaraz` par `Chinaza Onouha` (`75e`), `Pablo Jimenez` par `Diego Hormigo` (`85e`, sorti sur blessure).
+- **Granada (`José Pacheta`, `4-4-2` réel, `4-3-3` annoncé)** : `Flores` ; `Sergio López`, `Gimber`, `Dembele`, `Pablo Jimenez` ; `Mario Jiménez`, `Alcaraz`, `Dylan Rodriguez`, `José Arnáiz` ; `Pascual`, `Alejandro Marqués`. Écarts majeurs avec le onze attendu : `Gerard Gumbau`, le métronome annoncé, est sur le banc et n'entre qu'à la `57e` ; `Bamba` est remplaçant inutilisé ; `Hormigo`, `Juanjo`, `Lama`, `Diallo`, `Alemañ` et `Rodelas` attendus titulaires sont remplaçants ou absents du onze. `Jorge Pascual` débute bien, mais sort à la `57e` pour `Sergio Rodelas`. Autres entrées : `Mario Jiménez` remplacé par `Pedro Alemañ` (`57e`), `Rubén Alcaraz` par `Chinaza Onouha` (`75e`), `Pablo Jimenez` par `Diego Hormigo` (`85e`, sorti sur blessure).
 - **Tenerife (`Álvaro Cervera`, `3-4-2-1` réel, `4-4-2` annoncé)** : `Dani Martín` ; `Moreno`, `Landázuri`, `David Rodríguez` ; `César Álvarez`, `Juanjo`, `Krdžalić`, `Jureškin` ; `Gerard Valentín`, `Nacho Gil` ; `Ranos`. Les deux contradictions du pack se résolvent : `Enric Gallego` ne figure ni dans le onze ni dans le banc lu, `Juanjo` débute bien et sort à la `69e` pour `Fabricio`, qui marque à la `86e`. `Krdžalić`, buteur à la `10e`, sort à la `76e` pour `Mauro Pittón`. Entrées aussi : `Christian Gomis` pour `Ranos` (`46e`), `Jesús Álvarez` pour `Nacho Gil` (`69e`), `Noel López` pour `Gerard Valentín` (`85e`).
 - **Lecture** : la fiche conditionnait elle-même son événement — « si `Pascual` ou `Gumbau` ne débute pas, l'événement tombe (`-0,3`) ». La condition s'est réalisée pour `Gumbau`, le créateur principal annoncé, laissé sur le banc jusqu'à la `57e`, dans un Granada passé en `4-4-2` sans lui. Cette bascule n'a pas été répercutée sur le score central maintenu.
 
@@ -33,9 +33,9 @@
 
 ### 3.1 Comment le match s'est réellement joué
 
-1. **Tenerife frappe dès la `10e`** : sur sa première grosse occasion du match, `Krdžalić` marque. Granada tire `10` fois avant la pause pour `0,39` but attendu et `0,06` sur cadrés : le volume local est stérile dès la première période, exactement comme le `0,14` créé à Gijón que la fiche avait noté en réserve.
+1. **Tenerife frappe dès la `10e`** : `Krdžalić` marque sur un tir de `0,093` attendu au brut, qui n'est pas la grosse occasion convertie de la période : la première grosse occasion ténérifienne est le tir sauvé de `Juanjo` à la `5e` (`0,372` attendu), et le dossier compte `1` grosse occasion manquée ténérifienne en `1re` MT, aucune convertie sur la période. Granada tire `10` fois avant la pause pour `0,39` but attendu et `0,06` sur cadrés : le volume local est stérile dès la première période, exactement comme le `0,14` créé à Gijón que la fiche avait noté en réserve.
 2. **Granada pousse après le repos sans convertir** : possession `70 %`, `10` tirs supplémentaires, `3` grosses occasions — toutes manquées. `Pascual` sort à la `57e`, `Gumbau` entre à la `57e` sans débloquer l'attaque.
-3. **Tenerife tue le match en contre** : `Fabricio`, entré à la `69e`, marque à la `86e` alors que Granada est tout devant. Tenerife finit avec plus de buts attendus (`2,11`) que Granada (`1,50`) malgré `31 %` de possession.
+3. **Tenerife tue le match en fin de rencontre** : `Fabricio`, entré à la `69e`, marque à la `86e` sur un tir classé en jeu courant au brut (`RegularPlay`), alors que Granada est tout devant ; aucun contre n'est décrit au dossier. Tenerife finit avec plus de buts attendus (`2,11`) que Granada (`1,50`) malgré `31 %` de possession.
 
 ### 3.2 Ce qui a tenu
 
@@ -58,7 +58,7 @@
 
 ## 4. Ce que la note aurait dû dire
 
-La Note B `7,9 / 10` partait de « Granada a marqué dans ses `7` réceptions, Tenerife a encaissé dans ses `7` déplacements » (`100 %` des deux côtés), puis retranchait `0,5` pour arriver à `7,9`. Le départ traitait deux habitudes parfaites comme des mécanismes, alors que la fiche savait que l'une tenait à un gardien hors norme (`Flores` +`4,92`, qui ne marque pas de buts) et que l'autre décrivait un Tenerife en `4-4-2` dont deux titulaires étaient contradictoires. Avec `Gumbau`, le créateur du circuit annoncé, sur le banc et un système différent, la note aurait dû tomber vers `6,5`–`7,0` et le score central aurait dû intégrer le `0,14` de Gijón comme scénario réel, pas comme réserve en bas de page.
+La Note B `7,9 / 10` partait de « Granada a marqué dans ses `7` réceptions, Tenerife a encaissé dans ses `7` déplacements » (`100 %` des deux côtés), puis retranchait `0,5` pour arriver à `7,9`. Le départ traitait deux habitudes parfaites comme des mécanismes, alors que la fiche savait que le bilan défensif granadin tenait aussi à un gardien hors norme (`Flores` `+4,92`), ce qui explique les buts que Granada n'a pas concédés, pas ceux qu'elle a marqués dans ses `7` réceptions, et que l'autre habitude décrivait un Tenerife en `4-4-2` dont deux titulaires étaient contradictoires. Avec `Gumbau`, le créateur du circuit annoncé, sur le banc et un système différent, la note aurait dû tomber vers `6,5`–`7,0` et le score central aurait dû intégrer le `0,14` de Gijón comme scénario réel, pas comme réserve en bas de page.
 
 ## 5. Leçon
 

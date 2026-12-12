@@ -77,7 +77,7 @@ Une série parfaite à `1` but exactement (`7/7` déplacements) n'interdit pas l
 | Piste 21b | À affiner | `Cheddira` en surchauffe (`+1,6`) ne marque pas malgré `2` grosses occasions avelliniennes en seconde période ; `Mosquera` (`+0,9`) ne marque pas non plus, le but vient de `Mulattieri`. |
 | Piste 24 | Trompeur | Le mécanisme du `0 - 0` à la pause retenu en scénario central (`33 %` ajusté) est démenti par le but à `45+1'`. |
 | Piste 29 | Trompeur | Le régime « verrou frais » avellinien et l'entame fermée annoncés ne se vérifient pas : Verona mène à la pause. |
-| Piste 31 | À affiner | `Perilli` faible sur les centres annoncé ne concède rien dans les airs sur ce match (`0` but, `4` tirs cadrés adverses) ; `Martinelli` tient plutôt bien (`1` but sur `2,03` cadré). |
+| Piste 31 | À affiner | `Perilli` faible sur les centres annoncé ne concède aucun but sur ce match (`0` but, `4` tirs cadrés adverses) ; le dossier ne contient aucune donnée aérienne ou de centres permettant de dire ce qu'il a concédé dans les airs ; `Martinelli` tient plutôt bien (`1` but sur `2,03` cadré). |
 
 - **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : Ligne 3 (cloison vérifiée) ; pistes 2, 5, 6, 7, 8, 11, 12, 14, 16, 17, 18, 20, 21a, 22, 23, 30, 32, 33, 34 et 36 (sans annonce chiffrée vérifiable ce soir-là, ou simple observation).
 - **Pistes 25 et 35** : voir la section `2`.

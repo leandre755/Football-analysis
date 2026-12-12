@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `3 - 1`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `24` D Daniel Adjessa (Goal) ; `59` D Motiejus Burba (Goal, csc) ; `66` E Gabriel Debeljuh (Goal) ; `90 + 4` D Geralb Smajli (Goal)
+- **Buts** : `24` D Daniel Adjessa (Goal) ; `59` D Motiejus Burba (Goal, Own goal, situation RegularPlay, csc) ; `66` E Gabriel Debeljuh (Goal, situation FromCorner) ; `90 + 4` D Geralb Smajli (Goal, situation FastBreak)
 - **Cartons** : `8` E Lirim Kastrati (Red) ; `30` D Altin Kryeziu (Yellow) ; `45` E Aldayr Hernández (Yellow) ; `57` D Daniel Adjessa (Yellow) ; `64` E Anthony Kalik (Yellow) ; `64` D Guillem Jaime (Yellow)
 - **Remplacements** : `62` D Ildi Gruda -> Karim Loukili ; `65` E Motiejus Burba -> Marko Konatar ; `78` E Gabriel Debeljuh -> Renan ; `78` E Yukiyoshi Karashima -> Ivan Fiolić ; `78` D Altin Kryeziu -> Ledio Beqja ; `78` D Fernando Medeiros -> Ibrahim Diabaté ; `85` E Nosa Iyobosa Edokpolor -> Anton Tolordava ; `85` E Vykintas Slivka -> Vejas Pocius ; `89` D Daniel Adjessa -> Zamiq Əliyev ; `90` D Guillem Jaime -> Geralb Smajli
 

@@ -34,7 +34,7 @@
 ### 3.1 Comment le match s'est réellement joué
 
 1. **Une première mi-temps stérile des deux côtés** : `5` tirs au total, `0,41` but attendu cumulé, une seule grosse occasion visiteuse manquée. Abha ne cadre aucun tir (`0,00` attendu cadré) ; le scénario principal `0 - 1` MT repose sur un visiteur qui « fait mal avant le repos » — il ne produit que `0,33` but attendu et rate son occasion.
-2. **Une seconde période ouverte par les entrants et les titulaires restants** : Abha marque à la `70e` par `Batshuayi` (l'un des `2` tirs cadrés locaux de la période), puis Al Kholood égalise à la `87e` par `Domingues`. Les deux équipes ont leur grosse occasion manquée dans le jeu (`1` de chaque côté).
+2. **Une seconde période ouverte par les entrants et les titulaires restants** : Abha marque à la `70e` par `Batshuayi` (l'un des `2` tirs cadrés locaux de la période), puis Al Kholood égalise à la `87e` par `Domingues`. En seconde période, seule l'occasion manquée locale compte dans cette période (`1` côté Abha, `0` côté visiteur au dossier par mi-temps) ; l'occasion manquée visiteuse date de la `1re` MT (point 1 ci-dessus), le total de match étant de `1` de chaque côté.
 3. **Une fin de match de corners visiteur** : `1 - 7` aux corners après la pause, `71 %` de possession visiteuse — le visiteur pousse après l'ouverture locale mais ne convertit qu'une fois.
 
 ### 3.2 Ce qui a tenu
@@ -51,7 +51,7 @@
 
 ### 3.4 Hasard ou lisible avant le match ?
 
-- **Lisible** : les deux buts après la pause (mécanismes temporels des deux équipes écrits en Piste 13), l'absence de cage inviolée des deux côtés, la finition de `Domingues`.
+- **Lisible partiellement** : les deux buts après la pause dans un match fermé `0 - 0` jusqu'à la `70e` ; le volet Abha de la Piste 13 se voit (aucun but avant la pause, but à la `70e`), mais le volet Al Kholood s'inverse — son régime extérieur écrit avant match la fait marquer davantage avant la pause (`5` contre `3`), or elle marque à la `87e`, après le repos ; l'absence de cage inviolée des deux côtés et la finition de `Domingues` se vérifient.
 - **Lisible mais hiérarchisé à l'envers** : le `0 - 0` MT et le `1 - 1` final étaient les variantes exactes ; le scénario principal comptait sur une entame visiteuse et un second but visiteur que les propres Lignes 5 et 1 de la fiche rendaient fragiles.
 - **Hasard** : les minutes `70e` et `87e`. À `0 - 0` jusqu'à la `70e`, un seul des deux camps pouvait encore ouvrir le score ; l'événement « les deux marquent » a tenu à deux exécutions tardives de deux finisseurs titulaires — le mécanisme était écrit, les minutes non.
 
@@ -73,7 +73,7 @@ Quand les deux mécanismes temporels écrivent « aucun but local avant la pause
 | Ligne 6 | À affiner | `Fekir` débute au lieu d'entrer, `Camara` est absent de la feuille : le noyau visiteur annoncé est entamé, celui d'Abha plus offensif que prévu. |
 | Ligne 7 | Trompeur | L'avantage local aux corners (`5,52 - 4,60` attendus) s'inverse : `3 - 8` pour le visiteur, dont `1 - 7` après la pause. |
 | Piste 11 / 12 | À affiner | Voir §3.3 : Abha crée moins que les volumes annoncés (`0,87` attendu au total, `0,08` avant la pause) et ne marque qu'à la `70e` par `Batshuayi` — « plus de chances que de buts » côté local se vérifie tardivement et à bas volume, pas au niveau de création écrit avant le match. |
-| Piste 13 | Juste | Abha `0` but avant la pause pour la `9e` fois de suite dans la fenêtre lue, but à la `70e` ; Al Kholood marque après le repos comme dans son régime extérieur. |
+| Piste 13 | À affiner | Abha `0` but avant la pause pour la `9e` fois de suite dans la fenêtre lue, but à la `70e` : le volet Abha se vérifie ; Al Kholood marque après le repos (`87e`) alors que son régime extérieur écrit avant match la fait marquer davantage avant la pause (`5` contre `3`) — volet inversé, d'où « À affiner » et non « Juste ». |
 | Piste 19 | À affiner | Abha n'a jamais été menée (`0 - 0` puis `1 - 0` à la `70e`) : seul le « rouleau compresseur tardif » visiteur, égalisation à la `87e`, s'est réalisé. |
 | Piste 21b | À affiner | `Domingues` marque sur son volume titulaire comme prévu ; `Batshuayi` sort de son déficit (`0` but avant le match) en marquant à la `70e`. |
 | Piste 25 | Juste | Voir §2 : premier changement visiteur à la `66e` (`Essomba`), proche des `64e` annoncées pour `Buckingham` ; la gestion tardive se confirme, sans que cet entrant marque — l'égalisation vient de `Domingues`, titulaire resté sur le terrain, à la `87e`. |

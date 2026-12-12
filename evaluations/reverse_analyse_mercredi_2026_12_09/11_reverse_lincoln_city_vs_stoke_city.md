@@ -19,8 +19,8 @@
 
 `V1` : l'équipe à domicile devant ; `X` : égalité ; `V2` : l'équipe visiteuse devant.
 
-- **Buts** : `24'` Reeco Hackett (Lincoln) ; `44'` Freddie Draper (Lincoln).
-- **Occasions (domicile - extérieur)** : buts attendus `1,21 - 0,58` (`1re` MT `0,47 - 0,30`, `2e` MT `0,74 - 0,28`), tirs `15 - 12` dont cadrés `8 - 3`, grosses occasions `3 - 0`, ballons touchés dans la surface adverse `22 - 13`, possession `35 % - 65 %`. Création : Stoke a eu le ballon (`65 %`) mais n'a produit aucune grosse occasion sur tout le match (`0,19` but attendu cadré) ; Lincoln, avec `35 %` de possession, a produit `3` grosses occasions et `8` tirs cadrés. Conversion : Lincoln a converti deux de ses trois grosses occasions avant la pause (`Hackett`, `Draper`) ; Stoke n'a converti aucune de ses rares situations, dont `0` grosse occasion.
+- **Buts** : `24'` Reeco Hackett (Lincoln, situation `ThrowInSetPiece` au brut) ; `44'` Freddie Draper (Lincoln, situation `SetPiece` au brut).
+- **Occasions (domicile - extérieur)** : buts attendus `1,21 - 0,58` (`1re` MT `0,47 - 0,30`, `2e` MT `0,74 - 0,28`), tirs `15 - 12` dont cadrés `8 - 3`, grosses occasions `3 - 0`, ballons touchés dans la surface adverse `22 - 13`, possession `35 % - 65 %`. Création : Stoke a eu le ballon (`65 %`) mais n'a produit aucune grosse occasion sur tout le match (`0,19` but attendu cadré) ; Lincoln, avec `35 %` de possession, a produit `3` grosses occasions et `8` tirs cadrés. Conversion : avant la pause, Lincoln compte `2` grosses occasions dont `1` manquée, donc `1` seule convertie au compteur des grosses occasions sur la période — et `1` seule sur ses `3` grosses occasions du match (`2` manquées) ; ses deux buts, en coups de pied arrêtés (`Hackett` en `ThrowInSetPiece`, `Draper` en `SetPiece` au brut), ne sont pas à lire comme deux conversions de grosses occasions en jeu courant ; Stoke n'a converti aucune de ses rares situations, dont `0` grosse occasion.
 - **Corners et discipline** : corners `2 - 9` (`1re` MT `0 - 3`, `2e` MT `2 - 6`), cartons jaunes `1 - 3` (`18'` Bosun Lawal, `55'` Jack McGlynn, `73'` Svante Ingelsson ; `77'` Ben House, `90+1'` Alan Sheehan), rouges `0 - 0`, fautes `9 - 14`.
 
 ## 2. Composition et lecture d'entraîneur
@@ -39,7 +39,7 @@
 ### 3.2 Ce qui a tenu
 
 - **Le déficit de finition de `House`** (`Piste 21b`) : l'attaquant lincolnien en déficit (`0` but sur `0,99` avant le match) n'a pas marqué ; les buts sont venus de `Hackett` (`+0,8` de surperformance annoncé) et de `Draper`.
-- **La lecture du banc lincolnien sur le couloir** : `Hackett`, désigné comme le seul Lincoln en forme de finition, ouvre le score à la `24e` exactement sur ce profil.
+- **La lecture du banc lincolnien sur le couloir** : `Hackett`, désigné comme le seul Lincoln en forme de finition, ouvre le score à la `24e` sur un tir classé `ThrowInSetPiece` au brut (`0,158` attendu), et `Draper` marque à la `44e` sur un tir classé `SetPiece` (`0,021`) : ce sont des coups de pied arrêtés, pas des conversions de jeu courant lues comme une forme de finition.
 
 ### 3.3 Pourquoi `2 - 0` pour Lincoln et pas `1 - 2` pour Stoke
 

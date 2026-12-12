@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 1` vs réel `2 - 2`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `22` E Guilherme Smith (Goal) ; `33` D Kaïl Boudache (Goal) ; `62` D Corentin Tolisso (Goal) ; `83` E Massiré Sylla (Goal)
+- **Buts** : `22` E Guilherme Smith (Goal, situation RegularPlay) ; `33` D Kaïl Boudache (Goal, situation RegularPlay) ; `62` D Corentin Tolisso (Goal, situation FromCorner) ; `83` E Massiré Sylla (Goal, situation RegularPlay)
 - **Cartons** : `9` D Nicolás Tagliafico (Yellow) ; `11` D Noah Nartey (Yellow) ; `43` E Guilherme Smith (Yellow) ; `45 + 3` D Corentin Tolisso (Yellow) ; `65` E Kevin Rodríguez (Yellow) ; `65` D Moussa Niakhaté (Yellow) ; `79` E Nohim Chibani (Yellow)
 - **Remplacements** : `46` D Nicolás Tagliafico -> Keito Nakamura ; `68` D Noah Nartey -> Khalis Merah ; `68` D Rémi Himbert -> Ernest Nuamah ; `72` E Kevin Rodríguez -> Raul Florucz ; `76` E Guilherme Smith -> Dylan Aquino ; `77` E Kamiel van de Perre -> Rob Schoofs ; `77` E Ondřej Kričfaluši -> Denzel De Roeve ; `82` D Kaïl Boudache -> Adil Hamdani ; `89` D Abner -> Felix Bacher
 

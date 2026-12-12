@@ -20,14 +20,14 @@
 `V1` : l'équipe à domicile devant ; `X` : égalité ; `V2` : l'équipe visiteuse devant.
 
 - **Buts** : `20'` Thauvin (Lens) ; `34'` Ivanović (Lens) ; `61'` Bulatović (Lens) ; `69'` Thauvin (Lens). Aucune variante du TL;DR (`0 - 1`/`0 - 2`, `2 - 2`, `1 - 1`) ne ressemble au `4 - 0` réel.
-- **Occasions (domicile - extérieur)** : buts attendus `1,95 - 0,84` (`1re` MT `0,68 - 0,15` avec `7 - 2` tirs et `4 - 1` cadrés ; `2e` MT `1,27 - 0,69` avec `7 - 10` tirs et `3 - 1` cadrés), tirs `14 - 12` dont cadrés `7 - 2`, grosses occasions `4 - 1` dont manquées `1 - 1`, ballons touchés dans la surface adverse `24 - 36`, possession `50 % - 50 %`. Création : Bodø a eu le ballon et les surfaces (`36` ballons dans la surface adverse, dont `29` en seconde période) mais seulement `2` tirs cadrés et `0,65` cadré sur tout le match. Conversion : Lens a converti `4` de ses `7` tirs cadrés (`2,58` cadrés) — `Thauvin` aux `20e` et `69e`, `Ivanović` à la `34e`, `Bulatović` à la `61e` — pendant que Bodø manquait sa seule grosse occasion.
+- **Occasions (domicile - extérieur)** : buts attendus `1,95 - 0,84` (`1re` MT `0,68 - 0,15` avec `7 - 2` tirs et `4 - 1` cadrés ; `2e` MT `1,27 - 0,69` avec `7 - 10` tirs et `3 - 1` cadrés), tirs `14 - 12` dont cadrés `7 - 2`, grosses occasions `4 - 1` dont manquées `1 - 1`, ballons touchés dans la surface adverse `24 - 36`, possession `50 % - 50 %`. Création : Bodø a eu les surfaces (`36` ballons dans la surface adverse, dont `29` en seconde période) pour une possession égale sur le match (`50 % - 50 %`) mais seulement `2` tirs cadrés et `0,65` cadré sur tout le match. Conversion : Lens a converti `4` de ses `7` tirs cadrés (`2,58` cadrés) — `Thauvin` aux `20e` et `69e`, `Ivanović` à la `34e`, `Bulatović` à la `61e` — pendant que Bodø manquait sa seule grosse occasion.
 - **Corners et discipline** : corners `3 - 6` (`1re` MT `2 - 2`, `2e` MT `1 - 4`), cartons jaunes `0 - 1`, rouges `0 - 0`, fautes `9 - 13`. Aucun penalty.
 
 ## 2. Composition et lecture d'entraîneur
 
 - **RC Lens (`Didier Digard`, `3-4-2-1`)** : `Risser` est bien le gardien aligné, annoncé à `-4,28` buts évités, mais le milieu réel diffère de l'attendu : `Bulatović` et `Titraoui` débutent au lieu de `Cuisance` et `Haidara` (sur le banc ; `Haidara` entre à la `66e`, `Cuisance` n'entre pas). `Ivanović` débute en pointe à la place de `Sima` annoncé titulaire (`Sima` entre à la `66e`). Remplacements : `66'` `Bulatović → Amadou Haidara`, `Ivanović → Abdallah Sima`, `Todibo → Kyllian Antonio` ; `77'` `Abdulhamid → Ruben Aguilar` ; `88'` `Thauvin → Jonathan Gradit`.
 - **Bodø/Glimt (`Kjetil Knutsen`, `4-3-3`)** : `Haikin` garde bien sa place, mais `Aleesami` débute en défense centrale à la place de `Gundersen` annoncé titulaire (sur le banc, non entré), et `Brynhildsen` débute en pointe à la place d'`Helmersen` attendu (`Helmersen` entre à la `64e`). Remplacements : `64'` `Auklend → Joshua Kitolano`, `Hauge → Isak Dybvik Määttä`, `Brynhildsen → Andreas Helmersen` (les trois changements à `0 - 3`) ; `79'` `Bjørkan → Joel Mvuka`, `Fet → Ulrik Saltnes`.
-- **Lecture** : la lecture d'entraîneur (`Piste 35`) avait bien lu le gardien lensois en déficit et la possession norvégienne, mais les deux milieux lensois réels ont pesé autrement que prévu : `Bulatović`, aligné au lieu de `Cuisance`, marque le `3e` but à la `61e`. Le gardien annoncé en faillite (`Risser`, `-4,28`) a gardé sa cage inviolée sur `2` seuls tirs cadrés adverses — l'état annoncé avant le match ne s'est pas reproduit ce soir-là.
+- **Lecture** : la lecture d'entraîneur (`Piste 35`) avait bien lu le gardien lensois en déficit et le volume norvégien dans la surface, mais les deux milieux lensois réels ont pesé autrement que prévu : `Bulatović`, aligné au lieu de `Cuisance`, marque le `3e` but à la `61e`. Le gardien annoncé en faillite (`Risser`, `-4,28`) a gardé sa cage inviolée sur `2` seuls tirs cadrés adverses — l'état annoncé avant le match ne s'est pas reproduit ce soir-là.
 
 ## 3. Pourquoi ça a tenu, pourquoi ça a manqué
 
@@ -54,7 +54,7 @@
 
 ## 4. Ce que la note aurait dû dire
 
-La Note B `8,0` est le défaut central de cette fiche : elle transformait un gardien en déficit (`-4,28`) et `19` buts encaissés contre des cadors en certitude de but norvégien, sans déduire le déficit de conversion de Bodø que la fiche avait elle-même chiffré. Une note honnête aurait dit autour de `6,5` : le but de Bodø était plausible (gardien lensois en déficit, possession norvégienne), mais pas « limpide », et un `0 - 0` norvégien — voire une victoire lensoise si `Thauvin` et `Ivanović` convertissent — devait figurer comme scénario réel. La Note A `3,5` était, elle, bien calibrée.
+La Note B `8,0` est le défaut central de cette fiche : elle transformait un gardien en déficit (`-4,28`) et `19` buts encaissés contre des cadors en certitude de but norvégien, sans déduire le déficit de conversion de Bodø que la fiche avait elle-même chiffré. Une note honnête aurait dit autour de `6,5` : le but de Bodø était plausible (gardien lensois en déficit, volume norvégien dans la surface), mais pas « limpide », et un `0 - 0` norvégien — voire une victoire lensoise si `Thauvin` et `Ivanović` convertissent — devait figurer comme scénario réel. La Note A `3,5` était, elle, bien calibrée.
 
 ## 5. Leçon
 
@@ -74,7 +74,7 @@ Un gardien à `-4,28` ne suffit pas à faire marquer l'adversaire : il faut enco
 | Piste 11 | Juste | Bodø crée (`36` ballons dans la surface) mais finit peu (`0,84` attendu, `1` grosse occasion manquée) : exactement l'annonce. |
 | Piste 13 | Trompeur | La première période fermée avec but visiteur possible tard annoncée est perdue `2 - 0` par le visiteur. |
 | Piste 19 | Trompeur | Lens, annoncé s'effondrant quand il est mené, a mené `2 - 0` avant la pause ; Bodø mené n'a rien marqué en `2e` MT malgré `10` tirs. |
-| Piste 21b | Juste | Le déficit de finition de Bodø (`Blomberg`, `Auklend` titulaires, sortis sans but) s'est vu : `0` but sur `12` tirs. |
+| Piste 21b | Juste | Le déficit de finition de Bodø s'est vu (`Blomberg` titulaire non remplacé, `Auklend` sorti à la `64e` sans but) : `0` but sur `12` tirs. |
 | Piste 29 | Trompeur | L'avantage visiteur à la pause retenu en central est inversé : `2 - 0` Lens, avec Bodø à `0,15` attendu en première période. |
 | Piste 36 | Trompeur | Lens mené « s'ouvre totalement » annoncé ne s'est pas produit : Lens a mené tout le match ; Bodø menant « recule » n'a pas eu lieu. |
 

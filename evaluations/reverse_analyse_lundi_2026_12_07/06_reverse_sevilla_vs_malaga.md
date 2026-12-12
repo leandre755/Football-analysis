@@ -69,7 +69,7 @@ Une moyenne domicile (`1,0` marqué) construite sur des dominations stériles co
 | Repère | Verdict | Ce que le match a montré |
 | :--- | :---: | :--- |
 | Ligne 1 | Trompeur | Sevilla marque `6` fois chez elle (son régime était `1,0`/match) ; Málaga marque son seul but sur un contre son camp ; le dossier donne `1` tir cadré visiteur au total, sans décrire l'action du but, donc sans trancher s'il s'agit de ce tir. |
-| Ligne 2 | Juste | Sevilla prolonge sa supériorité (`4 - 2` à la Sociedad puis `6 - 1`) ; Málaga reste sans victoire (`0V-2N-6L` devient `0V-2N-7L` sur la fenêtre). |
+| Ligne 2 | Juste | Sevilla prolonge sa supériorité (`4 - 2` à la Sociedad puis `6 - 1`) ; Málaga reste sans victoire (fenêtre glissante de `8` matchs : la défaite de Séville remplace le plus ancien match perdu, le bilan reste `0V-2N-6L`). |
 | Ligne 5 | À affiner | Les deux gardiens en léger déficit avant le match encaissent lourdement côté visiteur (`6` buts) ; côté local, le dossier donne `1` tir cadré visiteur au total, sans décrire l'action du contre son camp de la `13e` : le lien entre les deux n'est pas tranché au dossier. |
 | Ligne 6 | À affiner | `Guridi` est absent de la feuille au profit de `Kochorashvili` au pivot ; le banc sévillan, annoncé `null`, produit deux buts (`Romero`, `Peque`). |
 | Piste 11 | Trompeur | Málaga ne « surprend » pas : `0,37` attendu, `0` grosse occasion, `1` tir cadré au total ; son seul but est un contre son camp adverse, dont l'action n'est pas décrite au dossier. |

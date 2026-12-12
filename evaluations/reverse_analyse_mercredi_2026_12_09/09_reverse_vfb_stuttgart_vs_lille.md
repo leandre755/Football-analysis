@@ -51,11 +51,11 @@
 ### 3.4 Hasard ou lisible avant le match ?
 
 - **Lisible** : la défense stokoise démontée, le surrégime d'`Ueda`, la fragilité du gardien aligné côté Stuttgart et le risque de but précoce lillois étaient tous écrits dans la fiche.
-- **Hasard** : le but dès la `3e` et le `0` tir cadré stokeois sur `12` frappes. Un Stuttgart qui cadre signerait probablement le nul au vu de sa possession (`56 %`) ; qu'il finisse à `0` cadré relève de l'exécution du soir, pas d'une cause nommée avant le match.
+- **Hasard** : le but dès la `3e` et le `0` tir cadré stokeois sur `12` frappes. Stuttgart finit à `0` tir cadré sur ses `12` tirs, malgré `56 %` de possession : aucun tir cadré ne vient donc étayer un nul hypothétique, et ce zéro cadré relève de l'exécution du soir, pas d'une cause nommée avant le match.
 
 ## 4. Ce que la note aurait dû dire
 
-La Note B `7,5` sur « Stuttgart ne perd pas » est surévaluée au regard de ses propres causes : la fiche alignait trois faits contraires — défense privée de `Chabot` et consorts, gardien remplaçant, et Lille qui vient de battre le Bayern avec un plafond réel — puis ne déduisait que `-0,5` au total. Une note honnête aurait tourné autour de `6,5` : Stuttgart à domicile avec `Undav` et `Stiller` pouvait tenir le nul, mais la défense recomposée autorisait la défaite par un but, exactement le `0 - 1` réel. La Note A `4,5` était en revanche cohérente avec la dispersion.
+La Note B `7,5` sur « Stuttgart ne perd pas » est surévaluée au regard de ses propres causes : la fiche alignait trois faits contraires — défense privée de `Chabot` et consorts, gardien remplaçant, et Lille qui vient de battre le Bayern avec un plafond réel — puis ne déduisait que `-0,5`/`-0,1`/`-0,1` (brut `-0,7`) pour des causes positives de `+0,4`, soit un apport de lecture de `-0,4` (départ `7,9` → Note B `7,5`). Une note honnête aurait tourné autour de `6,5` : Stuttgart à domicile avec `Undav` et `Stiller` pouvait tenir le nul, mais la défense recomposée autorisait la défaite par un but, exactement le `0 - 1` réel. La Note A `4,5` était en revanche cohérente avec la dispersion.
 
 ## 5. Leçon
 
@@ -69,14 +69,14 @@ Quand la fiche écrit que l'état de sa propre défense « plafonne la prédicti
 | Ligne 2 | Trompeur | La dynamique extérieure lilloise nulle (`0` but) s'arrête dès la `3e` ; Stuttgart perd en créant, sans cadrer. |
 | Ligne 4 | À affiner | Le calendrier stokeois plus relevé est réel, mais la défaite vient de sa défense recomposée, pas du rang de Lille (`30e`). |
 | Ligne 5 | À affiner | `Özer` annoncé à `-3,14` ne concède rien parce que Stuttgart ne cadre aucun tir ; le gardien aligné côté Stuttgart concède dès la `3e`. |
-| Ligne 6 | Trompeur | `Hendriks` listé indisponible débute ; `Leweling` et `Prömel` annoncés titulaires sont remplaçants ; systèmes réels différents (`4-2-3-1` des deux côtés). |
+| Ligne 6 | Trompeur | `Hendriks` listé indisponible débute ; `Leweling` et `Prömel` annoncés titulaires sont remplaçants ; systèmes réels différents (`4-2-3-1` côté Stuttgart, `4-3-3` côté Lille). |
 | Ligne 7 | Juste | Corners `9 - 3` pour Stuttgart, conformes à l'avantage indicatif de la fiche. |
 | Piste 11 | À affiner | Stuttgart crée (`12` tirs, `38` ballons dans la surface) sans cadrer : le volume trompeur est du côté local, inverse de l'annonce centrée sur Lille stérile. |
 | Piste 13 | Trompeur | Le premier acte « décisif stokeois » annoncé est perdu dès la `3e` (`0 - 1` à la pause). |
 | Piste 19 | À affiner | Stuttgart mené a continué à créer sans marquer comme annoncé à Galatasaray ; Lille, lui, a tenu son avantage au lieu de couler. |
 | Piste 24 | Trompeur | Le `0 - 0` à la pause jugé plausible (`36 %`) tombe à la `3e`. |
 | Piste 29 | Trompeur | Le `1 - 0` Stuttgart à la pause retenu en refusant le `0 - 0` est inversé : `0 - 1` Lille. |
-| Piste 31 | À affiner | `Özer` ne capte aucun centre annoncé, mais Stuttgart ne cadre rien : le duel aérien n'a pas eu lieu sur le cadre. |
+| Piste 31 | À affiner | Le `0 %` de centres captés d'`Özer` était la statistique d'avant-match ; le dossier du match ne contient aucun compteur de centres captés sur cette rencontre (Stuttgart : `0` tir cadré), donc ce fait de match n'est pas établi, mais Stuttgart ne cadre rien : le duel aérien n'a pas eu lieu sur le cadre. |
 | Piste 36 | À affiner | Stuttgart menant « baisse » annoncé ne s'est pas produit puisqu'il n'a jamais mené ; Lille menée à Arsenal « s'effondre » ne s'est pas reproduite ici. |
 
 - **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : Ligne 3 (cloison vérifiée) ; pistes 1 (la défense a cédé, jugée en Ligne 5 et §3.3), 2, 5, 6, 7, 8, 14, 16, 17, 18, 20, 21a, 21b (jugée en Piste 11), 22, 23, 25, 30, 32, 33 et 34.

@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 1` vs réel `3 - 1`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `36` D Alexandre Mendy (Goal) ; `45 + 1` D Alexandre Mendy (Goal) ; `69` E Angelo Fulgini (Goal) ; `74` D Andrei Girotto (Goal)
+- **Buts** : `36` D Alexandre Mendy (Goal, situation RegularPlay) ; `45 + 1` D Alexandre Mendy (Goal, situation RegularPlay) ; `69` E Angelo Fulgini (Goal, situation RegularPlay) ; `74` D Andrei Girotto (Goal, situation SetPiece)
 - **Cartons** : `59` E Miguel Crespo (Yellow) ; `73` E Omar Mascarell (Yellow)
 - **Remplacements** : `64` E Mansour Hamzi -> Fawaz Al Soqoor ; `64` E Abdullah Al Hafith -> Thamer Al Khaibri ; `77` D Abdulaziz Al Bishi -> Abdullah Al Mogren ; `77` D Jaime Seoane -> Eid Al Muwallad ; `84` E Miguel Crespo -> Majed Kanabah ; `84` D Christian Bassogog -> Abdullah Bin Subayt ; `90 + 2` E Musa Barrow -> Hussain Al Eissa ; `90 + 2` E Mohammed Al Khabrani -> Saleh Al Amri ; `90 + 3` D Eid Al Muwallad -> Abdulrahman Al Safari (sorti sur blessure)
 

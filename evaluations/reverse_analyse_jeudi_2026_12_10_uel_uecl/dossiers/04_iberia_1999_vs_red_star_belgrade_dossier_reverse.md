@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 1` vs réel `0 - 1`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `60` E Mohammad Abu Fani (Goal)
+- **Buts** : `60` E Mohammad Abu Fani (Goal, situation RegularPlay)
 - **Cartons** : `18` E Rade Krunić (Yellow) ; `61` D Jemali-Giorgi Jinjolava (Yellow) ; `61` E Marko Arnautović (Yellow) ; `69` E Loizos Loizou (Yellow) ; `75` E Vasilije Kostov (Yellow) ; `82` D Ibrahim Alhassan (Yellow) ; `90 + 1` D Eldar Kuliiev (Yellow)
 - **Remplacements** : `55` E Osman Bukari -> Loizos Loizou ; `55` E Mirko Ivanić -> Mohammad Abu Fani ; `72` D Lucas Café -> Ibrahim Alhassan ; `73` E Tomás Händel -> Muhammed Cham ; `73` E Marko Arnautović -> Bamba Dieng ; `85` E Vasilije Kostov -> Miloš Veljković ; `85` D Zviad Natchkebia -> Giorgi Gogsadze ; `85` D Bakar Kardava -> Eldar Kuliiev ; `90` D Nikoloz Dadiani -> Lado Chikhradze ; `90` D Giorgi Kutsia -> Nikoloz Botchorishvili
 

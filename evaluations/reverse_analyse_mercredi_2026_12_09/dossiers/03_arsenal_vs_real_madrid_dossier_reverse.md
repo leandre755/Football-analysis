@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `2 - 4`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `2` E Kylian Mbappé (Goal) ; `4` E Yan Diomande (Goal) ; `13` D Martin Ødegaard (Goal) ; `19` E Kylian Mbappé (Goal) ; `38` D Viktor Gyökeres (Goal) ; `45 + 3` E Jude Bellingham (Goal)
+- **Buts** : `2` E Kylian Mbappé (Goal, situation RegularPlay) ; `4` E Yan Diomande (Goal, situation RegularPlay) ; `13` D Martin Ødegaard (Goal, situation RegularPlay) ; `19` E Kylian Mbappé (Goal, situation FastBreak) ; `38` D Viktor Gyökeres (Goal, Header, situation FromCorner) ; `45 + 3` E Jude Bellingham (Goal, situation FromCorner)
 - **Cartons** : `25` D Myles Lewis-Skelly (Yellow) ; `41` E Aurélien Tchouaméni (Yellow) ; `60` D Bruno Guimarães (Yellow) ; `64` D Martin Ødegaard (Yellow) ; `90 + 1` E Denzel Dumfries (Yellow)
 - **Remplacements** : `46` D Ezri Konsa -> William Saliba ; `46` D Myles Lewis-Skelly -> Bruno Guimarães ; `66` D Piero Hincapié -> Riccardo Calafiori ; `66` D Martin Ødegaard -> Mikel Merino ; `75` D Noni Madueke -> Max Dowman ; `86` E Federico Valverde -> Denzel Dumfries ; `90` E Arda Güler -> Trent Alexander-Arnold
 

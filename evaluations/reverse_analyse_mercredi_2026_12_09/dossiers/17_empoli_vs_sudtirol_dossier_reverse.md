@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 2` vs réel `0 - 2`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `51` E Kenny Mixtur (Goal) ; `70` E Kenny Mixtur (Goal)
+- **Buts** : `51` E Kenny Mixtur (Goal, situation RegularPlay) ; `70` E Kenny Mixtur (Goal, situation RegularPlay)
 - **Cartons** : `42` D Gerard Yepes (Yellow)
 - **Remplacements** : `23` D Joseph Ceesay -> Filippo Distefano (sorti sur blessure) ; `46` E Kevin Zeroli -> Vasco Lopes ; `61` E Dhirar Brik -> Rareş Burnete ; `64` D Matteo Egan -> Bogdan Popov ; `65` D Luca Belardinelli -> Duccio Degli Innocenti ; `74` E Aljoša Vasić -> Simone Davì ; `74` E Kenny Mixtur -> Niklas Pyyhtiä ; `74` D Lapo Deli -> Edoardo Saporiti ; `83` E Fabio Rispoli -> Lorenzo Anghelè
 

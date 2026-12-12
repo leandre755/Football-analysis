@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `0 - 1` vs réel `0 - 2`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `17` E Marwane Hajij (Goal) ; `49` E Ahmed El Saghiri (Goal)
+- **Buts** : `17` E Marwane Hajij (Goal, situation RegularPlay) ; `49` E Ahmed El Saghiri (Goal, Penalty, situation Penalty)
 - **Cartons** : aucun
 - **Remplacements** : `65` E Walid Farag -> Mostafa Saad ; `67` D Ibrahim Abbas -> Mohamed Eid ; `67` D Joshua Egaji -> Mohamed Hesha ; `74` E Marwane Hajij -> Mohamed Ezz ; `83` D Ziad Tarek -> Ahmed Arabi ; `83` D Alabi Salam -> Ahmed Hamza ; `86` D Che Bodne -> Fathy Gamal ; `88` E Ahmed Elkalamawy -> Rafaat Khalil ; `88` E Ahmed Atef -> Abdelrahman El Banouby ; `88` E Maata Magassa -> Mohamed Ibrahim
 

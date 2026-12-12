@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 2` vs réel `2 - 0`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `24` D Reeco Hackett (Goal) ; `44` D Freddie Draper (Goal)
+- **Buts** : `24` D Reeco Hackett (Goal, situation ThrowInSetPiece) ; `44` D Freddie Draper (Goal, situation SetPiece)
 - **Cartons** : `18` E Bosun Lawal (Yellow) ; `55` E Jack McGlynn (Yellow) ; `73` E Svante Ingelsson (Yellow) ; `77` D Ben House (Yellow) ; `90 + 1` D Alan Sheehan (Yellow)
 - **Remplacements** : `12` D Ivan Varfolomeev -> Tom Bayliss (sorti sur blessure) ; `46` E Bosun Lawal -> Maksym Talovierov ; `58` D Freddie Draper -> Robert Street ; `58` D Dom Jefferies -> Chiedozie Ogbene ; `60` E Ben Johnson -> Junior Tchamadeu ; `61` E Justin Devenny -> Sam Gallagher ; `61` E George Hirst -> Róbert Bozeník ; `68` E Ethan Galbraith -> Svante Ingelsson ; `84` D Reeco Hackett -> Yunus Emre Konak ; `84` D Daniel Oyegoke -> Thomas Hamer
 

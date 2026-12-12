@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 1` vs réel `1 - 1`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `20` E Alejandro Grimaldo (Goal) ; `86` D Ricardo Pepi (Goal)
+- **Buts** : `20` E Alejandro Grimaldo (Goal, Penalty, situation Penalty) ; `86` D Ricardo Pepi (Goal)
 - **Cartons** : `19` D Matěj Kovár (Yellow) ; `38` D Ruben van Bommel (Yellow) ; `68` E Pablo Barrios (Yellow) ; `71` E Giuliano Simeone (Yellow) ; `90 + 4` D Sergiño Dest (Yellow)
 - **Remplacements** : `32` E Álex Baena -> Kang-In Lee (sorti sur blessure) ; `67` D Yarek Gąsiorowski -> Filip Kostić ; `67` D Paul Wanner -> Noah Fernandez ; `77` E Giuliano Simeone -> Jonathan David ; `77` D Ruben van Bommel -> Sam Lammers ; `77` D Ivan Perišić -> Esmir Bajraktarević ; `90` E Koke -> Morten Hjulmand ; `90` E Johnny Cardoso -> Arnau Ortiz
 

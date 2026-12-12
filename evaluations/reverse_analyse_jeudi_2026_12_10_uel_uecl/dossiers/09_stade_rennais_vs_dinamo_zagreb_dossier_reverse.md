@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 1` vs réel `2 - 1`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `16` E Dani Rodríguez (Goal) ; `61` D Sebastian Szymański (Goal) ; `80` D Estéban Lepaul (Goal)
+- **Buts** : `16` E Dani Rodríguez (Goal) ; `61` D Sebastian Szymański (Goal) ; `80` D Estéban Lepaul (Goal, Penalty, situation Penalty)
 - **Cartons** : `57` E Kirill Kravtsov (Yellow) ; `69` D Charlie Cresswell (Yellow) ; `73` E Arbër Hoxha (Yellow) ; `78` E Bruno Goda (Yellow) ; `89` D Djaoui Cissé (Yellow) ; `90 + 5` D Ludovic Blas (Yellow) ; `90 + 5` E Moris Valinčić (Yellow)
 - **Remplacements** : `59` D Arnaud Nordin -> Eliezer Mayenda ; `59` D Boulaye Dia -> Elías Legendre ; `62` E Matteo Pérez Vinlöf -> Bruno Goda ; `62` E Luka Stojković -> Josip Mišić ; `62` E Kirill Kravtsov -> Sergi Domínguez ; `75` D Adrien Thomasson -> Djaoui Cissé ; `76` E Lukas Kačavenda -> Luka Ivanušec ; `83` E Niko Galešić -> Mislav Oršić ; `86` D Sebastian Szymański -> Ludovic Blas
 

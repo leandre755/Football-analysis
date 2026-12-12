@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `3 - 1` vs réel `6 - 1`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `6` D Vangelis Pavlidis (Goal) ; `12` D Claudio Echeverri (Goal) ; `29` D Alexander Bah (Goal) ; `49` D Fredrik Aursnes (Goal) ; `52` D Andreas Schjelderup (Goal) ; `66` E Taxiarchis Fountas (Goal) ; `82` D Dodi Lukébakio (Goal)
+- **Buts** : `6` D Vangelis Pavlidis (Goal, situation RegularPlay) ; `12` D Claudio Echeverri (Goal, situation RegularPlay) ; `29` D Alexander Bah (Goal, situation RegularPlay) ; `49` D Fredrik Aursnes (Goal, situation FromCorner) ; `52` D Andreas Schjelderup (Goal, situation FromCorner) ; `66` E Taxiarchis Fountas (Goal, situation RegularPlay) ; `82` D Dodi Lukébakio (Goal, situation RegularPlay)
 - **Cartons** : `32` E Zisis Karachalios (Yellow) ; `85` D Anísio Cabral (Yellow)
 - **Remplacements** : `30` D Alexander Bah -> Daniel Banjaqui ; `46` E Zisis Karachalios -> Giannis Apostolakis ; `46` E Aitor Cantalapiedra -> Giannis Theodosoulakis ; `60` D Vangelis Pavlidis -> Anísio Cabral ; `61` D Claudio Echeverri -> Georgiy Sudakov ; `61` D Gianluca Prestianni -> Dodi Lukébakio ; `73` D Samuel Dahl -> Souffian El Karouani ; `73` E Thiago Nuss -> Giorgios Kanellopoulos ; `83` E Taxiarchis Fountas -> Aaron Iseka
 

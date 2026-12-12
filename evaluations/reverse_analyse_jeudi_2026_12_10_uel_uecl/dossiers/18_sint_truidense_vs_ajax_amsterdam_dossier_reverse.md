@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 2` vs réel `2 - 0`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `52` D Samed Baždar (Goal) ; `82` D Samed Baždar (Goal)
+- **Buts** : `52` D Samed Baždar (Goal, situation RegularPlay) ; `82` D Samed Baždar (Goal, situation FastBreak)
 - **Cartons** : `28` D Ilias Sebaoui (Yellow) ; `40` D Robert-Jan Vanwesemael (Yellow) ; `54` E Davy Klaassen (Yellow) ; `65` E Abdellah Ouazane (Yellow) ; `90 + 3` D Joedrick Pupe (Yellow) ; `90 + 5` E Anton Gaaei (Yellow)
 - **Remplacements** : `63` E Julian Brandt -> Rayane Bounida ; `63` E Viktor Tsigankov -> Oscar Gloukh ; `67` D Shion Shinkawa -> Arbnor Muja ; `67` D Nathanaël Mbuku -> Kaito Matsuzawa ; `72` E Abdellah Ouazane -> Oliver Edvardsen ; `78` E Davy Klaassen -> Simon Adingra ; `78` E Jofre Torrents -> Aaron Bouwman ; `78` D Nelson Ishiwatari -> Ryan Merlen ; `90` D Samed Baždar -> Oumar Diouf ; `90` D Ilias Sebaoui -> Ryotaro Araki
 

@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 0` vs réel `0 - 1`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `3` E Ayase Ueda (Goal)
+- **Buts** : `3` E Ayase Ueda (Goal, situation RegularPlay)
 - **Cartons** : `41` D Josha Vagnoman (Yellow) ; `45` D Nikolas Nartey (Yellow) ; `72` E Nathan Ngoy (Yellow) ; `73` E Alexsandro Ribeiro (Yellow) ; `75` E Romain Perraud (Yellow)
 - **Remplacements** : `46` D Ermedin Demirović -> Dženan Pejčinović ; `46` D Josha Vagnoman -> Jamie Leweling ; `59` D Ameen Al Dakhil -> Finn Jeltsch ; `70` D Chris Führich -> Leo Sauer ; `70` D Deniz Undav -> Tiago Tomás ; `79` E Hákon Arnar Haraldsson -> Maurits Kjærgaard ; `85` E Ayase Ueda -> Gaëtan Perrin ; `85` E Romain Perraud -> Calvin Verdonk ; `89` E Soriba Diaoune -> Olivier Giroud
 

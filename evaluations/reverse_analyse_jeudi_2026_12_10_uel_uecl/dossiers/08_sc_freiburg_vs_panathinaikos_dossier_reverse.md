@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `2 - 1`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `32` E Elmin Rastoder (Goal) ; `49` D Matthias Ginter (Goal) ; `53` D Igor Matanović (Goal)
+- **Buts** : `32` E Elmin Rastoder (Goal, situation RegularPlay) ; `49` D Matthias Ginter (Goal, situation FromCorner) ; `53` D Igor Matanović (Goal, situation FastBreak)
 - **Cartons** : `46` D Yannik Engelhardt (Yellow) ; `63` D Igor Matanović (Yellow) ; `73` E Levi García (Yellow) ; `81` E Imrân Louza (Yellow)
 - **Remplacements** : `46` D Jordy Makengo -> Philipp Treu ; `46` D Rihito Yamamoto -> Yannik Engelhardt ; `59` E Adriano Jagušić -> Andrews Tetteh ; `59` E Kings Kangwa -> Étienne Camara ; `66` D Yuito Suzuki -> Lucas Höler ; `71` D Cyriaque Irié -> Jan-Niklas Beste ; `71` E Elmin Rastoder -> Cyriel Dessers ; `71` E Vicente Taborda -> Levi García ; `79` E Erik Palmer-Brown -> Triantafyllos Tsapras ; `87` D Igor Matanović -> Keisuke Goto
 

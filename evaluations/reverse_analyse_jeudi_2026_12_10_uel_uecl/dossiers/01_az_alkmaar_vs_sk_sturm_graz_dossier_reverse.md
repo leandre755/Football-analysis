@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `2 - 1` vs réel `1 - 0`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `82` D Bendegúz Kovács (Goal)
+- **Buts** : `82` D Bendegúz Kovács (Goal, situation FromCorner)
 - **Cartons** : `26` D Ro-Zangelo Daal (Yellow) ; `29` D Valdemar Byskov (Yellow) ; `31` D Peer Koopmeiners (Yellow) ; `33` E Jon Gorenc Stankovič (Yellow) ; `51` D Ro-Zangelo Daal (YellowRed) ; `72` E Paul-Friedrich Koller (Yellow) ; `88` E Filip Rózga (Yellow)
 - **Remplacements** : `46` E Simon Seidl -> Seedy Jatta ; `65` D Calvin Stengs -> Elijah Dijkstra ; `65` D Valdemar Byskov -> Mateo Chávez ; `65` E Jacob Hödl -> Otar Kiteishvili ; `72` E Valmir Matoshi -> Filip Rózga ; `72` E Oumar Diakité -> Nelson Weiper ; `75` E Luís Balbo -> Emran Soglo ; `81` D Mexx Meerdink -> Bendegúz Kovács ; `81` D Mees de Wit -> Tycho de Wit ; `81` D Denso Kasius -> Jasper Hartog
 

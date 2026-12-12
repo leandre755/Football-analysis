@@ -53,7 +53,7 @@
 
 - **Hasard dominant pour le but d'Al Masry** : un but contre son camp du gardien à la `7e`, avec le finisseur annoncé absent, n'était lisible sous aucune forme.
 - **Lisible en revanche** : la fiche savait qu'elle ne connaissait ni les onzes ni les gardiens, et que `Salah Mohsen` pouvait ne pas jouer sans que l'événement soit réécrit — sa condition H-1 disait « si Al Masry doit se passer de `Salah Mohsen`, il tombe (`-0,3`) ». Le soir venu, la condition s'est réalisée et l'événement a survécu par accident. Une note conditionnelle honnête aurait dû annoncer : sans `Salah Mohsen`, Al Masry ne marque que par hasard.
-- **Le but de la `1re` minute** relève du même régime : une entame « fermée » annoncée ne peut pas contenir un but à la `60e` seconde sans que le scénario de mi-temps soit caduc.
+- **Le but de la `1re` minute** relève du même régime : une entame « fermée » annoncée ne peut pas contenir un but dès la `1re` minute — le brut ne donne que la minute `1`, pas la seconde — sans que le scénario de mi-temps soit caduc.
 
 ## 4. Ce que la note aurait dû dire
 
@@ -78,7 +78,7 @@ Quand la prédiction repose sur un seul finisseur nommé et que ce joueur est ab
 | Piste 21b | Trompeur | Le moteur `Salah Mohsen` (`+0,6`) ne joue pas ; le but visiteur est un but contre son camp. `Banza` (`+0,3`) marque, seul finisseur annoncé à convertir. |
 | Piste 24 | Trompeur | Le mécanisme du `0 - 0` à la pause tombe dès la `1re` minute. |
 | Piste 29 | Trompeur | Entame annoncée fermée (`0 - 0` MT le plus probable) : `1 - 1` à la pause, deux buts dans les sept premières minutes. |
-| Piste 31 | À affiner | Gardiens annoncés « neutres » : `Awad` marque contre son camp, `Seha` garde sa cage sur `5` cadrés zamalekiens. |
+| Piste 31 | À affiner | Gardiens annoncés « neutres » : `Awad` marque contre son camp, `Seha` concède le but de `Banza` à la `1re` minute, l'un des `5` cadrés zamalekiens. |
 
 - **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3 et 4 (cloison et pondération sans annonce propre au match) ; pistes 1, 2, 5, 6, 7, 11, 12, 14, 16, 17, 18, 20, 21a, 22, 23, 25, 30, 32, 33, 34, 35 et 36, qualitatives ou sans onze pour les appliquer.
 - **Pistes 25 et 35** : voir la section `2` (entraîneurs inconnus avant le match ; les onzes réels y sont jugés).

@@ -19,8 +19,8 @@
 
 `V1` : l'équipe à domicile devant ; `X` : égalité ; `V2` : l'équipe visiteuse devant.
 
-- **Buts** : `29'` Matteo Guidi (Cesena) ; `35'` Leonardo Mancuso (Arezzo) ; `89'` Marco Olivieri (Arezzo, entré à la `83e`).
-- **Occasions (domicile - extérieur)** : buts attendus `3,04 - 1,62` (`1re` MT `2,02 - 1,41`, `2e` MT `1,02 - 0,21`), tirs `16 - 12` dont cadrés `10 - 5`, grosses occasions `7 - 4`, ballons touchés dans la surface adverse `23 - 19`, possession `42 % - 58 %`. Création : la première période a produit `9` grosses occasions à elles deux (`5 - 4`), puis plus que `2` après le repos, toutes aretines. Conversion : Arezzo a converti `2` de ses `7` grosses occasions (Mancuso titulaire, Olivieri entrant à la `83e`), Cesena `1` de ses `4` (Guidi) ; les deux équipes ont manqué `8` grosses occasions au total, preuve que le volume de la première période ne garantissait pas le score final.
+- **Buts** : `29'` Matteo Guidi (Cesena) ; `35'` Leonardo Mancuso (Arezzo, sur penalty — faute non décrite au dossier, part non tranchée) ; `89'` Marco Olivieri (Arezzo, entré à la `83e`).
+- **Occasions (domicile - extérieur)** : buts attendus `3,04 - 1,62` (`1re` MT `2,02 - 1,41`, `2e` MT `1,02 - 0,21`), tirs `16 - 12` dont cadrés `10 - 5`, grosses occasions `7 - 4`, ballons touchés dans la surface adverse `23 - 19`, possession `42 % - 58 %`. Création : la première période a produit `9` grosses occasions à elles deux (`5 - 4`), puis plus que `2` après le repos, toutes aretines. Conversion : Arezzo marque deux fois — le penalty de `Mancuso` à la `35e` (l'action de la faute n'est pas décrite dans les sources lues, sa part reste non tranchée) et le but en jeu courant d'`Olivieri`, entré à la `83e` ; hors penalty, sa conversion de jeu courant est celle d'`Olivieri`, sur `7` grosses occasions dont `5` manquées au compteur du dossier — Cesena `1` de ses `4` (Guidi) ; les deux équipes ont manqué `8` grosses occasions au total, preuve que le volume de la première période ne garantissait pas le score final.
 - **Corners et discipline** : corners `9 - 4` (`1re` MT `5 - 2`, `2e` MT `4 - 2`), cartons jaunes `2 - 2` (`84'` Shaka Mawuli, `85'` Andrea Cagnano ; `45+1'` Jacopo Gelli, `66'` Marco Dalla Vecchia), rouges `0 - 0`, fautes `10 - 12`.
 
 ## 2. Composition et lecture d'entraîneur
@@ -33,7 +33,7 @@
 
 ### 3.1 Comment le match s'est réellement joué
 
-1. **Première période ouverte des deux côtés** : `16` tirs, `9` grosses occasions, `3,43` buts attendus cumulés. Cesena marque par Guidi à la `29e`, Arezzo égalise par Mancuso à la `35e`.
+1. **Première période ouverte des deux côtés** : `16` tirs, `9` grosses occasions, `3,43` buts attendus cumulés. Cesena marque par Guidi à la `29e`, Arezzo égalise sur le penalty de Mancuso à la `35e` — l'action de la faute n'est pas décrite dans les sources lues, sa part reste non tranchée.
 2. **Seconde période aretine en occasion, sans but jusqu'au bout** : Arezzo produit `1,02` attendu et ses deux dernières grosses occasions ; Cesena tombe à `0,21` attendu avec un seul tir cadré après la pause, pour `7` tirs au total dans le second acte. Olivieri, entré à la `83e`, fait `2 - 1` à la `89e`.
 
 ### 3.2 Ce qui a tenu
@@ -44,7 +44,7 @@
 
 ### 3.3 Pourquoi `2 - 1` pour Arezzo et pas `1 - 2` pour Cesena
 
-- **Le gardien du soir n'est pas celui annoncé** (`Cause n°2`, lecture de feuille) : toute la mécanique « les deux gardiens en surrégime retombent » (`Siano +2,06`, `Nunziante +1,33`) supposait `Nunziante` titulaire. En réalité, `Seculin` garde les buts aretins : il concède `1` but sur `2,19` cadré adverse en première période puis tient la seconde (`0,21` attendu adverse), pendant que `Siano`, lui, concède `3` buts sur `4,02` cadré aretin. La moitié de la cause écrite ne portait pas sur le joueur réel.
+- **Le gardien du soir n'est pas celui annoncé** (`Cause n°2`, lecture de feuille) : toute la mécanique « les deux gardiens en surrégime retombent » (`Siano +2,06`, `Nunziante +1,33`) supposait `Nunziante` titulaire. En réalité, `Seculin` garde les buts aretins : il concède `1` but sur `1,74` cadré adverse en première période (`2,19` sur le match entier) puis tient la seconde (`0,21` attendu adverse), pendant que `Siano`, lui, concède `3` buts sur `4,02` cadré aretin. La moitié de la cause écrite ne portait pas sur le joueur réel.
 - **Arezzo ne s'effondre pas après le premier but** (`Cause n°19`, appliquée à l'inverse) : la série « Arezzo encaisse `11` en `7` réceptions (`9` après le repos) et s'effondre quand il est mené » a été prolongée en défaite `1 - 2`. Son moteur réel — une défense à quatre passive qui concède `1,79` attendu par match — n'a pas tenu sous le `3-5-2` réellement aligné : Arezzo concède une fois en première période, puis plus rien, et gagne la seconde période (`1 - 0`) au lieu de la perdre (`1 - 1` annoncé).
 - **La conversion de `Shpendi` ne se produit pas** : le finisseur en surchauffe annoncé (`+1,7`, `5` buts) débute, ne marque pas, et sort à la `80e` ; Cesena finit à `1` but sur `4` grosses occasions alors qu'elle devait en marquer `2`. Le but visiteur vient de `Guidi` à la `29e`, pas de l'attaquant porté par la fiche.
 - **Le découpage par mi-temps est inversé** (`Cause n°12`) : annoncé `V2 / X` (Cesena devant à la pause, seconde partagée), le réel est `X / V1` (pause partagée après deux buts en six minutes, puis victoire aretine au bout). La première période a tout ouvert (deux buts entre `29'` et `35'`), et la rétroaction du `1 - 1` à la pause a produit l'inverse du scénario annoncé : Arezzo n'a pas encaissé un second but après le repos, il l'a marqué.

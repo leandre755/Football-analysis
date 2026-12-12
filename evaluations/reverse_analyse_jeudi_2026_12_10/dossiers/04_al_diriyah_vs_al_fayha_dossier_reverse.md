@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 0` vs réel `1 - 1`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `25` E Hugo Moura (Goal) ; `44` D Darwin Núñez (Goal)
+- **Buts** : `25` E Hugo Moura (Goal, situation ThrowInSetPiece) ; `44` D Darwin Núñez (Goal, situation RegularPlay)
 - **Cartons** : `22` E Omar Colley (Yellow) ; `90 + 1` D Óscar Rodríguez (Yellow)
 - **Remplacements** : `46` D Clayton Diandy -> Óscar Rodríguez ; `77` E Hugo Moura -> Nawaf Al Harthi ; `82` D Adil Boulbina -> Meshari Al Nemer ; `82` D Khalid Al Asiri -> Hussain Al Sibyani ; `87` E Yago -> Mansor Al Beshe
 

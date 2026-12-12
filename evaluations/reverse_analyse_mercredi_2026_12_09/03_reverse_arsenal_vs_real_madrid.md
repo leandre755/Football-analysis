@@ -19,8 +19,8 @@
 
 `V1` : l'équipe à domicile devant ; `X` : égalité ; `V2` : l'équipe visiteuse devant.
 
-- **Buts** : `2'` Mbappé (Real) ; `4'` Yan Diomande (Real) ; `13'` Ødegaard (Arsenal) ; `19'` Mbappé (Real) ; `38'` Gyökeres (Arsenal) ; `45+3'` Bellingham (Real). Tous les buts du match sont tombés en première période ; la seconde période est vierge (`0 - 0`). Aucun des scores variantes du TL;DR (`2 - 2`, `1 - 2`, `1 - 0`) ne correspond au réel.
-- **Occasions (domicile - extérieur)** : buts attendus `1,32 - 2,10` (`1re` MT `0,54 - 1,54` avec `7 - 7` tirs et `3 - 5` cadrés ; `2e` MT `0,77 - 0,55` avec `10 - 4` tirs et `0 - 1` cadré), tirs `17 - 11` dont cadrés `3 - 6`, grosses occasions `4 - 6` dont manquées `3 - 3`, ballons touchés dans la surface adverse `50 - 23`, possession `50 % - 50 %`. Création : Arsenal a eu le volume en seconde période (`30` ballons dans la surface adverse) mais `0` tir cadré sur `10` frappes. Conversion : le Real a converti `4` de ses `6` tirs cadrés en première période (`2,00` cadrés), dont le doublé de `Mbappé` aux `2e` et `19e` ; Arsenal a marqué ses `2` buts sur ses `3` tirs cadrés de la première période, puis n'a plus rien cadré du tout.
+- **Buts** : `2'` Mbappé (Real) ; `4'` Yan Diomande (Real) ; `13'` Ødegaard (Arsenal) ; `19'` Mbappé (Real) ; `38'` Gyökeres (Arsenal, sur corner) ; `45+3'` Bellingham (Real, sur corner). Tous les buts du match sont tombés en première période ; la seconde période est vierge (`0 - 0`). Aucun des scores variantes du TL;DR (`2 - 2`, `1 - 2`, `1 - 0`) ne correspond au réel.
+- **Occasions (domicile - extérieur)** : buts attendus `1,32 - 2,10` (`1re` MT `0,54 - 1,54` avec `7 - 7` tirs et `3 - 5` cadrés ; `2e` MT `0,77 - 0,55` avec `10 - 4` tirs et `0 - 1` cadré), tirs `17 - 11` dont cadrés `3 - 6`, grosses occasions `4 - 6` dont manquées `3 - 3`, ballons touchés dans la surface adverse `50 - 23`, possession `50 % - 50 %`. Création : Arsenal a eu le volume en seconde période (`30` ballons dans la surface adverse) mais `0` tir cadré sur `10` frappes. Conversion : le Real a converti `4` de ses `5` tirs cadrés en première période (`2,00` cadrés), dont le doublé de `Mbappé` aux `2e` et `19e` ; Arsenal a marqué ses `2` buts sur ses `3` tirs cadrés de la première période, puis n'a plus rien cadré du tout.
 - **Corners et discipline** : corners `9 - 4` (`1re` MT `3 - 3`, `2e` MT `6 - 1`), cartons jaunes `3 - 2`, rouges `0 - 0`, fautes `14 - 4`.
 
 ## 2. Composition et lecture d'entraîneur
@@ -34,18 +34,18 @@
 ### 3.1 Comment le match s'est réellement joué
 
 1. **Ouverture en trombe du Real** : `Mbappé` à la `2e`, `Diomande` à la `4e` — le Real mène `0 - 2` avant que l'Emirates ait vu une occasion arsenalienne cadrée.
-2. **Réplique d'Arsenal sans retour au score** : `Ødegaard` à la `13e` (`1 - 2`), puis `Mbappé` encore à la `19e` (`1 - 3`) ; `Gyökeres` à la `38e` ramène `2 - 3`, mais `Bellingham` à `45+3'` referme la période à `2 - 4`.
+2. **Réplique d'Arsenal sans retour au score** : `Ødegaard` à la `13e` (`1 - 2`), puis `Mbappé` encore à la `19e` (`1 - 3`) ; `Gyökeres` à la `38e` sur corner ramène `2 - 3`, mais `Bellingham` à `45+3'` sur corner referme la période à `2 - 4`.
 3. **Seconde période fermée par le score** : Arsenal tire `10` fois sans cadrer (`0,00` cadré) contre un bloc madrilène à `4` tirs ; le `2 - 4` ne bouge plus.
 
 ### 3.2 Ce qui a tenu
 
 - **L'événement « Real marque »** : porté par `Mbappé` (`28` tirs annoncés avant le match, doublé ce soir), `Bellingham` buteur à `45+3'` et l'absence de `Zubimendi` devant la défense arsenalienne — les causes nommées dans le TL;DR.
-- **Le refus du `0 - 0` à la pause** (`Piste 29`) : le Real n'avait jamais connu de pause vierge (`0/5`) et il en a fait `6` buts à lui seul en première période, pour un total de période à `6` buts (`2 - 4`).
+- **Le refus du `0 - 0` à la pause** (`Piste 29`) : le Real n'avait jamais connu de pause vierge (`0/5`) et il en a fait `4` à lui seul en première période, pour un total de période à `6` buts (`2 - 4`).
 
 ### 3.3 Pourquoi `2 - 4` à la pause et pas `1 - 0` Arsenal
 
 - **La distribution par mi-temps a été lue à l'envers** (`Cause n°1`) : la fiche retenait `1 - 0` Arsenal à la pause parce qu'Arsenal avait marqué `6` de ses `9` buts en seconde période et le Real `13` de ses `18` — puis elle a placé la seconde période à `1 - 1`. Mais le Real n'avait jamais fait `0 - 0` à la pause (`0/5`) : le fait décisif était sous les yeux — le Real marque ou concède avant le repos dans chacun de ses matchs européens.
-- **Le plafond d'`1` but par équipe à la pause a sauté des deux côtés** (`Cause n°9`) : Arsenal a marqué ses `2` buts sur `3` cadrés avant la pause malgré le déficit de finition annoncé (`Ødegaard`, `Gyökeres` buteurs), et le Real en a mis `4`. Aucune des deux défenses n'a tenu sa première période : charnière arsenalienne inédite côté gauche (`Hincapié` titulaire) et défense madrilène à `11` concédés annoncés à l'extérieur.
+- **Le plafond d'`1` but par équipe à la pause a sauté des deux côtés** (`Cause n°9`) : Arsenal a marqué ses `2` buts sur `3` cadrés avant la pause malgré le déficit de finition annoncé (`Ødegaard`, `Gyökeres` buteurs), et le Real en a mis `4`. Aucune des deux défenses n'a tenu sa première période : charnière arsenalienne inédite côté gauche (`Hincapié` titulaire) et défense madrilène à `11` corners concédés annoncés contre l'Inter.
 - **La seconde période prévue la plus riche a été la plus pauvre** (`Cause n°12`) : ajoutée indépendamment (`1 - 1` implicite), elle ignorait la rétroaction d'un `2 - 4` à la pause — Arsenal n'a plus cadré un seul tir en `45` minutes malgré `30` ballons dans la surface adverse, et le Real a fermé à `4` tirs.
 
 ### 3.4 Hasard ou lisible avant le match ?

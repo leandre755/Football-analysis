@@ -22,7 +22,7 @@
 - **Écart Fin** : annoncé `1 - 2` vs réel `2 - 2`
 
 ## Buts, cartons et remplacements réels
-- **Buts** : `16` E Jørgen Strand Larsen (Goal) ; `22` D Ousmane Sow (Goal) ; `45 + 5` D Kajetan Szmyt (Goal) ; `64` E Edward Nketiah (Goal)
+- **Buts** : `16` E Jørgen Strand Larsen (Goal, situation FromCorner) ; `22` D Ousmane Sow (Goal, situation RegularPlay) ; `45 + 5` D Kajetan Szmyt (Goal, Penalty, situation Penalty) ; `64` E Edward Nketiah (Goal, situation RegularPlay)
 - **Cartons** : `30` E Quinten Timber (Yellow) ; `65` D Apostolos Konstantopoulos (Yellow)
 - **Remplacements** : `58` E Jørgen Strand Larsen -> Jean-Philippe Mateta ; `58` E Darío Osorio -> Daichi Kamada ; `58` E Takehiro Tomiyasu -> Chris Richards ; `61` D Kamil Józwiak -> Rodrigo Conceição ; `74` D Norbert Wojtuszek -> Jeremy Agbonifo ; `74` D Ousmane Sow -> Jesús Imaz ; `75` D Guilherme Montóia -> Bartłomiej Wdowik ; `76` E Dwight McNeil -> Óscar Mingueza ; `76` E Quinten Timber -> Adam Wharton ; `81` D Anders Klynge -> Eryk Kozłowski
 
