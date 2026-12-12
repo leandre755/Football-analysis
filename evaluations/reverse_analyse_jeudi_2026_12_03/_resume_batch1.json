@@ -1,0 +1,111 @@
+{
+  "batch": "jeudi03-batch1",
+  "matchs": [
+    {
+      "fiche": "01_tottenham_hotspur_vs_fulham",
+      "fichier_reverse": "01_reverse_tottenham_hotspur_vs_fulham.md",
+      "event": "Moins de 2.5 buts dans le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "0 - 1",
+      "mt_exact": false,
+      "fin_annonce": "1 - 0",
+      "fin_reelle": "1 - 1",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / V1",
+      "mt_fin_reel": "V2 / X",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / V1",
+      "halves_reelles": "V2 / V1",
+      "halves_ok": false,
+      "note_b": 7.5,
+      "causes": ["19", "3", "12", "1"],
+      "pistes_trompeuses": ["29"],
+      "lecon": "Une double amputation offensive protège un plafond de buts, pas un score en faveur du receveur : Tottenham a tenu le moins de 2,5 buts mais perdu le 1 - 0 parce que la seule finition clinique du soir était Muniz côté visiteur.",
+      "acteurs": [
+        {"type": "joueur", "nom": "Rodrigo Muniz", "fait": "03/12/2026 : marque à la 21e contre Tottenham malgré l'absence d'Oscar Bobb, dans une première période où Fulham comptabilise 2 grosses occasions (dont 1 manquée, tireurs non nommés au dossier)."},
+        {"type": "joueur", "nom": "Lucas Bergvall", "fait": "03/12/2026 : entré à la pause pour Conor Gallagher, égalise à la 60e contre Fulham, seul tir cadré local du match."},
+        {"type": "equipe", "nom": "Tottenham Hotspur", "fait": "03/12/2026 : 1 tir cadré sur 12 et 0 grosse occasion à domicile contre Fulham malgré 57 % de possession."}
+      ]
+    },
+    {
+      "fiche": "02_al_shabab_vs_al_ettifaq",
+      "fichier_reverse": "02_reverse_al_shabab_vs_al_ettifaq.md",
+      "event": "Les deux équipes marquent",
+      "event_verdict": "Échec",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "0 - 0",
+      "mt_exact": false,
+      "fin_annonce": "1 - 1",
+      "fin_reelle": "1 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / X",
+      "mt_fin_reel": "X / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "V1 / V2",
+      "halves_reelles": "X / V1",
+      "halves_ok": false,
+      "note_b": 6.5,
+      "causes": ["19", "10"],
+      "pistes_trompeuses": ["19", "29"],
+      "lecon": "Une série de secondes mi-temps marquées à 100 % dehors construite sur un surrégime de conversion contre le bas de tableau ne doit jamais porter seule un les deux marquent : sans ses réussites hors volume, Al-Ettifaq n'a produit aucun tir cadré après la pause.",
+      "acteurs": [
+        {"type": "joueur", "nom": "Yannick Carrasco", "fait": "03/12/2026 : marque le seul but du match à la 90e pour Al Shabab contre Al-Ettifaq, après 27 tirs locaux."},
+        {"type": "equipe", "nom": "Al-Ettifaq", "fait": "03/12/2026 : 0 tir cadré et 0 grosse occasion en 2e MT à Al Shabab, fin de sa série de 2es mi-temps marquées dehors."}
+      ]
+    },
+    {
+      "fiche": "03_al_taawoun_vs_abha",
+      "fichier_reverse": "03_reverse_al_taawoun_vs_abha.md",
+      "event": "Aucune prédiction causale suffisamment lisible",
+      "event_verdict": "Sans prédiction",
+      "mt_annonce": "0 - 0",
+      "mt_reel": "1 - 0",
+      "mt_exact": false,
+      "fin_annonce": "1 - 0",
+      "fin_reelle": "2 - 1",
+      "fin_exact": false,
+      "mt_fin_annonce": "X / V1",
+      "mt_fin_reel": "V1 / V1",
+      "mt_fin_ok": false,
+      "halves_annonce": "X / V1",
+      "halves_reelles": "V1 / X",
+      "halves_ok": false,
+      "note_b": 5.0,
+      "causes": ["2", "19"],
+      "pistes_trompeuses": [],
+      "lecon": "Un refus de prédire n'est pas une fin d'analyse : il doit écrire les deux branches du conditionnel H-1. Ici, les absents annoncés (Diallo et Shamrani titulaires, Fekir entrant à la pause) se retrouvent sur la feuille et le match s'ouvre à 3 buts, sans que le dossier permette d'attribuer ces buts à leurs présences ou entrées individuelles.",
+      "acteurs": [
+        {"type": "joueur", "nom": "Abdou Diallo", "fait": "03/12/2026 : titulaire avec Abha à Al-Taawoun alors qu'il était annoncé absent avant le match."},
+        {"type": "joueur", "nom": "Abderrazak Hamdallah", "fait": "03/12/2026 : marque à la 22e pour Al-Taawoun contre Abha, premier but local d'une équipe muette dans 83 % de ses réceptions précédentes."},
+        {"type": "entraineur", "nom": "Teo Pirija", "fait": "03/12/2026 : toujours sur le banc d'Abha à Al-Taawoun malgré la transition annoncée vers Noureddine Ben Zekri le 29/11."}
+      ]
+    },
+    {
+      "fiche": "04_al_hilal_vs_al_diriyah",
+      "fichier_reverse": "04_reverse_al_hilal_vs_al_diriyah.md",
+      "event": "Au moins 3 buts dans le match",
+      "event_verdict": "Réussite",
+      "mt_annonce": "1 - 0",
+      "mt_reel": "1 - 0",
+      "mt_exact": true,
+      "fin_annonce": "3 - 1",
+      "fin_reelle": "3 - 0",
+      "fin_exact": false,
+      "mt_fin_annonce": "V1 / V1",
+      "mt_fin_reel": "V1 / V1",
+      "mt_fin_ok": true,
+      "halves_annonce": "V1 / V1",
+      "halves_reelles": "V1 / V1",
+      "halves_ok": true,
+      "note_b": 7.5,
+      "causes": ["19"],
+      "pistes_trompeuses": ["14"],
+      "lecon": "Quand un événement de total peut être porté par une seule équipe, le score central doit suivre le profil de l'adversaire comparable : Al Diriyah, muet contre le top 5 dehors, n'avait aucun but à apporter au leader, et le 3 - 0 annoncé en variante était le scénario central juste.",
+      "acteurs": [
+        {"type": "joueur", "nom": "Yassine Bounou", "fait": "03/12/2026 : titulaire avec Al Hilal contre Al Diriyah malgré l'absence annoncée pour les CAF Awards, cage inviolée sans tir cadré adverse à arrêter."},
+        {"type": "joueur", "nom": "Gabriel Martinelli", "fait": "03/12/2026 : doublé aux 39e et 69e pour Al Hilal contre Al Diriyah."}
+      ]
+    }
+  ]
+}

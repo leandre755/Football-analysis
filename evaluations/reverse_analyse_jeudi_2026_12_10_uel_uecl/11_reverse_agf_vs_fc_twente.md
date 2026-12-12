@@ -1,0 +1,88 @@
+# Reverse-analyse (`#11`) — AGF `1 - 0` FC Twente
+
+- **Compétition et coup d'envoi** : Ligue Conférence, jeudi `10/12/2026`, `20 h 00` UTC.
+- **Fiche d'avant-match** : [`11_agf_vs_fc_twente.md`](../jeudi_2026_12_10_uel_uecl_prematch_v3/11_agf_vs_fc_twente.md).
+- **Sources du match** : [page publique FotMob](https://www.fotmob.com/match/6112533) relue le `12/12` (déroulé, statistiques par mi-temps, compositions et remplacements) ; `0` compte rendu de presse trouvé.
+- **Double-Aveugle** : `0` cote dans cette fiche.
+
+---
+
+## 1. Prédit contre réel
+
+| Repère | Prédit | Réel | Verdict |
+| :--- | :--- | :--- | :---: |
+| Score à la pause | `0 - 0` | `0 - 0` | Juste |
+| Score final | `1 - 2`, variantes `1 - 1` et `0 - 1` | `1 - 0` | Raté |
+| `MT / Fin` | `X / V2` | `X / V1` | Raté |
+| `1re MT / 2e MT` séparées | `X / V2` | `X / V1` (`2e` MT `1 - 0`) | Raté |
+| **Prédiction principale : FC Twente marque au moins `1` but** | Note B `7,2 / 10` | `0` but twente, `0` grosse occasion | **ÉCHEC** |
+
+`V1` : l'équipe à domicile devant ; `X` : égalité ; `V2` : l'équipe visiteuse devant.
+
+- **Buts** : `71'` Frederik Emmery (AGF, entré à la `62e`).
+- **Occasions (domicile - extérieur)** : buts attendus `1,10 - 1,36`, tirs `8 - 19` dont cadrés `2 - 6`, grosses occasions `3 - 0` (manquées `2 - 0`), possession `40 % - 60 %`, ballons touchés dans la surface adverse `13 - 32`. Première mi-temps : buts attendus `0,26 - 0,75`, tirs `4 - 11`, grosses occasions `0 - 0`. Seconde mi-temps : buts attendus `0,84 - 0,61`, tirs `4 - 8`, grosses occasions `3 - 0`.
+- **Corners et discipline** : corners `3 - 5` (`3 - 2` puis `0 - 3`), cartons jaunes `3 - 2`, rouges `0 - 0`, fautes `13 - 12`.
+
+## 2. Composition et lecture d'entraîneur
+
+- **AGF (`Jakob Poulsen`, `5-3-2`)** : `Christiansen` ; `Callø`, `Rösler`, `Kahl`, `Andersen` ; `Links`, `Solbakken`, `Knudsen`, `Arnstad` ; `Bech`, `Bogere`. Le gardien et le noyau `Rösler`–`Arnstad`–`Links` annoncés probables ou sûrs sont là ; `McCowatt`, cité dans ce noyau, est sur le banc et entre à la `71e`, pendant que `Mølgaard` reste sans entrer dans le déroulé des remplacements. Le fait décisif est au banc : `Emmery` remplace `Links` à la `62e` et marque à la `71e`, puis `McCowatt` entre dans la même minute du but pour `Solbakken`.
+- **FC Twente (`John van den Brom`, `4-2-3-1`)** : `Drommel` ; `Rosiak`, `Lemkin`, `Pröpper`, `Kurowski` ; `Zerrouki`, `Weidmann` ; `Rots`, `Taha`, `Ørjasæter` ; `Vennegoor of Hesselink`. La lecture d'avant-match se vérifie sur les postes : les deux latéraux habituels sont absents et les jeunes `Rosiak` et `Kurowski` débutent, `Vennegoor` tient la pointe sans `Weghorst`, et le milieu `Zerrouki`–`Weidmann` est reconduit. Le banc ne change rien à la création : `Hlynsson` pour `Taha` (`62e`), `Bawuah` pour `Lemkin` (`74e`) et `Pjaca` pour `Kurowski` (`78e`) ne produisent aucune grosse occasion twente.
+- **Lecture** : les deux entraîneurs nommés en section `0` sont ceux du soir. Le plan twente devait compenser deux latéraux perdus par un volume extérieur ; le plan danois a au contraire fermé le centre à cinq derrière, puis a ajouté deux entrants frais (`Emmery`, `Tchamche` à la `62e`) dont l'un marque. C'est le banc local, pas la poussée visiteuse attendue, qui décide la seconde période.
+
+## 3. Pourquoi ça a tenu, pourquoi ça a manqué
+
+### 3.1 Comment le match s'est réellement joué
+
+1. **Première période de volume twente sans situation franche** : Twente tire `11` fois contre `4`, touche la surface `17` fois contre `3`, mais les deux équipes affichent `0` grosse occasion et le score reste `0 - 0`. La création twente est un volume de frappes forcées contre le bloc à cinq d'AGF, pas des occasions nettes.
+2. **Seconde période inversée dans la qualité** : AGF, qui recule en possession (`32 %`), se crée les `3` grosses occasions du match sur `4` tirs et marque par son entrant `Emmery` à la `71e`. Twente pousse (`68 %` de possession, `8` tirs) mais reste à `0` grosse occasion, avec seulement `2` tirs cadrés après le repos.
+3. **Fin sans réaction visiteuse** : après le `1 - 0`, `Pjaca` entre pour les ailes twente à la `78e`, sans transformer le siège en occasion franche ; AGF remplace ses deux latéraux à la `88e` pour verrouiller la fin.
+
+### 3.2 Ce qui a tenu
+
+- **Le `0 - 0` à la pause** (`Piste 29`) : les deux équipes avaient déjà verrouillé une entame sans en faire une habitude, et le faible volume de première période annoncé se réalise — `0` grosse occasion des deux côtés avant le repos.
+- **La prudence de la `Ligne 4`** : la fiche isolait que les `3` victoires twente en phase de ligue venaient d'adversaires classés `29e` à `35e`, et qu'AGF avait tenu Braga (`10e`) à `0 - 0`. Contre un adversaire du niveau du jour, le bloc danois tient encore, porté par un gardien déjà en surrégime avant le match (`+3,30` sur `3` matchs, moteur : volume concédé élevé chez lui) : il encaisse `0` but sur `1,36` attendu twente malgré `32` ballons touchés dans sa surface.
+- **L'avantage corners twente** (`Ligne 7`) : `3 - 5` au total, dans le sens annoncé, sans que ce volume produise un but.
+
+### 3.3 Pourquoi `1 - 0` AGF au lieu de `1 - 2` Twente
+
+- **Création** : Twente crée un volume réel en première période (`11` tirs, `0,75` attendu), mais aucune grosse occasion, et sa seconde période tombe à `0,61` attendu malgré la possession. Il n'y a donc pas de création franche à convertir.
+- **Conversion** : séparément, les porteurs de volume annoncés (`Ørjasæter`, `Rots`) ne cadrent pas assez pour marquer : Twente finit à `6` tirs cadrés sur `19` pour `0` but, pendant qu'AGF convertit `1` de ses `3` grosses occasions, toutes en seconde période, par un entrant frais. Le plancher « Twente marque » reposait sur sa moyenne extérieure (`3,00` buts par match, `2,39` attendus produits par une attaque complète) ; ce soir, son buteur de volume `Weghorst` est absent et ses latéraux de relance sont remplacés par des jeunes, donc le moteur de cette moyenne n'est plus là.
+- **La « seconde période twente » était une habitude sans ses porteurs** : `17` de ses `22` buts avant ce soir tombaient après le repos, avec `9` buts en `4` seconds actes extérieurs. Le mécanisme invoqué — montée en puissance et bancs — ne se voit pas ce soir-là : `0` grosse occasion en seconde période chez Twente, et le seul but du second acte est danois, sur un entrant local. Une série de buts après la pause ne se prolonge pas quand l'attaque qui la produisait a perdu son finisseur principal et ses deux latéraux titulaires.
+- **Pourquoi l'événement a échoué** : il suffisait d'un but twente, mais aucune de ses situations n'a atteint le niveau d'une grosse occasion ; le `0 - 1` annoncé en variante « si le bloc danois tient totalement » supposait encore un but visiteur, il ne prévoyait pas un Twente muet face à ce bloc.
+
+### 3.4 Hasard ou lisible avant le match ?
+
+- **Lisible** : la pondération par les adversaires (`Ligne 4`) disait déjà que Twente n'avait pas battu d'adversaire mieux classé que le `29e` en phase de ligue, qu'AGF savait tenir un `10e` à `0 - 0`, et que la défense danoise à domicile encaissait peu en réel (`0,50` par match) parce que son gardien surperformait un volume concédé élevé. Le soir venu, ce gardien tient encore et le bloc à cinq réduit Twente à des frappes sans grosse occasion.
+- **Hasard** : le but d'`Emmery` à sa première grosse situation après son entrée (`71e`, neuf minutes après son remplacement), dans un match où AGF n'avait produit que `0,26` attendu avant la pause. Sans ce but, le `0 - 0` de la pause aurait pu tenir — la variante `0 - 0` finale n'était pourtant pas le scénario central.
+- **Écrit mais non suivi** : la fiche nommait la vague de blessures twente et le gardien d'AGF en surrégime comme freins de son propre scénario ; le score central `1 - 2` a quand même été construit sur la moyenne extérieure twente, dont les porteurs manquaient ce soir-là.
+
+## 4. Ce que la note aurait dû dire
+
+La Note B `7,2 / 10` sur « Twente marque au moins `1` but » payait une fréquence extérieure impressionnante (but dans `7` de ses `8` matchs de la compétition selon la fiche, dont `4` déplacements) sans appliquer assez sa propre pondération : ces buts venaient pour l'essentiel d'adversaires de bas de tableau et d'une attaque complète, alors que ce soir manquaient le finisseur de volume et les deux latéraux de relance, face à un gardien local qui tenait déjà `0 - 0` contre Braga sur un volume concédé élevé. La note aurait dû partir de cette fréquence corrigée des porteurs absents et de l'adversaire du jour, et descendre vers le milieu de tableau plutôt que de rester à `7,2`. La Note A `6,0` était en revanche cohérente avec un score exact fragile.
+
+## 5. Leçon
+
+Une moyenne de buts à l'extérieur ne vaut que si l'attaque qui la produit est encore là : sans son finisseur principal ni ses latéraux de relance, Twente a produit `19` tirs mais `0` grosse occasion contre un bloc à cinq, et l'habitude « Twente marque après le repos » s'est arrêtée dès que ses porteurs ont manqué. Quand la fiche pondère déjà la série par le niveau des adversaires, le score central doit suivre cette pondération, pas la moyenne brute.
+
+## 6. Critères et pistes, un par un
+
+| Repère | Verdict | Ce que le match a montré |
+| :--- | :---: | :--- |
+| Ligne 1 | Trompeur | L'avantage net à Twente est démenti : `0` but visiteur, victoire AGF `1 - 0`, malgré le volume de tirs twente contre le bloc à cinq local. |
+| Ligne 2 | À affiner | Le `4 - 1` d'AGF à Brann en `M-1` ne se prolonge pas en création (`1,10` attendu), mais son bloc tient ; Twente reste sans victoire contre un adversaire de ce niveau. |
+| Ligne 4 | Juste | La réserve était la bonne lecture : Twente n'avait battu que des adversaires `29e` à `35e` en phase, et il échoue contre AGF, qui avait déjà tenu Braga (`10e`). |
+| Ligne 5 | À affiner | Le gardien d'AGF prolonge son surrégime (`0` encaissé sur `1,36` attendu visiteur) ; `Drommel`, déjà en léger déficit, encaisse `1` but sur `0,37` attendu cadré local. |
+| Ligne 6 | Juste | Les jeunes latéraux twente débutent bien, `Weghorst` est absent, et côté AGF le banc décide : `Emmery`, entré à la `62e`, marque à la `71e`. |
+| Ligne 7 | À affiner | Corners `3 - 5` pour Twente comme annoncé, mais seulement `0 - 3` après la pause et `8` corners au total : l'avantage est réel sans siéger le but. |
+| Piste 1 | À affiner | La défense twente remaniée concède peu d'occasions franches (`3` grosses occasions locales, toutes après la pause) ; le seul but vient d'un entrant danois, pas d'un couloir ouvert d'entrée. |
+| Piste 13 | Trompeur | L'explosion twente après le repos ne se produit pas : `0,61` attendu et `0` grosse occasion en seconde période, contre `3` grosses occasions AGF. |
+| Piste 22 | Juste | Le réseau twente amputé de ses deux latéraux titulaires produit un volume sans circuit net : `19` tirs pour `0` grosse occasion. |
+| Piste 29 | Juste | Entame fermée annoncée et réalisée : `0 - 0` à la pause, `0` grosse occasion des deux côtés avant le repos. |
+| Piste 34 | Trompeur | Le repère corners `V2 / V2` annoncé ne se réalise pas en première période (`3 - 2` pour AGF), seulement après la pause (`0 - 3`). |
+
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3 ; pistes 2, 6, 7, 8, 11, 12, 14, 16, 17, 18, 19, 20, 21a, 21b, 23, 24, 30, 31, 32, 33, 36.
+- **Pistes 25 et 35** : voir la section `2`.
+
+[Causes de l'index : `Cause n°3` (volume twente sans grosse occasion ni conversion), `Cause n°19` (moyenne extérieure et seconde période twente prises pour un mécanisme sans leurs porteurs), `Cause n°10` (série extérieure non assez pondérée par le niveau des adversaires).]
+
+[Muse Ember 1.1 Free — OpenCode]

@@ -5,6 +5,9 @@ __pycache__/
 *.pyc
 outputs/
 .scrapling_cache/
+# Pages SSR brutes des reverse-analyses : locales, purgées campagne par campagne
+# après le dernier tour Verrou 3 sans défaut (les JSON compacts extraits sont conservés)
+**/cache_ssr/
 archives/evaluations_moteur_1_v1_2/_raw_cache/
 
 # Images: local only

@@ -1776,3 +1776,11 @@
 - Tour 5 : 5 (01-04) + 12 (05-08). Corriges (Note B de  7 passee a 6,5, palier Piegeux).
 - Tour 6 : en cours.
 - Regle appliquee : chaque tour est confie a des relecteurs NEUFS, modele different des auteurs (DeepSeek V4.1 Flash Free puis Muse Ember 1.1 Free).
+
+## 2026-12-12 - Reverse 110 matchs : phase collecte (Steps 1-2 du plan_reverse_110_matchs_2026_12) [Muse Ember 1.1 Free — OpenCode]
+- Outil généralisé `evaluations/outils_reverse/scripts/reverse_collecte.py` (manifeste, sinon recherche publique filtrée date/noms/statut terminé ; SSR publique, cache par Match ID).
+- Couverture finale : `109/110` matchs joués collectés avec score MT/fin, buts, cartons, remplacements (minutes, entrées/sorties), formations, entraîneurs, titulaires, banc, statistiques All/1re MT/2e MT, carte des tirs ; `1` match reporté sans résultat (Orlando Pirates–Stellenbosch du 08/12, statut `cancelled/postponed` vérifié sur la page du match, aucune date de report publiée au 12/12).
+- DÉFAUT détecté et FIXED (re-vérifié) : le score à la pause prenait par erreur le score final, car deux événements « Half » existent sur la page (45e puis 90e) et le second écrasait le premier — preuve : Tottenham–Fulham affichait MT `1 - 1` au lieu de `0 - 1`, tous les MT des 3 premières campagnes égalaient les scores finaux. Correction : seul l'événement Half de minute de tête <= 45 compte, avec repli par comptage des buts de 1re MT. Re-collecte complète depuis le cache, MT désormais distincts et cohérents avec les buts minute par minute (ex. Sevilla–Málaga MT `2 - 1` / fin `6 - 1`).
+- Résolutions manuelles vérifiées (date + ligue + noms) : Getafe–Inter Club d'Escaldes = `6112476`, Iberia 1999–FK Crvena Zvezda (Étoile rouge de Belgrade) = `6112550`.
+- Mercredi 09/12 : les matchs 23/24 (00:30 UTC le 10/12) ressortent à `2 - 2` et `2 - 0` avec des buts après la pause, là où l'ancien relevé regroupé du 10/12 affichait `0 - 0` sans métriques — la refonte remplace ces valeurs, à signaler dans la synthèse.
+- Audit dossiers : `110` dossiers, `0` FT/HT null hors Orlando reporté ; prédictions extraites sur `110/110` fiches (2 champs `1re/2e MT` et quelques `MT / Fin` absents du parsing : la fiche pré-match reste la source de vérité pour les auteurs de lots).

@@ -1,0 +1,20 @@
+# Verrou 3 — tour 4 — lundi 07/12/2026
+
+## Verdict général
+DÉFAUTS : 7
+
+## Défauts bloquants
+- [06_reverse_sevilla_vs_malaga.md] §6, Piste 34 (ligne 80) — volumes de corners dits « très inférieurs à l'attendu » alors que le total réel (`9`) est à `0,65` des `9,65` attendus, et le verdict « À affiner » repose sur cette caractérisation alors que le rythme annoncé `V1 / V1` s'est réalisé aux deux mi-temps — preuve : dossier, corners `5 - 4` au total (`2 - 1` en 1re MT, `3 - 3` en 2e MT, soit `9` réels) ; fiche pré-match, boussole corners `5,82 - 3,83` (`9,65` au total) et Piste 34 `MT / Fin` `V1 / V1` (`48 %`).
+- [08_reverse_cordoba_vs_las_palmas.md] §3.3 (ligne 48) et §3.4 (ligne 54) — le frein « avance précoce qui coupe les corners » est présenté comme réalisé dès la `64e` (`2 - 0`), alors que la fiche pré-match conditionnait ce frein à un `2 - 0` dès la `1re` mi-temps et que le dossier ne donne aucun horaire des corners — preuve : fiche pré-match, Note, point 3 : « Si Córdoba mène `2 - 0` dès la `1re` mi-temps, sa production de corners peut chuter » ; dossier, pause `0 - 0`, buts aux `54e` et `64e`, corners seulement par mi-temps (`2 - 2` en 1re MT, `1 - 1` en 2e MT).
+
+## Défauts non bloquants
+- [04_reverse_viborg_vs_sonderjyske.md] §3.2 (ligne 42) — sigle `PPDA` employé sans jamais être explicité (« pressing local `PPDA` bas annoncé »), jargon opaque pour le lecteur de la fiche — preuve : aucune expansion du sigle dans la fiche reverse.
+- [04_reverse_viborg_vs_sonderjyske.md] §6, Piste 1 (ligne 75) — parenthèse fausse sur le remplacement (« le second remplace le pivot annoncé » pour Zaletel) — preuve : fiche pré-match, Piste 1, charnière annoncée `Kirkegaard`–`Damkjer` et onze attendu avec `Damkjer` en défense et `Grønning` au milieu ; dossier, charnière réelle `Kirkegaard`–`Zaletel` avec `Damkjer` reculé au milieu : Zaletel prend la place défensive de Damkjer, il ne remplace pas le pivot.
+- [05_reverse_hibernian_vs_rangers.md] §2 (ligne 30) — les totaux de `2e` mi-temps (`53 %` de possession, `14` touches) sont rattachés aux conditions « score déjà de `0 - 2` » et « Rangers à dix depuis la `77e` », alors que le dossier ne donne que des totaux de période, pas le segment après l'expulsion — preuve : dossier, statistiques de `2e` MT en bloc (`53 - 47`, `14 - 11` touches), buts aux `66e` et `90+6e`, expulsion à la `77e` ; la fiche rappelle elle-même en §3.3 (ligne 49) que le total de période n'est pas le segment avant la `77e`.
+- [14_reverse_alverca_vs_moreirense.md] §3.2 (ligne 44) et §6, Ligne 6 (ligne 72) — `Gilberto Batista` est rangé parmi les suspensions « jugées plus probables » avant le match — preuve : fiche pré-match, prédiction de composition, « Probable » limité à `Chiquinho` et `Bojang` réellement absents, la véracité des listes d'indisponibles restant « Inconnu » (`null`) pour le reste, dont Batista.
+- [15_reverse_kasimpasa_vs_goztepe.md] §1 (ligne 23) et §3.4 (ligne 55) — les `3` grosses occasions manquées de Göztepe sont dites « non datées au dossier » — preuve : dossier, `Big chances missed` visiteur `2` en `1re` MT et `1` en `2e` MT (datées par mi-temps, seule la minute manque), et la fiche elle-même les situe en `1re` mi-temps en §3.1 et §3.3.
+
+## Points vérifiés sans défaut
+- Scores à la pause et finaux, `MT / Fin`, mi-temps séparées, minutes et buteurs, et statistiques par mi-temps (buts attendus, tirs, corners, fautes) des §1 des `15` fiches confrontés un par un aux dossiers : concordance relevée, ordre domicile-extérieur respecté.
+- Compositions et remplacements cités en §2 (entrées buteuses, sorties, expulsions aux minutes indiquées) conformes aux dossiers ; aucun penalty dans les buts des dossiers et aucun ne figure dans les fiches ; les gardiens jugés sont bien ceux qui ont joué.
+- Résumés JSON des deux lots confrontés aux fiches et aux dossiers : verdicts d'événement, scores annoncés/réels, `MT / Fin` et mi-temps séparées, notes B et fiches sources concordent sur `15/15` ; structure en `6` sections et signature présentes sur `15/15`, zéro cote hors la mention Double-Aveugle.

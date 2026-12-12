@@ -1,0 +1,88 @@
+# Reverse-analyse (`#14`) — FC Thun `2 - 3` KAA Gent
+
+- **Compétition et coup d'envoi** : Ligue Conférence, jeudi `10/12/2026`, `20 h 00` UTC.
+- **Fiche d'avant-match** : [`14_fc_thun_vs_kaa_gent.md`](../jeudi_2026_12_10_uel_uecl_prematch_v3/14_fc_thun_vs_kaa_gent.md).
+- **Sources du match** : [page publique FotMob](https://www.fotmob.com/match/6112538) relue le `12/12` (déroulé, statistiques par mi-temps, compositions et remplacements) ; `0` compte rendu de presse trouvé.
+- **Double-Aveugle** : `0` cote dans cette fiche.
+
+---
+
+## 1. Prédit contre réel
+
+| Repère | Prédit | Réel | Verdict |
+| :--- | :--- | :--- | :---: |
+| Score à la pause | `1 - 0` | `2 - 2` | Raté |
+| Score final | `1 - 1`, variante `1 - 0` | `2 - 3` | Raté |
+| `MT / Fin` | `V1 / X` | `X / V2` | Raté |
+| `1re MT / 2e MT` séparées | `V1 / V2` (`1 - 0` puis `0 - 1`) | `X / V2` (`2 - 2` puis `0 - 1`) | Raté |
+| **Prédiction principale : Thun marque au moins `1` but** | Note B `7,0 / 10` | `2` buts thunois | **RÉUSSITE** |
+
+`V1` : l'équipe à domicile devant ; `X` : égalité ; `V2` : l'équipe visiteuse devant.
+
+- **Buts** : `21'` Nils Reichmuth (Thun) ; `30'` Nils Reichmuth (Thun) ; `34'` Ibrahima Cisse (Gent) ; `36'` Tiago Araújo (Gent) ; `74'` Siebe van der Heyden (Gent).
+- **Occasions (domicile - extérieur)** : buts attendus `1,20 - 2,44`, tirs `14 - 21` dont cadrés `4 - 10`, grosses occasions `3 - 3` (manquées `2 - 1`), possession `50 % - 50 %`, ballons touchés dans la surface adverse `40 - 38`. Première mi-temps : buts attendus `0,37 - 1,78`, tirs `5 - 13`, grosses occasions `1 - 2`, ballons dans la surface `10 - 24`. Seconde mi-temps : buts attendus `0,83 - 0,67`, tirs `9 - 8`, grosses occasions `2 - 1`, ballons dans la surface `30 - 14`.
+- **Corners et discipline** : corners `4 - 3` (`1 - 2` puis `3 - 1`), cartons jaunes `0 - 1`, rouges `0 - 0`, fautes `13 - 11`.
+
+## 2. Composition et lecture d'entraîneur
+
+- **Thun (`Gian-Luca Privitelli`, `4-4-2`)** : `Steffen` ; `Fehr`, `Bürgy`, `Bürki`, `Strannegård` ; `Reichmuth`, `Roth`, `Zoukit`, `Maier` ; `Labeau`, `Dursun`. Le plan annoncé en section `0` — laisser le ballon, chercher `Fehr` à droite ou `Labeau` en pivot, sans le hub `Bamert` — se retrouve dans le onze : `Bamert` et `Dähler` sont bien absents, `Fehr` et `Labeau` débutent, et `Reichmuth`, cité parmi les joueurs à surveiller, marque aux `21e` et `30e` avant de sortir à la `71e`. `Käit` entre dès la pause pour `Roth`.
+- **Gent (`Rik De Mil`, `4-3-3`)** : `Roef` ; `Samoise`, `Paskotši`, `van der Heyden`, `Araújo` ; `Goore`, `Lopes`, `Delorge` ; `Kadri`, `Cisse`, `Sonko`. Le schéma réel est un `4-3-3`, pas le `3-4-2-1` du dernier onze connu. `Burgess` et `Balikwisha` sont bien absents, `Araújo` débute à gauche et marque à la `36e`, `Cisse` marque à la `34e` puis sort à la `61e`, et `van der Heyden`, buteur à la `74e`, est titulaire au centre malgré son jaune à la `16e`. Le conditionnel de la fiche (« le `0` n'est possible que si `Roef` répète une grande soirée ») se réalise à l'envers : `Roef` encaisse deux buts en première période.
+- **Lecture** : les deux entraîneurs nommés en section `0` sont ceux du soir. Les deux plans de possession et de jeu direct se rencontrent sans qu'aucun des deux blocs ne ferme le match avant la pause : quatre buts en `15` minutes (`21e` à `36e`), puis un second acte plus fermé décidé à la `74e` par `van der Heyden`.
+
+## 3. Pourquoi ça a tenu, pourquoi ça a manqué
+
+### 3.1 Comment le match s'est réellement joué
+
+1. **Première période ouverte des deux côtés** : Thun mène `2 - 0` par un doublé de `Reichmuth` (`21e`, `30e`) sur seulement `0,37` attendu produit avant la pause, alors que Gent domine le volume (`60 %` de possession, `13` tirs, `24` ballons dans la surface) et marque deux fois aux `34e` et `36e` (`Cisse`, `Araújo`). Le score de pause est `2 - 2` avec `2,15` attendus cumulés, mais `4` buts déjà inscrits.
+2. **Seconde période plus fermée** : Thun reprend la possession (`58 %`) et la surface (`30` ballons touchés contre `14`), mais ne marque pas ; Gent, qui avait produit `1,78` attendu avant la pause, n'en crée que `0,67` après et marque une fois à la `74e` par `van der Heyden`.
+3. **Fin sous pression locale stérile** : Thun change ses deux attaquants à la `79e` (`Gutbub`, `Mambwa`) et manque `2` grosses occasions en seconde période, sans égaliser.
+
+### 3.2 Ce qui a tenu
+
+- **L'événement « Thun marque au moins `1` but »** : le mécanisme annoncé — Thun avait marqué dans ses `2` réceptions de la compétition (`3` buts pour `3,61` attendus selon la fiche) et Gent avait encaissé dans `2` de ses `5` déplacements — se prolonge, et même au-delà du plafond annoncé : `Reichmuth` marque deux fois en première période. Le plancher `1` est atteint dès la `21e`.
+- **La seconde période `V2`** : Gent gagne le second acte `0 - 1` comme annoncé dans le découpage `V1 / V2`, mais par un score de pause `2 - 2` au lieu de `1 - 0`. Le but de `van der Heyden` à la `74e` est le seul du second acte.
+- **Le refus du `0 - 0` à la pause** (`Piste 24`) : la fiche refusait le `0 - 0` isolé de la boussole (`37 %`) parce que Thun n'avait jamais fait `0 - 0` à la pause chez lui (`0/2`). La pause est bien ouverte, mais à `2 - 2` et non `1 - 0`.
+
+### 3.3 Pourquoi `2 - 3` au lieu de `1 - 1`
+
+- **Création** : Gent crée nettement plus que ce que sa série annoncée laissait attendre (`2,44` attendus au total, `1,78` avant la pause, `21` tirs, `38` ballons dans la surface). Thun crée moins (`1,20` attendu) mais touche la surface `40` fois, surtout après la pause (`30` contre `10` avant).
+- **Conversion** : séparément, les deux attaques convertissent au-dessus de leur création ce soir-là : Thun marque `2` fois avant la pause sur `0,37` attendu, avec `3` tirs cadrés sur `5`, et Gent marque `3` fois sur `2,44` attendus dont `3,78` attendus cadrés. La fiche avait construit son plafond sur deux déficits de finition écrits avant le match — Gent à `2` buts pour `5,27` attendus en phase de ligue (`Sonko` à `-1,3`, `Cisse` à `0` but sur `0,76`) et Thun à `3` buts pour `4,85` attendus (`Reichmuth` à `0` but sur `11` tirs). Ce soir, ce sont précisément ces porteurs qui marquent : `Reichmuth` deux fois, `Cisse` une fois, `Sonko` restant muet. Le déficit passé ne s'est pas prolongé quand les finisseurs annoncés ont produit leurs situations.
+- **La première période a été lue comme un plafond au lieu d'une distribution** : annoncer `1 - 0` à la pause revenait à plafonner chaque équipe à un but avant le repos, alors que Thun avait déjà marqué `2` buts avant la pause sur ses `2` réceptions et que Gent, malgré ses `0 - 0` extérieurs, avait produit `2,15` attendus à KuPS sans marquer (match de référence de la `Ligne 4`). Le soir venu, les deux attaques dépassent ce plafond dès la `36e` : quatre buts avant la pause contre un seul annoncé.
+- **Pourquoi l'événement n'a pas échoué** : il ne demandait qu'un but thunois. Le doublé précoce de `Reichmuth`, sur un Thun qui touche la surface `40` fois au total, rend l'événement acquis dès la `21e`, même si le score final échappe ensuite à la lecture fermée annoncée.
+
+### 3.4 Hasard ou lisible avant le match ?
+
+- **Lisible** : la capacité de Gent à produire du volume dehors était dans les matchs de référence de la fiche (`0 - 0` à KuPS sur `2,15` attendus et `20` tirs, `1 - 0` contre AGF sur `2,24` attendus) ; son vrai problème documenté était la conversion, pas la création. De même, Thun avait marqué `2` de ses `3` buts à domicile avant la pause. Un match plus ouvert en première période était donc lisible dans les données déjà lues, sans invoquer un retournement nouveau.
+- **Hasard** : deux buts thunois sur `0,37` attendu avant la pause, dont le doublé d'un joueur à `0` but sur `11` tirs avant ce match. La finition clinique de `Reichmuth` aux `21e` et `30e` dépasse ce que sa série de tirs permettait d'anticiper.
+- **Non lu** : la fiche a lu les déficits de conversion des deux attaques comme des plafonds pour ce soir-là, alors qu'ils décrivaient surtout des séries passées contre des blocs précis (KuPS, AGF) et des porteurs dont les situations du jour n'étaient pas encore connues.
+
+## 4. Ce que la note aurait dû dire
+
+La Note B `7,0 / 10` sur « Thun marque au moins `1` but » était bien calibrée pour l'événement : Thun avait marqué dans ses deux réceptions, Gent concédait dehors, et le but vient dès la `21e`. En revanche, la lecture du score exact a surpayé les déficits de conversion passés des deux équipes comme s'ils étaient des mécanismes du soir : avec Gent produisant régulièrement plus de `2` attendus dehors sans marquer, et Thun marquant avant la pause dans ses réceptions, le scénario central aurait dû laisser davantage de place à un match ouvert dès la première période, ou au moins ne pas plafonner la pause à `1 - 0`. La Note A `4,5` disait déjà la fragilité du score exact ; le couple central `1 - 0` / `1 - 1` ne l'a pas assez suivie.
+
+## 5. Leçon
+
+Un déficit de conversion passé n'est pas un plafond pour le match du soir quand les porteurs concernés produisent leurs situations : `Reichmuth` et `Cisse`, annoncés gaspilleurs, marquent trois des cinq buts du match. Et quand une équipe produit régulièrement plus de deux attendus dehors sans marquer, il faut lire ce volume comme une création réelle qui peut se convertir un soir, pas comme une preuve qu'elle restera muette.
+
+## 6. Critères et pistes, un par un
+
+| Repère | Verdict | Ce que le match a montré |
+| :--- | :---: | :--- |
+| Ligne 1 | Trompeur | Le match fermé annoncé ne se réalise pas : Gent marque `3` fois dehors contre `0,80` but par match avant ce soir, et les deux équipes marquent avant la pause. |
+| Ligne 2 | Trompeur | Gent, neutre et peu prolifique avant le match (`3` buts en `6` derniers), en marque `3` ; Thun marque deux fois avant la pause malgré sa forme négative. |
+| Ligne 4 | À affiner | Le match de référence de KuPS (`0 - 0` sur `2,15` attendus belges) décrivait bien le volume de Gent, mais pas sa conversion du soir. |
+| Ligne 5 | Trompeur | La stérilité offensive de Gent ne se prolonge pas : `3` buts sur `2,44` attendus, et `Roef` concède deux buts avant la pause au lieu de répéter une grande soirée. |
+| Ligne 6 | À affiner | `Bamert` absent n'empêche pas Thun de marquer deux fois (`Reichmuth` doublé) ; sans `Burgess`, Gent encaisse deux buts avant la pause mais en marque trois. |
+| Ligne 7 | À affiner | Les corners restent modestes (`4 - 3`) malgré l'ouverture du score ; l'avantage annoncé à Gent ne se vérifie pas au total. |
+| Piste 1 | À affiner | Les deux défenses recomposées concèdent (`2` buts thunois avant la pause, `3` buts gantois), mais aucune ne s'effondre avant la `74e`. |
+| Pistes 11 et 12 | Trompeur | La crise d'efficacité de Gent ne se prolonge pas : `3` buts sur `2,44` attendus après `2` buts pour `5,27` attendus en phase de ligue. |
+| Piste 21b | Trompeur | Les deux attaques annoncées gaspilleuses ne plafonnent pas le match : `Reichmuth` et `Cisse` marquent, pour `5` buts au total. |
+| Piste 24 | À affiner | Le refus du `0 - 0` à la pause est validé dans le sens, pas dans le niveau : `2 - 2` à la pause, et non `1 - 0`. |
+| Piste 29 | Trompeur | L'entame légèrement Thun annoncée devient une première période à quatre buts (`2 - 2`), avec deux réponses gantoises en deux minutes (`34e`, `36e`). |
+
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : ligne 3 ; pistes 2, 5, 6, 7, 8, 9, 14, 16, 19, 20, 21a, 22, 23, 25, 30, 31, 32, 33, 34, 36.
+- **Pistes 25 et 35** : voir la section `2`.
+
+[Causes de l'index : `Cause n°1` (distributions de première période lues en plafond au lieu d'être croisées), `Cause n°13` (régime d'entame annoncé fermé alors que le volume gantois et les buts thunois à domicile ouvraient la pause), `Cause n°19` (déficits de conversion passés pris pour des mécanismes du soir).]
+
+[Muse Ember 1.1 Free — OpenCode]

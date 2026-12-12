@@ -1,0 +1,68 @@
+[
+  {
+    "fiche": "01_tottenham_hotspur_vs_fulham.md",
+    "stem": "01_tottenham_hotspur_vs_fulham",
+    "prediction": "`Moins de 2.5 buts dans le match`",
+    "pred_line": "3. **Prédiction causale la plus probable** : **Condition et cause** : Tottenham perd `5` ailiers/créateurs (`Sávio`, `Tel`, `Simons`, `Odobert`, `Mudryk`) tout en affichant `5` cages inviolées sur `6` matchs, face à un Fulham qui n'a jamais marqué `2` buts ni encaissé `3` buts en `6` déplacements et vient de perdre `Oscar Bobb` (opération à l'aine) → **Conséquence** : **`Moins de 2.5 buts dans le match`**.",
+    "mt": "`Match nul à la pause (0 - 0)`",
+    "final": "`Victoire de Tottenham Hotspur (1 - 0)` *(variante `2 - 0`)*",
+    "mt_fin": "`X / V1`",
+    "halves": "`X / V1`",
+    "note_a": 6.5,
+    "note_b": 7.5,
+    "pistes_appliquees": [
+      "1",
+      "14",
+      "34"
+    ]
+  },
+  {
+    "fiche": "02_al_shabab_vs_al_ettifaq.md",
+    "stem": "02_al_shabab_vs_al_ettifaq",
+    "prediction": "`Les deux équipes marquent`",
+    "pred_line": "3. **Prédiction causale la plus probable** : **Condition et cause** : Al Shabab marque dans `71 %` de ses `1res` mi-temps chez lui (`10 : 5`) mais cède en `2e` MT (`5 : 6`), face à un Al-Ettifaq invaincu dehors (`4 - 2 - 0`) qui a marqué dans `100 %` de ses `2es` mi-temps extérieures (`8 : 1`) → **Conséquence** : **`Les deux équipes marquent`** *(observation sportive pure, interdit de coupon à `6.5 / 10`)*.",
+    "mt": "`Avantage Al Shabab à la pause (1 - 0)`",
+    "final": "`Match nul (1 - 1)` *(variante `2 - 1` Al Shabab)*",
+    "mt_fin": "`V1 / X` *(variante `V1 / V1`)*",
+    "halves": "`V1 / V2`",
+    "note_a": 5.5,
+    "note_b": 6.5,
+    "pistes_appliquees": [
+      "14",
+      "5"
+    ]
+  },
+  {
+    "fiche": "03_al_taawoun_vs_abha.md",
+    "stem": "03_al_taawoun_vs_abha",
+    "prediction": "3. **Prédiction causale la plus probable** : **`PASSE TON TOUR — Match sans levier causal franc (5.0 / 10)`** : duel entre deux lanternes rouges à `0` victoire en `25` matchs cumulés (`Al-Taawoun` muet dans `83 %` de ses réceptions, `Abha` privé de `Diallo` et `Fekir` en plein changement d'entraîneur annoncé) sans arbitre connu ni garantie offensive fiable.",
+    "pred_line": "3. **Prédiction causale la plus probable** : **`PASSE TON TOUR — Match sans levier causal franc (5.0 / 10)`** : duel entre deux lanternes rouges à `0` victoire en `25` matchs cumulés (`Al-Taawoun` muet dans `83 %` de ses réceptions, `Abha` privé de `Diallo` et `Fekir` en plein changement d'entraîneur annoncé) sans arbitre connu ni garantie offensive fiable.",
+    "mt": "`Match nul à la pause (0 - 0)`",
+    "final": "`Victoire d'Al-Taawoun (1 - 0)` *(variante `0 - 0`)*",
+    "mt_fin": "`X / V1` *(variante `X / X`)*",
+    "halves": "`X / V1`",
+    "note_a": 5.0,
+    "note_b": 5.0,
+    "pistes_appliquees": [
+      "29",
+      "5"
+    ]
+  },
+  {
+    "fiche": "04_al_hilal_vs_al_diriyah.md",
+    "stem": "04_al_hilal_vs_al_diriyah",
+    "prediction": "`Au moins 3 buts dans le match`",
+    "pred_line": "3. **Prédiction causale la plus probable** : **Condition et cause** : Al Hilal crée `5.0` grosses occasions par réception (`50 %` de réceptions à `3+` buts marqués) mais perd son gardien titulaire `Yassine Bounou` (CAF Awards) face à un Al Diriyah qui n'a jamais fermé `0 - 0` à la pause en `6` déplacements (`1.33` marqué / `1.33` encaissé) → **Conséquence** : **`Au moins 3 buts dans le match`**.",
+    "mt": "`Avantage Al Hilal à la pause (1 - 0)` *(variante `2 - 1`)*",
+    "final": "`Victoire d'Al Hilal (3 - 1)` *(variante `2 - 1` / `3 - 0`)*",
+    "mt_fin": "`V1 / V1`",
+    "halves": "`V1 / V1`",
+    "note_a": 7.0,
+    "note_b": 7.5,
+    "pistes_appliquees": [
+      "14",
+      "29",
+      "5"
+    ]
+  }
+]
