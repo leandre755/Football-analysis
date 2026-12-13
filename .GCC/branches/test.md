@@ -1825,3 +1825,10 @@
 ## 2026-12-13 - Plafond de boucle et changement de modele des agents [Muse Ember 1.1 Free - OpenCode]
 - Decision du mainteneur : les campagnes en boucle Verrou 3 s'arretent au plus tard apres 5 tours supplementaires a compter de cette date, meme s'il reste des defauts : etat documente et rapports conserves, jamais une cloture presentee comme zero defaut si le dernier tour en remonte encore.
 - Les sous-agents des corrections en cours (UEL tour 24, mardi 08/12 balayage, UECL tour 11) sont relances sur le modele opencode/tidepool-alpha-free, choisi par le mainteneur apres epuisement du quota du modele gratuit precedent.
+
+
+## 2026-12-13 - Decompte des tours restants (plafond 5) [SubQ Savant 1.4 Free - OpenCode]
+- mardi 08/12 : 4 tours restants (dernier tour execute : 29 en cours)
+- Ligue Europa : 4 tours restants (dernier tour execute : 25, correction en cours)
+- Ligue Conférence : 4 tours restants (dernier tour execute : 13 en cours)
+- A chaque tour : correction des defauts, puis relecture neuve ; si un tour remonte encore des defauts quand le compteur atteint 0, la campagne s'arrete sur son etat documente, sans etre presentee comme zero defaut.
