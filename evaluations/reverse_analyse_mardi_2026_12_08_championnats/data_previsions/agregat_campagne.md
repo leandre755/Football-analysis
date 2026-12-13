@@ -1,4 +1,4 @@
-# Agrégat automatique — mardi 08/12/2026 championnats (17 matchs dont 1 reporté)
+# Agrégat automatique — mardi 08/12/2026 championnats (17 fiches)
 
 ## Chiffres automatiques (prédit figé vs réel collecté)
 
@@ -11,7 +11,7 @@
 - `1re MT / 2e MT` juste : `1/16` (6.2 %)
 - Buts annoncés au total : `40` contre `46` réels
 - Écart final d'un seul but : `7/16` matchs
-- Erreur moyenne sur le score final (somme des écarts par équipe) : `1.88`
+- Erreur moyenne sur le score final (somme des écarts par équipe) : `1.88` (somme des écarts `30` sur `16` matchs)
 
 ## Verdict des prédictions causales (résumés de lots)
 
@@ -30,29 +30,29 @@
 - `Cause n°12` : `5` matchs · événements `4` réussites / `1` échecs · score final exact `0` · Note B moyenne `7.8`
 - `Cause n°13` : `4` matchs · événements `4` réussites / `0` échecs · score final exact `0` · Note B moyenne `7.7`
 - `Cause n°3` : `4` matchs · événements `1` réussites / `3` échecs · score final exact `0` · Note B moyenne `7.7`
+- `Cause n°2` : `2` matchs · événements `1` réussites / `1` échecs · score final exact `0` · Note B moyenne `7.5`
 - `Cause n°9` : `2` matchs · événements `2` réussites / `0` échecs · score final exact `0` · Note B moyenne `7.3`
 - `Cause n°10` : `1` matchs · événements `0` réussites / `1` échecs · score final exact `0` · Note B moyenne `7.8`
 - `Cause n°8` : `1` matchs · événements `1` réussites / `0` échecs · score final exact `0` · Note B moyenne `7.9`
-- `Cause n°2` : `1` matchs · événements `0` réussites / `1` échecs · score final exact `0` · Note B moyenne `7.5`
 - `Cause n°7` : `1` matchs · événements `0` réussites / `1` échecs · score final exact `0` · Note B moyenne `7.5`
 
 ### Pistes jugées trompeuses (croisées aux verdicts)
 
-- `Piste 19` : `7` matchs · événements `4` réussites / `3` échecs
-- `Piste 34` : `5` matchs · événements `4` réussites / `1` échecs
-- `Piste 13` : `5` matchs · événements `3` réussites / `2` échecs
-- `Piste 32` : `5` matchs · événements `2` réussites / `3` échecs
-- `Piste 29` : `5` matchs · événements `3` réussites / `2` échecs
+- `Piste 13` : `8` matchs · événements `6` réussites / `2` échecs
+- `Piste 34` : `7` matchs · événements `6` réussites / `1` échecs
+- `Piste 29` : `5` matchs · événements `2` réussites / `3` échecs
+- `Piste 32` : `4` matchs · événements `2` réussites / `2` échecs
 - `Piste 21b` : `4` matchs · événements `2` réussites / `2` échecs
 - `Piste 7` : `4` matchs · événements `4` réussites / `0` échecs
-- `Piste 36` : `4` matchs · événements `2` réussites / `2` échecs
-- `Piste 31` : `3` matchs · événements `2` réussites / `1` échecs
-- `Piste 1` : `2` matchs · événements `1` réussites / `1` échecs
-- `Piste 5` : `1` matchs · événements `1` réussites / `0` échecs
-- `Piste 12` : `1` matchs · événements `1` réussites / `0` échecs
+- `Piste 31` : `4` matchs · événements `1` réussites / `3` échecs
+- `Piste 19` : `3` matchs · événements `2` réussites / `1` échecs
+- `Piste 5` : `2` matchs · événements `2` réussites / `0` échecs
+- `Piste 36` : `2` matchs · événements `1` réussites / `1` échecs
+- `Piste 1` : `2` matchs · événements `2` réussites / `0` échecs
+- `Piste 12` : `2` matchs · événements `1` réussites / `1` échecs
+- `Piste 3` : `1` matchs · événements `0` réussites / `1` échecs
 - `Piste 16` : `1` matchs · événements `1` réussites / `0` échecs
 - `Piste 11` : `1` matchs · événements `0` réussites / `1` échecs
-- `Piste 30` : `1` matchs · événements `0` réussites / `1` échecs
 
 ## Tableau des matchs
 

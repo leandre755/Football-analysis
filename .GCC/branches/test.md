@@ -1832,3 +1832,9 @@
 - Ligue Europa : 4 tours restants (dernier tour execute : 25, correction en cours)
 - Ligue Conférence : 4 tours restants (dernier tour execute : 13 en cours)
 - A chaque tour : correction des defauts, puis relecture neuve ; si un tour remonte encore des defauts quand le compteur atteint 0, la campagne s'arrete sur son etat documente, sans etre presentee comme zero defaut.
+
+
+## 2026-12-13 - Campagne mardi 08/12 : plafond de 5 tours atteint [SubQ Savant 1.4 Free - OpenCode]
+- Dernier tour complet (finale 3, .GCC/branches/verrou3_reverse110/mardi08champ_final3.md) : 2 defauts non bloquants, 0 bloquant. Les 2 points ont ete corriges (reconciliation des tirs cadres fiche 06 ; affirmation Piste 13 de la synthese) mais NE SERONT PAS re-relus : plafond atteint.
+- Etat de cloture : fiches validees AUCUN DEFAUT au tour 30 ; synthese relue 3 fois, derniere relecture non vierge. La campagne n'est pas presentee comme zero defaut final.
+- Purge du cache reportee : la regle de purge exige un zero defaut final ; tant qu'il manque, les donnees brutes restent.
