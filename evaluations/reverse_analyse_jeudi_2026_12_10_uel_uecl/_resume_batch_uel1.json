@@ -20,7 +20,7 @@
       "halves_ok": false,
       "note_b": 7.0,
       "causes": ["13", "19", "3"],
-      "pistes_trompeuses": ["29", "13"],
+      "pistes_trompeuses": ["29"],
       "lecon": "Le banc qui marque protège l'événement « marque après le repos », pas le score exact : à dix dès la 51e, AZ a eu besoin d'un entrant de la 81e pour marquer une fois, et « Sturm marque tôt » était une habitude sans occasions ce soir-là (0 grosse occasion en 1re MT).",
       "acteurs": [
         {"type": "joueur", "nom": "Bendegúz Kovács", "fait": "Entré à la 81' pour Meerdink, marque à la 82' le seul but du AZ-Sturm du 10/12/2026."},
@@ -47,8 +47,8 @@
       "halves_ok": false,
       "note_b": 6.7,
       "causes": ["10", "12", "19", "2"],
-      "pistes_trompeuses": ["1", "13", "19", "36"],
-      "lecon": "Un événement « marque après le repos » réalisé à la 92' à 0-3 ne valide rien : le bilan à domicile d'Anderlecht était gonflé par des qualifications, et le noyau de phase resserré (3:2) que la fiche avait isolé devait porter le score, pas la moyenne brute.",
+      "pistes_trompeuses": ["1", "8", "13", "21a"],
+      "lecon": "Réussite formelle seulement (voir §4 de la fiche : but à la 90+2' à 0-4, métier trompeur) : un événement « marque après le repos » réalisé à la 92' à 0-4 ne valide rien : le bilan à domicile d'Anderlecht était gonflé par des qualifications, et le noyau de phase resserré (3:2) que la fiche avait isolé devait porter le score, pas la moyenne brute.",
       "acteurs": [
         {"type": "joueur", "nom": "Fisnik Asllani", "fait": "Triplé aux 29', 43' et 56' pour Hoffenheim à Anderlecht le 10/12/2026."},
         {"type": "joueur", "nom": "Ozan Kabak", "fait": "Titulaire pour Hoffenheim le 10/12/2026 malgré l'annonce de suspension du pack avant-match."},
@@ -74,7 +74,7 @@
       "halves_ok": true,
       "note_b": 7.1,
       "causes": ["9", "4", "2"],
-      "pistes_trompeuses": ["21b", "33"],
+      "pistes_trompeuses": ["8"],
       "lecon": "Un plafond construit sur deux déplacements ne tient pas contre 3,6 grosses occasions par match sur cinq matchs : les deux buteurs du soir (Ekhator, Kolo Muani présent) étaient les inverses des noms conditionnés, et le mirage israélien en 1re MT (4,67 attendus pour 2 encaissés) s'est effondré dès la 1re minute.",
       "acteurs": [
         {"type": "joueur", "nom": "Jeff Ekhator", "fait": "Titulaire surprise pour la Juventus contre le Hapoel le 10/12/2026, marque aux 1' et 53' (doublé)."},
@@ -101,12 +101,12 @@
       "halves_ok": true,
       "note_b": 7.4,
       "causes": ["2", "1"],
-      "pistes_trompeuses": ["21b", "11"],
+      "pistes_trompeuses": ["21b", "11", "12", "22", "8"],
       "lecon": "Les deux attaques du soir étaient les profils de banc du pack (Strand Larsen, Nketiah, Sow) : Palace marque deux fois sans aucune grosse occasion, Jagiellonia convertit ses deux seuls cadrés avant le repos, et le but polonais de la 45+5' rend le renversement anglais impossible.",
       "acteurs": [
         {"type": "joueur", "nom": "Jørgen Strand Larsen", "fait": "Titulaire surprise pour Crystal Palace à Białystok le 10/12/2026, marque à la 16' après avoir été lu comme underperformer de banc avant le match."},
         {"type": "joueur", "nom": "Kajetan Szmyt", "fait": "Marque à la 45+5' pour Jagiellonia contre Crystal Palace le 10/12/2026, portant le score de pause à 2-1."},
-        {"type": "joueur", "nom": "Jean-Philippe Mateta", "fait": "Sur le banc au coup d'envoi à Białystok le 10/12/2026 (entrance à la 58'), alors que la fiche conditionnait le scénario à sa titularisation."}
+        {"type": "joueur", "nom": "Jean-Philippe Mateta", "fait": "Sur le banc au coup d'envoi à Białystok le 10/12/2026 (entré à la 58e pour Strand Larsen), alors que la fiche conditionnait le scénario à sa titularisation."}
       ]
     },
     {
@@ -128,7 +128,7 @@
       "halves_ok": true,
       "note_b": 7.0,
       "causes": [],
-      "pistes_trompeuses": [],
+      "pistes_trompeuses": ["8"],
       "lecon": "Le 1-1 exact tient à 4 grosses occasions manquées (2 par camp) et à deux buteurs entrants, pas à un match fermé : avec 4,04 attendus cumulés, le plafond de buts valait comme pari sur la sous-conversion documentée des deux attaques, pas comme conséquence du rythme.",
       "acteurs": [
         {"type": "joueur", "nom": "Hugo Álvarez", "fait": "Entré à la pause (46') pour Swedberg au Celta, marque à la 70' à Marseille le 10/12/2026."},
@@ -155,7 +155,7 @@
       "halves_ok": false,
       "note_b": 7.0,
       "causes": ["1", "19", "12"],
-      "pistes_trompeuses": ["29", "13", "36"],
+      "pistes_trompeuses": ["29", "13", "8"],
       "lecon": "Deux habitudes d'entame sur deux matchs chacune ont été inversées le même soir (Celje marque sur son seul cadré de 1re MT, Olympiacos marque dès la reprise parce qu'elle est menée) : une seconde mi-temps « qui gère dehors » ne se prédit pas sans l'état du score à la pause.",
       "acteurs": [
         {"type": "joueur", "nom": "Benjamin Verbič", "fait": "Marque à la 25' pour Celje contre Olympiacos le 10/12/2026, sur la seule frappe cadrée slovène de la 1re MT."},
@@ -182,7 +182,7 @@
       "halves_ok": true,
       "note_b": 6.5,
       "causes": ["9", "2"],
-      "pistes_trompeuses": ["1", "30"],
+      "pistes_trompeuses": ["30"],
       "lecon": "Avec deux gardiens en déficit cumulé documenté, plafonner Omonia à 1 but avant le repos était un lissage : elle marque deux fois avant la pause, puis perd en 2e MT une création à 1,77 attendu pour 0,16 cadré contre un Celtic qui convertit ses 3 cadrés en 2 buts dont le vainqueur à la 89'.",
       "acteurs": [
         {"type": "joueur", "nom": "Kasper Waarts Høgh", "fait": "Entré à la 82' pour Durán à Nicosie le 10/12/2026, marque à la 89' le but du 2-3 pour le Celtic."},
@@ -209,7 +209,7 @@
       "halves_ok": false,
       "note_b": 6.8,
       "causes": ["3", "10"],
-      "pistes_trompeuses": ["12", "34"],
+      "pistes_trompeuses": ["12"],
       "lecon": "Le plafond a tenu à 1 but mais le central 1-1 payait un rebond portugais sur la seule présence des finisseurs : Braga n'a toujours pas marqué contre un adversaire de niveau de phase, et Brann gagne sur son unique tir cadré du match.",
       "acteurs": [
         {"type": "joueur", "nom": "Ulrik Mathisen", "fait": "Marque à la 73' pour Brann contre Braga le 10/12/2026, sur le seul tir cadré de son équipe du match."},

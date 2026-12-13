@@ -20,7 +20,7 @@
       "halves_ok": false,
       "note_b": 7.0,
       "causes": ["19", "9", "13"],
-      "pistes_trompeuses": ["13", "24", "29"],
+      "pistes_trompeuses": ["13", "24", "29", "21a"],
       "lecon": "Le mutisme domicile de Milan, produit contre Benfica et Ferencváros, ne plafonne pas une équipe contre un visiteur sans axe, sans créateurs et sans buteur : le plafond doit être écrit avec sa condition d'extinction.",
       "acteurs": [
         {"type": "joueur", "nom": "Francesco Camarda", "fait": "Titulaire contre Sunderland le 10/12/2026, but à la 38e dans le 3-0 à la pause de Milan."},
@@ -46,8 +46,8 @@
       "halves_reelles": "V1 / V2",
       "halves_ok": false,
       "note_b": 6.5,
-      "causes": ["10", "19", "12"],
-      "pistes_trompeuses": ["13", "36"],
+      "causes": ["10", "19", "5"],
+      "pistes_trompeuses": ["13"],
       "lecon": "Une cage inviolée domicile sur deux réceptions contre les rangs 20 et 31 n'est pas un plafond de 1 but adverse : le plancher de Plzeň devait venir de sa propre création, pas de la série du receveur.",
       "acteurs": [
         {"type": "joueur", "nom": "Junior Kroupi", "fait": "Titulaire contre Viktoria Plzeň le 10/12/2026, but à la 7e, remplacé à la 63e."},
@@ -74,11 +74,11 @@
       "halves_ok": false,
       "note_b": 7.5,
       "causes": ["12", "19", "8"],
-      "pistes_trompeuses": ["13"],
+      "pistes_trompeuses": ["8", "13"],
       "lecon": "Le plafond de 2 buts construit sur 2 réceptions ne tient pas contre un gardien en lourd déficit et une charnière remaniée : le plafond doit venir de la création réelle et de l'état du gardien adverse.",
       "acteurs": [
         {"type": "joueur", "nom": "Christian Kofane", "fait": "Entré à la 46e contre Beşiktaş le 10/12/2026 à la place de Patrik Schick, but à la 55e."},
-        {"type": "joueur", "nom": "Jarell Quansah", "fait": "Entré à la 46e contre Beşiktaş le 10/12/2026, doublé aux 86e et 90+1e minutes."},
+        {"type": "joueur", "nom": "Jarell Quansah", "fait": "Entré à la 46e contre Beşiktaş le 10/12/2026 à la place de Guéla Doué, doublé aux 86e et 90+1e minutes."},
         {"type": "joueur", "nom": "Afonso Moreira", "fait": "But à la 18e contre Beşiktaş le 10/12/2026, remplacé à la 84e."}
       ]
     },
@@ -101,7 +101,7 @@
       "halves_ok": true,
       "note_b": 6.0,
       "causes": ["9", "8", "5"],
-      "pistes_trompeuses": ["19", "34"],
+      "pistes_trompeuses": ["19", "34", "21b"],
       "lecon": "Quand une équipe affiche 11:1 en première mi-temps à domicile et 0-0 à la pause 0/5, le score de pause central ne peut pas être 1-0 au nom de la prudence : le plafond à 1 but par mi-temps est un réflexe, pas une lecture.",
       "acteurs": [
         {"type": "joueur", "nom": "Vangelis Pavlidis", "fait": "Titulaire contre OFI Crete le 10/12/2026, but à la 6e, remplacé à la 60e."},
@@ -128,12 +128,12 @@
       "halves_ok": false,
       "note_b": 7.5,
       "causes": ["7", "3", "5"],
-      "pistes_trompeuses": ["36"],
-      "lecon": "Une domination de création (1,98 - 0,54 attendus) ne se transforme pas en victoire annoncée sans écrire le prix d'une finition retombée à 1 but de jeu ouvert sur 8 tirs cadrés.",
+      "pistes_trompeuses": ["1"],
+      "lecon": "Une domination de création (0,54 domicile – 1,98 extérieur attendus, avantage à l'extérieur) ne se transforme pas en victoire annoncée sans écrire le prix d'une finition retombée à 1 but sur corner (Joseph, 37e) sur 8 tirs cadrés, sans aucun but de jeu ouvert.",
       "acteurs": [
         {"type": "joueur", "nom": "Nathan Zohoré", "fait": "Contre son camp à la 5e contre Lech Poznań le 10/12/2026, exclu à la 64e (second carton jaune)."},
-        {"type": "joueur", "nom": "Lenny Joseph", "fait": "Seul buteur de jeu ouvert de Ferencváros contre Lech Poznań le 10/12/2026, à la 37e, remplacé à la 70e."},
-        {"type": "joueur", "nom": "Mikael Ishak", "fait": "Sur le banc contre Ferencváros le 10/12/2026, entré à la 64e pour Allahyar Sayyadmanesh alors que Lech mène 2-1."}
+        {"type": "joueur", "nom": "Lenny Joseph", "fait": "Seul buteur de Ferencváros contre Lech Poznań le 10/12/2026, à la 37e sur corner (situation FromCorner au dossier), remplacé à la 70e."},
+        {"type": "joueur", "nom": "Mikael Ishak", "fait": "Sur le banc contre Ferencváros le 10/12/2026, entré à la 64e pour Yannick Agnero alors que Lech mène 2-1 ; à la même minute, Allahyar Sayyadmanesh est remplacé par Pablo Rodríguez."}
       ]
     },
     {
@@ -155,7 +155,7 @@
       "halves_ok": false,
       "note_b": 6.5,
       "causes": ["19", "13", "5"],
-      "pistes_trompeuses": ["13", "24", "29"],
+      "pistes_trompeuses": ["13", "21b", "24", "29"],
       "lecon": "Deux séries de pauses vierges produites pour des raisons différentes ne font pas un mécanisme de 0-0, et deux surrégimes de gardiens qui doivent régresser ne se compensent pas par défaut : s'ils régressent ensemble, le total explose.",
       "acteurs": [
         {"type": "joueur", "nom": "Sérginho", "fait": "But à la 7e contre Lillestrøm le 10/12/2026 pour Levski Sofia."},
@@ -181,7 +181,7 @@
       "halves_reelles": "X / X",
       "halves_ok": false,
       "note_b": 7.5,
-      "causes": ["2", "12", "1"],
+      "causes": ["2", "1"],
       "pistes_trompeuses": ["29"],
       "lecon": "Quand la porte ET du 0-0 est refusée parce que le visiteur marque toujours avant la pause dehors, il faut aussi accepter que ce visiteur puisse ouvrir le score avant la pause, pas seulement empêcher le 0-0.",
       "acteurs": [
@@ -208,8 +208,8 @@
       "halves_reelles": "V1 / X",
       "halves_ok": false,
       "note_b": 7.0,
-      "causes": ["19", "13", "12"],
-      "pistes_trompeuses": ["13", "29"],
+      "causes": ["19", "13", "5", "2"],
+      "pistes_trompeuses": ["13", "29", "8", "21a", "33", "36"],
       "lecon": "Un événement de timing construit sur une série de buts de seconde période acquise contre des adversaires de qualification ne vaut pas un mécanisme : un seul but avant la pause, scénario de bascule nommé, le fait échouer.",
       "acteurs": [
         {"type": "joueur", "nom": "Nikolas Veratschnig", "fait": "Entré à la 34e contre Sparta Prague le 10/12/2026 à la place de Leandro Morgalla, but à la 43e, seul but du match."},

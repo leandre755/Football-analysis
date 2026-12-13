@@ -20,8 +20,9 @@
 `V1` : l'équipe à domicile devant ; `X` : égalité ; `V2` : l'équipe visiteuse devant.
 
 - **Buts** : `15'` Leandro Godoy (CSKA Sofia).
+- **Penalty manqué** : `90+1'` Jaime Moreno (KuPS, entré à la `62e`), tir `Penalty` arrêté au brut lié (`0,79` attendu).
 - **Occasions (domicile - extérieur)** : buts attendus `1,07 - 2,30` (`1re MT` `0,09 - 1,80`, `2e MT` `0,97 - 0,50`), tirs `7 - 19` dont cadrés `2 - 5`, grosses occasions `1 - 3` dont manquées `1 - 2`, ballons touchés dans la surface adverse `9 - 38`, possession `45 % - 55 %`.
-- **Corners et discipline** : corners `2 - 8` (`1re MT` `0 - 3`, `2e MT` `2 - 5`), cartons jaunes `3 - 5` dont un second jaune de `Petteri Pennanen` (`84e`, KuPS réduit à dix), rouges `1 - 0`, fautes `11 - 18`.
+- **Corners et discipline** : corners `2 - 8` (`1re MT` `0 - 3`, `2e MT` `2 - 5`), cartons jaunes `1 - 5` dont un second jaune de `Petteri Pennanen` (`84e`, KuPS réduit à dix), rouges `1 - 0`, fautes `11 - 18`.
 
 ## 2. Composition et lecture d'entraîneur
 
@@ -34,8 +35,8 @@
 ### 3.1 Comment le match s'est réellement joué
 
 1. **Première période à sens unique visiteur** : le CSKA tire `14` fois pour `1,80` attendu et `22` ballons touchés dans la surface adverse ; KuPS ne tire que `3` fois pour `0,09` attendu et `1` ballon touché dans la surface. `Godoy` marque à la `15e`.
-2. **Seconde période plus équilibrée, toujours sans but** : KuPS monte à `0,97` attendu et `8` ballons dans la surface, le CSKA retombe à `0,50` attendu. Chaque camp manque sa grosse occasion de la période (`1 - 1`).
-3. **Fin à dix contre onze** : `Pennanen` est exclu à la `84e` ; le CSKA tient le `0 - 1` jusqu'au bout.
+2. **Seconde période plus équilibrée, toujours sans but** : KuPS monte à `0,97` attendu et `8` ballons dans la surface, le CSKA retombe à `0,50` attendu. Chaque camp manque sa grosse occasion de la période (`1 - 1` domicile-extérieur) ; côté KuPS, cette grosse occasion est le penalty manqué de `Jaime Moreno` (entrant à la `62e`) à la `90+1`, tir `Penalty` arrêté au brut lié.
+3. **Fin à dix contre onze** : `Pennanen` est exclu à la `84e` ; à dix, KuPS obtient le penalty de la `90+1` ci-dessus, manqué par `Moreno` ; le CSKA tient le `0 - 1` jusqu'au bout.
 
 ### 3.2 Ce qui a tenu
 
@@ -45,15 +46,15 @@
 
 ### 3.3 Pourquoi un seul but et pas deux
 
-- **Il manquait le but de KuPS, et la fiche le savait sans en tirer la conséquence.** La condition du match exigeait deux buts au total : un visiteur (réalisé à la `15e`) et un local. Or la fiche documentait elle-même la finition de KuPS en déficit (`2` buts sur `3,55` attendus, `Parzyszek -1,5`) et son `0` but marqué en `1re MT` sur `6` matchs. En `2e MT`, KuPS produit bien `1` grosse occasion, mais elle est manquée ; `Parzyszek`, titulaire puis remplacé à la `62e`, ne marque pas. Création locale de seconde période (`0,97` attendu) et conversion locale (aucun but) se séparent nettement : c'est la **Cause n°3** dans son sens local.
+- **Il manquait le but de KuPS, et la fiche le savait sans en tirer la conséquence.** La condition du match exigeait deux buts au total : un visiteur (réalisé à la `15e`) et un local. Or la fiche documentait elle-même la finition de KuPS en déficit (`2` buts sur `3,55` attendus, `Parzyszek -1,5`) et son `0` but marqué en `1re MT` sur `6` matchs. En `2e MT`, KuPS produit bien `1` grosse occasion, mais elle est manquée ; `Parzyszek`, titulaire puis remplacé à la `62e`, ne marque pas. Création locale de seconde période (`0,97` attendu) et conversion locale (aucun but) se séparent nettement : c'est la **Cause n°3** dans son sens local. La chance décisive locale est le penalty manqué de `Jaime Moreno` (entrant à la `62e`) à la `90+1` (tir `Penalty` arrêté, `0,79` attendu au brut lié, l'essentiel des `0,97` de la période) : il n'est pas compté en conversion de jeu courant, et l'action qui le produit n'est décrite par aucune source lue, donc non tranchée au-delà de son origine.
 - **Le CSKA ne double pas malgré `2,30` attendus** : `Pittas`, annoncé gaspilleur (`0` but sur `0,66` attendu avant le match), ne marque pas et sort à la `90+3e` ; `2` grosses occasions manquées visiteuses. Le doublé visiteur aurait sauvé l'événement à lui seul, sans passer par KuPS.
-- **Le trait « le CSKA recule quand il mène » ne se reproduit pas** : menant `0 - 1` à la pause, le CSKA concède `0,97` attendu en `2e MT` mais garde sa cage inviolée (`Lapoukhov`, clean sheet sur `0,84` cadré local). La fiche en faisait le pivot du match (`Pistes 19 et 36`) après l'avoir vu perdre deux secondes périodes en menant : ce soir-là, l'avance tient. C'est une habitude prise pour un mécanisme (**Cause n°19**), d'autant que la fiche avait noté que ce profil « ne dit rien » sans avance à la pause — mais non ce qu'il vaut avec.
+- **Le trait « le CSKA recule quand il mène » ne se reproduit pas** : menant `0 - 1` à la pause, le CSKA concède `0,97` attendu en `2e MT` mais garde sa cage inviolée (`Lapoukhov`, clean sheet sur `0,84` cadré local). La fiche en faisait le pivot du match (`Pistes 19 et 36`) après l'avoir vu perdre deux secondes périodes en menant : dans le match analysé, l'avance tient. C'est une habitude prise pour un mécanisme (**Cause n°19**), d'autant que la fiche avait noté que ce profil « ne dit rien » sans avance à la pause — mais non ce qu'il vaut avec.
 - **La note surestime l'événement** : une Note B `8,3 / 10` pour « au moins `2` buts » alors que la moitié locale de l'événement reposait sur une équipe sans but en `1re MT` et en déficit de finition documenté. C'est la **Cause n°17** (note qui mesure la cohérence du récit plutôt que la chance réelle de l'événement).
 
 ### 3.4 Hasard ou lisible avant le match ?
 
 - **Lisible** : le but visiteur avant la pause, la stérilité de première période de KuPS, et le risque de finition locale étaient tous écrits dans la fiche.
-- **Hasard** : l'efficacité du CSKA en menant ce soir-là (une seule seconde période tenue sur sa fenêtre récente) et la grosse occasion locale manquée en `2e MT`. L'échec d'un but près (`0 - 1` au lieu de `1 - 1`) tient à ces deux gestes, pas à un angle mort caché.
+- **Hasard** : l'efficacité du CSKA en menant dans le match analysé (une seule seconde période tenue sur sa fenêtre récente) et la grosse occasion locale manquée en `2e MT`. L'échec d'un but près (`0 - 1` au lieu de `1 - 1`) tient à ces deux gestes, pas à un angle mort caché.
 
 ## 4. Ce que la note aurait dû dire
 
@@ -68,15 +69,20 @@ Deux défenses qui concèdent ne font pas deux buts si l'une des deux attaques n
 | Repère | Verdict | Ce que le match a montré |
 | :--- | :---: | :--- |
 | Ligne 1 | À affiner | Le CSKA domine dehors (`19` tirs, `38` ballons dans la surface adverse) mais ne marque qu'une fois ; KuPS, annoncé ouverture des deux côtés, ne produit que `0,09` attendu en `1re MT`. |
-| Ligne 7 | Trompeur | Corners `2 - 8`, `0 - 3` en `1re MT` : KuPS concède beaucoup comme annoncé, mais ne produit que `2` corners au total malgré sa poussée de `2e MT` (`2 - 5`). Le signal « KuPS concède » joue, le signal « les deux produisent » non. |
+| Ligne 5 | À affiner | Alerte de finition KuPS vérifiée (`0` but local, `1` grosse occasion manquée — le penalty de `Moreno` à la `90+1`) ; `Lapoukhov`, titulaire, garde sa cage inviolée sur `2` tirs cadrés domicile au total (`0,84` attendu cadré en `2e MT` dont le penalty arrêté) : son `+0,98` annoncé n'est testé que sur ce faible volume. Le gardien KuPS réel est `Riihimäki` (`Kreidl` banc sans entrer), qui concède le but visiteur à la `15e`. |
+| Ligne 7 | Trompeur | Corners `2` domicile (KuPS) - `8` extérieur (CSKA Sofia), avantage CSKA extérieur, dont `0` domicile - `3` extérieur en `1re MT` (avantage CSKA extérieur) : KuPS domicile concède beaucoup comme annoncé, mais ne produit que `2` corners au total à domicile malgré sa poussée de `2e MT` (`2` domicile - `5` extérieur, avantage CSKA extérieur). Le signal « KuPS concède » joue, le signal « les deux produisent » non. |
+| Piste 8 | À affiner | Croisement disciplinaire annoncé à surveiller (`Ebner`, `10` penaltys en `27` matchs au pré-match) : un penalty est bien sifflé et manqué par `Moreno` à la `90+1`, `Pennanen` est exclu à la `84e` (second jaune), fautes `11` domicile - `18` extérieur ; l'action du penalty n'est décrite par aucune source lue. |
 | Piste 12 | Juste | La crise de finition de KuPS (`Parzyszek -1,5` annoncé) se vérifie : `0` but local, grosse occasion manquée en `2e MT`, `Parzyszek` remplacé à la `62e` sans marquer. |
 | Piste 13 | Trompeur | KuPS pousse bien après le repos en volume (`0,97` attendu), mais le CSKA ne « s'effondre » pas en `2e MT` : il tient le `0 - 1` (`0` but concédé) avec un gardien clean sheet. La tendance de seconde période annoncée pour le visiteur ne se produit pas. |
-| Piste 19 | Trompeur | Le CSKA, menant à la pause comme dans sa fenêtre où il avait perdu deux secondes périodes, garde cette fois sa cage inviolée (`0 - 0` en `2e MT`). Le trait « recule quand il mène » ne se reproduit pas ce soir-là. |
-| Piste 21b | Juste | `Godoy` moteur marque à la `15e` ; `Pittas` gaspilleur ne marque pas ; `Parzyszek` en déficit ne marque pas. Les trois fiches tir par tir annoncées se vérifient. |
+| Piste 19 | Trompeur | Le CSKA, menant à la pause comme dans sa fenêtre où il avait perdu deux secondes périodes, garde cette fois sa cage inviolée (`0 - 0` en `2e MT`). Le trait « recule quand il mène » ne se reproduit pas dans le match analysé. |
+| Piste 21a | À affiner | Cibles disciplinaires annoncées (`Adams`, `Lötjönen`, `Eskesen`, `Parzyszek`, `Sensi`, `Martino`) : seul `Martino` est averti parmi elles (`83e`) ; l'exclu est `Pennanen` à la `84e`, non ciblé au pré-match, et le penalty de la `90+1` est manqué par `Moreno`. |
+| Piste 21b | Juste | `Godoy` (titulaire, but à la `15e`, sorti à la `73e`) marque comme moteur annoncé ; `Parzyszek` (titulaire sorti à la `62e`, `0` but), `Pennanen` (titulaire, `0` but, exclu à la `84e`), `Pittas` (titulaire, `0` but, sorti à la `90+3`), `Zwarts` (entrant à la `73e` pour `Godoy`, `0` but) et `Sensi` (titulaire sorti à la `74e`, `0` but) restent muets. Les six fiches tir par tir annoncées au pré-match sont ainsi toutes retrouvées au dossier. |
 | Piste 29 | Juste | Le `0 - 0` à la pause est refusé (porte `ET` tombée par le CSKA) : `0 - 1` exact, avec le premier but visiteur tôt (`15e`). |
+| Piste 30 | À affiner | Lanceurs annoncés `Lötjönen` (KuPS) et `Sensi`/`Jordão` (CSKA), coupure de `Lötjönen` par le pressing du CSKA annoncée : `Lötjönen` est titulaire et n'est pas remplacé au dossier (aucune coupure constatée), `Sensi` (titulaire, sorti à la `74e`) et `Jordão` (titulaire, sorti à la `64e`) ; la relance par `Kreidl` annoncée n'est pas testée (`Kreidl` banc sans entrer, `Riihimäki` titulaire). KuPS finit à `0` but malgré son lanceur présent. |
+| Piste 33 | À affiner | Repli bas du CSKA s'il mène, annoncé avec réserve : le CSKA mène dès la `15e` mais ne recule pas en repli bas décrit au dossier (formation `4-2-3-1`, `19` tirs et `38` ballons touchés dans la surface adverse au total, dont `5` tirs en `2e MT`) ; il tient le `0 - 1` sans concéder, sans que le repli conditionné se présente sous cette forme. |
 | Piste 36 | Trompeur | L'adaptation au score annoncée (CSKA qui perd ses secondes périodes en menant, KuPS qui pousse et revient) ne produit aucun but en `2e MT` : le pivot annoncé ne bascule pas. |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 2, 3, 4, 5 et 6 (signaux sans annonce de bord vérifiable ce soir-là, compositions `null` avant le match) ; pistes 1, 5, 6, 7, 8, 9, 11, 14, 16, 17, 18, 20, 21a, 22, 23, 24, 25, 30, 31, 32, 33 et 34.
+- **Rien à juger** — sans effet prévu au pré-match : Lignes `2`, `3`, `4` et `6` (signaux sans annonce de bord propre, compositions `null` avant le match) ; Pistes `1`, `5` (ventilation par ligne inconnue, avantage sans garantie énoncé), `6` (`null` énoncé sur la mobilisation), `7`, `9` (non activable énoncée), `11` (volumes décrits sans annonce d'effet propre), `14` (rien de lisible sur un point de bascule, énoncé au pré-match), `17` (non activée énoncée), `20` (rien de plus à lire énoncé), `24` (`0 - 0` non retenu énoncé au pré-match) et `34` (repère indicatif seulement énoncé au pré-match) ; non mesurable au dossier : Piste `16` (mutation en bloc bas non documentée énoncée au pré-match), Piste `18` (pression non mesurée au dossier reverse, la relance est traitée en Piste `30`), Piste `22` (aucune annonce de composition énoncée au pré-match, à contrôler seulement), Piste `23` (aucun total de corners promis énoncé au pré-match), Piste `31` (volume de centres non décrit au dossier) et Piste `32` (localisation par couloir des tirs absente du dossier).
 - **Pistes 25 et 35** : voir la section `2`.
 
 [Muse Ember 1.1 Free — OpenCode]

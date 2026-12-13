@@ -1,0 +1,15 @@
+# Verrou 3 — finale 7 — mercredi 09/12/2026
+
+## Verdict général
+DÉFAUTS : 2
+
+## Défauts bloquants
+- [18_reverse_palermo_vs_cremonese.md] §4, « Ce que la note aurait dû dire » — la décomposition présentée ne peut pas aboutir à la Note B `8,0` endorsée comme calibrée, et le trou n'est pas signalé : départ « entre fréquence habituelle (`69 %`) et Boussole (`76 %`) », `+0,2` / `-0,2` (net `0`) donnerait au plus `7,6`, pas `8,0` — preuve : fiche pré-match `18_palermo_vs_cremonese.md` l.192-195 (départ affiché `7,9`, hors de l'intervalle `69-76 %`, composantes `+0,2`, `+0,1`, `-0,2` et branche conditionnelle `+0,1` / `-0,1`, apport affiché `+0,1` de `7,9` à `8,0`) et dossier `18` (Fulignati et Bonazzoli titulaires, donc branche `-0,1` réalisée : net réel `0`, trou `0,1` non explicité, contrairement aux décompositions trouées explicites des fiches `01`, `09` et `15`).
+
+## Défauts non bloquants
+- [24_reverse_santa_fe_vs_independiente_medellin.md] §3.3, premier titre de puce — le titre « Création convertie des deux côtés de la pause » contredit son propre paragraphe et le tableau de §1 : la création d'avant pause (`1,40` attendu, `2` grosses occasions manquées) n'a produit aucun but (`0 - 0` à la pause), les deux buts tombent après la pause (`54'`, `90+1'`) — preuve : dossier `24` (1re MT `X`, grosses occasions `2 - 0` manquées `2 - 0` ; buts `54` et `90+1`) et §1/§3.3 corps de puce eux-mêmes corrects (« toutes manquées — puis marque à la `54e` »). Formulation à corriger ; les chiffres, le verdict et la Cause n°13 du corps sont exacts.
+
+## Points vérifiés sans défaut
+- Scores de pause/finaux, `MT / Fin`, `1re / 2e MT`, buts (minutes, joueurs, camps), statistiques par mi-temps (buts attendus et buts attendus cadrés distingués), corners, cartons, tirs et remplacements des `22` fiches confrontés aux dossiers et aux données brutes `data_resultats/` : aucune valeur inventée, inversée ou mal recopiée relevée (les écarts bruts/dossiers sur les tirs cadrés suivent la convention du dossier, oracle chiffré).
+- Penaltys et coups de pied arrêtés exhaustifs et correctement nommés : penaltys marqués `04`/`08`/`15` et manqués `18` (Pohjanpalo `74'`) / `24` (Fagúndez `45+1'`) avec faute « non tranchée », buts sur coup de pied arrêté `02`, `03`, `11`, `19`, `23` avec situation/origine du brut ; création et conversion séparées, symétrie des diagnostics tenu/raté vérifiée fiche par fiche.
+- Cohérence interne : étiquettes de causes de §3.3 = JSON des lots pour les `22` fiches, verdicts « Trompeur » de §6 = `pistes_trompeuses` JSON + agrégat, scores/verdicts JSON = §1 = dossiers ; synthèse concordante avec agrégat et JSON partout où un chiffre est affirmé (calibration `11/17` littérale vs `12/19` en regroupement `< 8,0` explicitée, hors-palier `7,6`/`7,9` comptés à part pour totaliser `22/22`, causes/pistes listées exactes, exemples tous dans la campagne, liste penaltys/coups de pied arrêtés de §5 exacte), signature modèle/harnais en bas des `22` fiches et de la synthèse, zéro cote.

@@ -73,12 +73,11 @@ Un gardien à `-4,28` ne suffit pas à faire marquer l'adversaire : il faut enco
 | Piste 1 | Trompeur | La charnière lensoise recomposée devant un gardien en déficit n'a concédé ni but ni penalty. |
 | Piste 11 | Juste | Bodø crée (`36` ballons dans la surface) mais finit peu (`0,84` attendu, `1` grosse occasion manquée) : exactement l'annonce. |
 | Piste 13 | Trompeur | La première période fermée avec but visiteur possible tard annoncée est perdue `2 - 0` par le visiteur. |
-| Piste 19 | Trompeur | Lens, annoncé s'effondrant quand il est mené, a mené `2 - 0` avant la pause ; Bodø mené n'a rien marqué en `2e` MT malgré `10` tirs. |
+| Piste 19 | Trompeur | Volet Bodø seul jugé : mené, il n'a rien marqué en `2e` MT malgré `10` tirs. Volet Lens : **Rien à juger** — la condition « mené » (`Lens mené lourd s'est effondré`) ne s'est jamais réalisée, Lens a mené `2 - 0` dès la `34e` et n'a jamais été mené. |
 | Piste 21b | Juste | Le déficit de finition de Bodø s'est vu (`Blomberg` titulaire non remplacé, `Auklend` sorti à la `64e` sans but) : `0` but sur `12` tirs. |
 | Piste 29 | Trompeur | L'avantage visiteur à la pause retenu en central est inversé : `2 - 0` Lens, avec Bodø à `0,15` attendu en première période. |
-| Piste 36 | Trompeur | Lens mené « s'ouvre totalement » annoncé ne s'est pas produit : Lens a mené tout le match ; Bodø menant « recule » n'a pas eu lieu. |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : Ligne 3 (cloison vérifiée) ; pistes 2, 5, 6, 7, 8, 14, 16, 17, 18, 20, 21a, 22, 23, 24, 25, 30, 31, 32, 33 et 34.
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : Ligne 3 (cloison vérifiée) ; pistes 2, 5, 6, 7, 8, 14, 16, 17, 18, 20, 21a, 22, 23, 24, 25, 30, 31, 32, 33 et 34 ; piste 36 (conditions de score non réalisées : Lens n'a jamais été mené — il menait `2 - 0` dès la `34e` — et Bodø n'a jamais mené).
 - **Pistes 25 et 35** : voir la section `2`.
 
 [Muse Ember 1.1 Free — OpenCode]

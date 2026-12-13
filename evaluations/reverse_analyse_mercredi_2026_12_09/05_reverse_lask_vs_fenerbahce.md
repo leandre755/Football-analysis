@@ -74,7 +74,7 @@ Quand une équipe marque `3` buts en seconde période quand elle est menée, le 
 | Piste 8 | Trompeur | L'arbitre à `15` penaltys n'a sifflé aucun penalty ; le match n'a compté ni rouge ni penalty. |
 | Piste 11 | À affiner | Les finisseurs annoncés en déficit ont marqué (`Adeniran`, `Greenwood`) pendant que `Muriqi` restait muet : conversion réelle des deux côtés. |
 | Piste 13 | À affiner | La première période à buts annoncée s'est produite (`0 - 1`), mais à l'envers du `1 - 1` central. |
-| Piste 19 | À affiner | LASK mené a réagi en seconde période (`2` buts) comme annoncé ; Fenerbahçe mené puis repassant devant n'a pas tenu le score. |
+| Piste 19 | Juste | Volet LASK seul jugé : mené `0 - 1`, il réagit en seconde période (`2` buts, `58e` et `83e`) comme annoncé. Volet Fenerbahçe : **Rien à juger** — la condition « mené » (`0 - 3` à Villa) ne s'est jamais réalisée, Fenerbahçe n'a jamais été derrière (devant aux `26e` et `76e`) ; tenir puis perdre l'avantage à la `76e` relève de la Piste 36, jugée séparément. |
 | Piste 21a | Trompeur | Malgré l'arbitre sanctionnateur annoncé, `0` rouge et `0` penalty au dossier ; `5` jaunes seulement. |
 | Piste 29 | Juste | Le refus du `0 - 0` à la pause (porte `ET` refusée des deux côtés) est confirmé par le but de la `26e`. |
 | Piste 36 | À affiner | LASK s'ouvre quand mené (`2` buts en `2e` MT) ; Fenerbahçe ne recule pas quand il mène (but à la `76e`). |

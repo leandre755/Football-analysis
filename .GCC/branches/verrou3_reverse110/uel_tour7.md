@@ -1,0 +1,18 @@
+# Verrou 3 — tour 7 — Reverse-analyses UEL / UECL du jeudi 10/12/2026
+
+## Verdict général
+DÉFAUTS : 4
+
+## Défauts bloquants
+- Aucun.
+
+## Défauts non bloquants
+- [02_reverse_anderlecht_vs_tsg_hoffenheim.md] §2, puce Anderlecht, phrase « les deux attaquants de pointe annoncés comme probables ne sont pas les deux du soir : `Sikan` sort à la pause (`46e`, `Llansana` entre) et `Cvetković` à la `72e` » — faux sur `Cvetković`, qui est précisément l'un des deux attaquants annoncés probables en pré-match et qui a débuté (sorti à la `72e`), et sur `Sikan`, annoncé seulement parmi les entrées possibles et pourtant titulaire ; la phrase se contredit elle-même en décrivant leurs sorties. Preuve : dossier 02, titulaires « Danylo Sikan, Mihajlo Cvetković, Marten Winkler » ; pré-match 02, « probable … devant Mihajlo Cvetković et Tawfik Bentayeb » et « inconnu : qui de Danylo Sikan, Oliver Antman ou Adriano Bertaccini entre en cours de jeu ».
+- [13_reverse_benfica_vs_ofi_crete.md] §3.3, puce « Le centre `3 - 1` plafonnait… », et §4, « le motif sans ces outliers donnait déjà `3,33` buts par réception de phase de ligue » — le pré-match dit « sans eux, Benfica chez lui reste à `10` buts marqués et `3` encaissés sur `3` matchs (`3,33` contre `1,00`) » : ces `3` matchs sont `AGF 3 - 1` (qualification), `Celtic 4 - 1` et `Lech 3 - 1`. Les appeler « réceptions de phase de ligue » est faux, et la moyenne `3,33` est attribuée à tort aux seuls adversaires de phase (`Celtic 25e`, `Lech 34e`) alors qu'elle inclut un match de qualification ; en phase seule elle vaut `3,5` (`7` buts en `2`).
+- [16_reverse_lyon_vs_union_st_gilloise.md] §3.2, puce « Les corners lyonnais » : « l'Union n'obtient aucun corner en `2e` MT à domicile comme à l'extérieur avant le match » — le pré-match ne documente que « `0` corner en `2e` mi-temps à l'extérieur » (Ligne 7 et Piste 23) ; aucune donnée n'existe pour le domicile, donc l'extension « à domicile » n'est pas étayée par l'oracle.
+- [01_reverse_az_alkmaar_vs_sk_sturm_graz.md] §1, puce « Corners et discipline » : « cartons jaunes `2 - 3` au total du dossier (`3 - 1` en `1re` MT, `0 - 2` en `2e` MT, hors second jaune de `Daal`) » — l'explication ne réconcilie pas les chiffres : `3 + 0 = 3` jaunes AZ dans les mi-temps contre `2` au total, et le second jaune de `Daal` (`51e`) est déjà absent du `0` de la `2e` MT ; c'est son premier jaune (`26e`), compté dans la `1re` MT, qui est fondu dans le rouge au total. Preuve : dossier 01, jaunes match `2 - 3`, `1re` MT `3 - 1`, `2e` MT `0 - 2`, rouge `1` (`Daal`).
+
+## Points vérifiés sans défaut
+- Les `16` scores (pause et final), les `MT / Fin` et `1re / 2e MT` réels, les buts (minute, joueur, camp), corners, cartons, tirs, buts attendus, grosses occasions, possession et ballons dans la surface ont été confrontés un à un aux dossiers et aux JSON bruts : aucune divergence. Le libellé de compétition est exact partout, y compris pour `09` Brann–Braga, seul match de Ligue Conférence du périmètre.
+- Les `16` compositions titulaires (formation, entraîneur, noms) concordent avec les dossiers, ainsi que les remplacements cités en section 2 (minutes et joueurs), à l'exception de la phrase de lecture de `02` listée ci-dessus.
+- Les penaltys (`Szmyt 45+5`, `Paixão 74`, `Høgh 89`) et penaltys manqués (`Iglesias 29`, `Gabrielsen 60`) sont nommés, l'action est dite « non tranchée » quand le brut ne la décrit pas, et les buts sur coup de pied arrêté (corner, touche, coup franc) sont traités de la même façon ; le diagnostic est symétrique sur les `16` fiches (réussites expliquées par leur mécanisme ou leur fait heureux, échecs disséqués mi-temps par mi-temps).

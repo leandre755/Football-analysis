@@ -45,7 +45,7 @@
 ### 3.3 Pourquoi le découpage `1re/2e` est faux malgré les scores exacts
 
 - **La seconde période prévue à `1 - 1` était construite par addition** (`Cause n°12`) : la fiche écrivait « Atlético gagne la première période, seconde nulle `1 - 1` » — soit un but de chaque côté après le repos. Le réel est `1 - 0` PSV après le repos : l'Atlético, annoncé accélérant dès la `46e` (mémoire acteurs), n'a produit que `0,58` attendu et `0,16` cadré en seconde période, et a manqué deux de ses trois grosses occasions sur le match entier.
-- **La fatigue madrilène annoncée a pesé sur la seconde période** plutôt que l'accélération attendue : l'Atlético, à `72 h` du `5 - 6` concédé dimanche avec ses quatre défenseurs alignés, a fermé son bloc (`0` but en `2e` MT) pendant que le PSV a poussé jusqu'à l'égalisation de `Pepi`, titulaire, sur un tir `FastBreak` au brut.
+- **La fatigue collective annoncée (`Piste 5`) a pesé sur la seconde période** plutôt que l'accélération attendue : l'Atlético, à `72 h` du `5 - 6` concédé dimanche avec ses quatre défenseurs alignés, a fermé son bloc (`0` but en `2e` MT) pendant que le PSV a poussé jusqu'à l'égalisation de `Pepi`, titulaire, sur un tir `FastBreak` au brut.
 - **Pourquoi l'événement n'a pas échoué** : il fallait un seul but madrilène. Il est venu à la `20e` sur le penalty de `Grimaldo` — l'action de la faute n'est pas décrite dans les sources lues, sa part reste non tranchée ; son profil annoncé de tireur de coups de pied arrêtés (`1,0` xA sur coups de pied arrêtés annoncés) ne décrit pas ce penalty, face à un PSV qui concède à droite comme annoncé et sans son récupérateur `Schouten`.
 
 ### 3.4 Hasard ou lisible avant le match ?
@@ -55,7 +55,7 @@
 
 ## 4. Ce que la note aurait dû dire
 
-La Note B `7,0` sur « Atlético marque » était bien calibrée — l'événement passe par le buteur cité, sans surplus. C'est le découpage qui aurait dû être écrit autrement : la fiche savait que l'Atlético venait de jouer `5 - 6` à `72 h` avec sa défense complète (`Piste 5`, `Piste 20` allumées) et qu'il « accélère dès la `46e` » selon la mémoire acteurs — deux faits contradictoires pour la seconde période. Une lecture honnête aurait écrit la `2e` MT comme `0 - 0` ou `1 - 0` PSV en variantes à égalité avec le `1 - 1` central, au lieu de figer `V2 / X` comme découpage ferme.
+La Note B `7,0` sur « Atlético marque » était bien calibrée — l'événement passe par le buteur cité, sans surplus. C'est le découpage qui aurait dû être écrit autrement : la fiche savait que l'Atlético venait de jouer `5 - 6` à `72 h` avec sa défense complète (`Piste 5` allumée ; la charge individuelle de la `Piste 20`, annoncée sur le seul enchaînement d'`Oblak`, `Hancko` et `Grimaldo` sans effet individuel mesurable, n'est pas jugée — voir §6) et qu'il « accélère dès la `46e` » selon la mémoire acteurs — deux faits contradictoires pour la seconde période. Une lecture honnête aurait écrit la `2e` MT comme `0 - 0` ou `1 - 0` PSV en variantes à égalité avec le `1 - 1` central, au lieu de figer `V2 / X` comme découpage ferme.
 
 ## 5. Leçon
 
@@ -75,11 +75,11 @@ Deux scores exacts ne valent pas un découpage juste : additionner les habitudes
 | Piste 11 | À affiner | Le volume madrilène (`15` tirs, `2,09` attendu) n'a produit aucun but en jeu courant — seul le penalty de `Grimaldo` à la `20e` — pendant que le PSV marque à la `86e` pour `0,86` attendu au total : le volume seul ne lisait pas la conversion. |
 | Piste 12 | À affiner | L'efficacité inverse les étiquettes annoncées : le PSV en sous-performance cumulée (`4` buts sur `~7,2` attendus) convertit à la `86e`, pendant que l'Atlético annoncé normal (`6` sur `6,2`) ne convertit aucune de ses `3` grosses occasions en jeu courant (`2` manquées). |
 | Piste 13 | À affiner | Le `0 - 1` à la pause annoncé se produit, mais la seconde période « plus active » est madrilène en tirs (`8`) sans but, et PSV en buts. |
-| Piste 19 | Juste | Le PSV mené a poussé et égalisé en fin de match (`Pepi` à la `86e`) comme annoncé. |
+| Piste 19 | Juste | Volet PSV seul jugé : mené, il a poussé et égalisé en fin de match (`Pepi` à la `86e`) comme annoncé. Volet Atlético : **Rien à juger** — la condition « mené » ne s'est jamais réalisée, l'Atlético a mené au penalty de la `20e` (`Grimaldo`) puis a été tenu en échec à la `86e`, sans jamais être derrière. |
 | Piste 24 | À affiner | Le `0 - 0` de `1re` MT jugé plausible (`30 %`) tombe à la `20e`, mais la seconde période est restée fermée jusqu'à la `86e`. |
 | Piste 29 | Juste | Le refus du `0 - 0` à la pause (PSV `0/2` à domicile) est confirmé par le but de la `20e`. |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : Ligne 3 (cloison vérifiée) ; pistes 1, 2, 6, 7, 8, 14, 16, 17, 18, 20, 21a, 21b (jugée en Ligne 5), 22, 23, 25, 30, 31, 32, 33, 34 et 36.
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : Ligne 3 (cloison vérifiée) ; pistes 1, 2, 6, 7, 8, 14, 16, 17, 18, 21a, 21b (jugée en Ligne 5), 22, 23, 25, 30, 31, 32, 33, 34 et 36 ; piste 20 (charge individuelle des seuls `Oblak`, `Hancko` et `Grimaldo` annoncée enchaînant, sans effet individuel mesurable annoncé ni donnée individuelle de baisse ou de sortie au dossier — `Hancko` remplaçant non entré, `Oblak` et `Grimaldo` titulaires non remplacés — donc non jugée séparément de la fatigue collective de la `Piste 5`).
 - **Pistes 25 et 35** : voir la section `2`.
 
 [Muse Ember 1.1 Free — OpenCode]

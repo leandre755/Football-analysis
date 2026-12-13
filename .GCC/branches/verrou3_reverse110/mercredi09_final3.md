@@ -1,0 +1,22 @@
+# Verrou 3 — finale 3 — reverse mercredi 09/12/2026 (22 fiches + synthèse)
+
+## Verdict général
+DÉFAUTS : 9
+
+## Défauts bloquants
+- [SYNTHESE_REVERSE_ANALYSE_MERCREDI_09_12.md] §4, tableau des causes, ligne `n°19` — l'exemple « Boca "marque dans ses `3` déplacements" hors campagne » ne renvoie à aucune fiche ni aucun dossier de la campagne : c'est la seule occurrence du nom dans tout le dossier, et les exemples de la cause doivent venir des `12` fiches comptées (Bristol #10, Stoke #11, Rayo #19 y sont bien). Preuve : `grep Boca` sur `evaluations/reverse_analyse_mercredi_2026_12_09` ne trouve que cette ligne de la synthèse.
+- [18_reverse_palermo_vs_cremonese.md] §6, ligne `Ligne 7` — « l'inverse de l'avantage palermitain espéré sur son siège » est faux : la fiche pré-match annonçait un avantage **Cremonese** (`Boussole Corners 4,64 - 5,54`, avantage `2` à `54 %`, TL;DR « avantage Cremonese modéré »), et le réel `2 - 4` va dans le même sens. Preuve : fiche pré-match `18_palermo_vs_cremonese.md` §Ligne 7 et TL;DR ; seul le total (`6` contre `10,18`) justifie le verdict « Trompeur ».
+
+## Défauts non bloquants
+- [20_reverse_granada_vs_tenerife.md] §6, ligne `Ligne 5` — « la fiche ne les mobilise que pour Tenerife » est faux : le surrégime de `Flores` (`+4,92`) est mobilisé en Ligne 5 (« anomalie qui rappelle la moyenne »), en Verrou 1 (« `Flores` surperforme donc est appelé à retomber ») et dans le scénario central (« `Flores` retombe d'un cran »). Preuve : fiche pré-match `20_granada_vs_tenerife.md`.
+- [04_reverse_borussia_dortmund_vs_inter.md] §3.2 et §6 ligne `Piste 13` — « `3` buts en `2e` MT » / « `3` buts après le repos contre `1` avant » : le dossier donne `2` buts après le repos (`Guirassy` `63'`, `Beier` `90+5'`, soit `2 - 0` en seconde période), et la même fiche écrit correctement `2` en `Piste 5`. Preuve : dossier, score final `2 - 1` et pause `0 - 1`.
+- [02_reverse_slovan_bratislava_vs_shakhtar_donetsk.md] §6, ligne `Ligne 7` — « Slovan en a concédé `4` contre `8` annoncés en moyenne » : la fiche pré-match donne `7, 8, 8, 8, 4`, soit une moyenne de `7,0`, pas `8`. Preuve : fiche pré-match `02_slovan_bratislava_vs_shakhtar_donetsk.md` §Ligne 7.
+- [02_reverse_slovan_bratislava_vs_shakhtar_donetsk.md] §1, `Buts` — « La variante `0 - 2` … est dépassée de deux buts » : le réel `0 - 3` dépasse `0 - 2` d'un seul but (deux par rapport au central `0 - 1`). Preuve : score final du dossier `0 - 3`.
+- [01_reverse_real_betis_vs_como.md] §4 — décomposition de la Note B : les causes listées donnent un net de `+0,3` (`+0,6 - 0,2 - 0,1`) mais la phrase conclut un « apport de lecture `+0,8` de `6,4` à `7,2` » ; les deux valeurs ne peuvent pas être vraies ensemble. Preuve : fiche pré-match §Note B (départ `6,4`, apport affiché `+0,8`, résultat `7,2`).
+- [09_reverse_vfb_stuttgart_vs_lille.md] §4 — même type d'incohérence : `-0,5/-0,1/-0,1` soit brut `-0,7`, plus `+0,4` de causes positives donnent `-0,3`, mais la fiche écrit un apport de `-0,4` (`7,9` → `7,5`). Preuve : fiche pré-match §Note B (départ `7,9`, apport `-0,4`, résultat `7,5`).
+- [23_reverse_atletico_nacional_vs_once_caldas.md] §6, ligne `Piste 2` — verdict « Juste » pour deux duels récents fermés (`0 - 0`, `1 - 1`) alors que le match finit `2 - 2` avec `4` buts ; la justification « dans l'esprit » (0 - 0 à la pause, match serré) est faible, le verdict devrait être « À affiner ».
+
+## Points vérifiés sans défaut
+- Les `22` fiches confrontées à leurs dossiers : scores MT/fin, `xG`/`xGOT` par mi-temps, tirs, grosses occasions, corners, cartons, compositions et remplacements (minutes) concordent ; les `5` penaltys du brut (`04`, `08`, `15` marqués ; `18`, `24` manqués), le csc de `#21` et les `8` buts de coup de pied arrêté (`02`, `03`, `11`, `19`, `23`) sont nommés dans les fiches concernées.
+- Agrégat et les `3` résumés de lots recoupés : `14/22` événements, `3` scores finaux exacts, `3` pauses exactes, `8` issues finales, `4` `MT / Fin`, `1` `1re MT / 2e MT`, `58` buts annoncés contre `60` réels, erreur moyenne `2,09` ; la synthèse traite bien les deux conventions de calibration (`11/17` littéral contre `12/19` de l'agrégat).
+- Synthèse : causes et pistes recomptées depuis les §6 des fiches (`19` : `12`, `3` : `12`, `12` : `11`, `5` : `6`, `2` : `3` ; Piste `29` : `16`, `13` : `11`, `21b` : `9`, `24` : `6`, `1` : `4`), étiquettes de causes conformes aux résumés JSON, verdicts match par match conformes aux fiches, signature modèle/harnais présente en bas, `0` cote.

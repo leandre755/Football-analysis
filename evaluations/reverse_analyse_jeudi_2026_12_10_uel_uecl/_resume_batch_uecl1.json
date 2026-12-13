@@ -46,13 +46,13 @@
       "halves_reelles": "V2 / V1",
       "halves_ok": false,
       "note_b": 6.5,
-      "causes": ["3", "13", "16"],
-      "pistes_trompeuses": ["13", "25", "30"],
+      "causes": ["16", "12"],
+      "pistes_trompeuses": ["13", "25"],
       "lecon": "Un siège sans but pendant une mi-temps ne plafonne pas le match : quand les finisseurs titulaires débloquent après la pause, le total peut passer de 0 à 4 en une période.",
       "acteurs": [
         {"type": "joueur", "nom": "Ramón Terrats", "fait": "Doublé pour Getafe contre l'Inter Club d'Escaldes le 10/12/2026 aux 54e et 60e, après une première période sans but getafien."},
         {"type": "joueur", "nom": "Faysal Chouaib", "fait": "Buteur à la 22e pour l'Inter Club d'Escaldes à Getafe le 10/12/2026, seul but andorran du match, remplacé à la 73e."},
-        {"type": "entraineur", "nom": "José Bordalás", "fait": "Getafe en 4-4-2 le 10/12/2026 sans Djené dans le onze, quatre changements seulement à la 75e à 4-1."}
+        {"type": "entraineur", "nom": "José Bordalás", "fait": "Getafe en 4-4-2 le 10/12/2026 sans Djené dans le onze, quatre changements à la 75e à 4-1 puis un cinquième à la 81e (Terrats remplacé par Risco)."}
       ]
     },
     {
@@ -126,7 +126,7 @@
       "halves_reelles": "V2 / X",
       "halves_ok": false,
       "note_b": 8.3,
-      "causes": ["17", "19", "12"],
+      "causes": ["3", "19", "17"],
       "pistes_trompeuses": ["13", "19", "36"],
       "lecon": "Deux défenses qui concèdent ne font pas deux buts si l'une des deux attaques ne convertit pas : quand la moitié locale dépend d'un finisseur en déficit nommé, la note doit baisser.",
       "acteurs": [
@@ -138,7 +138,7 @@
     {
       "fiche": "06_lincoln_red_imps_vs_fc_midtjylland",
       "fichier_reverse": "06_reverse_lincoln_red_imps_vs_fc_midtjylland.md",
-      "event": "Midtjylland marque au moins 2 buts",
+      "event": "Midtjylland marque au moins 2 buts (et obtient plus de corners que Lincoln)",
       "event_verdict": "Réussite",
       "mt_annonce": "0 - 1",
       "mt_reel": "0 - 1",
@@ -154,7 +154,7 @@
       "halves_ok": true,
       "note_b": 7.0,
       "causes": ["18", "8"],
-      "pistes_trompeuses": ["21b", "33"],
+      "pistes_trompeuses": ["12", "21b", "33"],
       "lecon": "Une finition en déficit sur la fenêtre ne plafonne pas un match quand la création de vraies occasions est déjà au rendez-vous : le score central doit suivre le volume créé.",
       "acteurs": [
         {"type": "joueur", "nom": "Friday Etim", "fait": "Buteur à la 17e pour Midtjylland à Lincoln le 10/12/2026 malgré sa fiche de gaspilleur annoncée, remplacé à la 78e."},
@@ -180,7 +180,7 @@
       "halves_reelles": "V2 / V2",
       "halves_ok": false,
       "note_b": 7.0,
-      "causes": ["6", "13", "2"],
+      "causes": ["6", "13", "5", "2"],
       "pistes_trompeuses": ["7", "13", "21b", "29", "31", "35"],
       "lecon": "Une habitude de rotation d'entraîneur n'est pas un mécanisme quand le onze du soir aligne l'attaque-type : la tendance d'entame doit être réécrite à la sortie des compositions.",
       "acteurs": [
@@ -262,8 +262,8 @@
       "halves_ok": false,
       "note_b": 7.4,
       "causes": ["19"],
-      "pistes_trompeuses": ["13", "19", "31"],
-      "lecon": "Un profil « pousse quand il est mené » ne vaut rien si le pressing adverse empêche la première sortie de balle : vérifier le moteur de la tendance avant de lui accorder un but.",
+      "pistes_trompeuses": ["13", "31"],
+      "lecon": "Un profil « pousse quand il est mené » ne vaut rien sans sortie de balle effective : vérifier le moteur de la tendance (relance visiteuse, ici 6 tirs et 1 cadré en 2e MT) avant de lui accorder un but, sans inventer un mécanisme de pressing que ni le dossier ni le brut lié ne mesurent.",
       "acteurs": [
         {"type": "joueur", "nom": "Paul Onuachu", "fait": "Buteur à la 34e pour Trabzonspor contre Jablonec le 10/12/2026 malgré sa fiche de gaspilleur annoncée, remplacé à la 82e."},
         {"type": "joueur", "nom": "Fabinho", "fait": "Entré à la 82e pour Trabzonspor contre Jablonec le 10/12/2026 à la place d'Onuachu, buteur à la 90+2e du 2-0 final."},

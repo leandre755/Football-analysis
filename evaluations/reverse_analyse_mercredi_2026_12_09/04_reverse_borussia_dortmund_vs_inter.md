@@ -39,13 +39,13 @@
 
 ### 3.2 Ce qui a tenu
 
-- **L'événement « Inter marque » et le score final `2 - 1`** : les deux lectures centrales du TL;DR, portées par la charnière inédite de Dortmund (`Gadou`–`Mane`–`Schlotterbeck`) concédante comme annoncé, et le plafond stokeois par `Kobel` en surrégime (l'Inter finit à `3` grosses occasions manquées).
-- **La seconde période plus riche annoncée** (`Piste 13`) : `3` buts en `2e` MT (`2 - 0` pour Dortmund) contre `1` en première.
+- **L'événement « Inter marque » et le score final `2 - 1`** : les deux lectures centrales du TL;DR, portées par la charnière inédite de Dortmund (`Gadou`–`Mane`–`Schlotterbeck`) concédante comme annoncé, et le plafond intériste par `Kobel` en surrégime (l'Inter finit à `3` grosses occasions manquées).
+- **La seconde période plus riche annoncée** (`Piste 13`) : `2` buts en `2e` MT (`2 - 0` pour Dortmund) contre `1` en première.
 
 ### 3.3 Pourquoi `0 - 1` à la pause et pas `0 - 0`
 
 - **La porte `ET` du `0 - 0` était fragile et la fiche le savait** (`Cause n°13`) : Dortmund `2/2` à domicile en Europe, mais Inter `0/2` à l'extérieur pour les pauses vierges — la conjonction ne tenait que sur un seul des deux parcours. La fiche a quand même mis `0 - 0` en central et rangé le `0 - 1` en alternative explicite ; le but de `Dimarco` à la `44e` a tranché pour l'alternative.
-- **Création et conversion séparées en première période** : Dortmund a eu la possession (`65 %`) mais produit `0,12` attendu ; l'Inter a produit `0,50` attendu sur un seul tir cadré — celui du but. Le `0 - 0` a tenu jusqu'à la `44e` faute de conversion des tirs cadrés de la période, pas faute de tir cadré des deux côtés : le tir cadré domicile de la `3e` (`Chukwuemeka`) est arrêté, et le premier tir cadré converti est le but de `Dimarco` à la `44e`.
+- **Création et conversion séparées en première période** (`Cause n°3`) : Dortmund a eu la possession (`65 %`) mais produit `0,12` attendu ; l'Inter a produit `0,50` attendu sur un seul tir cadré — celui du but. Le `0 - 0` a tenu jusqu'à la `44e` faute de conversion des tirs cadrés de la période, pas faute de tir cadré des deux côtés : le tir cadré domicile de la `3e` (`Chukwuemeka`) est arrêté, et le premier tir cadré converti est le but de `Dimarco` à la `44e`.
 - **Pourquoi le final tient malgré le retard** : mené, Dortmund a poussé à domicile comme annoncé par la `Piste 19` — `Guirassy` sur penalty à la `63e` — faute non décrite, part non tranchée — puis l'entrant `Beier` en jeu courant à `90+5'` — pendant que l'Inter, annoncé capable de fermer à cinq devant un score acquis (`Piste 16`), a perdu ses trois grosses occasions de `2e` MT.
 
 ### 3.4 Hasard ou lisible avant le match ?
@@ -73,9 +73,9 @@ Quand la porte `ET` du `0 - 0` ne tient que sur un des deux parcours (ici `0/2` 
 | Ligne 7 | À affiner | Corners `4 - 6` : l'Inter en obtient davantage, surtout après le repos (`3 - 4`). |
 | Piste 5 | Trompeur | Dortmund, annoncé en baisse en `2e` MT, a marqué ses `2` buts après le repos. |
 | Piste 11 | Juste | L'Inter a créé `4` grosses occasions et n'en a converti qu'une : le volume sans finition est bien le fait du match côté visiteur. |
-| Piste 13 | Juste | La seconde période plus riche annoncée s'est produite (`3` buts après le repos contre `1` avant). |
+| Piste 13 | Juste | La seconde période plus riche annoncée s'est produite (`2` buts après le repos contre `1` avant). |
 | Piste 16 | Trompeur | L'Inter, annoncé capable de fermer à cinq devant un score acquis, a concédé `2` buts en `2e` MT après avoir mené `0 - 1`. |
-| Piste 19 | Juste | Dortmund mené s'est ouvert et a renversé le match (`2 - 0` en `2e` MT) comme annoncé. |
+| Piste 19 | Juste | Volet Dortmund seul jugé : mené, il s'est ouvert et a renversé le match (`2 - 0` en `2e` MT) comme annoncé. Volet Inter : **Rien à juger** — non testable ce soir, l'Inter n'a été mené que sur le but vainqueur de la `90+5'` (`Beier`), sans fenêtre de réaction. |
 | Piste 24 | Trompeur | Le `0 - 0` à la pause jugé plausible (`31 %` en boussole citée par la fiche) tombe à la `44e`. |
 | Piste 29 | Trompeur | Le `0 - 0` central retenu sur une conjonction fragile (`Inter 0/2` dehors) est démenti par le but de `Dimarco`. |
 | Piste 33 | Trompeur | L'Inter, annoncé pouvant verrouiller à cinq, a concédé `2` buts en `2e` MT (`63e`, `90+5'`) après avoir mené `0 - 1` à la pause. |

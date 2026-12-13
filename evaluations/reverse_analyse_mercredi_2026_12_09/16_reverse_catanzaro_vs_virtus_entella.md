@@ -40,7 +40,7 @@
 
 - **L'événement « Catanzaro marque au moins un but »** : Catanzaro marque à domicile pour la septième réception consécutive, comme annoncé (`9` buts en `6` réceptions avant ce soir, `+3` ce soir), et le fait par ses pistons et son attaquant de substitution, pas seulement par ses moteurs annoncés.
 - **La stérilité extérieure d'Entella avant la pause** : `0` tir, `0,00` attendu en première période — la fiche notait `5` blanchissages en `7` déplacements et un seul but avant la pause sur ses sept voyages ; la première période confirme la tendance, même si le but de Corona à la `81e` casse le blanchissage final.
-- **Le `0 - 0` de première période tient par le seul `Del Frate`** : Catanzaro tire `8` fois avant la pause sans marquer, Entella ne tire ni ne cadre aucun tir (`0` tir, `0,00` attendu en `1re` MT au dossier) — `Pigliacelli` n'est donc jamais testé sur l'acte, exactement la condition de la variante finale `1 - 0` de la fiche (« `1 - 0` seulement si `Del Frate` garde son surrégime et Entella reste stérile »), portée par le seul gardien visiteur sollicité.
+- **Le `0 - 0` de première période tient par le seul `Del Frate`** : Catanzaro tire `8` fois avant la pause sans marquer, Entella ne tire ni ne cadre aucun tir (`0` tir, `0,00` attendu en `1re` MT au dossier) — `Pigliacelli` n'est donc jamais testé sur l'acte. La pause ne remplit que la moitié de la condition de la variante finale `1 - 0` de la fiche (« `1 - 0` seulement si `Del Frate` garde son surrégime et Entella reste stérile » sur le match entier) : `Del Frate` tient et Entella ne tire pas avant la pause, mais Entella marquera à la `81e` sur son seul tir cadré, donc la variante finale ne se réalisera pas.
 
 ### 3.3 Pourquoi tout se joue après la pause, et `3 - 1` pas `2 - 1`
 
@@ -72,7 +72,7 @@ Quand un gardien en surrégime tient une première période à sens unique (`8` 
 | Ligne 6 | Trompeur | `Pecorino`, moteur annoncé, est absent de la feuille ; `Iemmello`, annoncé en déficit sur le banc, débute et fait un doublé ; `Cuppone` entre à la `64e` sans marquer. |
 | Ligne 7 | Trompeur | Corners `3 - 1` au total (`4`), loin du repère `9 - 10` et du quasi-équilibre annoncés, malgré `40` touches catanzarese dans la surface adverse. |
 | Piste 13 | À affiner | Entella marque bien après le repos comme annoncé (`Corona` `81'`, son profil `5` buts sur `6` dehors après la pause), mais Catanzaro marque trois fois après le repos au lieu d'ouvrir avant la pause. |
-| Piste 19 | À affiner | « Entella menée dehors ne revient pas » : elle marque à la `81e` à `2 - 0`, sans revenir ; Catanzaro, jamais mené, ne connaît pas la condition annoncée. |
+| Piste 19 | À affiner | Volet Entella seul jugé : « Entella menée dehors ne revient pas » — elle marque à la `81e` à `2 - 0`, sans revenir. Volet Catanzaro : **Rien à juger** — la condition « mené » ne s'est jamais réalisée, Catanzaro a mené dès la `55e` (`Dorval`) et n'a jamais été derrière. |
 | Piste 21b | À affiner | `Iemmello` en déficit annoncé (`-0,7`) fait un doublé ; `Corona` en déficit (`-0,7`) marque sur le seul tir cadré entellin ; `Cuppone` (`20` tirs avant le match) ne marque pas en entrant à la `64e`. |
 | Piste 24 | Trompeur | Le `0 - 0` à la pause jugé « peu plausible » (`24 %` ajusté) se réalise, porté par les deux surrégimes de gardiens. |
 | Piste 29 | Trompeur | Le régime « sprinter contre fragile d'entame » annoncé pour un `1 - 0` catanzares à la pause est démenti : `0 - 0`, avec `0` tir entellin en première période. |

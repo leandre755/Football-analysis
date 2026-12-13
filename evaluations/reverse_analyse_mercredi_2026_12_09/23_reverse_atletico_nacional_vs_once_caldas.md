@@ -46,10 +46,10 @@
 
 ### 3.3 Pourquoi le `2 - 0` central est faux et pourquoi le nul a tenu à rien
 
-- **Création nationale réelle, conversion tardive** : Nacional crée `1,95` attendu et `30` tirs, mais sa première période ne vaut que `0,36` attendu sur cadrés pour `17` tirs : il tire beaucoup, sous pression, sans grosses occasions. Ses deux buts viennent d'un défenseur (`Román`, `57e`) et de `James Rodríguez` à `90+4'`, pas du circuit d'attaque annoncé autour de `Morelos` — absent.
+- **Création nationale réelle, conversion tardive** : Nacional crée `1,95` attendu et `30` tirs, mais sa première période ne vaut que `0,36` attendu sur cadrés pour `17` tirs : il tire beaucoup (`17` tirs, `0,36` attendu sur cadrés, `0` grosse occasion au dossier), sans que les données lues documentent une pression subie sur ces tirs — ce mécanisme de pression reste non tranché. Ses deux buts viennent d'un défenseur (`Román`, `57e`) et de `James Rodríguez` à `90+4'`, pas du circuit d'attaque annoncé autour de `Morelos` — absent.
 - **Conversion d'Once parfaite sur presque rien** : `6` tirs, `3` cadrés, `2` buts, `0,47` attendu au total. `Dayro Moreno` — annoncé remplaçant — débute et marque à la `52e` ; `Michael Barrios` marque le second à la `73e`, alors que Nacional venait d'égaliser. Le plafond « Once marque `0,63` but par déplacement » supposait l'attaque annoncée (`Zapata` titulaire qui gaspille) ; le soir venu, le finisseur qui joue est `Dayro`, et il convertit.
-- **Le verrou de seconde période nationale s'effondre** : la fiche fondait le `2 - 0` sur « `2` buts encaissés en `11` secondes périodes à domicile ». Once marque deux fois en une période, sur deux tirs. Menés tôt en seconde période, les débats se sont ouverts et Nacional, sans `Morelos` ni récupérateurs suspendus, a dû pousser à découvert.
-- **La condition des suspensions non appliquée** : avec `Morelos`, `Campuzano`, `Cabrera` et `Cardona` absents, le `2 - 0` central et la Note B `8,0` auraient dû être réécrits. L'événement survit par une égalisation à `90+4'`, pas par le mécanisme annoncé.
+- **Le verrou de seconde période nationale s'effondre** (`Cause n°12`) : la fiche fondait le `2 - 0` sur « `2` buts encaissés en `11` secondes périodes à domicile ». Once marque deux fois en une période, sur deux tirs. Menés tôt en seconde période, les débats se sont ouverts et Nacional, sans `Morelos` ni récupérateurs suspendus, a dû pousser à découvert.
+- **La condition des suspensions non appliquée** (`Cause n°2`, `Cause n°15`) : avec `Morelos`, `Campuzano`, `Cabrera` et `Cardona` absents, le `2 - 0` central et la Note B `8,0` auraient dû être réécrits. L'événement survit par une égalisation à `90+4'`, pas par le mécanisme annoncé.
 
 ### 3.4 Hasard ou lisible avant le match ?
 
@@ -73,14 +73,14 @@ Quand un pack contredit ses propres absences et que la fiche écrit la condition
 | Ligne 5 | À affiner | `Parra` (`-1,00`) concède `2` buts sur `10` cadrés ; `Armani`, quasi neutre annoncé, concède `2` sur `3` cadrés adverses. |
 | Ligne 6 | Trompeur | Les `4` suspensions annoncées étaient réelles : `Morelos`, `Campuzano`, `Cabrera`, `Cardona` absents. La condition H-1 écrite n'a pas été appliquée au score central. |
 | Ligne 7 | À affiner | Corners `9 - 3`, avantage national plus net que l'équilibre annoncé ; l'essentiel vient avant la pause (`7 - 1`). |
-| Piste 2 | Juste | Les duels récents fermés se confirment dans l'esprit : `0 - 0` à la pause, match serré jusqu'au bout. |
+| Piste 2 | À affiner | Les `2` duels récents fermés (`0 - 0`, `1 - 1`) ne se confirment qu'à la pause (`0 - 0`) : le match s'ouvre ensuite à `4` buts (`2 - 2` en seconde période), loin de « deux matchs fermés consécutifs ». |
 | Piste 13 | Trompeur | « Nacional encaisse presque rien après le repos, Once marque peu » : les `4` buts tombent après la pause, `2 - 2` en seconde période. |
-| Piste 19 | Juste | Mené deux fois, Nacional réagit et égalise deux fois ; Once mené ne s'effondre pas, il mène deux fois. |
+| Piste 19 | Juste | Volet Nacional seul jugé : mené deux fois (`52e`, `73e`), il réagit et égalise deux fois (`57e`, `90+4'`). Volet Once : **Rien à juger** — la condition « mené » (`0 - 3` à Santa Fe) ne s'est jamais réalisée, Once a mené deux fois (`52e`, `73e`) et n'a jamais été derrière. |
 | Piste 21b | Trompeur | `Morelos` absent, `Zapata` remplaçant inutilisé : les deux finisseurs du raisonnement ne jouent pas le rôle annoncé ; `Dayro Moreno` et `James Rodríguez` marquent. |
 | Piste 24 | À affiner | Le `0 - 0` MT se réalise, mais le match s'ouvre ensuite à `2 - 2` : le mécanisme du `0 - 0` final (`11 %`) ne tient pas après la pause. |
 | Piste 29 | Trompeur | Entame nationale annoncée offensive sur `1 - 0` à la pause : `0 - 0` réel, avec `17` tirs nationaux sans cadrer décisivement. |
 | Piste 31 | À affiner | `Parra` en déficit concède deux fois, mais tard ; `Armani` concède sur `3` cadrés. Le levier gardien ne tranche pas le match comme dessiné. |
-| Piste 36 | À affiner | Mené, Nacional pousse et égalise ; Once à égalité à la `57e` reprend l'avantage à la `73e`. Les deux réactions contredisent les profils « qui ne réagissent pas » annoncés. |
+| Piste 36 | À affiner | Volet Nacional seul jugé : mené deux fois (`52e`, `73e`), il pousse et égalise deux fois (`57e`, `90+4'`). Volet Once : **Rien à juger** — la condition « mené » ne s'est jamais réalisée, Once a mené aux `52e` (`Dayro Moreno`) et `73e` (`Barrios`) et n'a jamais été derrière. |
 
 - **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3 et 4 (cloison ; rangs adverses absents du pack, non jugés) ; pistes 1, 5, 6, 7, 8, 11, 12, 14, 16, 17, 18, 20, 21a, 22, 23, 25, 30, 32, 33, 34 et 35, qualitatives ou sans annonce mesurable dans le dossier.
 - **Pistes 25 et 35** : voir la section `2` (profils d'entraîneurs non documentés dans la fiche ; les choix réels — suspensions subies, `Dayro` titulaire — y sont jugés).

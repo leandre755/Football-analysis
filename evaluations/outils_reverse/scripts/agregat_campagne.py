@@ -208,7 +208,7 @@ def main() -> int:
         f"- Écart final d'un seul but : `{one_goal_miss}/{n}` matchs",
     ]
     if abs_error_fin:
-        lines.append(f"- Erreur moyenne sur le score final (somme des écarts par équipe) : `{(sum(abs_error_fin)/len(abs_error_fin)):.2f}`")
+        lines.append(f"- Erreur moyenne sur le score final (somme des écarts par équipe) : `{(sum(abs_error_fin)/len(abs_error_fin)):.2f}` (somme des écarts `{sum(abs_error_fin)}` sur `{len(abs_error_fin)}` matchs)")
     lines.append("")
     if verdict_counter:
         lines += ["## Verdict des prédictions causales (résumés de lots)", ""]

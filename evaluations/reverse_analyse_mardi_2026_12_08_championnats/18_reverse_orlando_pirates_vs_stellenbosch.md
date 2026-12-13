@@ -2,7 +2,7 @@
 
 - **Compétition et coup d'envoi** : Premier Soccer League sud-africaine, mardi `08/12/2026`, `17 h 30` UTC, Orlando Amstel Arena (Soweto, Johannesburg) — **match reporté, aucun score**.
 - **Fiche d'avant-match** : [`18_orlando_pirates_vs_stellenbosch.md`](../mardi_2026_12_08_prematch_v3/18_orlando_pirates_vs_stellenbosch.md).
-- **Sources du match** : [page publique FotMob](https://www.fotmob.com/match/5955135) relue le `12/12` : page du match annulée/reportée, aucune date de report publiée au `12/12`, `0` but, `0` carton, `0` remplacement, statistiques `null`, `0` tir. Les compositions affichées sur la page (`Ouaddou` en `4-2-3-1`, `Hunt` en `4-3-1-2`) sont celles d'une feuille jamais jouée : elles ne prouvent pas un onze aligné ce soir-là et ne sont pas utilisées ici comme compositions réelles.
+- **Sources du match** : [page publique FotMob](https://www.fotmob.com/match/5955135) relue le `12/12` : page du match annulée/reportée, aucune date de report publiée au `12/12`, `0` but, `0` carton, `0` remplacement, statistiques `null`, `0` tir. Les compositions affichées sur la page (`Ouaddou` en `4-2-3-1`, `Hunt` en `4-3-1-2`) sont celles d'une feuille jamais jouée : elles ne prouvent pas un onze aligné dans le match analysé et ne sont pas utilisées ici comme compositions réelles.
 - **Double-Aveugle** : `0` cote dans cette fiche.
 
 ---
@@ -25,7 +25,7 @@
 
 ## 2. Composition et lecture d'entraîneur
 
-Aucune composition réelle ne peut être jugée : le match n'a pas eu lieu. La page publique affiche des titulaires et un banc pour les deux équipes (`Chaine`, `Seema`, `Zulu`, `Mthiyane`, `Selepe`, `Appollis`, `Masilela`, `Moremi`, `Radiopane` pour les Pirates ; `Garrow`, `Nkwali`, `Msimango`, `Mashego`, `Blom`, `Obus`, `Kwayiba` pour Stellenbosch), mais sans déroulement, sans remplacements et sans statistiques, ces listes relèvent de la page du match annulé et non d'une feuille officielle jouée. La fiche d'avant-match attendait notamment un Orlando Pirates privé de `Mokobodi` (blessé) avec `Moremi` et `Mbuthuma` annoncés, et un Stellenbosch en `4-3-1-2` compact ; rien de ce qui précède ne permet de dire si ces attendus étaient justes.
+Aucune composition réelle ne peut être jugée : le match n'a pas eu lieu. La page publique affiche des titulaires et un banc pour les deux équipes, mais la parenthèse des noms qui suit est tronquée sans le dire : `Chaine`, `Seema`, `Zulu`, `Mthiyane`, `Selepe`, `Appollis`, `Masilela`, `Moremi`, `Radiopane` pour les Pirates (9 noms sur 11 titulaires au dossier, dont `Sebelebele` et `Ndaba` absents de la parenthèse) ; `Garrow`, `Nkwali`, `Msimango`, `Mashego`, `Blom`, `Obus`, `Kwayiba` pour Stellenbosch (7 noms sur 11 titulaires au dossier, dont `Vena`, `Daniels`, `Palace` et `Butsaka` absents de la parenthèse), avec les bancs omis de cette parenthèse et des patronymes seuls. Sans déroulement, sans remplacements et sans statistiques, ces listes tronquées relèvent de la page du match annulé et non d'une feuille officielle jouée, et ne sont pas utilisées ici comme compositions réelles. La fiche d'avant-match attendait notamment un Orlando Pirates privé de `Mokobodi` (blessé) avec `Moremi` et `Mbuthuma` annoncés, et un Stellenbosch en `4-3-1-2` compact ; rien de ce qui précède ne permet de dire si ces attendus étaient justes.
 
 ## 3. Pourquoi ça a tenu, pourquoi ça a manqué
 
@@ -60,7 +60,7 @@ Aucune leçon sportive ne se tire d'un match reporté. La leçon est de méthode
 | Lignes 1 à 7 | — | Aucun match joué : aucune annonce vérifiable ne peut être jugée (`null`). |
 | Pistes appliquées | — | Aucune annonce vérifiable ne peut être jugée sur un match annulé/reporté. |
 
-- **Rien à juger** : lignes 1 à 7 et toutes les pistes déclarées dans la fiche d'avant-match (1, 2, 5, 6, 7, 8, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21a, 21b, 22, 23, 24, 25, 29, 30, 31, 32, 33, 34 et 36), faute de match joué et de donnée réelle (`null` partout dans le dossier).
+- **Rien à juger** : lignes 1 à 7 et toutes les pistes déclarées dans la fiche d'avant-match (1, 2, 5, 6, 7, 8, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21a, 21b, 22, 23, 24, 29, 30, 31, 32, 33, 34 et 36), faute de match joué et de donnée réelle (`null` partout dans le dossier).
 - **Pistes 25 et 35** : voir la section `2` — aucune lecture d'entraîneur ne peut être vérifiée sur une feuille jamais jouée.
 
 [Muse Ember 1.1 Free — OpenCode]

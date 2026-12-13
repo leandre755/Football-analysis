@@ -47,9 +47,9 @@
 ### 3.3 Pourquoi Granada n'a pas marqué et pourquoi `0 - 2`
 
 - **Création sans conversion, le motif exact de la Cause n°3** : Granada produit `20` tirs et `3` grosses occasions, les rate toutes. Sa première période vaut `0,06` attendu sur cadrés pour `10` tirs : des tirs forcés, pas des situations. Le but local annoncé reposait sur `Pascual` (`+0,5`) en finisseur et `Gumbau` en créateur ; `Pascual` sort à la `57e` sans but, `Gumbau` n'entre qu'alors, dans un `4-4-2` qui dilue le circuit annoncé.
-- **Le moteur « Tenerife encaisse dans ses `7` déplacements » ne tenait plus** : Tenerife aligne un `3-4-2-1` jamais annoncé, avec `Juanjo` présent et un bloc à trois centraux. Sa défense concède `1,50` attendu et `3` grosses occasions, mais son gardien `Dani Martín` — annoncé en déficit (`-0,79`) — garde sa cage sur `5` tirs cadrés (`1,06` attendu sur cadrés). L'habitude « encaisse partout » décrivait un autre système et un autre onze.
+- **Le moteur « Tenerife encaisse dans ses `7` déplacements » ne tenait plus** (`Cause n°19`) : Tenerife aligne un `3-4-2-1` jamais annoncé, avec `Juanjo` présent et un bloc à trois centraux. Sa défense concède `1,50` attendu et `3` grosses occasions, mais son gardien `Dani Martín` — annoncé en déficit (`-0,79`) — garde sa cage sur `5` tirs cadrés (`1,06` attendu sur cadrés). L'habitude « encaisse partout » décrivait un autre système et un autre onze.
 - **Tenerife a créé mieux que prévu** : `2,11` attendus, `5` grosses occasions, `6` tirs cadrés, avec `Krdžalić` buteur précoce et `Fabricio` buteur entrant. La fiche plafonnait Tenerife à `1` but via `Gallego` absent et `Flores` retombant ; ce sont deux autres joueurs qui ont marqué, dont un remplaçant que la fiche attendait titulaire.
-- **La condition H-1 non appliquée** : la fiche écrivait que l'absence au coup d'envoi de `Gumbau` faisait tomber l'événement de `0,3`. Une fois le onze connu (`Gumbau` remplaçant, système passé en `4-4-2`), le scénario `1 - 0` à la pause puis `2 - 1` n'a pas été réécrit. C'est le mécanisme de la **Cause n°15** : la condition change, la prédiction ne change pas.
+- **La condition H-1 non appliquée** (`Cause n°2`, `Cause n°15`) : la fiche écrivait que l'absence au coup d'envoi de `Gumbau` faisait tomber l'événement de `0,3`. Une fois le onze connu (`Gumbau` remplaçant, système passé en `4-4-2`), le scénario `1 - 0` à la pause puis `2 - 1` n'a pas été réécrit. C'est le mécanisme de la **Cause n°15** : la condition change, la prédiction ne change pas.
 
 ### 3.4 Hasard ou lisible avant le match ?
 
@@ -70,19 +70,21 @@ Une série parfaite à domicile ne vaut que si l'on sait qui la produit. Ici, le
 | :--- | :---: | :--- |
 | Ligne 1 | Trompeur | Granada ne marque pas chez lui pour la première fois de sa série ; Tenerife gagne dehors pour la `2e` fois en `8`. |
 | Ligne 2 | Trompeur | La stérilité granadine de Gijón (`0,14`) se répète à domicile ; les `4` nuls ténérifiens se changent en victoire. |
-| Ligne 5 | Trompeur | `Flores` (`+4,92`) concède `2` buts ; `Dani Martín` (`-0,79`) garde sa cage sur `5` cadrés. Les deux déviations se retournent, la fiche ne les mobilise que pour Tenerife. |
+| Ligne 5 | Trompeur | `Flores` (`+4,92`) concède `2` buts ; `Dani Martín` (`-0,79`) garde sa cage sur `5` cadrés. Les deux déviations se retournent : la retombée de `Flores`, attendue en Ligne 5, au Verrou 1 et dans le scénario central, coûte `2` buts, quand `Martín` tient. |
 | Ligne 6 | Trompeur | Onzes très différents des attendus : `Gumbau` remplaçant, `4-4-2` local, `3-4-2-1` visiteur, `Juanjo` présent, `Gallego` absent. |
 | Ligne 7 | À affiner | Corners `5 - 6`, avantage Tenerife en `2e` MT comme observé, mais total (`11`) au-dessus du repère et sans lien avec le scénario d'avance locale. |
 | Piste 1 | À affiner | La défense visiteuse « recomposée » à trois centraux encaisse `0` but ; l'incertitude pré-match ne s'est pas traduite en fragilité. |
 | Piste 13 | Trompeur | Annoncée « Tenerife surprend tôt, Granada reprend après » : Tenerife marque tôt, mais Granada ne reprend jamais. |
 | Piste 16 | Juste | Le bloc visiteur replié (`3-4-2-1` réel) a contenu un Granada à `69 %` de possession sans lui laisser convertir. |
+| Piste 19 | À affiner | Volet Granada seul jugé : mené dès la `10e` (`Krdžalić`), il réagit en volume sans marquer (`20` tirs, `3` grosses occasions manquées, second but concédé à la `86e`). Volet Tenerife : **Rien à juger** — la condition « mené » ne s'est jamais réalisée, Tenerife a mené dès la `10e` et n'a jamais été derrière. |
 | Piste 21b | Trompeur | `Pascual` (`+0,5`) ne marque pas et sort à la `57e` ; `Gumbau`, créateur annoncé, n'entre qu'à la `57e`. |
-| Piste 24 | À affiner | Le `0 - 0` final, écarté parce qu'« aucun `0 - 0` » des deux côtés cette saison, n'arrive pas non plus — mais le `0 - 2` visiteur non plus n'était pas dans les variantes. |
+| Piste 24 | À affiner | Verdict mixte des deux volets pré-match : le `0 - 0` final, écarté parce qu'« aucun `0 - 0` » des deux côtés cette saison, ne se produit pas (`0 - 2` final) — volet fin vérifié ; mais le `0 - 0` à la pause, donné comme score MT le plus probable (`37 %`), tombe dès la `10e` (pause `0 - 1`) — volet pause raté. L'absence du `0 - 2` des variantes relève du repère de score, pas du mécanisme. |
 | Piste 29 | Trompeur | Tenerife classée « fragile d'entame » marque à la `10e` ; le `1 - 0` à la pause retenu contre le `0 - 0` de Boussole est inversé en `0 - 1`. |
 | Piste 31 | Trompeur | Le face-à-face de gardiens annoncé (`Flores` en surrégime, `Martín` en déficit) se joue à l'envers sur le terrain : cage visiteuse inviolée, cage locale battue deux fois. |
 | Piste 34 | Rien à juger | Observation pure en pré-match, sans prédiction ferme à juger ; rythme corners visiteur en `2e` MT (`3 - 4`). |
+| Piste 36 | À affiner | Volet Granada seul jugé : mené, il pousse tout devant (`69 %` de possession, `10` tirs en `2e` MT) et s'expose au but de la `86e` (`Fabricio`) sans convertir ses `3` grosses occasions. Volet Tenerife : **Rien à juger** — la condition « mené » ne s'est jamais réalisée, Tenerife n'a jamais été derrière ce soir. |
 
-- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3 et 4 (cloison, pondération sans annonce propre) ; pistes 2, 5, 6, 7, 8, 11, 12, 14, 17, 18, 19, 20, 21a, 22, 23, 25, 30, 32, 33 et 36, écrites de façon qualitative ou sans effet chiffré dans le dossier.
+- **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3 et 4 (cloison, pondération sans annonce propre) ; pistes 2, 5, 6, 7, 8, 11, 12, 14, 17, 18, 20, 21a, 22, 23, 25, 30, 32 et 33, écrites de façon qualitative ou sans effet chiffré dans le dossier.
 - **Pistes 25 et 35** : voir la section `2` (profils d'entraîneurs non documentés ; la bascule de système et de onze y est jugée).
 
 [Muse Ember 1.1 Free — OpenCode]

@@ -1,0 +1,19 @@
+# Verrou 3 — tour 13 — mardi 08/12/2026 championnats
+
+## Verdict général
+DÉFAUTS : 5
+
+## Défauts bloquants
+- (aucun)
+
+## Défauts non bloquants
+- [03_reverse_qpr_vs_wolves.md] Section 6, Piste 34 — verdict « Trompeur » alors que la fiche pré-match annonçait deux choses et que la première s'est réalisée : `MT / Fin` corners `V1 / V1` est exact (pause `4 - 1`, final `7 - 5`), seule la répartition `1re / 2e MT V1 / V1` échoue (`3 - 4` en 2e MT). La fiche ne mentionne que la seconde annonce et ignore la première, contre la règle de symétrie (quand ça tient, dire pourquoi ça n'a pas échoué). Preuve : `03_qpr_vs_wolves.md` pré-match ligne 111 ; dossier corners `4 - 1` / `3 - 4` / `7 - 5`.
+- [08_reverse_west_ham_vs_middlesbrough.md] Section 6, Piste 3 — verdict « Juste » alors que l'annonce « la création de West Ham dans le jeu baisse ce soir » ne s'est pas vue : West Ham produit `1,23` but attendu en jeu ouvert et `2` grosses occasions (18 tirs), au-dessus des repères de la fiche sans `Bowen` (`1,12` et `0,58` but attendu, une grosse occasion par match). La justification du verdict (`0,42` but attendu cadré, une grosse occasion par période) mesure le cadrage/la conversion, pas la création. Preuve : `08_west_ham_vs_middlesbrough__5836988.json` `All:xG open play` `1.23`, `All:Big chances` `2`, `All:xG on target (xGOT)` `0.42` ; pré-match ligne 86.
+- [09_reverse_benevento_vs_padova.md] Section 6, Ligne 6 — verdict « Juste » alors que la section 2 de la même fiche note que `Scognamillo`, annoncé « Sûr » titulaire, ne figure ni dans le onze ni sur le banc. Une certitude de feuille de match démentie ne peut pas laisser la Ligne 6 (lecture réelle de la feuille) en « Juste ». Preuve : `09_benevento_vs_padova.md` pré-match ligne 28 (`Sûr : Vannucchi, Scognamillo, Maita…`) ; `09_benevento_vs_padova__5967191.json` lineup (aucun `Scognamillo`, ni titulaire ni banc).
+- [12_reverse_ascoli_vs_juve_stabia.md] Section 6, Piste 19 — verdict « Trompeur » alors que la condition annoncée n'a pas été réalisée : la piste portait sur « Juve Stabia à `0 - 0` à la pause dehors », or la pause est `1 - 1`. Par la convention de la campagne (cas identiques en 09 et 13 : condition non réalisée → « Rien à juger »), une piste non déclenchée ne peut pas être jugée trompeuse. Preuve : `12_ascoli_vs_juve_stabia.md` pré-match Piste 19 ; dossier pause `1 - 1`.
+- [16_reverse_ceramica_vs_al_mokawloon.md] Section 3.2, défense d'Al Mokawloon — « `0` but encaissé en `5` déplacements avant ce soir » est faux tel qu'écrit : Al Mokawloon a encaissé `3` buts en `5` déplacements ; c'est « `0` but avant la pause » qui est exact, et le « avant la pause » manque dans la phrase. Preuve : `16_ceramica_vs_al_mokawloon.md` pré-match ligne 43 (« aucun but avant la pause dans ses `5` déplacements ») et ligne 156 (« n'a encaissé que `3` buts en `5` déplacements »).
+
+## Points vérifiés sans défaut
+- Les `17` fiches ont été confrontées une à une aux dossiers : scores pause/final, `MT / Fin`, `1re / 2e MT`, buts (minutes, joueurs, camp), corners, cartons, tirs, buts attendus, grosses occasions, possession et remplacements concordent partout ; aucune inversion domicile/extérieur, aucune donnée inventée (les écarts internes des dossiers, `xG` de la carte des tirs vs agrégat, sont signalés honnêtement par les fiches 12 et 14).
+- Penaltys (04 `Stewart`, 11 `Kouda`) et buts sur coups de pied arrêtés (`FromCorner`, `SetPiece`, `FreeKick`) sont nommés, lus par la situation du brut, avec « action non décrite / non tranchée » quand le dossier ne décrit rien ; aucun penalty rangé dans le hasard, aucune grosse occasion retirée pour nier une création.
+- `18_reverse_orlando_pirates_vs_stellenbosch.md` constate le report sans score ni leçon sportive inventée ; les deux `_resume_batch*.json` concordent avec les fiches (verdicts, scores annoncés/réels, notes B, pistes trompeuses, acteurs) ; aucune cote ni conseil de pari n'apparaît dans les fiches.

@@ -74,7 +74,7 @@ Quand la prédiction repose sur un seul finisseur nommé et que ce joueur est ab
 | Ligne 7 | À affiner | Corners `7 - 5` en faveur du domicile, contre l'avantage Al Masry annoncé en observation. |
 | Piste 8 | À affiner | Arbitre à `13` penaltys annoncé : aucun penalty sifflé, `6` jaunes seulement. |
 | Piste 13 | Trompeur | « `0 - 0` à la pause, second acte décisif » : les deux buts tombent avant la `10e`, la seconde période est `0 - 0`. |
-| Piste 19 | À affiner | À `1 - 1` dès la `7e`, aucun des deux ne force le jeu pour gagner — la prudence de score prime sur les profils « qui poussent menés ». |
+| Piste 19 | À affiner | Volet Al Masry : mené `0 - 1` de la `1re` à la `7e`, il revient à `1 - 1` sur le but contre son camp d'`Awad` (`7e`) — retour précoce par accident, qui ne teste pas le « ne revient pas » annoncé sur un vrai retour construit. Volet Zamalek : **Rien à juger** pour la clause « mené » — Zamalek n'a jamais été mené (devant `1 - 0`, puis `1 - 1` dès la `7e`). Ensuite, à `1 - 1`, aucun des deux ne force le jeu pour gagner. |
 | Piste 21b | Trompeur | Le moteur `Salah Mohsen` (`+0,6`) ne joue pas ; le but visiteur est un but contre son camp. `Banza` (`+0,3`) marque, seul finisseur annoncé à convertir. |
 | Piste 24 | Trompeur | Le mécanisme du `0 - 0` à la pause tombe dès la `1re` minute. |
 | Piste 29 | Trompeur | Entame annoncée fermée (`0 - 0` MT le plus probable) : `1 - 1` à la pause, deux buts dans les sept premières minutes. |

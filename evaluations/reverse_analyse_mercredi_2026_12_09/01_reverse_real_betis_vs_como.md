@@ -55,7 +55,7 @@
 
 ## 4. Ce que la note aurait dû dire
 
-La Note B `7,2` sur « les deux équipes marquent » comptait deux fois la même série : elle partait de `6,4` entre fréquence habituelle `56 %` et boussole `72 %`, causes positives `+0,3`/`+0,2`/`+0,1` (total brut `+0,6`, dont le `+0,3` des « deux ont marqué dans `5/5` ») compensées par `-0,2`/`-0,1` (net `+0,3`, apport de lecture `+0,8` de `6,4` à `7,2`), alors que ces `5/5` venaient contre des rangs `27` à `36` et portaient un surrégime que la Ligne 5 avait elle-même chiffré. Une note honnête aurait dû partir de la fréquence habituelle sans bonus pour cette série et atterrir autour de `6,5`, avec le `0 - 0` écrit comme scénario central possible dès la pause béticoise fermée. La Note A `4,0` était en revanche bien calibrée : le score exact était dispersé.
+La Note B `7,2` sur « les deux équipes marquent » comptait deux fois la même série : elle partait de `6,4` entre fréquence habituelle `56 %` et boussole `72 %`, causes positives `+0,3`/`+0,2`/`+0,1` (total brut `+0,6`, dont le `+0,3` des « deux ont marqué dans `5/5` ») compensées par `-0,2`/`-0,1` (net `+0,3`, quand l'apport affiché est `+0,8` de `6,4` à `7,2` : `0,5` non justifié), alors que ces `5/5` venaient contre des rangs `27` à `36` et portaient un surrégime que la Ligne 5 avait elle-même chiffré. Une note honnête aurait dû partir de la fréquence habituelle sans bonus pour cette série et atterrir autour de `6,5`, avec le `0 - 0` écrit comme scénario central possible dès la pause béticoise fermée. La Note A `4,0` était en revanche bien calibrée : le score exact était dispersé.
 
 ## 5. Leçon
 

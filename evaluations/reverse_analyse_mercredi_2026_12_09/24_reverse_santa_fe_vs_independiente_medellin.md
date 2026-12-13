@@ -46,7 +46,7 @@
 
 ### 3.3 Pourquoi le score central `2 - 1` et le `1 - 0` à la pause sont faux
 
-- **Création convertie des deux côtés de la pause** : Santa Fe crée `1,40` attendu avant la pause avec deux grosses occasions — toutes manquées — puis marque à la `54e` et à `90+1'`. Le but à la pause annoncé juste avant le repos (profil « usure avant la pause ») ne vient pas : les situations existent, la finition tarde. En seconde période, les `0,68` attendu restants suffisent à deux buts parce que `Fagúndez` puis `Rodallega` convertissent leurs occasions.
+- **Création avant la pause sans but, conversion après la pause** (`Cause n°13`) : Santa Fe crée `1,40` attendu avant la pause avec deux grosses occasions — toutes manquées — puis marque à la `54e` et à `90+1'`. Le but à la pause annoncé juste avant le repos (profil « usure avant la pause ») ne vient pas : les situations existent, la finition tarde. En seconde période, les `0,68` attendu restants suffisent à deux buts parce que `Fagúndez` puis `Rodallega` convertissent leurs occasions.
 - **Conversion medellinaise nulle, pas seulement faible** : Medellín tire `9` fois pour `0,80` attendu, `0` grosse occasion, et `Mosquera` arrête les `4` tirs cadrés. La fiche annonçait « Medellín marque son but habituel dehors » (`9` matchs sur `10` avec un but) ; le soir venu, sans grosses occasions et face au gardien connu plutôt qu'à l'inconnu annoncé, son but habituel n'existe pas.
 - **Le surnombre de gardiens en surrégime se résout des deux côtés** : `Chaux` (`+2,33`) retient Santa Fe une mi-temps (`1,42` attendu sur cadrés sans but) avant de concéder ; `Mosquera` (`+1,44` mesuré) tient tout le match. La fiche ne retenait que le risque `Chaux` pour la variante `1 - 1`, pas pour le scénario central.
 - **Le `2 - 1` final supposait un but visiteur en seconde période** : ce but n'était soutenu par aucune grosse occasion medellinaise du match. Santa Fe a gagné par sa création (`2,08` contre `0,80`) et son gardien, pas par un échange `1 - 1` après la pause.
@@ -76,12 +76,12 @@ Quand la fiche hésite entre deux gardiens et choisit le moins connu comme titul
 | Piste 1 | Juste | La défense medellinaise, sans son latéral suspendu `Fabra` ni `Escorcia` suspendu, concède `2,08` attendus et `3` grosses occasions. |
 | Piste 2 | À affiner | Les duels directs fermés (`1 - 0` dans les deux sens cette saison) se confirment à la pause (`0 - 0`), pas au final. |
 | Piste 13 | À affiner | Medellín sprinte d'entame sans créer de grosse occasion ; Santa Fe use avant la pause sans marquer — les profils décrivent la création, pas le timing des buts. |
-| Piste 19 | À affiner | Mené `1 - 0` puis `2 - 0`, Medellín ne réagit pas ; Santa Fe, lui, ne s'ouvre pas après l'avantage. |
+| Piste 19 | À affiner | Volet Medellín seul jugé : mené `1 - 0` puis `2 - 0`, il ne réagit pas (`0,28` attendu en `2e` MT, `0` grosse occasion). Volet Santa Fe : **Rien à juger** — la condition « mené » ne s'est jamais réalisée, Santa Fe a mené dès la `54e` (`Fagúndez`) et n'a jamais été derrière. |
 | Piste 21b | À affiner | `Fagúndez` convertit malgré son déficit annoncé ; `Rodallega` entrant marque. Côté Medellín, `Quintero` et `Medina` ne créent aucune grosse occasion. |
 | Piste 24 | À affiner | Le `0 - 0` final, écarté parce qu'aucun des deux n'avait fait `0 - 0` cette saison, n'arrive pas — mais le `0 - 0` à la pause, non retenu, se réalise. |
 | Piste 29 | Trompeur | `1 - 0` à la pause retenu contre le `0 - 0` de Boussole (`26 %`) : deux grosses occasions manquées font `0 - 0` à la pause. |
 | Piste 31 | À affiner | `Chaux` en surrégime retient Santa Fe une mi-temps ; `Mosquera`, le gardien mesuré, garde sa cage. Le levier gardien joue des deux côtés, la fiche ne le retenait que pour la variante. |
-| Piste 36 | Trompeur | Medellín mené ne pousse pas pour marquer son but habituel : `0,28` attendu en seconde période, aucune grosse occasion. |
+| Piste 36 | Trompeur | Volet Medellín seul jugé : mené, il ne pousse pas pour marquer son but habituel (`0,28` attendu en seconde période, `0` grosse occasion). Volet Santa Fe : **Rien à juger** — la condition « mené » ne s'est jamais réalisée, Santa Fe n'a jamais été derrière (`Fagúndez` `54e`, `Rodallega` `90+1'`). |
 
 - **Rien à juger** (aucune annonce vérifiable, condition non réalisée ou donnée absente) : lignes 3 et 4 (cloison ; rangs adverses absents, non jugés) ; pistes 5, 6, 7, 8, 11, 12, 14, 16, 17, 18, 20, 21a, 22, 23, 25, 30, 32, 33, 34 et 35, qualitatives ou sans annonce mesurable dans le dossier.
 - **Pistes 25 et 35** : voir la section `2` (profils d'entraîneurs non documentés ; le choix du gardien réel et la défense recomposée y sont jugés).

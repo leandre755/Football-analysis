@@ -20,7 +20,7 @@
       "halves_ok": false,
       "note_b": 7.9,
       "causes": ["12"],
-      "pistes_trompeuses": ["5", "34"],
+      "pistes_trompeuses": ["5", "13", "34", "36"],
       "lecon": "Quand Norwich mène 2-0 à la 50e mais ne crée plus rien après le repos, la fin bascule vers Blackburn, surtout avec un buteur entré à la 67e qui marque trois minutes plus tard.",
       "acteurs": [
         {"type": "joueur", "nom": "Yuki Ohashi", "fait": "Entré à la 67e pour Blackburn le 08/12/2026, il marque à la 70e contre Norwich."},
@@ -45,12 +45,12 @@
       "halves_reelles": "V1 / V2",
       "halves_ok": false,
       "note_b": 7.6,
-      "causes": ["12", "13"],
-      "pistes_trompeuses": ["1", "13", "19", "32", "34"],
+      "causes": ["2", "12", "13"],
+      "pistes_trompeuses": ["1", "13", "32", "34"],
       "lecon": "Tanganga, annoncé suspendu probable, a joué et égalisé à la 90+3' : une condition de composition non relue à H-1 a faussé tout le récit d'entame de Sheffield.",
       "acteurs": [
         {"type": "joueur", "nom": "Japhet Tanganga", "fait": "Titulaire avec Sheffield United le 08/12/2026 malgré une suspension probable annoncée avant le match, il marque l'égalisation à la 90+3' contre Millwall."},
-        {"type": "entraineur", "nom": "Chris Wilder", "fait": "Le 08/12/2026 contre Millwall, Wilder a aligné Sheffield United en 5-3-2 et non en 4-4-2, avec deux buts après la 84e."}
+        {"type": "entraineur", "nom": "Chris Wilder", "fait": "Le 08/12/2026 contre Millwall, Wilder a aligné Sheffield United en 5-3-2 et non en 4-4-2, avec un but à la 84e et un second dans le temps additionnel (90+3')."}
       ]
     },
     {
@@ -72,7 +72,7 @@
       "halves_ok": false,
       "note_b": 7.8,
       "causes": ["3", "10"],
-      "pistes_trompeuses": ["1", "13", "21b", "32", "34"],
+      "pistes_trompeuses": ["13", "21b", "29", "32"],
       "lecon": "QPR a créé 1,74 but attendu et manqué ses trois grosses occasions : quand la conversion est déjà annoncée négative et que Djiga joue en réalité, la prédiction 'marque' ne doit pas survivre.",
       "acteurs": [
         {"type": "joueur", "nom": "Nasser Djiga", "fait": "Le 08/12/2026, Djiga était titulaire pour Wolverhampton contre QPR alors que la fiche d'avant-match le donnait absent."},
@@ -150,7 +150,7 @@
       "halves_ok": false,
       "note_b": 7.9,
       "causes": ["13"],
-      "pistes_trompeuses": ["21b", "29", "32"],
+      "pistes_trompeuses": ["1", "21b", "29", "32"],
       "lecon": "Le 0-0 à la pause donné à 31-35% en boussole puis écarté s'est réalisé : Wrexham a marqué deux fois après le repos, par ses joueurs de couloir, pas par l'entame annoncée.",
       "acteurs": [
         {"type": "joueur", "nom": "George Thomason", "fait": "Le 08/12/2026, Thomason a ouvert le score à la 61e pour Wrexham contre Charlton comme piston de remplacement."},
@@ -176,7 +176,7 @@
       "halves_ok": false,
       "note_b": 8.2,
       "causes": ["12", "19"],
-      "pistes_trompeuses": ["7", "12", "19", "34", "36"],
+      "pistes_trompeuses": ["12", "19", "34", "36"],
       "lecon": "Watford, mené 2-0 et annoncé incapable de revenir, a marqué trois fois après le repos grâce notamment à ses entrées de la 62e : un historique sans moteur ne doit pas verrouiller la 2e MT.",
       "acteurs": [
         {"type": "entraineur", "nom": "Edward Iordănescu", "fait": "Le 08/12/2026 contre Birmingham, ses trois changements de la 62e (Vata, Kjerrumgaard, Ngakia) ont précédé l'égalisation finale 3-3 de Watford."},
@@ -202,8 +202,8 @@
       "halves_ok": false,
       "note_b": 7.5,
       "causes": ["3", "12"],
-      "pistes_trompeuses": ["19", "21b", "36"],
-      "lecon": "La poussée de West Ham après le repos a produit 18 tirs mais seulement 0,42 but attendu cadré : la voie corner annoncée, déjà freinée par la défense de Boro dans la fiche, ne justifiait pas 7,5/10.",
+      "pistes_trompeuses": ["3", "19"],
+      "lecon": "La poussée de West Ham après le repos a produit 12 tirs et 1,05 but attendu, mais seulement 0,30 but attendu cadré : la voie corner annoncée, déjà freinée par la défense de Boro dans la fiche, ne justifiait pas 7,5/10.",
       "acteurs": [
         {"type": "joueur", "nom": "Kyle Joseph", "fait": "Entré à la 62e pour Middlesbrough le 08/12/2026, Joseph marque à la 63e contre West Ham, une minute après son entrée."},
         {"type": "joueur", "nom": "Will Lankshear", "fait": "Le 08/12/2026, Lankshear a ouvert le score à la 41e pour Middlesbrough contre West Ham avant de sortir à la 62e."}
@@ -228,7 +228,7 @@
       "halves_ok": false,
       "note_b": 7.2,
       "causes": ["13"],
-      "pistes_trompeuses": ["13", "29"],
+      "pistes_trompeuses": ["7", "13", "29"],
       "lecon": "Padova a tenu son plafond à un but mais a marqué tôt à la 27e : l'événement de plafond peut passer exactement pendant que le score de mi-temps annoncé tombe.",
       "acteurs": [
         {"type": "joueur", "nom": "David Okereke", "fait": "Le 08/12/2026, Okereke a signé un doublé pour Benevento contre Padova (41e et 52e)."},
