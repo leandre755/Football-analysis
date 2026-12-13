@@ -13,7 +13,7 @@
 | :--- | :--- | :--- | :---: |
 | Score à la pause | `0 - 0` | `1 - 0` | Raté |
 | Score final | `2 - 1` (variantes `1 - 1`, `1 - 2`) | `1 - 0` | Raté |
-| `MT / Fin` | `X / V1` | `V1 / V1` | Raté |
+| `MT / Fin` | `null` | `V1 / V1` | Sans prédiction |
 | `1re MT / 2e MT` séparées | `X / V1` | `V1 / X` | Raté |
 | **Prédiction principale : Salzburg marque en `2e` mi-temps** | Note B `7,0 / 10` | But à la `43e`, `0` but en `2e` MT | **ÉCHEC** |
 

@@ -39,7 +39,7 @@
 
 ### 3.2 Ce qui a tenu
 
-- **La création allemande réelle** : la fiche notait qu'Hoffenheim créait dehors (`1,73` et `1,25` attendus) en ne marquant qu'`1` but en `2` déplacements, et que son vrai moteur était `Asllani`/`Lemperle`/`Kramarić`. Dans le match analysé, hors `Kramarić` absent, `Hložek` et `Asllani` titulaires produisent `3,11` attendus, `8` grosses occasions et `15` tirs cadrés.
+- **La création allemande réelle** : la fiche notait qu'Hoffenheim créait dehors (`1,73` et `1,25` attendus) en ne marquant qu'`1` but en `2` déplacements ; elle nommait `Hložek`, `Lemperle` et `Kramarić` (incertain) comme ses vrais convertisseurs et `Kramarić`/`Lemperle` comme les vrais moteurs de la création allemande, `Asllani` ne figurant que parmi les inconnues de la répartition du onze. Dans le match analysé, hors `Kramarić` absent, `Hložek` et `Asllani` titulaires produisent `3,11` attendus, `8` grosses occasions et `15` tirs cadrés.
 - **Le refus du `0 - 0` à la pause** : juste dans son principe — aucun `0 - 0` en `5` réceptions belges et aucun en `2` déplacements allemands avant le match analysé — mais le camp qui ouvre est l'inverse de celui annoncé.
 - **Le but belge en seconde mi-temps, pris au sens strict** : il arrive à la `92e`, après `3` grosses occasions créées en seconde période. Le mécanisme « Anderlecht marque après le repos à domicile » n'est pas faux en volume de seconde mi-temps ; il est arrivé quand le match était fini depuis la `56e`.
 
@@ -71,7 +71,7 @@ Quand une moyenne à domicile mélange qualifications contre des adversaires hor
 | Ligne 1 | Trompeur | Le croisement brut (`2,40` Anderlecht (domicile) contre `0,50` Hoffenheim (extérieur)) est inversé : Hoffenheim marque `4` fois dehors, Anderlecht `0` tir cadré en première mi-temps chez elle. |
 | Ligne 2 | Trompeur | Les `3` victoires belges de rang et les `7` points allemands sur `9` ne se traduisent pas : l'équipe en forme européenne (`3 - 1` contre Sturm) déroule, celle sur trois victoires s'effondre avant le repos. |
 | Ligne 4 | Juste | Le diagnostic écrit — noyau de phase belge `3 : 2`, création allemande sous-convertie dehors — décrit exactement ce qui s'est passé ; c'est le score central qui ne l'a pas suivi. |
-| Ligne 5 | Trompeur | `Baumann`, annoncé capable d'un grand match, n'est jamais testé dans le match analysé (`2` cadrés belges) ; le naufrage redouté est celui de la défense belge, pas du gardien allemand. |
+| Ligne 5 | Trompeur | `Baumann`, annoncé capable d'un grand match, n'est jamais testé dans le match analysé (`2` cadrés belges : `0,42` de buts attendus cadrés concédés, `1` arrêt au brut) ; le naufrage redouté est celui de la défense belge, pas du gardien allemand. |
 | Ligne 6 | Trompeur | `Kabak` titulaire malgré l'annonce de suspension, structure belge en `4-3-3` au lieu du `4-4-2` attendu, `Bentayeb` annoncé « Probable » au pré-match et absent des deux listes au dossier, `Sikan` titulaire sorti à la `46e` pour `Llansana` sans marquer, `Cvetković` titulaire sorti à la `72e` pour `Bertaccini` sans marquer. |
 | Ligne 7 | À affiner | Corners `5 - 6` Anderlecht (domicile) – Hoffenheim (extérieur), avantage Hoffenheim (`6` pour Hoffenheim) — `1 - 2` Anderlecht – Hoffenheim en première mi-temps, avantage Hoffenheim, `4 - 4` Anderlecht – Hoffenheim en seconde : l'avantage belge en première mi-temps annoncé ne se voit pas (`1` corner du domicile avant le repos). |
 | Piste 1 | Trompeur | La charnière allemande annoncée remaniée tient : `1` but concédé à la `92e`, `0` tir cadré belge en première mi-temps. |

@@ -19,13 +19,34 @@
       "halves_reelles": "V1 / X",
       "halves_ok": false,
       "note_b": 7.0,
-      "causes": ["19", "9", "13"],
-      "pistes_trompeuses": ["13", "24", "29", "21a"],
+      "causes": [
+        "19",
+        "9",
+        "13"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "24",
+        "29",
+        "21a"
+      ],
       "lecon": "Le mutisme domicile de Milan, produit contre Benfica et Ferencváros, ne plafonne pas une équipe contre un visiteur sans axe, sans créateurs et sans buteur : le plafond doit être écrit avec sa condition d'extinction.",
       "acteurs": [
-        {"type": "joueur", "nom": "Francesco Camarda", "fait": "Titulaire contre Sunderland le 10/12/2026, but à la 38e dans le 3-0 à la pause de Milan."},
-        {"type": "joueur", "nom": "Ardon Jashari", "fait": "Titulaire contre Sunderland le 10/12/2026, but à la 34e, remplacé à la 84e."},
-        {"type": "entraineur", "nom": "Ruben Amorim", "fait": "Fait entrer Christian Pulisic et Luka Modrić à la 66e alors que Milan mène 3-0, sans qu'aucun but ne soit marqué en seconde période."}
+        {
+          "type": "joueur",
+          "nom": "Francesco Camarda",
+          "fait": "Titulaire contre Sunderland le 10/12/2026, but à la 38e dans le 3-0 à la pause de Milan."
+        },
+        {
+          "type": "joueur",
+          "nom": "Ardon Jashari",
+          "fait": "Titulaire contre Sunderland le 10/12/2026, but à la 34e, remplacé à la 84e."
+        },
+        {
+          "type": "entraineur",
+          "nom": "Ruben Amorim",
+          "fait": "Fait entrer Christian Pulisic et Luka Modrić à la 66e alors que Milan mène 3-0, sans qu'aucun but ne soit marqué en seconde période."
+        }
       ]
     },
     {
@@ -46,13 +67,31 @@
       "halves_reelles": "V1 / V2",
       "halves_ok": false,
       "note_b": 6.5,
-      "causes": ["10", "19", "5"],
-      "pistes_trompeuses": ["13"],
+      "causes": [
+        "10",
+        "19",
+        "5"
+      ],
+      "pistes_trompeuses": [
+        "13"
+      ],
       "lecon": "Une cage inviolée domicile sur deux réceptions contre les rangs 20 et 31 n'est pas un plafond de 1 but adverse : le plancher de Plzeň devait venir de sa propre création, pas de la série du receveur.",
       "acteurs": [
-        {"type": "joueur", "nom": "Junior Kroupi", "fait": "Titulaire contre Viktoria Plzeň le 10/12/2026, but à la 7e, remplacé à la 63e."},
-        {"type": "joueur", "nom": "Filip Prebsl", "fait": "Titulaire en défense centrale contre Bournemouth le 10/12/2026, but à la 46e dès la reprise."},
-        {"type": "joueur", "nom": "Tobiás Paliscák", "fait": "But à la 66e contre Bournemouth le 10/12/2026, remplacé à la 74e."}
+        {
+          "type": "joueur",
+          "nom": "Junior Kroupi",
+          "fait": "Titulaire contre Viktoria Plzeň le 10/12/2026, but à la 7e, remplacé à la 63e."
+        },
+        {
+          "type": "joueur",
+          "nom": "Filip Prebsl",
+          "fait": "Titulaire en défense centrale contre Bournemouth le 10/12/2026, but à la 46e dès la reprise."
+        },
+        {
+          "type": "joueur",
+          "nom": "Tobiás Paliscák",
+          "fait": "But à la 66e contre Bournemouth le 10/12/2026, remplacé à la 74e."
+        }
       ]
     },
     {
@@ -73,13 +112,32 @@
       "halves_reelles": "V1 / V1",
       "halves_ok": false,
       "note_b": 7.5,
-      "causes": ["12", "19", "8"],
-      "pistes_trompeuses": ["8", "13"],
+      "causes": [
+        "12",
+        "19",
+        "8"
+      ],
+      "pistes_trompeuses": [
+        "8",
+        "13"
+      ],
       "lecon": "Le plafond de 2 buts construit sur 2 réceptions ne tient pas contre un gardien en lourd déficit et une charnière remaniée : le plafond doit venir de la création réelle et de l'état du gardien adverse.",
       "acteurs": [
-        {"type": "joueur", "nom": "Christian Kofane", "fait": "Entré à la 46e contre Beşiktaş le 10/12/2026 à la place de Patrik Schick, but à la 55e."},
-        {"type": "joueur", "nom": "Jarell Quansah", "fait": "Entré à la 46e contre Beşiktaş le 10/12/2026 à la place de Guéla Doué, doublé aux 86e et 90+1e minutes."},
-        {"type": "joueur", "nom": "Afonso Moreira", "fait": "But à la 18e contre Beşiktaş le 10/12/2026, remplacé à la 84e."}
+        {
+          "type": "joueur",
+          "nom": "Christian Kofane",
+          "fait": "Entré à la 46e contre Beşiktaş le 10/12/2026 à la place de Patrik Schick, but à la 55e."
+        },
+        {
+          "type": "joueur",
+          "nom": "Jarell Quansah",
+          "fait": "Entré à la 46e contre Beşiktaş le 10/12/2026 à la place de Guéla Doué, doublé aux 86e et 90+1e minutes."
+        },
+        {
+          "type": "joueur",
+          "nom": "Afonso Moreira",
+          "fait": "But à la 18e contre Beşiktaş le 10/12/2026, remplacé à la 84e."
+        }
       ]
     },
     {
@@ -100,13 +158,33 @@
       "halves_reelles": "V1 / V1",
       "halves_ok": true,
       "note_b": 6.0,
-      "causes": ["9", "8", "5"],
-      "pistes_trompeuses": ["19", "34", "21b"],
+      "causes": [
+        "9",
+        "8",
+        "5"
+      ],
+      "pistes_trompeuses": [
+        "19",
+        "34",
+        "21b"
+      ],
       "lecon": "Quand une équipe affiche 11:1 en première mi-temps à domicile et 0-0 à la pause 0/5, le score de pause central ne peut pas être 1-0 au nom de la prudence : le plafond à 1 but par mi-temps est un réflexe, pas une lecture.",
       "acteurs": [
-        {"type": "joueur", "nom": "Vangelis Pavlidis", "fait": "Titulaire contre OFI Crete le 10/12/2026, but à la 6e, remplacé à la 60e."},
-        {"type": "joueur", "nom": "Alexander Bah", "fait": "But à la 29e contre OFI Crete le 10/12/2026, remplacé à la 30e."},
-        {"type": "joueur", "nom": "Taxiarchis Fountas", "fait": "Seul buteur crétois contre Benfica le 10/12/2026, à la 66e, sur 4 tirs d'équipe au total."}
+        {
+          "type": "joueur",
+          "nom": "Vangelis Pavlidis",
+          "fait": "Titulaire contre OFI Crete le 10/12/2026, but à la 6e, remplacé à la 60e."
+        },
+        {
+          "type": "joueur",
+          "nom": "Alexander Bah",
+          "fait": "But à la 29e contre OFI Crete le 10/12/2026, remplacé à la 30e."
+        },
+        {
+          "type": "joueur",
+          "nom": "Taxiarchis Fountas",
+          "fait": "Seul buteur crétois contre Benfica le 10/12/2026, à la 66e, sur 4 tirs d'équipe au total."
+        }
       ]
     },
     {
@@ -127,13 +205,31 @@
       "halves_reelles": "X / V1",
       "halves_ok": false,
       "note_b": 7.5,
-      "causes": ["7", "3", "5"],
-      "pistes_trompeuses": ["1"],
+      "causes": [
+        "7",
+        "3",
+        "5"
+      ],
+      "pistes_trompeuses": [
+        "1"
+      ],
       "lecon": "Une domination de création (0,54 domicile – 1,98 extérieur attendus, avantage à l'extérieur) ne se transforme pas en victoire annoncée sans écrire le prix d'une finition retombée à 1 but sur corner (Joseph, 37e) sur 8 tirs cadrés, sans aucun but de jeu ouvert.",
       "acteurs": [
-        {"type": "joueur", "nom": "Nathan Zohoré", "fait": "Contre son camp à la 5e contre Lech Poznań le 10/12/2026, exclu à la 64e (second carton jaune)."},
-        {"type": "joueur", "nom": "Lenny Joseph", "fait": "Seul buteur de Ferencváros contre Lech Poznań le 10/12/2026, à la 37e sur corner (situation FromCorner au dossier), remplacé à la 70e."},
-        {"type": "joueur", "nom": "Mikael Ishak", "fait": "Sur le banc contre Ferencváros le 10/12/2026, entrant à la 64e pour Yannick Agnero alors que Lech mène 2-1 ; à la même minute, Allahyar Sayyadmanesh est remplacé par Pablo Rodríguez."}
+        {
+          "type": "joueur",
+          "nom": "Nathan Zohoré",
+          "fait": "Contre son camp à la 5e contre Lech Poznań le 10/12/2026, exclu à la 64e (second carton jaune)."
+        },
+        {
+          "type": "joueur",
+          "nom": "Lenny Joseph",
+          "fait": "Seul buteur de Ferencváros contre Lech Poznań le 10/12/2026, à la 37e sur corner (situation FromCorner au dossier), remplacé à la 70e."
+        },
+        {
+          "type": "joueur",
+          "nom": "Mikael Ishak",
+          "fait": "Sur le banc contre Ferencváros le 10/12/2026, entrant à la 64e pour Yannick Agnero alors que Lech mène 2-1 ; à la même minute, Allahyar Sayyadmanesh est remplacé par Pablo Rodríguez."
+        }
       ]
     },
     {
@@ -154,13 +250,34 @@
       "halves_reelles": "X / X",
       "halves_ok": false,
       "note_b": 6.5,
-      "causes": ["19", "13", "5"],
-      "pistes_trompeuses": ["13", "21b", "24", "29"],
+      "causes": [
+        "19",
+        "13",
+        "5"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "21b",
+        "24",
+        "29"
+      ],
       "lecon": "Deux séries de pauses vierges produites pour des raisons différentes ne font pas un mécanisme de 0-0, et deux surrégimes de gardiens qui doivent régresser ne se compensent pas par défaut : s'ils régressent ensemble, le total explose.",
       "acteurs": [
-        {"type": "joueur", "nom": "Sérginho", "fait": "But à la 7e contre Lillestrøm le 10/12/2026 pour Levski Sofia."},
-        {"type": "joueur", "nom": "Thomas Lehne Olsen", "fait": "Titulaire contre Levski Sofia le 10/12/2026, but à la 21e, sorti à la 27e pour Kitolano."},
-        {"type": "joueur", "nom": "Kristian Dimitrov", "fait": "Égalisation à la 89e contre Lillestrøm le 10/12/2026 pour Levski Sofia (3-3)."}
+        {
+          "type": "joueur",
+          "nom": "Sérginho",
+          "fait": "But à la 7e contre Lillestrøm le 10/12/2026 pour Levski Sofia."
+        },
+        {
+          "type": "joueur",
+          "nom": "Thomas Lehne Olsen",
+          "fait": "Titulaire contre Levski Sofia le 10/12/2026, but à la 21e, sorti à la 27e pour Kitolano."
+        },
+        {
+          "type": "joueur",
+          "nom": "Kristian Dimitrov",
+          "fait": "Égalisation à la 89e contre Lillestrøm le 10/12/2026 pour Levski Sofia (3-3)."
+        }
       ]
     },
     {
@@ -174,20 +291,37 @@
       "fin_annonce": "1 - 1",
       "fin_reelle": "2 - 2",
       "fin_exact": false,
-      "mt_fin_annonce": "V1 / X",
+      "mt_fin_annonce": null,
       "mt_fin_reel": "X / X",
       "mt_fin_ok": false,
       "halves_annonce": "V1 / V2",
       "halves_reelles": "X / X",
       "halves_ok": false,
       "note_b": 7.5,
-      "causes": ["2", "1"],
-      "pistes_trompeuses": ["29"],
+      "causes": [
+        "2",
+        "1"
+      ],
+      "pistes_trompeuses": [
+        "29"
+      ],
       "lecon": "Quand la porte ET du 0-0 est refusée parce que le visiteur marque toujours avant la pause dehors, il faut aussi accepter que ce visiteur puisse ouvrir le score avant la pause, pas seulement empêcher le 0-0.",
       "acteurs": [
-        {"type": "joueur", "nom": "Guilherme Smith", "fait": "Ouverture du score à la 22e contre Lyon le 10/12/2026 pour l'Union St.Gilloise, remplacé à la 76e."},
-        {"type": "joueur", "nom": "Kaïl Boudache", "fait": "Égalisation lyonnaise à la 33e contre l'Union St.Gilloise le 10/12/2026, titulaire alors que la fiche d'avant-match le donnait sur le banc."},
-        {"type": "joueur", "nom": "Massiré Sylla", "fait": "Égalisation à la 83e contre Lyon le 10/12/2026 pour l'Union St.Gilloise, titulaire au centre de la charnière à trois."}
+        {
+          "type": "joueur",
+          "nom": "Guilherme Smith",
+          "fait": "Ouverture du score à la 22e contre Lyon le 10/12/2026 pour l'Union St.Gilloise, remplacé à la 76e."
+        },
+        {
+          "type": "joueur",
+          "nom": "Kaïl Boudache",
+          "fait": "Égalisation lyonnaise à la 33e contre l'Union St.Gilloise le 10/12/2026, titulaire alors que la fiche d'avant-match le donnait sur le banc."
+        },
+        {
+          "type": "joueur",
+          "nom": "Massiré Sylla",
+          "fait": "Égalisation à la 83e contre Lyon le 10/12/2026 pour l'Union St.Gilloise, titulaire au centre de la charnière à trois."
+        }
       ]
     },
     {
@@ -201,20 +335,44 @@
       "fin_annonce": "2 - 1",
       "fin_reelle": "1 - 0",
       "fin_exact": false,
-      "mt_fin_annonce": "X / V1",
+      "mt_fin_annonce": null,
       "mt_fin_reel": "V1 / V1",
       "mt_fin_ok": false,
       "halves_annonce": "X / V1",
       "halves_reelles": "V1 / X",
       "halves_ok": false,
       "note_b": 7.0,
-      "causes": ["19", "13", "5", "2"],
-      "pistes_trompeuses": ["13", "29", "8", "21a", "33", "36"],
+      "causes": [
+        "19",
+        "13",
+        "5",
+        "2"
+      ],
+      "pistes_trompeuses": [
+        "13",
+        "29",
+        "8",
+        "21a",
+        "33",
+        "36"
+      ],
       "lecon": "Un événement de timing construit sur une série de buts de seconde période acquise contre des adversaires de qualification ne vaut pas un mécanisme : un seul but avant la pause, scénario de bascule nommé, le fait échouer.",
       "acteurs": [
-        {"type": "joueur", "nom": "Nikolas Veratschnig", "fait": "Entré à la 34e contre Sparta Prague le 10/12/2026 à la place de Leandro Morgalla, but à la 43e, seul but du match."},
-        {"type": "joueur", "nom": "Krisztián Hegyi", "fait": "Gardien titulaire de Sparta Prague contre Salzbourg le 10/12/2026, aucun but encaissé en seconde période malgré 6 tirs cadrés adverses."},
-        {"type": "joueur", "nom": "Adam Karabec", "fait": "Entré à la 57e contre Salzbourg le 10/12/2026 pour Andy Irving."}
+        {
+          "type": "joueur",
+          "nom": "Nikolas Veratschnig",
+          "fait": "Entré à la 34e contre Sparta Prague le 10/12/2026 à la place de Leandro Morgalla, but à la 43e, seul but du match."
+        },
+        {
+          "type": "joueur",
+          "nom": "Krisztián Hegyi",
+          "fait": "Gardien titulaire de Sparta Prague contre Salzbourg le 10/12/2026, aucun but encaissé en seconde période malgré 6 tirs cadrés adverses."
+        },
+        {
+          "type": "joueur",
+          "nom": "Adam Karabec",
+          "fait": "Entré à la 57e contre Salzbourg le 10/12/2026 pour Andy Irving."
+        }
       ]
     }
   ]

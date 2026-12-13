@@ -13,7 +13,7 @@
 | :--- | :--- | :--- | :---: |
 | Score à la pause | `1 - 0` | `1 - 1` | Raté |
 | Score final | `1 - 1` (variantes `1 - 2`, `2 - 1`) | `2 - 2` | Raté |
-| `MT / Fin` | `V1 / X` | `X / X` | Raté |
+| `MT / Fin` | `null` | `X / X` | Sans prédiction |
 | `1re MT / 2e MT` séparées | `V1 / V2` | `X / X` | Raté |
 | **Prédiction principale : au moins `2` buts dans le match** | Note B `7,5 / 10` | `4` buts au total | **RÉUSSITE** |
 
@@ -90,5 +90,7 @@ Quand la porte `ET` du `0 - 0` est refusée parce que le visiteur marque toujour
 | Piste 35 | À affiner | Lecture d'entraîneur du pré-match confrontée aux feuilles : `Vicens` « change tard (`1er` changement en moyenne vers la `67e` en Europe) » et entraîneur de l'Union non renseigné au pré-match (`null`). Au dossier, `Vicens` remplace `Tagliafico` dès la `46e` par `Nakamura` (score alors `1 - 1`), contre la minute tardive annoncée, puis change à la `68e` et à la `82e` sans but produit par ses entrants ; le versant unioniste n'a aucun profil pré-match vérifiable (`null`), l'égalisation venant de `Sylla`, titulaire de la charnière inédite à la `83e`. D'où « À affiner » sur le seul versant `Vicens` lu au pré-match. |
 
 - **Rien à juger** — sans effet prévu au pré-match : Ligne `3` (cloisonnement de la compétition sans annonce de score propre), Piste `2` (sans annonce propre énoncée), Piste `6` (enjeu maximal sans effet de score propre énoncé), Piste `14` (presse de contexte sans bascule de score propre énoncée) et Piste `20` (charge individuelle `null`, sans effet prévu énoncé) ; non mesurable au dossier : Piste `16` (encastrement belge en `5-4-1` annoncé en ligne groupée `16/18/30/32/33/36` — seule la formation initiale belge en `3-4-2-1` est donnée, aucun déroulé de formation en cours de match ni comptage de centres n'y figure), Piste `18` (citée dans la même ligne groupée sans duel de pressing ni verrou `1`-contre-`1` nommé en annonce propre — les dribbles subis étaient déjà `null` au pré-match et aucun PPDA n'est au dossier), Piste `30` (relances et coupures des lanceurs non décrites au dossier), Piste `32` (localisation par couloir des tirs absente du dossier) et Piste `33` (hauteur du bloc non décrite au dossier) ; annonce déjà jugée : Piste `21b` (finition jugée sous les Pistes `11/12`), Piste `23` (freins aux corners jugés en Ligne `7`), Piste `34` (observation pure sans repère `MT / Fin` ni `1re / 2e MT` chiffré au pré-match, le volume de corners `8 - 3` étant déjà jugé en Ligne `7`) et Piste `36` (adaptation au score jugée sous la Piste `19/25`) ; sans effet prévu au pré-match : Piste `26`, Piste `27` et Piste `28` (annoncées au pré-match « sans objet : phase de ligue UEFA, pas un match sec à élimination directe », donc sans effet prévu énoncé, et non une fenêtre manquante).
+
+[Causes de l'index : `Cause n°2` (feuille officielle : l'égalisation vient de `Sylla`, titulaire de la charnière inédite lue en section `2`, et non des entrants du banc annoncé au pré-match), `Cause n°1` (distribution par mi-temps lue d'un seul côté : l'attaque belge en `1re` MT dehors était dans la fiche).]
 
 [Muse Ember 1.1 Free — OpenCode]

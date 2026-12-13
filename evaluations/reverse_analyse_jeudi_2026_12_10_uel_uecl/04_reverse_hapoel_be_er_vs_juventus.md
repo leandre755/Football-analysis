@@ -71,7 +71,7 @@ Un plafond de buts construit sur deux déplacements ne tient pas contre une cré
 | Ligne 1 | À affiner | Direction juste (`V2 / V2`), mais le refus du `0 - 0` à la pause est timide : `0 - 3` dès la `32e`, avant même la pause. |
 | Ligne 2 | Juste | La forme turinoise (`4` victoires, `1` nul) contre le naufrage israélien (`0` victoire) se joue telle quelle, en plus large. |
 | Ligne 4 | Juste | La pondération écrite — mirage des pauses vierges israéliennes (`4,67` buts attendus concédés en `5` entames pour `2` encaissés) et création turinoise réelle — décrit le `0 - 3` de première mi-temps. |
-| Ligne 5 | Juste | `Wolff` ne répète pas son `+1,61` : `3` buts concédés avant le repos sur `1,92` de buts attendus cadrés. |
+| Ligne 5 | Juste | `Wolff` ne répète pas son `+1,61` : `3` buts concédés avant le repos sur `1,92` de buts attendus cadrés de la Juventus (extérieur) (`4,16` au total), avec `2` arrêts avant le repos et `8` au total au brut. |
 | Ligne 6 | Trompeur | Les noms conditionnés sont faux : `Conceição` entrant à la `86e` pour `Ekhator`, `Woltemade` banc sans entrer, `Marciano` absent des deux listes au dossier, `Kolo Muani` annoncé suspendu, titulaire double buteur, `Zlatanović` annoncé blessé, titulaire sorti à la `60e` pour `Javon East` sans marquer. |
 | Ligne 7 | À affiner | Corners `6 - 4` Hapoel Beer Sheva (domicile) – Juventus (extérieur), avantage Hapoel Beer Sheva (`6 - 2` Hapoel Beer Sheva – Juventus avant le repos) malgré la domination turinoise : le siège par les ailes n'est pas turinois. |
 | Piste 13 | Juste | Le Hapoel ne marque pas avant le repos (`0` tir cadré en `1re` MT) ; la Juventus marque dans les deux mi-temps. |
