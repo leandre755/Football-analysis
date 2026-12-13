@@ -1,0 +1,21 @@
+# Verrou 3 — tour 29 — championnats du mardi 08/12/2026
+
+## Verdict général
+DÉFAUTS : 5
+
+## Défauts bloquants
+- [18_reverse_orlando_pirates_vs_stellenbosch.md] §2, premier paragraphe (ligne 28) — la description de « la parenthèse des noms » du onze pré-match est fausse dans les deux camps : la fiche annonce 9 noms sur 11 pour les Pirates « dont `Sebelebele` et `Ndaba` absents de la parenthèse » et 7 sur 11 pour Stellenbosch « dont `Vena`, `Daniels`, `Palace` et `Butsaka` absents de la parenthèse » ; or `Radiopane` ne figure pas dans la parenthèse des Pirates, `Derbyshire`, `Hotto` et `Mbuthuma` y figurent (8 titulaires du dossier seulement y sont), et celle de Stellenbosch contient les 11 titulaires du dossier. Preuve : fiche pré-match `18`, §0 : Pirates « (`Chaine` ; `Derbyshire`, `Seema`, `Zulu`, `Hotto` ; `Mthiyane`, `Selepe` ; `Appollis`, `Masilela`, `Moremi` ; `Mbuthuma`) » et Stellenbosch « (`Garrow` ; `Nkwali`, `Msimango`, `Vena`, `Mashego` ; `Daniels`, `Blom`, `Palace` ; `Butsaka` ; `Obus`, `Kwayiba`) ».
+- [01_reverse_blackburn_vs_norwich.md] §3.1 point 2 (ligne 37), §5 (ligne 62), §6 Piste 36 (ligne 82), et `_resume_batch1.json` champ `lecon` du match 01 — paires de scores écrites extérieur-domicile : « Norwich est alors devant `2 - 0` », « Quand un favori extérieur mène `2 - 0` à la `50e` », « Norwich, devant `2 - 0` à la `50e` », JSON « Quand Norwich mène 2-0 à la 50e ». Le format imposé est `<domicile> - <extérieur>` : à la `50e` le score est Blackburn `0 - 2` Norwich (dossier : `50` E McLean, `70` D Ohashi, `72` D Baradji ; `2e MT` `2 - 1`), et non `2 - 0`.
+- [04_reverse_swansea_vs_bolton.md] §3.3 (ligne 49), §6 Ligne 4 (ligne 70), §6 Piste 19 (ligne 75), §6 Rien à juger (ligne 81) — paires de scores écrites extérieur-domicile pour Bolton : « Bolton mène déjà `2 - 0` depuis la `79e` », « après avoir mené `2 - 0` », « menant `1 - 0`, il marque un second but à la `79e` », « Bolton mène `1 - 0` à la pause puis `2 - 0` à la `79e` ». Le format imposé donne Swansea `0 - 1` à la pause et `0 - 2` à la `79e` (dossier : pause `0 - 1`, `79` E Hardie, final `1 - 2`), pas `1 - 0` ni `2 - 0`.
+- [12_reverse_ascoli_vs_juve_stabia.md] §3.3 (ligne 47) et §6 Rien à juger (ligne 84) — paires de scores écrites extérieur-domicile pour Juve Stabia : « mené `0 - 1`, Juve Stabia égalise à la `17'` », « Juve seulement menée `0 - 1` entre la `13'` et la `17'` ». Entre la `13'` et la `17'`, le score est Ascoli `1 - 0` Juve Stabia (dossier : `13` D Brunori, `17` E Di Nardo), donc la paire domicile-extérieur est `1 - 0`, pas `0 - 1`.
+- [19_reverse_siwelele_vs_durban_city.md] §3.3 (ligne 50) — paire de scores écrite extérieur-domicile : « mené `0 - 2` dès la `38'`, Durban City a eu le ballon ». À la `38'`, le score est Siwelele `2 - 0` Durban City (dossier : `12` D Potsane, `38` D Pule), donc la paire domicile-extérieur est `2 - 0`, pas `0 - 2`.
+
+## Défauts non bloquants
+- Aucun.
+
+## Points vérifiés sans défaut
+- Scores (pause/final), buts, cartons, corners, tirs, buts attendus et attendus cadrés, arrêts : confrontés aux `17` dossiers et aux JSON bruts liés, aucune valeur contredite ailleurs ; les fenêtres minutées après une borne se recalculent juste à la carte des tirs (`05` : `11` tirs après la `57'` pour `0,96` attendu, soit le total de `2e MT` ; `09` : `4` tirs après la `52'` pour `0,254` ≈ `0,26` ; `10` : `0,514` avant le `51'` + `0,511` après = `1,03` en `2e MT`).
+- Comptabilité §6 : chaque piste déclarée apparaît une seule fois, jugée ou en *Rien à juger* avec un motif de la liste fermée ; les volets conditionnés à la pause sont scindés (`01`, `04`, `05`, `06`, `08`, `11`, `19`) ; les deux résumés de lot concordent avec les fiches (verdicts, scores annoncés/réels, `MT / Fin`, `1re / 2e MT`, `causes`, `pistes_trompeuses`).
+- Forme et lecture : six sections dans chaque fiche, lien pré-match valide, signature présente, zéro cote ; origine de chaque but relue au brut (penalty `Kouda` `45+1'`, csc `Del Lungo` `90+1'`, `FromCorner` `Darling` `5'`, `Krejcí` `81'`, `Thomason` `61'`, `FreeKick` `Lankshear` `41'`) ; fiche `18` (match reporté) traitée sans score inventé, avec le verdict `Sans prédiction` cohérent au JSON.
+
+[SubQ Savant 1.4 Free — OpenCode]
