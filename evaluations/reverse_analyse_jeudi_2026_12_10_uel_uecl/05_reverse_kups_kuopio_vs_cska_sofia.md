@@ -28,21 +28,21 @@
 
 - **KuPS (`Miika Nuutinen`, `4-2-3-1`)** : `Hemmo Riihimäki` est titulaire dans les buts, `Piotr Parzyszek` titulaire en pointe sorti à la `62e` pour `Jaime Moreno`, `Petteri Pennanen` titulaire et exclu à la `84e` (deux jaunes aux `81e` et `84e`). Aucun changement avant la `62e`.
 - **CSKA Sofia (`Markus Gisdol`, `4-2-3-1`)** : `Fedor Lapoukhov` titulaire dans les buts, `Leandro Godoy` titulaire et buteur à la `15e`, sorti à la `73e` pour `Joël Zwarts` ; `Stefano Sensi` titulaire, sorti à la `74e` pour `Isaac Solet` ; `Ioannis Pittas` titulaire, sorti à la `90+3` pour `James Eto'o` sans marquer. Le CSKA ne change qu'après l'heure de jeu (`64e` double, `73e`, `74e`).
-- **Lecture d'entraîneur (`Piste 35`)** : la fiche ne pouvait rien lire (« aucune fiche entraîneur pour eux »). Le match réel montre un `Nuutinen` qui attend la `62e` pour son premier changement offensif, et un `Gisdol` qui gère son avance par des changements tardifs (`73e` : `Godoy` titulaire sorti pour `Joël Zwarts`, entrant à la `73e` ; `74e` : `Sensi` titulaire sorti pour `Solet`, entrant à la `74e`) sans concéder.
+- **Lecture d'entraîneur (`Piste 35`)** : la fiche ne pouvait rien lire (« aucune fiche entraîneur pour eux »). Le match réel montre un `Nuutinen` qui attend la `62e` pour son premier changement offensif, et un `Gisdol` qui gère son avance par des changements tardifs (`Joël Zwarts` entrant à la `73e` pour `Godoy`, titulaire sorti ; `Solet` entrant à la `74e` pour `Sensi`, titulaire sorti) sans concéder.
 
 ## 3. Pourquoi ça a tenu, pourquoi ça a manqué
 
 ### 3.1 Comment le match s'est réellement joué
 
 1. **Première période à sens unique visiteur** : le CSKA tire `14` fois pour `1,80` attendu et `22` ballons touchés dans la surface adverse ; KuPS ne tire que `3` fois pour `0,09` attendu et `1` ballon touché dans la surface. `Godoy` marque à la `15e`.
-2. **Seconde période plus équilibrée, toujours sans but** : KuPS monte à `0,97` attendu et `8` ballons dans la surface, le CSKA retombe à `0,50` attendu. Chaque camp manque sa grosse occasion de la période (`1 - 1` domicile-extérieur) ; côté KuPS, cette grosse occasion est le penalty manqué de `Jaime Moreno` (entrant à la `62e`) à la `90+1`, tir `Penalty` arrêté au brut lié.
+2. **Seconde période plus équilibrée, toujours sans but** : KuPS monte à `0,97` attendu et `8` ballons dans la surface, le CSKA retombe à `0,50` attendu. Chaque camp manque sa grosse occasion de la période (`1 - 1` domicile-extérieur : KuPS domicile `1`, CSKA Sofia extérieur `1`, égalité) ; côté KuPS, cette grosse occasion est le penalty manqué de `Jaime Moreno` (entrant à la `62e`) à la `90+1`, tir `Penalty` arrêté au brut lié.
 3. **Fin à dix contre onze** : `Pennanen` est exclu à la `84e` ; à dix, KuPS obtient le penalty de la `90+1` ci-dessus, manqué par `Moreno` ; le CSKA tient le `0 - 1` jusqu'au bout.
 
 ### 3.2 Ce qui a tenu
 
 - **Le `0 - 1` à la pause** : le CSKA, qui refuse historiquement le `0 - 0` (`0` pause vierge sur `4`, `3` buts en `1re MT`), marque avant le repos contre un KuPS qui ne marque jamais en `1re MT` à domicile dans sa fenêtre. La porte `ET` tombe dans le bon sens.
 - **Le moteur `Godoy`** : annoncé comme le vrai moteur offensif du CSKA (`2` buts sur `2,43` attendus avant le match), il marque à la `15e` sur une première période de domination (`1,80` attendu visiteur).
-- **La seconde période plus ouverte côté KuPS en volume** (`0,97` attendu, `2` corners obtenus contre `0` avant la pause) : la tendance « pousse après le repos » se voit en volume, sans but.
+- **La seconde période plus ouverte côté KuPS en volume** (`0,97` attendu ; `2` corners obtenus par KuPS en `2e MT` contre `0` avant la pause) : la tendance « pousse après le repos » se voit en volume, sans but.
 
 ### 3.3 Pourquoi un seul but et pas deux
 

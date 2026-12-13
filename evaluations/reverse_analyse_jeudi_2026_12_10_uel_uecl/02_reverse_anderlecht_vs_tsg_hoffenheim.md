@@ -33,7 +33,7 @@
 
 ### 3.1 Comment le match s'est réellement joué
 
-1. **Première mi-temps allemande à sens unique** : Hoffenheim tire `15` fois, cadre `6` fois, crée `4` grosses occasions et mène `3 - 0` (`22e`, `29e`, `43e`). Anderlecht ne cadre aucun tir avant le repos (`0,00` but attendu cadré) et ne touche le ballon que `5` fois dans la surface adverse contre `21`.
+1. **Première mi-temps allemande à sens unique** : Hoffenheim tire `15` fois, cadre `6` fois, crée `4` grosses occasions et mène `3 - 0` (`22e`, `29e`, `43e`). Anderlecht ne cadre aucun tir avant le repos (`0,00` de buts attendus cadrés) et ne touche le ballon que `5` fois dans la surface adverse contre `21`.
 2. **Le triplé d'`Asllani` ferme le match** : son troisième but à la `56e` porte le score à `0 - 4` avant que les changements belges (`Seke` à la `62e`, `Bertaccini` à la `72e`, `Antman` à la `73e`) ne changent le volume sans changer la hiérarchie.
 3. **Consolation belge à la `92e`** : Anderlecht crée `3` grosses occasions en seconde mi-temps et en manque `2` ; `Maamar` marque à la `90+2e` sur l'une des `2` seules frappes cadrées belges du match.
 
@@ -73,7 +73,7 @@ Quand une moyenne à domicile mélange qualifications contre des adversaires hor
 | Ligne 4 | Juste | Le diagnostic écrit — noyau de phase belge `3 : 2`, création allemande sous-convertie dehors — décrit exactement ce qui s'est passé ; c'est le score central qui ne l'a pas suivi. |
 | Ligne 5 | Trompeur | `Baumann`, annoncé capable d'un grand match, n'est jamais testé dans le match analysé (`2` cadrés belges) ; le naufrage redouté est celui de la défense belge, pas du gardien allemand. |
 | Ligne 6 | Trompeur | `Kabak` titulaire malgré l'annonce de suspension, structure belge en `4-3-3` au lieu du `4-4-2` attendu, `Bentayeb` annoncé « Probable » au pré-match et absent des deux listes au dossier, `Sikan` titulaire sorti à la `46e` pour `Llansana` sans marquer, `Cvetković` titulaire sorti à la `72e` pour `Bertaccini` sans marquer. |
-| Ligne 7 | À affiner | Corners `5 - 6` domicile – extérieur, avantage à l'extérieur (`6` pour Hoffenheim) — `1 - 2` en première mi-temps, `4 - 4` en seconde : l'avantage belge en première mi-temps annoncé ne se voit pas (`1` corner du domicile avant le repos). |
+| Ligne 7 | À affiner | Corners `5 - 6` Anderlecht (domicile) – Hoffenheim (extérieur), avantage Hoffenheim (`6` pour Hoffenheim) — `1 - 2` Anderlecht – Hoffenheim en première mi-temps, avantage Hoffenheim, `4 - 4` Anderlecht – Hoffenheim en seconde : l'avantage belge en première mi-temps annoncé ne se voit pas (`1` corner du domicile avant le repos). |
 | Piste 1 | Trompeur | La charnière allemande annoncée remaniée tient : `1` but concédé à la `92e`, `0` tir cadré belge en première mi-temps. |
 | Piste 13 | Trompeur | Les tendances de mi-temps sont inversées : Hoffenheim marque `3` fois en `1re` MT dehors après `0` but en `2e` MT sur `2` déplacements ; Anderlecht encaisse `3` avant le repos. |
 | Piste 19 | À affiner | Versant Anderlecht jugé : la condition annoncée se réalise (menée `0 - 3` à domicile à la pause), mais l'effet annoncé ne se réalise pas — elle ne gagne pas la `2e` MT, elle la tient à égalité `1 - 1` sans la gagner (buts de la `56e` pour Hoffenheim et de la `90+2e` pour Anderlecht dans le match analysé), là où le précédent annoncé contre Lyon était une seconde période gagnée (`1 - 0`). Versant Hoffenheim jamais déclenché (il mène dès la `22e`, n'est jamais mené) : Rien à juger sur ce versant. |

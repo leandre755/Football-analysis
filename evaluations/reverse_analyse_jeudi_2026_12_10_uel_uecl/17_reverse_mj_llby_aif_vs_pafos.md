@@ -34,7 +34,7 @@
 ### 3.1 Comment le match s'est réellement joué
 
 1. **Première période visiteuse dans la qualité** : Pafos marque à la `21e` par `Anderson Silva` (tir en `FastBreak` au brut lié) et produit `1,05` attendu contre `0,24`, avec les `2` grosses occasions de l'acte (dont `1` manquée au dossier). Mjällby, pourtant à domicile, ne tire que `5` fois et ne touche la surface que `7` fois contre `5` pour Pafos, mais sans situation franche.
-2. **Seconde période de siège suédois sans cadrage** : Mjällby pousse à `12` tirs, `31` ballons touchés dans la surface et `1,02` attendu, mais ne cadre qu'une fois après la pause (et `2` au total) et manque sa seule grosse occasion. `Bergström` entre à la `63e` sans changer ce constat.
+2. **Seconde période de siège suédois sans cadrage** : Mjällby pousse à `12` tirs, `31` ballons touchés dans la surface et `1,02` attendu, mais ne cadre qu'une fois après la pause (et `2` au total) et manque sa seule grosse occasion. `Bergström` entrant à la `63e` pour `Enggård` sans changer ce constat.
 3. **Pafos ferme sans produire** : à `0 - 1`, Pafos ne produit plus que `0,49` attendu après le repos et ne cadre pas en seconde période, mais il obtient `3` corners contre `1` (`1` domicile (Mjällby) - `3` extérieur (Pafos) en `2e MT`, avantage Pafos extérieur) et tient son avantage jusqu'au bout, avec `4` jaunes en seconde période pour Pafos (extérieur) contre `1` pour Mjällby (domicile) — `1` domicile - `4` extérieur en `2e MT` au dossier ; le cinquième jaune pafien, `David Luiz` à la `9e`, tombe en `1re MT`.
 
 ### 3.2 Ce qui a tenu

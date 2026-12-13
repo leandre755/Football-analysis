@@ -58,7 +58,7 @@
 
 ## 4. Ce que la note aurait dû dire
 
-La Note B `7,4 / 10` sur « au moins `2` buts » était bien calibrée, mais le score central `2 - 1` était plus prudent que la lecture propre de la fiche : elle documentait à la fois la défense turque en `2e MT` (`2` buts concédés sur `4` matchs avant le match analysé — les `2` contre KuPS à l'extérieur (`4 - 2`, pause `2 - 0`, soit `2 - 2` après le repos), `0` concédé contre Hearts, Freiburg et le CSKA Sofia — avec `Onana` dans les buts) et la finition visiteuse en déficit (`Jawo -1,3`, `5` buts sur `6,52` attendus), puis accordait un but à Jablonec par habitude de « réaction d'après-repos » ; dans le match analysé, cette défense tient encore après le repos (`0` but concédé en `2e MT` contre Jablonec, tenu à `0,17` attendu et `1` tir cadré visiteur sur la période). Le `2 - 0` méritait le centre ; le `2 - 1` la variante.
+La Note B `7,4 / 10` sur « au moins `2` buts » était bien calibrée, mais le score central `2 - 1` était plus prudent que la lecture propre de la fiche : elle documentait à la fois la défense turque en `2e MT` (`2` buts concédés sur `4` matchs avant le match analysé — les `2` contre KuPS à l'extérieur (`4 - 2`, pause `2 - 0`, soit `2 - 2` après le repos), `0` concédé contre Hearts, Freiburg et le CSKA Sofia — avec `Onana` titulaire dans les buts) et la finition visiteuse en déficit (`Jawo -1,3`, `5` buts sur `6,52` attendus), puis accordait un but à Jablonec par habitude de « réaction d'après-repos » ; dans le match analysé, cette défense tient encore après le repos (`0` but concédé en `2e MT` contre Jablonec, tenu à `0,17` attendu et `1` tir cadré visiteur sur la période). Le `2 - 0` méritait le centre ; le `2 - 1` la variante.
 
 ## 5. Leçon
 

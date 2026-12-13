@@ -54,7 +54,7 @@
 ### 3.4 Hasard ou lisible avant le match ?
 
 - **Lisible** : le but dinamois avant la pause face au gardien n°3 rennais, la poussée rennaise après le repos à domicile, et la variante `2 - 1` étaient écrits dans la fiche.
-- **Hasard** : le buteur dinamois (`Rodríguez` plutôt que `Beljo`), le but de `Lepaul` à la `80e` après une fiche de gaspilleur, et les `6` grosses occasions manquées au total qui auraient pu écrire un autre final (`3 - 1`, `2 - 2`).
+- **Hasard** : le buteur dinamois (`Rodríguez` plutôt que `Beljo`), le but de `Lepaul` à la `80e` après une fiche de gaspilleur, et les `6` grosses occasions manquées au total qui auraient pu écrire un autre final (`3 - 1`, `2 - 2` : scores possibles non nommés comme variantes au pré-match, où les seules variantes nommées étaient `0 - 1` et `2 - 1`).
 
 ## 4. Ce que la note aurait dû dire
 

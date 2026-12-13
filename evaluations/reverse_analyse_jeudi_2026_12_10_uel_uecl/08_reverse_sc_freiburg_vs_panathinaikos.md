@@ -12,7 +12,7 @@
 | Repère | Prédit | Réel | Verdict |
 | :--- | :--- | :--- | :--- |
 | Score à la pause | `1 - 1` | `0 - 1` | Raté |
-| Score final | `2 - 1` | `2 - 1` | Exact |
+| Score final | `2 - 1`, variante `2 - 2` | `2 - 1` | Exact |
 | `MT / Fin` | `X / V1` | `V2 / V1` | Raté |
 | `1re MT / 2e MT` séparées | `X / V1` | `V2 / V1` (`2e MT` : `2 - 0`) | Raté |
 | **Prédiction principale : les deux équipes marquent au moins un but** | Note B `7,0 / 10` | `2 - 1`, buts des deux côtés | **RÉUSSITE** |
@@ -40,13 +40,13 @@
 ### 3.2 Ce qui a tenu
 
 - **Les deux équipes marquent** : les deux attaques produisent et les deux défenses concèdent, comme le croisement des séries le promettait (`13` buts grecs dehors, Freiburg qui marque dans toutes ses réceptions européennes).
-- **Le score final `2 - 1` exact** : la variante centrale de la fiche tombe au but près, avec les deux buts allemands en `2e MT` comme le profil « le Panathinaïkos encaisse après la pause dehors » (`7` buts concédés en `2e MT` sur sa fenêtre) le laissait prévoir.
+- **Le score final `2 - 1` exact** : le score central `2 - 1` de la fiche tombe au but près, avec les deux buts allemands en `2e MT` comme le profil « le Panathinaïkos encaisse après la pause dehors » (`7` buts concédés en `2e MT` sur sa fenêtre) le laissait prévoir.
 - **Le profil grec « mène puis recule »** (`Pistes 19 et 36`) : menant `0 - 1` à la pause, le Panathinaïkos concède `2` buts en `7` minutes (`49e`, `53e`), exactement le scénario `Nordsjælland` cité dans la fiche (`1 - 0` MT → `2 - 3`).
 
 ### 3.3 Pourquoi `0 - 1` à la pause et pas `1 - 1`
 
 - **L'entame allemande annoncée agressive ne se produit pas.** La fiche s'appuyait sur Freiburg qui marque avant la pause dans ses `3` réceptions précédentes (`1 - 1`, `1 - 1`, `1 - 1` environ). Dans le match analysé, la première période allemande vaut `0,13` attendu et `0` grosse occasion : le bloc grec, privé de `Ingason` mais tenu par `de Vrij - Palmer-Brown`, ferme l'entame que la fiche attendait ouverte. Lire la seule moitié « marquée » de la distribution allemande sans le bloc adverse dans le match analysé est la **Cause n°1** (lecture incomplète des distributions), combinée à une addition des deux mi-temps sans rétroaction (**Cause n°12**) : le `1 - 1` à la pause supposait un but allemand avant le repos, et le `X / V1` supposait le même but allemand en `2e MT` — il y en a eu deux, mais après le `0 - 1` grec.
-- **Le but grec vient du joueur non annoncé.** `Rastoder`, titulaire à la place de `Dessers`, marque à la `32e` sur une première période dominée (`1,00` attendu visiteur). La fiche décrivait `Dessers` comme le finisseur clinique et `Levi García` comme le gaspilleur à surveiller : aucun des deux ne marque (`García` entre à la `71e`). La fiche tir par tir désigne le mauvais buteur dans le match analysé.
+- **Le but grec vient du joueur non annoncé.** `Rastoder`, titulaire à la place de `Dessers`, marque à la `32e` sur une première période dominée (`1,00` attendu visiteur). La fiche décrivait `Dessers` comme le finisseur clinique et `Levi García` comme le gaspilleur à surveiller : aucun des deux ne marque (`García` entrant à la `71e` pour `Taborda`). La fiche tir par tir désigne le mauvais buteur dans le match analysé.
 - **Le renversement allemand vient d'un corner et d'un contre, pas d'une action du banc décrite** : double changement à la `46e` (`Engelhardt` et `Treu` entrent pour `Yamamoto` et `Makengo`), puis buts aux `49e` (`Ginter`, titulaire resté, sur corner — tir `FromCorner`) et `53e` (`Matanović`, titulaire resté, en `FastBreak`). Aucune implication des deux entrants dans ces deux actions n'est décrite par aucune source lue : au-delà de la proximité temporelle du double changement, leur rôle reste non tranché, et la conversion allemande de la séquence ne compte aucun but de jeu courant. La fiche attendait une seconde période ouverte des deux côtés (`2 - 2` en variante) ; elle est à sens unique allemand en volume (`1,00 - 0,14` attendus domicile-extérieur).
 
 ### 3.4 Hasard ou lisible avant le match ?
@@ -57,7 +57,7 @@
 
 ## 4. Ce que la note aurait dû dire
 
-La Note B `7,0 / 10` sur « les deux équipes marquent » était bien calibrée. En revanche, le `1 - 1` à la pause était joué sur une habitude allemande (`marque avant la pause dans ses réceptions`) sans vérifier que le bloc grec remanié pouvait la fermer une mi-temps : un `0 - 1` ou un `0 - 0` à la pause méritaient d'être les variantes centrales, avec le renversement allemand ensuite — ce que les `Pistes 19 et 36` de la fiche décrivaient déjà sans oser le poser en score de mi-temps.
+La Note B `7,0 / 10` sur « les deux équipes marquent » était bien calibrée. En revanche, le `1 - 1` à la pause était joué sur une habitude allemande (`marque avant la pause dans ses réceptions`) sans vérifier que le bloc grec remanié pouvait la fermer une mi-temps : un `0 - 1` ou un `0 - 0` à la pause méritaient d'être posés comme scores de mi-temps centraux, avec le renversement allemand ensuite — ce que les `Pistes 19 et 36` de la fiche décrivaient déjà sans oser le poser en score de mi-temps.
 
 ## 5. Leçon
 

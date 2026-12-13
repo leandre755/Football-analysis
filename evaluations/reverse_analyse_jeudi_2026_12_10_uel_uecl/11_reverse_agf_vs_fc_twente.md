@@ -41,7 +41,7 @@
 
 - **Le `0 - 0` à la pause** (`Piste 29`) : les deux équipes avaient déjà verrouillé une entame sans en faire une habitude, et le faible volume de première période annoncé se réalise — `0` grosse occasion des deux côtés avant le repos.
 - **La prudence de la `Ligne 4`** : la fiche isolait que les `3` victoires twente en phase de ligue venaient d'adversaires classés `29e` à `35e`, et qu'AGF avait tenu Braga (`10e`) à `0 - 0`. Contre un adversaire du niveau du jour, le bloc danois tient encore, porté par un gardien déjà en surrégime avant le match (`+3,30` sur `3` matchs, moteur : volume concédé élevé chez lui) : il encaisse `0` but sur `0,73` buts attendus cadrés concédés à Twente (extérieur) (`0,37 - 0,73` domicile-extérieur) malgré `32` ballons touchés dans sa surface.
-- **L'avantage corners twente** (`Ligne 7`) : `3 - 5` au total, dans le sens annoncé, sans que ce volume produise un but.
+- **L'avantage corners twente** (`Ligne 7`) : `3 - 5` au total (AGF domicile `3`, Twente extérieur `5`, avantage Twente extérieur), dans le sens annoncé, sans que ce volume produise un but.
 
 ### 3.3 Pourquoi `1 - 0` AGF au lieu de `1 - 2` Twente
 

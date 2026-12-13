@@ -35,7 +35,7 @@
 
 1. **Première période sous rouge visiteur** : `Kastrati` est expulsé à la `8e`. Egnatia tire `12` fois contre `1`, produit `0,84` attendu contre `0,01` et mène `1 - 0` par `Adjessa` à la `24e`. Kauno, à dix, ne produit aucune grosse occasion avant la pause.
 2. **Kauno marque avant de céder** : le but contre son camp de `Burba` à la `59e` fait `2 - 0`, puis `Debeljuh` réduit le score à la `66e` sur corner (tir `FromCorner` au brut lié) ; Egnatia a davantage le ballon après le repos (`69 %` domicile - `31 %` extérieur en `2e MT` au dossier), malgré `6` tirs visiteurs contre `3`.
-3. **Fin en supériorité numérique** : Egnatia reste devant et `Smajli`, entré à la `90e`, marque à la `90+4'` en contre (tir `FastBreak` au brut lié) pour le `3 - 1`. Les grosses occasions de seconde période sont même à l'avantage de Kauno (`1 - 2`), sans changer l'issue.
+3. **Fin en supériorité numérique** : Egnatia reste devant et `Smajli`, entré à la `90e`, marque à la `90+4'` en contre (tir `FastBreak` au brut lié) pour le `3 - 1`. Les grosses occasions de seconde période sont même à l'avantage de Kauno (`1 - 2` domicile-extérieur : Egnatia domicile `1`, Kauno extérieur `2`, avantage Kauno extérieur), sans changer l'issue.
 
 ### 3.2 Ce qui a tenu
 
@@ -52,7 +52,7 @@
 ### 3.4 Hasard ou lisible avant le match ?
 
 - **Lisible** : l'avantage local en création et corners, la fragilité défensive visiteuse dehors, et le risque disciplinaire écrit en `Piste 8` et `Piste 21a` (arbitre strict, `4,42` jaunes et `8` rouges en `48` matchs dans la fiche, avec un rouge albanais récent en `M-2`). Un carton rouge semblait donc possible des deux côtés ; il tombe côté lituanien à la `8e`.
-- **Hasard** : le minutage du rouge (`8e`), le but contre son camp de `59e` et le but d'un entrant à la `90+4'`. Aucun de ces trois faits ne se déduit de la création des deux équipes produit dans le match analysé (`1,85 - 0,74` attendu pour `3 - 1` au tableau).
+- **Hasard** : le minutage du rouge (`8e`), le but contre son camp de `59e` et le but d'un entrant à la `90+4'`. Aucun de ces trois faits ne se déduit de la création des deux équipes produit dans le match analysé (`1,85 - 0,74` attendu domicile-extérieur : Egnatia domicile `1,85`, Kauno extérieur `0,74`, avantage Egnatia domicile ; réel `3 - 1` au tableau, Egnatia domicile `3`, Kauno extérieur `1`).
 
 ## 4. Ce que la note aurait dû dire
 
