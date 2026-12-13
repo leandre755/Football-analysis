@@ -59,7 +59,7 @@
 
 ## 4. Ce que la note aurait dû dire
 
-La Note B `7,0 / 10` sur « Hajduk ne perd pas » était trop haute pour une équipe qui sortait de deux matchs européens sans marquer, privée de son capitaine et buteur, avec un déficit de finition écrit (`3` buts pour `5,50` attendus en phase de ligue) et deux producteurs majeurs au statut inconnu. Le point de départ aurait dû intégrer ce déficit et l'absence de `Livaja` avant tout bonus de fraîcheur adverse, puis descendre nettement sous `7,0` tant que les onzes réels n'étaient pas connus. La Note A `5,0` reflétait déjà une lecture fragile du score exact ; la Note B aurait dû la suivre davantage, au lieu de payer la fraîcheur croate et les débuts de période danois comme des mécanismes établis.
+La Note B `7,0 / 10` sur « Hajduk ne perd pas » était trop haute pour une équipe qui sortait de deux matchs européens sans marquer, privée de son capitaine et buteur, avec un déficit de finition écrit (`3` buts pour `5,50` attendus en phase de ligue) et deux producteurs majeurs au statut inconnu. La note révisée est `6,7 / 10` : `7,1` (point de départ) `- 0,1` (causes du jour : le `+0,3` de fraîcheur est retiré tant que les onzes réels ne sont pas connus, le reste inchangé, soit `+0,2 − 0,3`) `- 0,3` (irrégularité) `= 6,7`. La Note A `5,0` reflétait déjà une lecture fragile du score exact ; la Note B aurait dû la suivre davantage, au lieu de payer la fraîcheur croate et les débuts de période danois comme des mécanismes établis.
 
 ## 5. Leçon
 
