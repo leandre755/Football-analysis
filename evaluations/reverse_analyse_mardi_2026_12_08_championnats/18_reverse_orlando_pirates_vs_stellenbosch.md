@@ -57,9 +57,6 @@ Aucune leçon sportive ne se tire d'un match reporté. La leçon est de méthode
 
 | Repère | Verdict | Ce que le match a montré |
 | :--- | :---: | :--- |
-| Lignes 1 à 7 | — | Aucun match joué : aucune annonce vérifiable ne peut être jugée (`null`). |
-| Pistes appliquées | — | Aucune annonce vérifiable ne peut être jugée sur un match annulé/reporté. |
-
 - **Rien à juger** : lignes 1 à 7 et toutes les pistes déclarées dans la fiche d'avant-match (1, 2, 5, 6, 7, 8, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21a, 21b, 22, 23, 24, 29, 30, 31, 32, 33, 34 et 36), faute de match joué et de donnée réelle (`null` partout dans le dossier).
 - **Pistes 25 et 35** : voir la section `2` — aucune lecture d'entraîneur ne peut être vérifiée sur une feuille jamais jouée.
 

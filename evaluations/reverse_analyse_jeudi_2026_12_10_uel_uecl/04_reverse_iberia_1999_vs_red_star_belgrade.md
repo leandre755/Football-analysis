@@ -25,8 +25,8 @@
 
 ## 2. Composition et lecture d'entraîneur
 
-- **Iberia 1999 (`Levan Korgalidze`, `4-3-3`)** : la fiche ne connaissait pas l'entraîneur. Le onze réel aligne `Giorgi Makaridze` dans les buts, `Vahid Selimović` et `Jemali-Giorgi Jinjolava` (latéral gauche) en défense, `Lucas Café`, `Amiran Dzagania` et `Nika Sikharulashvili` (ailier gauche) devant : le bloc bas à faible possession annoncé (`31 %` dans le match analysé) est bien là, avec `Selimović` titulaire comme lanceur attendu. `Kardava`, lanceur annoncé primordial avec `Selimović` au pré-match, est titulaire au dossier et sort à la `85e` pour `Kuliiev`. Aucun buteur du banc utilisé : les changements des `72e`, `85e` et `90e` ne lancent aucune occasion.
-- **Étoile rouge de Belgrade (`Albert Riera`, `4-2-3-1`)** : la fiche collectée ne savait pas quel club était en face (« Red Star FC » de Ligue 2 ou Belgrade, niveau inconnu, aucun volume documenté). Le onze réel est celui d'un club d'un tout autre niveau : `Matheus` dans les buts, `Marko Arnautović`, `Mirko Ivanić`, `Osman Bukari` titulaires. Le but vient du banc : `Mohammad Abu Fani` entre à la `55e` à la place d'`Ivanić` et marque à la `60e`.
+- **Iberia 1999 (`Levan Korgalidze`, `4-3-3`)** : la fiche ne connaissait pas l'entraîneur. Le onze réel aligne `Giorgi Makaridze` titulaire dans les buts, `Vahid Selimović` et `Jemali-Giorgi Jinjolava` (latéral gauche) en défense, `Lucas Café`, `Amiran Dzagania` et `Nika Sikharulashvili` (ailier gauche) devant : le bloc bas à faible possession annoncé (`31 %` dans le match analysé) est bien là, avec `Selimović` titulaire comme lanceur attendu. `Kardava`, lanceur annoncé primordial avec `Selimović` au pré-match, est titulaire au dossier et sort à la `85e` pour `Kuliiev`. Aucun buteur du banc utilisé : les changements des `72e`, `85e` et `90e` ne lancent aucune occasion.
+- **Étoile rouge de Belgrade (`Albert Riera`, `4-2-3-1`)** : la fiche collectée ne savait pas quel club était en face (« Red Star FC » de Ligue 2 ou Belgrade, niveau inconnu, aucun volume documenté). Le onze réel est celui d'un club d'un tout autre niveau : `Matheus` titulaire dans les buts, `Marko Arnautović`, `Mirko Ivanić`, `Osman Bukari` titulaires. Le but vient du banc : `Mohammad Abu Fani`, entrant à la `55e` pour `Ivanić`, marque à la `60e`.
 - **Lecture d'entraîneur (`Piste 35`)** : la fiche ne pouvait rien lire (« entraîneur inconnu des deux côtés »). Le match réel oppose un `Korgalidze` qui subit puis ne change rien d'offensif, à un visiteur dont le premier changement offensif (`55e`) produit le seul but cinq minutes plus tard.
 
 ## 3. Pourquoi ça a tenu, pourquoi ça a manqué
@@ -34,7 +34,7 @@
 ### 3.1 Comment le match s'est réellement joué
 
 1. **Première période de siège sans but** : le visiteur tire `15` fois pour `1,43` but attendu, avec `3` grosses occasions manquées et `41` ballons touchés dans la surface d'Iberia. Iberia ne tire qu'une fois (`0,04` attendu, `0` cadré) : `0 - 0` à la pause malgré la domination visiteuse.
-2. **But du banc visiteur** : `Abu Fani`, entré à la `55e`, marque à la `60e`. Le visiteur continue de produire (`10` tirs en `2e MT`, `2` grosses occasions manquées), Iberia ne cadre toujours pas un seul tir sur tout le match.
+2. **But du banc visiteur** : `Abu Fani`, entrant à la `55e` pour `Ivanić`, marque à la `60e`. Le visiteur continue de produire (`10` tirs en `2e MT`, `2` grosses occasions manquées), Iberia ne cadre toujours pas un seul tir sur tout le match.
 3. **Fin sans réaction** : Iberia finit à `0` tir cadré, `0` grosse occasion et `0,19` but attendu créé sur `90` minutes.
 
 ### 3.2 Ce qui a tenu
@@ -45,7 +45,7 @@
 
 ### 3.3 Pourquoi `0 - 1` final et pas `1 - 1` ni `0 - 0`
 
-- **Le `1 - 1` central supposait un but d'Iberia qui n'a jamais approché** : création et conversion sont toutes deux absentes (`0` tir cadré, `0` grosse occasion, `0,19` attendu). Le plafond de création annoncé par la fiche était même surestimé dans le match analysé : aucun finisseur local nommé (`Dzagania`, `Café`, `Sikharulashvili` titulaires) ne produit une situation cadrée.
+- **Le `1 - 1` central supposait un but d'Iberia qui n'a jamais approché** : création et conversion sont toutes deux absentes (`0` tir cadré, `0` grosse occasion, `0,19` attendu). Le plafond de création annoncé par la fiche était même surestimé dans le match analysé : aucun finisseur local nommé (`Dzagania` titulaire, `Café` titulaire sorti à la `72e` pour `Alhassan`, `Sikharulashvili` titulaire) ne produit une situation cadrée.
 - **Le `0 - 1` exact correspond à la variante écrite** : « si le club visiteur est d'un niveau supérieur à ce qu'Iberia a affronté à domicile ». C'est exactement ce qui s'est passé, avec un volume visiteur (`69 %` de possession, `62` ballons dans la surface adverse) très supérieur à ce que la fiche pouvait documenter, faute de données sur le visiteur.
 - **Le `0 - 0` final tombe à la `60e` par le banc visiteur** : sans l'entrée d'`Abu Fani` à la `55e`, le `0 - 0` restait crédible au vu des `3` grosses occasions manquées avant la pause (**Cause n°3** : siège visiteur sans conversion pendant une heure, puis but du premier entrant).
 
@@ -70,7 +70,7 @@ Contre un visiteur non documenté, l'événement de total bas peut tenir sans qu
 | Ligne 5 | À affiner | `Makaridze` (domicile), jugé neutre, tient la première période devant `1,14` buts attendus cadrés concédés à l'Étoile rouge (extérieur) en `1re MT` (`0,00 - 1,14` domicile-extérieur ; création extérieure `1,43` attendu), puis concède à la `60e` : ni héros ni passoire, l'alerte « bilan flatteur » ne se vérifie qu'à moitié. |
 | Ligne 7 | Juste | Iberia obtient `1` corner et en concède `8`, dans le sens annoncé (`2,5` obtenus contre `6,0` concédés avant le match, en pire dans le match analysé). |
 | Piste 13 | Juste | L'entame d'Iberia est verrouillée (`0 - 0` à la pause, `0,04` attendu créé par les locaux contre `1,43` visiteur) et la seconde période s'ouvre par le banc visiteur : le mécanisme « bloc bas d'entame » se vérifie pour la pause. |
-| Piste 21b | À affiner | `Dzagania` (titulaire, `0` but), `Jinjolava` (titulaire en défense, `0` but) et `Café` (titulaire sorti à la `72e`, `0` but) restent muets, dans le sens annoncé (aucun finisseur local en surrégime extrême à prolonger) ; `Kobuladze` est absent des deux listes au dossier, donc non testé. Iberia finit à `0` but sur `0,19` attendu et `0` tir cadré. |
+| Piste 21b | À affiner | `Dzagania` (titulaire, `0` but), `Jinjolava` (titulaire en défense, `0` but) et `Café` (titulaire sorti à la `72e` pour `Ibrahim Alhassan`, `0` but) restent muets, dans le sens annoncé (aucun finisseur local en surrégime extrême à prolonger) ; `Kobuladze` est absent des deux listes au dossier, donc non testé. Iberia finit à `0` but sur `0,19` attendu et `0` tir cadré. |
 | Piste 23 | Juste | Frein corners local vérifié : bloc qui dégage (`1` corner obtenu) sous un siège visiteur (`8` corners). |
 | Piste 24 | À affiner | Pause vierge plausible annoncée : `0 - 0` à la pause réalisé ; `0 - 0` final possible mais fragile annoncé : le but d'`Abu Fani` à la `60e` (entrant à la `55e`) réalise la fragilité, `2e MT` `0 - 1` domicile-extérieur. |
 | Piste 29 | À affiner | Le `0 - 0` à la pause arrive, mais par maladresse visiteuse (`3` grosses occasions manquées) et non par une porte `ET` vérifiée des deux côtés : la fiche refusait de l'affirmer, à juste titre. |
