@@ -1838,3 +1838,8 @@
 - Dernier tour complet (finale 3, .GCC/branches/verrou3_reverse110/mardi08champ_final3.md) : 2 defauts non bloquants, 0 bloquant. Les 2 points ont ete corriges (reconciliation des tirs cadres fiche 06 ; affirmation Piste 13 de la synthese) mais NE SERONT PAS re-relus : plafond atteint.
 - Etat de cloture : fiches validees AUCUN DEFAUT au tour 30 ; synthese relue 3 fois, derniere relecture non vierge. La campagne n'est pas presentee comme zero defaut final.
 - Purge du cache reportee : la regle de purge exige un zero defaut final ; tant qu'il manque, les donnees brutes restent.
+
+
+## 2026-12-13 - Campagne Ligue Conference : plafond de 5 tours atteint [SubQ Savant 1.4 Free - OpenCode]
+- Dernier tour complet (uecl_tour16) : 2 defauts bloquants (scores equipe-d'abord : Gent menee 0-2 au lieu de Thun 2-0 ; Ajax mene 0-1/0-2 au lieu de 1-0/2-0), 0 non bloquant. Les deux ont ete corriges dans la fiche (plus l'occurrence voisine en Rien a juger), mais NE SERONT PAS re-relus : plafond atteint.
+- Etat de cloture : non presentee comme zero defaut final. Purge du cache reportee (regle : purge apres zero defaut final seulement).
