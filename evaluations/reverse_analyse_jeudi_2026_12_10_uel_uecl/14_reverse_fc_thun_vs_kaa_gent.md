@@ -35,7 +35,7 @@
 
 1. **Première période ouverte des deux côtés** : Thun mène `2 - 0` par un doublé de `Reichmuth` (`21e`, `30e`) sur seulement `0,37` attendu produit avant la pause, alors que Gent domine le volume (`60 %` de possession, `13` tirs, `24` ballons dans la surface) et marque deux fois aux `34e` (`Cisse`, en `RegularPlay`) et `36e` (`Araújo`, en `FastBreak` au brut lié). Le score de pause est `2 - 2` avec `2,15` attendus cumulés, mais `4` buts déjà inscrits.
 2. **Seconde période plus fermée** : Thun reprend la possession (`58 %`) et la surface (`30` ballons touchés contre `14`), mais ne marque pas ; Gent, qui avait produit `1,78` attendu avant la pause, n'en crée que `0,67` après et marque une fois à la `74e` par `van der Heyden`, sur corner (tir `FromCorner` au brut lié).
-3. **Fin sous pression locale stérile** : Thun change ses deux attaquants à la `79e` (`Gutbub`, `Mambwa`) et manque `2` grosses occasions en seconde période, sans égaliser.
+3. **Fin sous pression locale stérile** : Thun fait deux changements à la `79e` (`Nico Maier` et `Tom Strannegård` sortent, `Gutbub` et `Mambwa` entrent) et manque `2` grosses occasions en seconde période, sans égaliser.
 
 ### 3.2 Ce qui a tenu
 
