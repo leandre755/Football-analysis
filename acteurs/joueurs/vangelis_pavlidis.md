@@ -13,5 +13,6 @@
 - Retour attendu parmi les cadres reposés à da Luz ; confirmer la titularisation à `19 h 15` UTC avant de s'y fier.
 
 ## Journal des matchs marquants
+- **`10/12/2026`** : Titulaire contre OFI Crete le 10/12/2026, but à la 6e, remplacé à la 60e.
 - **`08/11/2026` — Estrela da Amadora `2 - 3` Benfica (ext.)** : but à la `90+5e` qui décide du match.
 - **`26/10/2026` — Santa Clara `1 - 2` Benfica (ext.)** : but dans le renversement après la pause.

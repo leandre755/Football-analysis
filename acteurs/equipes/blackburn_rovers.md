@@ -9,3 +9,4 @@
 
 ## Journal des matchs marquants
 - **`08/12/2026` — Blackburn Rovers vs Norwich City (avant-match)** : blessés au `05/12` : `Tóth` (gardien), `Jørgensen`, `Atcheson`, `Alebiosu` ; `Carter` et `Afolayan` incertains (« gros doutes »), `Aynsley Pears` dans les buts. Détail : [fiche d'avant-match](../../evaluations/mardi_2026_12_08_prematch_v3/01_blackburn_vs_norwich.md).
+- **`08/12/2026`** : Blackburn gagne sa 2e MT 2-1 contre Norwich après avoir été mené 0-2, avec 6 corners contre 0 après la pause.

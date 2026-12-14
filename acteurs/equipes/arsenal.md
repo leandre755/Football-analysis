@@ -11,6 +11,7 @@
 
 ## Journal des matchs marquants
 - **`29/11/2026` — Arsenal `2 - 2` Manchester City (`1 - 1` MT)** : Privé à `H-1` de **`Declan Rice` en plus de `Zubimendi` et `Saka`** (et avec `Saliba` `90'` sur le banc), Arsenal laisse `Haaland` mettre fin à `4` premières mi-temps muettes de City (`34e`) et encaisse un contre dès la `48e`, mais domine le match (`6` grosses occasions à `1`, `1,92` contre `1,10` attendu, `5` corners à `1` en `2e` MT) et arrache le `2 - 2` sur corner par `Timber` (`83e`).
+- **`09/12/2026`** : Défaite 2-4 à domicile contre le Real Madrid, 0 tir cadré en seconde période sur 10 frappes.
 
 
 ## Mise à jour pré-match `2026-12-02` (déplacement à Brentford, `13e` j. Premier League)

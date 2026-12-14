@@ -16,3 +16,4 @@
 
 ## Journal des matchs marquants
 - **`06/12/2026` — Once Caldas – Santa Fe** : `3V-2N-0D` chez lui (`5 : 2`) contre un Santa Fe qui voyage mal (`1V-1D-3L`, `3 : 5`) mais dont le gardien `Mosquera` est en réussite (`+2,00`).
+- **`09/12/2026`** : Marque deux fois en seconde période sur deux tirs cadrés (0,47 attendu total) et mène deux fois à Medellín avant le 2-2 final.

@@ -7,3 +7,4 @@
 
 ## Journal des matchs marquants
 - **`08/12/2026` — Ascoli vs Juve Stabia (avant-match)** : titulaire attendu. Détail : [fiche d'avant-match](../../evaluations/mardi_2026_12_08_prematch_v3/12_ascoli_vs_juve_stabia.md).
+- **`08/12/2026`** : But à la 13' le 08/12/2026 contre Juve Stabia (3-3), confirmé dans son rôle de finisseur au-dessus de ses occasions.

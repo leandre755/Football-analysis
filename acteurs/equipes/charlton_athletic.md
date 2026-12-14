@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`08/12/2026` — Wrexham vs Charlton Athletic (avant-match)** : indisponibles : `Apter`, `Sichenje`. Détail : [fiche d'avant-match](../../evaluations/mardi_2026_12_08_prematch_v3/06_wrexham_vs_charlton.md).
+- **`08/12/2026`** : À Wrexham, Charlton a tiré 3 fois pour 0,11 but attendu et n'a cadré qu'un tir sur tout le match.

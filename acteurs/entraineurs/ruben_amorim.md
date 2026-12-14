@@ -12,5 +12,6 @@
 - **Série de `4` victoires consécutives en Serie A (`novembre 2026`)** : Inter (`3 - 1`), Genoa (`2 - 1`), Frosinone (`5 - 1`) et Cagliari (`1 - 0`).
 
 ## Journal des matchs marquants
+- **`10/12/2026`** : Fait entrer Christian Pulisic et Luka Modrić à la 66e alors que Milan mène 3-0, sans qu'aucun but ne soit marqué en seconde période.
 - **`22/11/2026` — Milan `5 - 1` Frosinone (`2 - 1` MT)** : domination complète avec son noyau type au coup d'envoi.
 - **`28/10/2026` — Milan `2 - 4` Bologne (`2 - 1` MT)** : rotation au départ (`Modrić` et `Pulisic` sur le banc), sanctionnée `0 - 3` en `2e` MT.

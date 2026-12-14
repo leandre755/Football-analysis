@@ -7,3 +7,4 @@
 
 ## Journal des matchs marquants
 - **`08/12/2026` — Birmingham City vs Watford (avant-match)** : troisième match sur le banc. Détail : [fiche d'avant-match](../../evaluations/mardi_2026_12_08_prematch_v3/07_birmingham_vs_watford.md).
+- **`08/12/2026`** : Contre Birmingham, ses trois changements de la 62e (Vata, Kjerrumgaard, Ngakia) ont précédé l'égalisation finale 3-3 de Watford.

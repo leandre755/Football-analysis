@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`28/11/2026` — Real Madrid vs Deportivo Alavés** : Laissé sur le banc au coup d'envoi au profit de l'empilement `Vinícius`–`Mbappé`–`Bellingham`–`Brahim`–`Güler`. Entré à la `46e`, il gagne immédiatement **`6` duels au sol sur `7` (`86 %`)** et redonne de l'impact sur son côté.
+- **`09/12/2026`** : Titulaire surprise au Real Madrid à la place de Vinícius Júnior, buteur à la 4e contre Arsenal.

@@ -12,3 +12,4 @@
 ## Journal des matchs marquants
 - **`31/10/2026` — Bayer Leverkusen `2 - 4` VfB Stuttgart (`1 - 2` MT)** : démonstration en transition chez le `2e` (`2.61` attendus, `5` grosses occasions).
 - **`21/11/2026` — Schalke 04 `0 - 0` VfB Stuttgart** : gâchis offensif total (`2.46` attendus, `4` grosses occasions sans marquer).
+- **`09/12/2026`** : Défaite 0-1 à domicile contre Lille, 0 tir cadré sur 12 frappes.

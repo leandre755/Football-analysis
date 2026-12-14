@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`06/12/2026` — Atlético Madrid `5 - 6` Real Betis (`2 - 1` MT)** : mené `2 - 0` à l'extérieur pour la première fois de la saison (`6e`, `31e`), le Betis a immédiatement abandonné son bloc bas habituel (`Piste 36`) pour jouer très ouvert et attaquer en transitions rapides (`Isco 39'`, `Abde 46'`, `Hernández 51'`, `Deossa 55'`, `Parrott 86'`, `Abde 90+9'`), créant `5` grosses occasions et marquant `6` buts sur `1.85` attendu face à un `Oblak` en faillite (`4.3`). Preuve que sa solidité extérieure ne tient qu'à `0 - 0`.
+- **`09/12/2026`** : 0-0 à domicile contre Como, 0 tir cadré sur 10 (xG 0,36) avec Isco titulaire.

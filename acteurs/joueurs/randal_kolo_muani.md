@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`29/11/2026` — Como `3 - 0` Juventus** : expulsé d'un carton rouge direct dès la `5e` minute par `Maurizio Mariani`, laissant la Juventus à dix pendant `85` minutes.
+- **`10/12/2026`** : Titulaire et double buteur (32', 80') contre le Hapoel le 10/12/2026 malgré l'annonce de suspension du pack.

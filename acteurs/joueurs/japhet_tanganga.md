@@ -13,3 +13,4 @@
 ## Journal des matchs marquants
 - **`04/12/2026` — Sheffield United `1 - 1` West Ham United (après match)** : titulaire dans l'axe droit, note `6,0` ; rate l'occasion du `2 - 0` à la `45e+3` ; expulsé à la `70e` (carton rouge direct pour comportement violent face à `Castellanos`, entré à la `64e`), ce qui pousse Sheffield à défendre sa surface à dix jusqu'au bout.
 - **`08/12/2026` — Millwall vs Sheffield United (avant-match)** : absent annoncé : son jeu aérien manque sur les balles arrêtées. Détail : [fiche d'avant-match](../../evaluations/mardi_2026_12_08_prematch_v3/02_millwall_vs_sheffield_utd.md).
+- **`08/12/2026`** : Titulaire avec Sheffield United le 08/12/2026 malgré une suspension probable annoncée avant le match, il marque l'égalisation à la 90+3' contre Millwall.

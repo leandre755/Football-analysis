@@ -7,3 +7,4 @@
 
 ## Journal des matchs marquants
 - **`08/12/2026` — Vicenza vs Mantova (avant-match)** : troisième match sur le banc. Détail : [fiche d'avant-match](../../evaluations/mardi_2026_12_08_prematch_v3/11_vicenza_vs_mantova.md).
+- **`08/12/2026`** : A aligné Vicenza en 3-4-2-1 le 08/12/2026 contre Mantova, et non le 5-4-1 annoncé des deux premiers matchs ; 0-4 à la pause.

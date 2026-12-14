@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`06/12/2026` — Nordsjælland – Lyngby** : gardien local face au pire voyageur de l'échantillon ; son déficit tempère la domination locale attendue après le repos.
+- **`10/12/2026`** : Gardien de Nordsjælland, cage inviolée à Split le 10/12/2026 face à une équipe croate à 0 tir cadré après 4 matchs positifs de suite avant ce match.

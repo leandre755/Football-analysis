@@ -7,3 +7,4 @@
 
 ## Journal des matchs marquants
 - **`08/12/2026` — Vicenza vs Mantova (avant-match)** : titulaire attendu, sans mesure récente dans le pack. Détail : [fiche d'avant-match](../../evaluations/mardi_2026_12_08_prematch_v3/11_vicenza_vs_mantova.md).
+- **`08/12/2026`** : Gardien de Vicenza sorti sur blessure à la 44' le 08/12/2026, remplacé par Elia Tantalocchi alors que le score était déjà de 0-3.

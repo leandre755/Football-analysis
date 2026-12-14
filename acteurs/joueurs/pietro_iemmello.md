@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`30/11/2026` — H-1 Catanzaro – Avellino** : toujours dans le groupe, doute ouvert sur la composition de la pointe.
+- **`09/12/2026`** : Titulaire le 09/12/2026 contre Virtus Entella, auteur d'un doublé aux 79e et 84e minutes du 3-1 de Catanzaro.
