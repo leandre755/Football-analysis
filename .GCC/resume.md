@@ -3,7 +3,7 @@
 ## 🎯 Functional Outcome & Task Reality
 - **Requested Task**: fiabiliser l'analyse des matchs de coupe à élimination directe (match sec, aller-retour, phase de ligue), demande du mainteneur du `15/12/2026`, propositions acceptées en entier.
 - **Functional Status**: SUCCESS (intégration méthode) — validation terrain à venir.
-- **Behavioral Proof**: registre rétroactif `evaluations/coupes/registre_validation.md` (`14` fiches rejugées sur la `90e` : `13` de coupe nationale et `Cruz Azul – Toluca`, `10` réussies) ; relecture indépendante Verrou 3 (tour 1 : `7` bloquants et `8` mineurs, tous corrigés ; tour 2 consigné dans `.GCC/branches/test.md`).
+- **Behavioral Proof**: registre rétroactif `evaluations/coupes/registre_validation.md` (`14` fiches rejugées sur la `90e` : `13` de coupe nationale et `Cruz Azul – Toluca`, `10` réussies) ; relecture indépendante Verrou 3 en `4` tours, chaque tour corrigé et consigné dans `.GCC/branches/test.md` (tour 4 : `1` bloquant et `7` mineurs).
 
 ## ⚡ Technical Diffs / Atomic Modifications
 - **File**: `methode/03_synthese_et_rendu.md` — **Scope**: nouvelle sous-section « Règles propres aux matchs à élimination directe (`R1` à `R6`) », statut coupon clarifié (éligibilité inchangée), TL;DR §2 bis (annonces sur la `90e`, `null — observation restreinte`), liste des pistes de la structure canonique.
@@ -24,7 +24,7 @@
 
 ## 👉 Handover Directives for the Next Agent
 1. **Target File**: `evaluations/coupes/registre_validation.md`
-2. **Immediate Action**: reprendre dans le registre les play-offs de championnat déjà reversés (`Guadalajara – Monterrey` du `07/12`, demi-finales MLS `80`–`83` du `06/12`, `Rosario Central – Boca Juniors` du `07/12`) ; puis appliquer `R1`–`R6` et la `Piste 40` à la dernière journée de Ligue Conférence (`17/12/2026`), puis consigner chaque match de coupe reversé dans le registre.
+2. **Immediate Action**: reprendre dans le registre les play-offs de championnat déjà reversés (la paire de Liguilla `Monterrey – Chivas` du `04/12` et `Guadalajara – Monterrey` du `07/12`, demi-finales MLS `80`–`83` du `06/12`, `Rosario Central – Boca Juniors` du `07/12`) ; puis appliquer `R1`–`R6` et la `Piste 40` à la dernière journée de Ligue Conférence (`17/12/2026`), puis consigner chaque match de coupe reversé dans le registre.
 3. **Verification Command**: `git log --oneline -3 && grep -n "R1" methode/03_synthese_et_rendu.md | head`
 
 ## Reprise de l'objectif précédent (reverse des `110` matchs)

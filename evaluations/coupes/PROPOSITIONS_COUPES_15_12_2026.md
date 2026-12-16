@@ -104,7 +104,7 @@ La règle dit « hors coupon jusqu'à promotion », mais sans dire ce qui prouve
 
 1. **Ce qui arrive à égalité règle la fin de match.**
    - Avec des **tirs au but directs à la `90e`** (Coupe de la Ligue anglaise jusqu'aux quarts, Coppa Italia jusqu'aux quarts), l'outsider a une porte de sortie à `90` minutes. À `0 - 0` vers la `70e`, il a intérêt à fermer encore plus, et le favori n'a que `20` minutes pour forcer : siège, corners, tirs de loin.
-   - Avec une **prolongation de `30` minutes**, le favori sait qu'il a du temps et un banc plus profond. Il prend moins de risques à la `80e`, et le but décisif glisse souvent dans la prolongation, quand les jambes de l'outsider lâchent. Exemples : la `112e` de Barnet, la `101e` de Crewe.
+   - Avec une **prolongation de `30` minutes**, le favori sait qu'il a du temps et un banc plus profond. Il prend moins de risques à la `80e`, et le but décisif glisse souvent dans la prolongation, quand les jambes de l'outsider lâchent. Exemple de glissement après la `90e` : la `112e` de Barnet, dont la cause est surtout le défaut de finition d'un siège (voir `Piste 37`) ; à Crewe (`101e`), c'est au contraire l'outsider qui gagne la prolongation contre Plymouth à dix (`Piste 38`).
    - *Ce qui l'éteint* : un but tôt dans le match.
 2. **L'écart de division et le terrain imposé.** En Copa del Rey et en DFB-Pokal, l'équipe de division inférieure reçoit. Cela veut dire petit stade plein, pelouse parfois moins bonne et voyage pour le favori. Cela s'ajoute à la `Piste 26` mais n'est pas la même chose : le terrain est un réducteur que le tirage impose, pas un mérite de l'équipe qui reçoit.
 3. **La rotation se décide sur le calendrier et sur l'enjeu du championnat, pas sur le prestige de la coupe.** Un entraîneur qui joue sa place en championnat dans `72` heures fait tourner. Un club sans objectif en championnat aligne ses titulaires. La meilleure prévision reste ce qu'il a fait aux tours précédents, dans une situation semblable.
@@ -114,7 +114,7 @@ La règle dit « hors coupon jusqu'à promotion », mais sans dire ce qui prouve
 
 5. **Le retour ne commence pas à `0 - 0`, il commence à l'état de qualification.** Ce qui compte n'est pas le score du match mais « qui est qualifié en ce moment, et que doit faire l'autre ». Chaque but peut inverser ce statut. C'est la bascule à suivre, plus que le score lui-même : à `1 - 0` pour Cruz Azul, Toluca passait d'« en gestion » à « obligé d'attaquer ».
 6. **Le critère d'égalité fixe qui doit attaquer.**
-   - Sans règle du but à l'extérieur (UEFA, Coupe de la Ligue anglaise, Coppa Italia), une égalité au cumul envoie en prolongation : les deux équipes peuvent attendre.
+   - Sans règle du but à l'extérieur (UEFA, Coupe de la Ligue anglaise ; Coppa Italia à vérifier), une égalité au cumul envoie en prolongation : les deux équipes peuvent attendre.
    - Avec l'avantage au mieux classé (Liguilla), l'équipe avantagée n'a besoin de rien de plus qu'une égalité, et toute la pression est sur l'autre.
 7. **L'aller se joue en pensant au retour.** L'équipe qui reçoit au retour cherche d'abord à « rester en vie » à l'aller : elle prend moins de risques en fin de match et accepte un petit écart. L'équipe la plus forte peut au contraire chercher à « tuer » la série tout de suite.
    - Ce qui le fait savoir : l'ordre des manches (l'équipe tête de série reçoit au retour en UEFA ; en Coppa Italia, c'est le numéro du tableau qui décide) et les déclarations de l'entraîneur.

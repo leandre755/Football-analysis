@@ -26,3 +26,5 @@ Ces obligations s'appliquent désormais à **tout** match à élimination (match
 10. **Clubs sans données (`R5`)** : observation restreinte, sans score exact, sans « les deux équipes marquent », sans partage des corners ; le scénario ne contredit jamais la `Piste 26` de la même fiche.
 11. **Retour** : un paragraphe « Ce que l'aller nous apprend » (`Piste 41`), avec « ce qui tient » et « ce qui ne tient plus ».
 12. **Reverse (`R6`)** : jugée sur la `90e`, avec les deux lignes « règlement et besoins » et « composition », puis une ligne dans `evaluations/coupes/registre_validation.md`.
+
+[modèle non exposé — Claude Code]
