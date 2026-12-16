@@ -10,6 +10,8 @@ Créé le `15/12/2026` (règles `R1`–`R6` de [`methode/03`](../../methode/03_s
 
 ## Historique repris (fiches écrites avant les règles du `15/12`)
 
+**Périmètre de cette reprise** : les `13` fiches de coupe nationale reversées du `02/12` au `07/12` et `Cruz Azul – Toluca`, cas fondateur de `R1`. Les autres matchs à élimination de play-offs de championnat déjà reversés sur la même période (`Guadalajara – Monterrey`, demi-finale retour de Liguilla du `07/12` ; les quatre demi-finales de conférence de MLS du `06/12`, fiches `80` à `83` ; `Rosario Central – Boca Juniors`, demi-finale du Clausura du `07/12`) restent à reprendre : les comptes ci-dessous ne valent que pour ce périmètre.
+
 Relecture du `15/12/2026` des reverses existantes, rejugées sur la `90e`. La composition n'était pas prévue en deux versions avant cette date (`—`), sauf mention.
 
 | Date | Match | Compétition | Format | Événement principal (Note B) | Jugé sur la `90e` | Règlement lu | Composition | Remarque |
@@ -19,7 +21,7 @@ Relecture du `15/12/2026` des reverses existantes, rejugées sur la `90e`. La co
 | `02/12` | FC København – FC Midtjylland | DBU Pokalen | `ALLER` | Moins de `2,5` buts (`6,5`) | Réussi (`0 - 2`) | aller-retour écrit | — | Retour `3 - 0` Midtjylland selon Flashscore (date à relire) |
 | `02/12` | Bochum – Augsbourg | DFB-Pokal | `SEC-PRO` | Les deux marquent (`6,5`) | Réussi (`1 - 2`) | bien lu (prolongation puis tirs au but, annonce sur `90'`) | — | |
 | `02/12` | Eintracht Frankfurt – Dortmund | DFB-Pokal | `SEC-PRO` | Dortmund marque en `2e` MT (`6,5`) | Réussi (`5 - 2`) | bien lu (prolongation puis tirs au but, annonce sur `90'`) | — | |
-| `02/12` | Como – Cremonese | Coppa Italia | `SEC-PRO` | Victoire Como (`6,5`) | Échoué (`0 - 2`) | bien lu (tirs au but directs) | `N` (rotation de `2` ou `3` annoncée, plus large en réel) | Note plafonnée en attente de `H-1`, prédiction non refaite après la rotation (Cause n°15) |
+| `02/12` | Como – Cremonese | Coppa Italia | `SEC-PRO` | Victoire Como (`6,5`) | Échoué (`0 - 2`) | bien lu (tirs au but directs) | `A` (version d'alerte de la fiche : sans `Paz`, `Douvikas`, `Da Cunha`, `Baturina` ni `Yan Couto`) | La version d'alerte est sortie, mais la prédiction n'a pas été refaite (Cause n°15) |
 | `04/12` | Wimborne Town – Bradford | FA Cup | `SEC-2+` | Bradford marque (`4,0`) | Réussi (`0 - 2`) | non écrit | — | Note sous `6` : observation |
 | `04/12` | Wycombe – MK Dons | FA Cup | `SEC-PRO` | Les deux marquent (`4,0`) | Échoué (`0 - 2`) | non écrit | — | Note sous `6` : observation |
 | `06/12` | Salisbury – Blackpool | FA Cup | `SEC-2+` | Blackpool marque (`7,0`) | Réussi (`0 - 3`) | non écrit (`null`) | — | Club local sans données (`R5`) |
@@ -29,7 +31,7 @@ Relecture du `15/12/2026` des reverses existantes, rejugées sur la `90e`. La co
 | `06/12` | Cruz Azul – Toluca | Liga MX Liguilla | `PLAYOFF` | Les deux marquent (`6,5`) | Échoué (`2 - 0`) | **mal lu** (écrit, mais faux : critère du mieux classé ignoré) | — | Cruz Azul `2e`, Toluca `5e` |
 | `07/12` | Guiseley – Notts County | FA Cup | `SEC-2+` | Notts County gagne (`7,0`) | Réussi (`2 - 4`) | non écrit (`null`) | — | Scénario contraire à la `Piste 26` de la fiche (`R5`) |
 
-**Lecture** : `10` événements réussis sur `14` jugés sur la `90e` (`9` sur `12` parmi les notes de `6` ou plus). Les trois échecs à note de `6` ou plus viennent d'une rotation annoncée en alerte `H-1` sans que la prédiction soit refaite (Como), d'une victoire acquise seulement en prolongation (Barnet) et d'un règlement mal lu doublé de créateurs adverses sur le banc au coup d'envoi (Cruz Azul). Le règlement était écrit et juste dans les six fiches du `02/12` ; il était absent (`null`) des fiches de FA Cup du `06/12` et du `07/12`, non écrit le `04/12`, et écrit mais faux pour Cruz Azul.
+**Lecture** : `10` événements réussis sur `14` jugés sur la `90e` (`9` sur `12` parmi les notes de `6` ou plus). Les trois échecs à note de `6` ou plus viennent d'une rotation prévue dans la version d'alerte de la fiche, sortie sans que la prédiction soit refaite (Como), d'une victoire acquise seulement en prolongation (Barnet) et d'un règlement mal lu doublé de créateurs adverses sur le banc au coup d'envoi (Cruz Azul). Le règlement était écrit et juste dans les six fiches du `02/12` ; il était absent (`null`) des fiches de FA Cup du `06/12` et du `07/12`, non écrit le `04/12`, et écrit mais faux pour Cruz Azul.
 
 ## Matchs analysés sous les règles du `15/12`
 

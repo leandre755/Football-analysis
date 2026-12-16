@@ -10,7 +10,7 @@
 
 1. **Ce qui marche déjà** : la `Piste 26` (écart de divisions, catégories de composition, gardien de coupe) et la `Piste 27` (fin de match sec) ont donné de bons événements principaux sur nos coupes reversées : `5 / 6` le `02/12`, et la plupart des matchs de FA Cup du `06/12` et du `07/12`.
 2. **Ce qui casse, dans l'ordre** :
-   - (a) **la composition** : la rotation de coupe n'a pas été lue chez Luton, Plymouth et Como, et la `Piste 26` a été jugée trompeuse pour cette raison ;
+   - (a) **la composition** : la rotation de coupe n'a pas été prévue chez Luton et Plymouth (la `Piste 26` a été jugée trompeuse pour cette raison), et chez Como la version d'alerte de la fiche est sortie sans que la prédiction soit refaite ;
    - (b) **le règlement du tour** : sur `Cruz Azul – Toluca`, la fiche croyait qu'un succès par `1` but menait en prolongation et qu'il en fallait `2` pour passer, alors qu'en Liguilla le mieux classé passe en cas d'égalité au cumul, et Cruz Azul était `2e` contre `5e` pour Toluca ;
    - (c) **le périmètre de l'annonce** : nos reverses jugent tantôt à la `90e`, tantôt après prolongation (Barnet « gagne » sur un but à la `112e`, alors que c'était `0 - 0` à la `90e`) ;
    - (d) **l'aller-retour** : il n'est couvert que par trois phrases de la `Piste 28`, écrites pour la Coppa Italia.
@@ -241,7 +241,7 @@ La `Piste 28` mélange trois situations qui n'ont pas la même mécanique. Je pr
 
 ### Piste 39 — Rotation de coupe prévue par l'historique de l'entraîneur
 
-- **Constat de départ** : Luton, Plymouth et Como ont fait tourner alors que les fiches attendaient leur onze habituel (§1.2, Manque 3).
+- **Constat de départ** : Luton et Plymouth ont fait tourner alors que les fiches attendaient leur onze habituel ; Como a fait tourner comme dans la version d'alerte de sa fiche, mais la prédiction n'a pas été refaite (§1.2, Manque 3).
 - **Mécanisme** : un entraîneur répète ses choix. Il garde le même gardien de coupe, fait tourner le même nombre de joueurs avant un match de championnat important, et ménage les mêmes cadres. Le calendrier (match d'après dans moins de `96` heures, enjeu du championnat) dit quand il le fera.
 - **Quoi observer** : le tableau d'historique de R4, le classement en championnat (lutte pour le maintien, pour le titre, ou rien à jouer), les déclarations d'avant-match.
 - **Annonce vérifiable** : le nombre de changements à `± 2` près, et le gardien. C'est ce que la reverse compte (R6).
