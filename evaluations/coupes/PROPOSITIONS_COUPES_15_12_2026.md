@@ -76,7 +76,7 @@ La `Piste 28` ne parle que des demi-finales de Coppa Italia. Rien n'est prévu s
 - ce que l'aller apprend pour le retour.
 
 Cas utiles :
-- **`Copenhague 0 - 2 Midtjylland`** (aller DBU, `02/12`) : `0 - 0` à la pause, `2` buts au total. Seul cas validé de la `Piste 28`.
+- **`Copenhague 0 - 2 Midtjylland`** (aller DBU, `02/12`) : `0 - 0` à la pause, `2` buts au total. Seul cas validé de la `Piste 28` pour le plafond de buts ; ambigu pour la gestion de l'aller (voir `Piste 28a`).
 - Le retour, gagné `3 - 0` par Midtjylland selon [Flashscore](https://www.flashscore.com.ng/news/soccer-betano-pokalen-midtjylland-thrash-fc-copenhagen-again-to-reach-danish-cup-semi-finals/K2MWghp4/) (`5 - 0` au cumul), avec `2` buts sur coups de pied arrêtés avant la demi-heure, a vu Copenhague obligé d'attaquer et puni tôt. L'article ne donne pas la date : ce retour reste à relire sur la page du match avant d'être compté.
 
 **Manque 5 — Les clubs sans données ne sont pas encadrés.**
@@ -92,7 +92,7 @@ La `Piste 6` parle d'enjeu en général. Mais en phase de ligue européenne (`36
 Ces règles sont détaillées par [Vavel](https://www.vavel.com/en/international-football/2026/11/19/1279797-champions-league-knockout-play-off-rules-seeding-draw-pairs-explained.html) et par [Wikipédia pour la Ligue Conférence](https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League). Les matchs se jouent à la même heure, et le classement en direct peut changer les besoins d'une équipe pendant le match. La synthèse européenne du `10/12` ne cite aucun mécanisme de ce type, et la Ligue Conférence joue sa **dernière journée jeudi `17/12/2026`**.
 
 **Manque 7 — Aucun chemin de sortie du « hors coupon ».**
-La règle dit « hors coupon jusqu'à promotion », mais sans dire ce qui prouverait qu'un format est devenu fiable. Toutes les coupes restent donc bloquées ensemble, alors que le match sec entre clubs pros et le retour de série européenne n'ont pas du tout la même difficulté.
+La règle dit « hors coupon jusqu'à promotion », mais sans dire ce qui prouverait qu'un format est devenu fiable. Tous les matchs du protocole expérimental (coupes nationales, matchs sous le seuil d'historique) restent donc bloqués ensemble, alors qu'un match sec entre clubs pros et un match sec contre un club amateur n'ont pas du tout la même difficulté.
 
 ---
 
