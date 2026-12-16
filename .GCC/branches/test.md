@@ -1843,3 +1843,8 @@
 ## 2026-12-13 - Campagne Ligue Conference : plafond de 5 tours atteint [SubQ Savant 1.4 Free - OpenCode]
 - Dernier tour complet (uecl_tour16) : 2 defauts bloquants (scores equipe-d'abord : Gent menee 0-2 au lieu de Thun 2-0 ; Ajax mene 0-1/0-2 au lieu de 1-0/2-0), 0 non bloquant. Les deux ont ete corriges dans la fiche (plus l'occurrence voisine en Rien a juger), mais NE SERONT PAS re-relus : plafond atteint.
 - Etat de cloture : non presentee comme zero defaut final. Purge du cache reportee (regle : purge apres zero defaut final seulement).
+
+## 2026-12-15 - Étude de calibration des notes et test de l'outil de bilan `[Claude Opus 5.5 — Claude Code]`
+- Étude : `215` prédictions jugées (règle de la `Note B` du `04/12`, campagnes du `04` au `10/12`). Paliers : `6,0-6,4` `80 %` (`15`), `6,5-6,9` `72 %` (`54`), `7,0-7,4` `70 %` (`76`), `7,5-7,9` `65 %` (`49`), `8,0+` `67 %` (`21`). Brier note `0.221` contre `0.214` (constante, `200` prédictions avec fréquence). Pouvoir de tri `0.45`. `Note A >= 5` : `41/49` ; `< 5` : `27/44` (permutation, p ≈ `0.013`).
+- Test `agregat_campagne.py` sur `reverse_analyse_mercredi_2026_12_09` avec `--sans-carnet` : sections « Comparaison aux réflexes » et « Bilan de calibration » produites sans erreur ; fichier remis à l'état commité.
+- Défaut connu : classement automatique des types légèrement différent du classement vérifié à la main (`43` contre `50` « une équipe marque »), signalé dans le carnet.
