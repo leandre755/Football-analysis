@@ -6,14 +6,14 @@
 - Jeu offensif assumé en `4-1-4-1`, très régulier à l'extérieur (`8/8` déplacements en marquant).
 
 ### Profil comportemental (`Piste 25`)
-- **Joueurs protégés & gestion des cadres** : Fidèle à son ossature titulaire (`11/11` reconduits sur `M-1`, `9/11` sur `M-2`) avec très peu de rotation sur les cadres.
+- **Joueurs protégés & gestion des cadres** : Fidèle à son ossature titulaire (`11/11` reconduits sur `M-1`, `9/11` sur `M-2`) avec très peu de rotation sur les cadres en championnat (la coupe du `06/12` fait exception, voir les tendances).
 - **Comportement après les gros matchs / grosses compositions** : Maintient l'intensité offensive sur toute la série (`10` matchs sans défaite toutes compétitions au `06/12`).
 - **Prise de décision en cours de match** : Gestion prudente lorsqu'il mène à l'extérieur (`2 - 0` à Peterborough), mais forte poussée offensive lorsqu'il est mené.
-- **Habitudes en coupe nationale (`Piste 26`, `Piste 39`, corrigé le `15/12/2026`)** : un seul cas connu, la FA Cup du `06/12/2026` à Fylde : **`5` changements** par rapport au `01/12`, dont le gardien (`Keeley` à la place de `Shea`), la sentinelle `Walsh` et le buteur `Wells`. La fiche d'avant-match avait prévu l'inverse (`11/11` reconduits). À confirmer au prochain tour avant d'en faire une habitude.
+- **Habitudes en coupe nationale (`Piste 26`, `Piste 39`)** : pas encore établies ; un seul cas, voir « Rotation de coupe, gardien compris » dans les tendances temporaires.
 
 ## Tendances temporaires (à re-vérifier avant chaque match)
 - **Rotation de coupe, gardien compris** (`15/12/2026`, `1` cas : FA Cup du `06/12`, `5` changements dont `Keeley` dans les cages à la place de `Shea`) : à vérifier au prochain tour avant de l'ériger en habitude (`Piste 39`).
-- Surveiller la fraîcheur physique d'un groupe reconduit à `11/11` avant de se déplacer à Blackpool ; la série est montée à `10` matchs sans défaite toutes compétitions au `06/12`.
+- *(Au `06/12/2026`, désormais dépassé)* surveiller la fraîcheur physique d'un groupe reconduit à `11/11` en championnat avant le déplacement à Blackpool ; série de `10` matchs sans défaite toutes compétitions à cette date.
 
 ## Journal des matchs marquants
 - **`06/12/2026` — AFC Fylde `2 - 4` Luton Town (FA Cup)** : *(corrigé le `15/12/2026` d'après la reverse)* la fiche d'avant-match attendait le même `11/11` qu'au `01/12` ; en réalité, **`5` changements** (`Keeley`, `Ashby`, `Odoffin`, `Donley`, `Marshall` entrent ; la sentinelle `Walsh` et le buteur `Wells` sortent du onze). Rotation de coupe dans les cages, au milieu et devant ([reverse](../../evaluations/reverse_analyse_dimanche_2026_12_06/12_reverse_afc_fylde_vs_luton.md), `Piste 39`).

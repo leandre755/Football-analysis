@@ -222,3 +222,9 @@ Ces compteurs viennent des diagnostics écrits dans les `77` fiches reverse : un
 ---
 
 [SubQ Savant 1.4 Free - OpenCode]
+
+---
+
+**Note du `15/12/2026` (`Règle coupe R2`)** : depuis cette date, les annonces de coupe se jugent sur la `90e` ([`methode/05`](../../methode/05_protocole_reverse_analyse.md), point `6`). Sur cette base, `#14 Plymouth Parkway – Barnet` (`0 - 0` à la `90e`, but de Barnet à la `112e`) serait un échec ; cette synthèse garde ses comptes d'origine à titre historique, et le recomptage des coupes se trouve dans le [registre des coupes](../coupes/registre_validation.md).
+
+[modèle non exposé — Claude Code]
