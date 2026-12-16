@@ -88,3 +88,5 @@ Jugé après le match : `5` justes, `1` à affiner, `1` trompeuse. Un verdict di
 ## Note de correction du `15/12/2026` (périmètre de l'annonce, `Règle coupe R2`)
 
 Depuis le `15/12/2026`, une annonce de coupe se juge sur la `90e` plus les arrêts de jeu ([`methode/05`](../../methode/05_protocole_reverse_analyse.md), point `6`). À la `90e`, le score était `0 - 0` : l'annonce « Barnet gagne le match » est **échouée sur la `90e`**. La qualification de Barnet (but de `Lakin` à la `112e`) se lit à part, comme le bloc « Si égalité à la `90e` » le demande désormais. Le verdict « RÉUSSIE » ci-dessus est conservé pour l'historique et recompté dans le [registre des coupes](../coupes/registre_validation.md).
+
+[modèle non exposé — Claude Code]

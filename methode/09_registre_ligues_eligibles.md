@@ -61,7 +61,7 @@ Toutes les compétitions ci-dessous fournissent en direct l'ensemble complet des
 | **Égypte** | `Premier League` | `D1` complète. |
 | **Afrique du Sud** | `Premier Soccer League` | `D1` complète. |
 | **Coupes UEFA** | `Ligue des Champions`, `Ligue Europa`, `Ligue Conférence` | Uniquement à partir des seuils `>= 6` matchs (`>= 3` dom./ext.) — exclure les premières journées sans historique. |
-| **Coupes Amériques & Monde** | `Copa Libertadores`, `CONCACAF Champions Cup`, `FIFA Club World Cup`, `Campeones Cup` | Sous réserve de l'historique minimal ou du protocole coupe (`Pistes 26–28`). |
+| **Coupes Amériques & Monde** | `Copa Libertadores`, `CONCACAF Champions Cup`, `FIFA Club World Cup`, `Campeones Cup` | Sous réserve de l'historique minimal ou du protocole coupe (`Pistes 26–28` et `37–41`, règles `R1`–`R6` de [`03`](03_synthese_et_rendu.md)). |
 
 ### D. Coupes nationales et Supercoupes complètes (`18` — protocole expérimental `Pistes 26–28` et `37–41`, hors coupon, règles `R1`–`R6` de [`03`](03_synthese_et_rendu.md))
 
@@ -84,7 +84,7 @@ Toutes les compétitions ci-dessous fournissent en direct l'ensemble complet des
 > |---|---|---|---|---|
 > | `EFL Cup` (Coupe de la Ligue anglaise) | jusqu'aux quarts | **tirs au but directs**, sans prolongation | demies (prolongation puis tirs au but au retour), sans but à l'extérieur | [Vavel](https://www.vavel.com/en/football/2026/11/29/1279864-fa-cup-and-carabao-cup-rules-no-replays-extra-time-penalties-explained.html) |
 > | `FA Cup` | tous les tours, demies à Wembley | prolongation puis tirs au but ; **plus de match à rejouer** dès le `1er` tour principal | aucun | [Vavel](https://www.vavel.com/en/football/2026/11/29/1279864-fa-cup-and-carabao-cup-rules-no-replays-extra-time-penalties-explained.html) |
-> | `Coppa Italia` | jusqu'aux quarts, le numéro de tableau le plus bas reçoit | **tirs au but directs** | demies, sans but à l'extérieur, prolongation puis tirs au but au retour | [Sisal](https://www.sisal.it/scommesse-matchpoint/blog/fuori-campo/regolamento-coppa-italia-andata-ritorno) |
+> | `Coppa Italia` | jusqu'aux quarts, le numéro de tableau le plus bas reçoit | **tirs au but directs** | demies (but à l'extérieur non précisé par la source, à vérifier), prolongation puis tirs au but au retour | [Calcio e Finanza](https://www.calcioefinanza.it/2025/12/04/ci-sono-supplementari-coppa-italia/) (règlement de la Lega Serie A valable jusqu'en `2026/27`) |
 > | `Copa del Rey` | jusqu'aux quarts, **la division inférieure reçoit** | prolongation puis tirs au but | demies | [Wikipédia 2025-26](https://en.wikipedia.org/wiki/2025%E2%80%9326_Copa_del_Rey) (format de la saison précédente, à confirmer par fiche) |
 > | `DFB-Pokal` | tous les tours ; un club de `3. Liga` ou amateur reçoit face à un pro | prolongation puis tirs au but | aucun | [Wikipédia 2026-27](https://en.wikipedia.org/wiki/2026%E2%80%9327_DFB-Pokal) (huitièmes `01–02/12/2026`, quarts `02–10/02/2027`) |
 > | `DBU Pokalen` | premiers tours | **à vérifier par fiche** | quarts joués en aller-retour en `2026-27` (fiches `C03` du `02/12` et `C02` du `03/12`) ; la page générale de Wikipédia décrit un format plus ancien | — |

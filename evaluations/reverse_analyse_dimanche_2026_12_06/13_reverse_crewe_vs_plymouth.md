@@ -89,3 +89,5 @@ Jugé après le match : `4` justes, `1` à affiner, `4` trompeurs. Un verdict di
 ## Note de correction du `15/12/2026` (périmètre de l'annonce, `Règle coupe R2`)
 
 Depuis le `15/12/2026`, une annonce de coupe se juge sur la `90e` plus les arrêts de jeu ([`methode/05`](../../methode/05_protocole_reverse_analyse.md), point `6`). Le score de comparaison est donc `2 - 2` à la `90e` (et non `3 - 2` après prolongation, but de `Thibaut` à la `101e`) : l'annonce `1 - 1` est ratée d'un but de chaque côté, l'issue `X` à la `90e` était juste, et l'événement principal « Crewe marque » reste réussi. Recompté dans le [registre des coupes](../coupes/registre_validation.md).
+
+[modèle non exposé — Claude Code]
