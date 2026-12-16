@@ -1,0 +1,663 @@
+{
+  "prefix": "07_uniao_de_leiria_vs_fc_porto",
+  "match_id": 6739518,
+  "home": "União de Leiria",
+  "away": "FC Porto",
+  "home_id": 9771,
+  "away_id": 9773,
+  "competition": "Taca de Portugal",
+  "kickoff_utc": "2026-12-17T19:00:00Z",
+  "is_finished": false,
+  "stadium_fotmob": {
+    "name": "Estádio Dr. Magalhães Pessoa",
+    "city": "Leiria",
+    "country": "Portugal",
+    "lat": 39.748716038,
+    "long": -8.813009262,
+    "capacity": 23888,
+    "surface": "grass"
+  },
+  "referee_fotmob": {
+    "text": "",
+    "countryCode": "",
+    "country": ""
+  },
+  "lineup_fotmob": {
+    "homeTeam": {
+      "coach": null,
+      "formation": "",
+      "starters": [],
+      "subs": [],
+      "unavailable": []
+    },
+    "awayTeam": {
+      "coach": null,
+      "formation": "",
+      "starters": [],
+      "subs": [],
+      "unavailable": [
+        "Santiago Giménez (injury)",
+        "Chris Smalling (injury)",
+        "Vasco Sousa (injury)"
+      ]
+    }
+  },
+  "geo_wiki": {
+    "display_name": "Estádio de Leiria, Rua do Estádio, Quinta do Cabeço, São Romão, Leiria, Pousos, Barreira e Cortes, Leiria, 2400-265, Portugal",
+    "city": "Leiria",
+    "country": "Portugal",
+    "country_code": "pt",
+    "lat": 39.7488299,
+    "lon": -8.812928
+  },
+  "weather": {
+    "time_utc": "2026-12-17T19:00",
+    "temp_c": 11.4,
+    "precip_mm": 0.6,
+    "wind_kmh": 7.9,
+    "gusts_kmh": 25.6
+  },
+  "fh_profile": {
+    "home_h1_mult": 1.0,
+    "away_h1_mult": 1.0,
+    "zero_lock_mult": 1.0,
+    "home_regime": "Échantillon court",
+    "away_regime": "Échantillon court"
+  },
+  "home_records": [
+    {
+      "match_id": "6169007",
+      "utc_time": "2026-09-19T17:00:00.000Z",
+      "is_home": false,
+      "opponent": "O Elvas",
+      "gf": 2,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 2,
+      "h2_ga": 0,
+      "corners_for": null,
+      "corners_against": null,
+      "yellow_for": null,
+      "red_for": 0,
+      "red_against": 1,
+      "fouls_for": null,
+      "fouls_against": null,
+      "big_chances_for": null,
+      "big_chances_against": null,
+      "h1_xg_for": null,
+      "h1_xg_against": null,
+      "h2_xg_for": null,
+      "h2_xg_against": null,
+      "h1_bc_for": null,
+      "h1_bc_against": null,
+      "h2_bc_for": null,
+      "h2_bc_against": null,
+      "h1_shots_for": null,
+      "h1_shots_against": null,
+      "h2_shots_for": null,
+      "h2_shots_against": null,
+      "h1_sot_for": null,
+      "h1_sot_against": null,
+      "h2_sot_for": null,
+      "h2_sot_against": null,
+      "h1_cor_for": null,
+      "h1_cor_against": null,
+      "h2_cor_for": null,
+      "h2_cor_against": null,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": null,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": null,
+      "starters": [],
+      "substitutions": [],
+      "opp_formation": null,
+      "opp_starters": [],
+      "opp_substitutions": []
+    },
+    {
+      "match_id": "6315945",
+      "utc_time": "2026-10-17T15:00:00.000Z",
+      "is_home": true,
+      "opponent": "Bragança",
+      "gf": 2,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 2,
+      "h2_ga": 0,
+      "corners_for": null,
+      "corners_against": null,
+      "yellow_for": null,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": null,
+      "fouls_against": null,
+      "big_chances_for": null,
+      "big_chances_against": null,
+      "h1_xg_for": null,
+      "h1_xg_against": null,
+      "h2_xg_for": null,
+      "h2_xg_against": null,
+      "h1_bc_for": null,
+      "h1_bc_against": null,
+      "h2_bc_for": null,
+      "h2_bc_against": null,
+      "h1_shots_for": null,
+      "h1_shots_against": null,
+      "h2_shots_for": null,
+      "h2_shots_against": null,
+      "h1_sot_for": null,
+      "h1_sot_against": null,
+      "h2_sot_for": null,
+      "h2_sot_against": null,
+      "h1_cor_for": null,
+      "h1_cor_against": null,
+      "h2_cor_for": null,
+      "h2_cor_against": null,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": null,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": null,
+      "starters": [
+        "Christian Sánchez (#80)",
+        "Ibrahima Guirassy (#98)",
+        "Tharlley Coquinho (#18)",
+        "Maga (#68)",
+        "Marc Baró (#3)",
+        "Marcelo (#44)",
+        "Quilma (#34)",
+        "Jair Silva (#11)",
+        "Damien Loppy (#29)",
+        "Pablo Fernández (#17)",
+        "Jaime Pinto (#21)"
+      ],
+      "substitutions": [],
+      "opp_formation": null,
+      "opp_starters": [
+        "Gonçalo Monteiro (#9)",
+        "André Filipe Lopes Reis (#12)",
+        "Hélder Filipe Mota Silva (#25)",
+        "Edilzo Gonçalves Pires (#14)",
+        "Danilson Mendes (#31)",
+        "Filipe Reynal Marques (#17)",
+        "Lucas Moreira (#3)",
+        "Francisco Manuel Palas Afonso Miranda (#8)",
+        "Jorge Gabriel Passas Luciano (#6)",
+        "Mariano Martins Varela (#5)",
+        "Victoire Ushindi (#7)"
+      ],
+      "opp_substitutions": []
+    },
+    {
+      "match_id": "6506253",
+      "utc_time": "2026-11-22T19:30:00.000Z",
+      "is_home": true,
+      "opponent": "Leça",
+      "gf": 4,
+      "ga": 2,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 4,
+      "h2_ga": 1,
+      "corners_for": null,
+      "corners_against": null,
+      "yellow_for": null,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": null,
+      "fouls_against": null,
+      "big_chances_for": null,
+      "big_chances_against": null,
+      "h1_xg_for": null,
+      "h1_xg_against": null,
+      "h2_xg_for": null,
+      "h2_xg_against": null,
+      "h1_bc_for": null,
+      "h1_bc_against": null,
+      "h2_bc_for": null,
+      "h2_bc_against": null,
+      "h1_shots_for": null,
+      "h1_shots_against": null,
+      "h2_shots_for": null,
+      "h2_shots_against": null,
+      "h1_sot_for": null,
+      "h1_sot_against": null,
+      "h2_sot_for": null,
+      "h2_sot_against": null,
+      "h1_cor_for": null,
+      "h1_cor_against": null,
+      "h2_cor_for": null,
+      "h2_cor_against": null,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": null,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": null,
+      "starters": [
+        "Christian Sánchez (#80)",
+        "Ibrahima Guirassy (#98)",
+        "Hugo Masaki (#70)",
+        "Maga (#68)",
+        "Miguel Nóbrega (#5)",
+        "Zé Pedro (#16)",
+        "Diogo Martins (#88)",
+        "Albert-Nicolas Lottin (#19)",
+        "Damien Loppy (#29)",
+        "Pablo Fernández (#17)",
+        "Jaime Pinto (#21)"
+      ],
+      "substitutions": [],
+      "opp_formation": null,
+      "opp_starters": [
+        "Nuno Pereira (#8)",
+        "Miguel Ângelo Couto Paiva (#1)",
+        "Rodrigo Ferreira (#20)",
+        "Diogo Alexandre Figueiredo Ribeiro (#23)",
+        "Diogo Pereira (#33)",
+        "Fábio Baldé (#4)",
+        "Diego Fernandes (#7)",
+        "André Monteiro Coutinho (#22)",
+        "Bernardo Mesquita (#11)",
+        "Cássio Scheid (#41)",
+        "David Rebelo (#31)"
+      ],
+      "opp_substitutions": []
+    }
+  ],
+  "away_records": [
+    {
+      "match_id": "6506251",
+      "utc_time": "2026-11-20T20:45:00.000Z",
+      "is_home": true,
+      "opponent": "Paredes",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": null,
+      "corners_against": null,
+      "yellow_for": null,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": null,
+      "fouls_against": null,
+      "big_chances_for": null,
+      "big_chances_against": null,
+      "h1_xg_for": null,
+      "h1_xg_against": null,
+      "h2_xg_for": null,
+      "h2_xg_against": null,
+      "h1_bc_for": null,
+      "h1_bc_against": null,
+      "h2_bc_for": null,
+      "h2_bc_against": null,
+      "h1_shots_for": null,
+      "h1_shots_against": null,
+      "h2_shots_for": null,
+      "h2_shots_against": null,
+      "h1_sot_for": null,
+      "h1_sot_against": null,
+      "h2_sot_for": null,
+      "h2_sot_against": null,
+      "h1_cor_for": null,
+      "h1_cor_against": null,
+      "h2_cor_for": null,
+      "h2_cor_against": null,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": null,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": null,
+      "starters": [
+        "Cláudio Ramos (#14)",
+        "Souza (#33)",
+        "Nehuén Pérez (#18)",
+        "Francisco Moura (#74)",
+        "Martim Fernandes (#52)",
+        "Alan Varela (#22)",
+        "Gabriel Veiga (#10)",
+        "Seko Fofana (#42)",
+        "Borja Sainz (#17)",
+        "Pepê (#11)",
+        "André Silva (#19)"
+      ],
+      "substitutions": [],
+      "opp_formation": null,
+      "opp_starters": [
+        "Pedro Araújo (#2)",
+        "Franco Almara (#11)",
+        "Fábio Matos (#31)",
+        "Gustavo Fernandes (#44)",
+        "Erik Santana (#14)",
+        "Brais Val (#6)",
+        "Daniel Rodrigues (#10)",
+        "João Vigário (#13)",
+        "Dénis Duarte (#3)",
+        "Diogo Silva (#8)",
+        "Miguel Moreno (#7)"
+      ],
+      "opp_substitutions": []
+    }
+  ]
+}

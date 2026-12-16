@@ -1,0 +1,18 @@
+# Compositions & Changements des Matchs Précédents — Fleetwood Town vs Everton
+**Compétition :** EFL Cup | **Coup d'envoi :** 2026-12-17T20:00:00Z
+
+## Équipe Domicile : Fleetwood Town (4 matchs précédents)
+| Date | Terrain | Adversaire | Score | Schéma | 11 Titulaires joués | Changements (minute) |
+|:---|:---|:---|:---|:---|:---|:---|
+| 2026-08-08 | Domicile | Chesterfield | 1-0 | 3-1-4-2 | Jay Lynch (#1), Shaun Rooney (#26), Rhys Bennett (#6), Finley Potter (#5), Harrison Neal (#4), Raffaele Cirino (#29), Kane Thompson-Sommers (#8), Mark Helm (#10), Lewis McCann (#14), Ched Evans (#17), Will Davies (#9) | **72'** Kane Thompson-Sommers → Crispin McLean<br>**78'** Raffaele Cirino → Danny Andrew |
+| 2026-08-25 | Domicile | Shrewsbury Town | 4-0 | 3-5-2 | Jay Lynch (#1), Shaun Rooney (#26), Rhys Bennett (#6), Finley Potter (#5), Lewis McCann (#14), Crispin McLean (#27), Harrison Neal (#4), Mark Helm (#10), Danny Andrew (#3), Aaron Loupalo-Bi (#20), Ched Evans (#17) | **46'** Ched Evans → Will Davies<br>**58'** Mark Helm → Adam Murphy<br>**71'** Danny Andrew → Raffaele Cirino<br>**71'** Crispin McLean → Andy Cannon<br>**71'** Aaron Loupalo-Bi → Ronan Coughlan |
+| 2026-09-16 | Domicile | Sheffield United | 1-0 | 3-1-4-2 | Jay Lynch (#1), Shaun Rooney (#26), Rhys Bennett (#6), Finley Potter (#5), Harrison Neal (#4), Lewis McCann (#14), Crispin McLean (#27), Mark Helm (#10), Danny Andrew (#3), Ched Evans (#17), Aaron Loupalo-Bi (#20) | **71'** Ched Evans → Ronan Coughlan<br>**71'** Aaron Loupalo-Bi → Will Davies<br>**79'** Crispin McLean → Adam Murphy<br>**89'** Mark Helm → Conor Haughey |
+| 2026-10-27 | Domicile | Arsenal | 1-1 | 3-5-2 | Jay Lynch (#1), Shaun Rooney (#26), Conor Haughey (#16), Finley Potter (#5), Rhys Bennett (#6), Crispin McLean (#27), Harrison Neal (#4), Mark Helm (#10), Jake Batty (#24), Ched Evans (#17), Aaron Loupalo-Bi (#20) | **66'** Crispin McLean → Adam Murphy<br>**66'** Ched Evans → Ronan Coughlan<br>**74'** Mark Helm → Andy Cannon<br>**82'** Aaron Loupalo-Bi → Will Davies |
+
+## Équipe Extérieur : Everton (3 matchs précédents)
+| Date | Terrain | Adversaire | Score | Schéma | 11 Titulaires joués | Changements (minute) |
+|:---|:---|:---|:---|:---|:---|:---|
+| 2026-08-26 | Extérieur | Preston North End | 4-0 | 4-2-3-1 | Jordan Pickford (#1), Merlin Röhl (#34), James Tarkowski (#6), Michael Keane (#5), Vitaliy Mykolenko (#16), Harrison Armstrong (#45), James Garner (#37), Tyler Dibling (#20), Kiernan Dewsbury-Hall (#8), Iliman Ndiaye (#10), Thierno Barry (#11) | **64'** Tyler Dibling → Nathan Patterson<br>**64'** James Garner → Brennan Johnson<br>**81'** Kiernan Dewsbury-Hall → Charly Alcaraz<br>**81'** Iliman Ndiaye → Tyrique George<br>**81'** Thierno Barry → Adam Aznou |
+| 2026-09-16 | Domicile | Wolverhampton Wanderers | 1-0 | 4-2-3-1 | Jordan Pickford (#1), Ainsley Maitland-Niles (#2), Jake O'Brien (#15), Michael Keane (#5), Vitaliy Mykolenko (#16), Hayden Hackney (#30), James Garner (#37), Tyler Dibling (#20), Kiernan Dewsbury-Hall (#8), Jack Grealish (#10), Thierno Barry (#11) | **58'** Thierno Barry → Brennan Johnson<br>**77'** Jack Grealish → Tyrique George<br>**77'** Hayden Hackney → Charly Alcaraz |
+| 2026-10-29 | Domicile | Newcastle United | 3-1 | 4-2-3-1 | Jordan Pickford (#1), Merlin Röhl (#34), James Tarkowski (#6), Jake O'Brien (#15), Vitaliy Mykolenko (#16), Hayden Hackney (#30), James Garner (#37), Tyler Dibling (#20), Kiernan Dewsbury-Hall (#8), Tyrique George (#19), Thierno Barry (#11) | **65'** Hayden Hackney → Harrison Armstrong<br>**76'** Tyrique George → Charly Alcaraz<br>**76'** Tyler Dibling → Brennan Johnson<br>**86'** Vitaliy Mykolenko → Ainsley Maitland-Niles<br>**86'** Kiernan Dewsbury-Hall → Christian Nørgaard |
+

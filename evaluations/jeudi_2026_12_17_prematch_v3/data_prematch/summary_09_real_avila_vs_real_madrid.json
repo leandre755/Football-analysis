@@ -1,0 +1,497 @@
+{
+  "prefix": "09_real_avila_vs_real_madrid",
+  "match_id": 1000025098,
+  "home": "Real Ávila",
+  "away": "Real Madrid",
+  "home_id": 189689,
+  "away_id": 8633,
+  "competition": "Copa del Rey",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "is_finished": false,
+  "stadium_fotmob": {
+    "name": "Estadio Municipal Adolfo Suárez",
+    "city": "Ávila",
+    "country": "Spain",
+    "lat": 40.646241241,
+    "long": -4.701620042,
+    "capacity": 5500,
+    "surface": "grass"
+  },
+  "referee_fotmob": {},
+  "lineup_fotmob": {
+    "homeTeam": {
+      "coach": null,
+      "formation": null,
+      "starters": [],
+      "subs": [],
+      "unavailable": []
+    },
+    "awayTeam": {
+      "coach": null,
+      "formation": null,
+      "starters": [],
+      "subs": [],
+      "unavailable": [
+        "Raúl Asencio (injury)",
+        "Rodrygo (injury)"
+      ]
+    }
+  },
+  "geo_wiki": {
+    "display_name": "Carretera de Sonsoles, Ávila, Castile and León, 05002, Spain",
+    "city": "Ávila",
+    "country": "Spain",
+    "country_code": "es",
+    "lat": 40.64638889,
+    "lon": -4.70166667
+  },
+  "weather": {
+    "time_utc": "2026-12-17T20:00",
+    "temp_c": 2.1,
+    "precip_mm": 0.0,
+    "wind_kmh": 2.9,
+    "gusts_kmh": 9.7
+  },
+  "fh_profile": {
+    "home_h1_mult": 1.0,
+    "away_h1_mult": 1.0,
+    "zero_lock_mult": 1.0,
+    "home_regime": "Échantillon court",
+    "away_regime": "Échantillon court"
+  },
+  "home_records": [
+    {
+      "match_id": "6386075",
+      "utc_time": "2026-10-29T19:00:00.000Z",
+      "is_home": true,
+      "opponent": "Unionistas de Salamanca",
+      "gf": 1,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": null,
+      "corners_against": null,
+      "yellow_for": null,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": null,
+      "fouls_against": null,
+      "big_chances_for": null,
+      "big_chances_against": null,
+      "h1_xg_for": null,
+      "h1_xg_against": null,
+      "h2_xg_for": null,
+      "h2_xg_against": null,
+      "h1_bc_for": null,
+      "h1_bc_against": null,
+      "h2_bc_for": null,
+      "h2_bc_against": null,
+      "h1_shots_for": null,
+      "h1_shots_against": null,
+      "h2_shots_for": null,
+      "h2_shots_against": null,
+      "h1_sot_for": null,
+      "h1_sot_against": null,
+      "h2_sot_for": null,
+      "h2_sot_against": null,
+      "h1_cor_for": null,
+      "h1_cor_against": null,
+      "h2_cor_for": null,
+      "h2_cor_against": null,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 55,
+      "halftime_subs": 0,
+      "bench_gf": 1,
+      "bench_ga": 0,
+      "formation": "4-1-2-1-2",
+      "starters": [
+        "Álvaro Cortés (#1)",
+        "Asier Grande (#23)",
+        "Fer Díaz (#22)",
+        "Álex Muñiz (#17)",
+        "Jesús del Amo (#5)",
+        "Bless Aniekan (#24)",
+        "Antonio Molina (#19)",
+        "Boubacar Diallo (#15)",
+        "Diego González (#8)",
+        "Mouhamed Ndiaye (#9)",
+        "Adilson (#6)"
+      ],
+      "substitutions": [
+        {
+          "minute": "55'",
+          "out": "Fer Díaz",
+          "in": "Castri",
+          "injury": false
+        },
+        {
+          "minute": "71'",
+          "out": "Diego González",
+          "in": "Gahyeong Joo",
+          "injury": false
+        },
+        {
+          "minute": "71'",
+          "out": "Mouhamed Ndiaye",
+          "in": "Darius Fustos",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Adilson",
+          "in": "Alejandro Millán",
+          "injury": false
+        },
+        {
+          "minute": "115'",
+          "out": "Antonio Molina",
+          "in": "Carlos Luengo",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-3-3",
+      "opp_starters": [
+        "Emilio Bernad (#13)",
+        "Dani Morer (#2)",
+        "Mikel Serrano (#3)",
+        "Gorka Rivera (#16)",
+        "Diego Caballo (#23)",
+        "Arnau Casas (#20)",
+        "Alejandro Marcelo (#14)",
+        "Luis Alcalde (#5)",
+        "Álvaro Gómez (#11)",
+        "Pau Ferrer (#9)",
+        "Hugo De Bustos (#7)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "64'",
+          "out": "Hugo De Bustos",
+          "in": "Willy Chatiliez",
+          "injury": false
+        },
+        {
+          "minute": "87'",
+          "out": "Pau Ferrer",
+          "in": "Carlos de la Nava",
+          "injury": false
+        },
+        {
+          "minute": "105'",
+          "out": "Álvaro Gómez",
+          "in": "Abderrezzek Saidi",
+          "injury": false
+        },
+        {
+          "minute": "112'",
+          "out": "Diego Caballo",
+          "in": "Retu",
+          "injury": false
+        },
+        {
+          "minute": "112'",
+          "out": "Gorka Rivera",
+          "in": "Gonzalo Pastor",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "1000024641",
+      "utc_time": "2026-12-03T18:00:00.000Z",
+      "is_home": true,
+      "opponent": "Getafe",
+      "gf": 1,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 3,
+      "corners_against": 11,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 16,
+      "big_chances_for": 1,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.16,
+      "h1_xg_against": 0.36,
+      "h2_xg_for": 0.32,
+      "h2_xg_against": 0.76,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 4,
+      "h1_shots_against": 9,
+      "h2_shots_for": 5,
+      "h2_shots_against": 3,
+      "h1_sot_for": 1,
+      "h1_sot_against": 3,
+      "h2_sot_for": 4,
+      "h2_sot_against": 1,
+      "h1_cor_for": 0,
+      "h1_cor_against": 6,
+      "h2_cor_for": 3,
+      "h2_cor_against": 5,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 71,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "3-4-3",
+      "starters": [
+        "Álvaro Cortés (#1)",
+        "Boubacar Diallo (#15)",
+        "Óscar de Frutos (#14)",
+        "Jesús del Amo (#5)",
+        "Carlos Luengo (#2)",
+        "Miguel de la Peña (#4)",
+        "Diego González (#8)",
+        "Álex Muñiz (#17)",
+        "Antonio Molina (#19)",
+        "Mouhamed Ndiaye (#9)",
+        "Mamadou Sarr (#28)"
+      ],
+      "substitutions": [
+        {
+          "minute": "71'",
+          "out": "Mamadou Sarr",
+          "in": "Castri",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Mouhamed Ndiaye",
+          "in": "Darius Fustos",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Miguel de la Peña",
+          "in": "Gahyeong Joo",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Óscar de Frutos",
+          "in": "Fer Díaz",
+          "injury": true
+        },
+        {
+          "minute": "90+1'",
+          "out": "Antonio Molina",
+          "in": "Asier Grande",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Jirí Letácek (#1)",
+        "Kiko (#17)",
+        "Saba Sazonov (#4)",
+        "Jean Ives Valou (#26)",
+        "Davinchi (#3)",
+        "Alberto Risco (#28)",
+        "Francho Serrano (#16)",
+        "Mady Macalou (#39)",
+        "Ibrahima Danfakha (#36)",
+        "Borja Mayoral (#9)",
+        "Iván Azón (#20)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "66'",
+          "out": "Jean Ives Valou",
+          "in": "Orel Mangala",
+          "injury": false
+        },
+        {
+          "minute": "66'",
+          "out": "Francho Serrano",
+          "in": "Mario Martín",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Iván Azón",
+          "in": "Sebastián Boselli",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Mady Macalou",
+          "in": "Marcos Pachón",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Alberto Risco",
+          "in": "Martín Satriano",
+          "injury": false
+        }
+      ]
+    }
+  ],
+  "away_records": []
+}

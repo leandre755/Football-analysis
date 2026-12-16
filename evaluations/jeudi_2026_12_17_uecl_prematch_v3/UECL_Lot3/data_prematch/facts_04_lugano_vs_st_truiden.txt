@@ -1,0 +1,58 @@
+# Lugano (7896) vs St.Truiden (9997) — Conference League (2026-12-17T20:00:00Z)
+Ranks: 7896=(7, 'Lugano', 10) | 9997=(2, 'St.Truiden', 13)
+Lineup/Coach/Unavail: {"homeTeam": {"coach": "Mattia Croci-Torti", "formation": "4-2-3-1", "starters": ["Felix Gebhardt", "Behruzjon Karimov", "Antonios Papadopoulos", "Lars Lukas Mai", "Martim Marques", "Mattia Zanotti", "Uran Bislimi", "Renato Steffen", "Daniel Dos Santos", "Elias Pihlström", "Dereck Moncada"], "subs": ["Diego Mina", "Carbone", "Damian Kelvin", "Joel Bichsel", "Ahmed Kendouci", "Ezgjan Alioski", "Yanis Cimignani", "Albian Ajeti", "Beckham Castro"], "unavailable": ["Kevin Behrens (injury)", "Hannes Delcroix (injury)", "Claudio Cassano (injury)"]}, "awayTeam": {"coach": "Jonas De Roeck", "formation": "4-2-3-1", "starters": ["Leo Kokubo", "Robert-Jan Vanwesemael", "Shogo Taniguchi", "Visar Musliu", "Joedrick Pupe", "Ryan Merlen", "Abdoulaye Sissako", "Nathanaël Mbuku", "Shion Shinkawa", "Ilias Sebaoui", "Samed Baždar"], "subs": ["Matt Lendfers", "Rune Verheyden", "Wolke Janssens", "Taiga Hata", "Kota Takai", "Ryotaro Araki", "Kaito Matsuzawa", "Oumar Diouf", "Arbnor Muja"], "unavailable": ["Frédéric Soèllé Soèllé (injury)"]}}
+Stadium: {'name': 'AIL Arena', 'city': 'Lugano', 'country': 'Switzerland', 'lat': 46.023127641, 'long': 8.962724795, 'capacity': 8793, 'surface': 'grass'} | Weather: {'time_utc': '2026-12-17T20:00', 'temp_c': 6.6, 'precip_mm': 1.4, 'wind_kmh': 1.1, 'gusts_kmh': 11.2}
+Referee: Vasilis Fotias | Stats: [{'type': 'matches', 'value': 32, 'valueType': 'total'}, {'type': 'yellowCards', 'value': 4.78, 'valueType': 'perMatch', 'average': 5.12, 'total': 153, 'averageType': 'average', 'fillPercentage': 44.63, 'averagePercentage': 50}, {'type': 'redCards', 'value': 4, 'valueType': 'total'}, {'type': 'unknown', 'value': 4, 'valueType': 'total'}, {'type': 'penalties', 'value': 12, 'valueType': 'total'}, {'type': 'fouls', 'value': 27.06, 'valueType': 'perMatch', 'average': 29.17, 'total': 839, 'averageType': 'below', 'fillPercentage': 39.66, 'averagePercentage': 50}]
+FH Profile: {'home_h1_mult': 1.0, 'away_h1_mult': 1.0, 'zero_lock_mult': 1.0, 'home_regime': "Sprinter d'entame (1'-30')", 'away_regime': 'Échantillon court'}
+
+## HOME Lugano (11 matches)
+  [1] 2026-07-23 H vs Dukagjini (rk=None): 1-0 (MT 1-0, 2H 0-0) | xG=2.47:0.74 | BC=7:0 | Cor=7:3
+      Compo (4-2-3-1) : David von Ballmoos (#16), Mattia Zanotti (#46), Antonios Papadopoulos (#6), Lars Lukas Mai (#17), Ezgjan Alioski (#7), Anto Grgic (#8), Uran Bislimi (#25), Daniel Dos Santos (#27), Renato Steffen (#11), Yanis Cimignani (#21), Kevin Behrens (#91)
+      Changements : 69' Ezgjan Alioski -> Dereck Moncada | 80' Daniel Dos Santos -> Ahmed Kendouci | 80' Kevin Behrens -> Joel Bichsel | 89' Yanis Cimignani -> Elias Pihlström
+  [2] 2026-07-29 A vs Dukagjini (rk=None): 5-1 (MT 3-1, 2H 2-0) | xG=3.28:1.34 | BC=4:2 | Cor=5:1
+      Compo (3-1-4-2) : David von Ballmoos (#16), Antonios Papadopoulos (#6), Lars Lukas Mai (#17), Joel Bichsel (#18), Anto Grgic (#8), Mattia Zanotti (#46), Uran Bislimi (#25), Daniel Dos Santos (#27), Yanis Cimignani (#21), Kevin Behrens (#91), Renato Steffen (#11)
+      Changements : 62' Lars Lukas Mai -> Damian Kelvin | 62' Kevin Behrens -> Elias Pihlström | 63' Renato Steffen -> Dereck Moncada | 71' Uran Bislimi -> Gjan Ajdin | 74' Daniel Dos Santos -> Beckham Castro
+  [3] 2026-08-06 H vs NSÍ Runavík (rk=None): 2-0 (MT 1-0, 2H 1-0) | xG=2.98:0.55 | BC=2:0 | Cor=15:3
+      Compo (3-4-1-2) : David von Ballmoos (#16), Mattia Zanotti (#46), Damian Kelvin (#4), Hannes Delcroix (#3), Yanis Cimignani (#21), Ahmed Kendouci (#14), Daniel Dos Santos (#27), Elias Pihlström (#24), Uran Bislimi (#25), Renato Steffen (#11), Kevin Behrens (#91)
+      Changements : 61' Daniel Dos Santos -> Dereck Moncada | 61' Ahmed Kendouci -> Anto Grgic | 72' Yanis Cimignani -> Antonios Papadopoulos | 82' Elias Pihlström -> Beckham Castro
+  [4] 2026-08-13 A vs NSÍ Runavík (rk=None): 2-2 (MT 0-1, 2H 2-1) | xG=2.61:1.46 | BC=4:2 | Cor=3:5
+      Compo (3-4-1-2) : David von Ballmoos (#16), Antonios Papadopoulos (#6), Lars Lukas Mai (#17), Joel Bichsel (#18), Yanis Cimignani (#21), Uran Bislimi (#25), Anto Grgic (#8), Elias Pihlström (#24), Daniel Dos Santos (#27), Renato Steffen (#11), Kevin Behrens (#91)
+      Changements : 62' Daniel Dos Santos -> Mattia Zanotti | 88' Elias Pihlström -> Dereck Moncada | 88' Renato Steffen -> Ahmed Kendouci
+  [5] 2026-08-20 H vs Maccabi Tel Aviv (rk=None): 2-1 (MT 1-0, 2H 1-1) | xG=2.11:1.0 | BC=3:1 | Cor=0:4
+      Compo (3-5-2) : David von Ballmoos (#16), Antonios Papadopoulos (#6), Lars Lukas Mai (#17), Hannes Delcroix (#3), Mattia Zanotti (#46), Uran Bislimi (#25), Anto Grgic (#8), Daniel Dos Santos (#27), Yanis Cimignani (#21), Kevin Behrens (#91), Renato Steffen (#11)
+      Changements : 71' Daniel Dos Santos -> Martim Marques | 71' Kevin Behrens -> Dereck Moncada | 81' Renato Steffen -> Elias Pihlström | 89' Yanis Cimignani -> Ahmed Kendouci
+  [6] 2026-08-27 A vs Maccabi Tel Aviv (rk=None): 1-1 (MT 0-0, 2H 1-1) | xG=0.56:2.29 | BC=0:4 | Cor=4:6
+      Compo (3-5-2) : David von Ballmoos (#16), Antonios Papadopoulos (#6), Lars Lukas Mai (#17), Hannes Delcroix (#3), Mattia Zanotti (#46), Uran Bislimi (#25), Anto Grgic (#8), Daniel Dos Santos (#27), Yanis Cimignani (#21), Renato Steffen (#11), Kevin Behrens (#91)
+      Changements : 63' Daniel Dos Santos -> Damian Kelvin | 63' Kevin Behrens -> Dereck Moncada | 82' Antonios Papadopoulos -> Ahmed Kendouci | 82' Renato Steffen -> Behruzjon Karimov
+  [7] 2026-10-15 H vs FK Crvena Zvezda (rk=16): 3-2 (MT 1-1, 2H 2-1) | xG=2.17:1.23 | BC=5:2 | Cor=5:3
+      Compo (3-4-2-1) : David von Ballmoos (#16), Antonios Papadopoulos (#6), Lars Lukas Mai (#17), Hannes Delcroix (#3), Behruzjon Karimov (#2), Uran Bislimi (#25), Anto Grgic (#8), Yanis Cimignani (#21), Renato Steffen (#11), Daniel Dos Santos (#27), Albian Ajeti (#9)
+      Changements : 63' Renato Steffen -> Elias Pihlström | 63' Albian Ajeti -> Kevin Behrens | 73' Behruzjon Karimov -> Dereck Moncada | 80' Hannes Delcroix -> Ezgjan Alioski | 80' Daniel Dos Santos -> Beckham Castro
+  [8] 2026-10-22 A vs Getafe (rk=25): 5-2 (MT 3-1, 2H 2-1) | xG=2.14:2.73 | BC=3:4 | Cor=2:15
+      Compo (3-5-2) : David von Ballmoos (#16), Antonios Papadopoulos (#6), Lars Lukas Mai (#17), Hannes Delcroix (#3), Mattia Zanotti (#46), Uran Bislimi (#25), Anto Grgic (#8), Daniel Dos Santos (#27), Yanis Cimignani (#21), Dereck Moncada (#30), Albian Ajeti (#9)
+      Changements : 59' Dereck Moncada -> Elias Pihlström | 59' Yanis Cimignani -> Martim Marques | 66' Albian Ajeti -> Kevin Behrens | 75' Mattia Zanotti -> Ezgjan Alioski | 75' Daniel Dos Santos -> Behruzjon Karimov
+  [9] 2026-11-05 H vs FK Kauno Žalgiris (rk=35): 3-0 (MT 3-0, 2H 0-0) | xG=1.74:0.38 | BC=2:1 | Cor=4:2
+      Compo (3-5-2) : David von Ballmoos (#16), Antonios Papadopoulos (#6), Lars Lukas Mai (#17), Martim Marques (#26), Behruzjon Karimov (#2), Yanis Cimignani (#21), Ahmed Kendouci (#14), Uran Bislimi (#25), Ezgjan Alioski (#7), Albian Ajeti (#9), Daniel Dos Santos (#27)
+      Changements : 46' Daniel Dos Santos -> Elias Pihlström | 46' Lars Lukas Mai -> Damian Kelvin | 70' Uran Bislimi -> Anto Grgic | 70' Albian Ajeti -> Kevin Behrens | 77' Yanis Cimignani -> Beckham Castro
+  [10] 2026-11-26 A vs Jablonec (rk=23): 0-2 (MT 0-0, 2H 0-2) | xG=0.76:3.31 | BC=1:4 | Cor=3:5
+      Compo (3-4-2-1) : David von Ballmoos (#16), Antonios Papadopoulos (#6), Lars Lukas Mai (#17), Joel Bichsel (#18), Behruzjon Karimov (#2), Ahmed Kendouci (#14), Uran Bislimi (#25), Ezgjan Alioski (#7), Beckham Castro (#22), Elias Pihlström (#24), Albian Ajeti (#9)
+      Changements : 63' Beckham Castro -> Renato Steffen | 63' Elias Pihlström -> Daniel Dos Santos | 80' Ahmed Kendouci -> Dereck Moncada | 80' Albian Ajeti -> Kevin Behrens | 81' Joel Bichsel -> Martim Marques
+  [11] 2026-12-10 A vs FC København (rk=15): 1-1 (MT 1-1, 2H 0-0) | xG=0.68:1.45 | BC=3:1 | Cor=3:4
+      Compo (3-5-2) : David von Ballmoos (#16), Antonios Papadopoulos (#6), Damian Kelvin (#4), Joel Bichsel (#18), Mattia Zanotti (#46), Yanis Cimignani (#21), Daniel Dos Santos (#27), Uran Bislimi (#25), Martim Marques (#26), Dereck Moncada (#30), Beckham Castro (#22)
+      Changements : 61' Beckham Castro -> Renato Steffen | 76' Dereck Moncada -> Albian Ajeti | 86' Daniel Dos Santos -> Elias Pihlström | 86' Yanis Cimignani -> Ahmed Kendouci | 86' Martim Marques -> Behruzjon Karimov
+
+## AWAY St.Truiden (5 matches)
+  [1] 2026-10-15 H vs Iberia 1999 (rk=27): 2-0 (MT 1-0, 2H 1-0) | xG=1.73:0.15 | BC=2:0 | Cor=4:0
+      Compo (4-3-3) : Leo Kokubo (#16), Robert-Jan Vanwesemael (#60), Visar Musliu (#26), Shogo Taniguchi (#5), Joedrick Pupe (#23), Ryan Merlen (#14), Abdoulaye Sissako (#8), Nelson Ishiwatari (#18), Ilias Sebaoui (#10), Samed Baždar (#9), Nathanaël Mbuku (#11)
+      Changements : 79' Samed Baždar -> Frédéric Soèllé Soèllé | 84' Nathanaël Mbuku -> Kaito Matsuzawa | 90+2' Ilias Sebaoui -> Shion Shinkawa
+  [2] 2026-10-22 A vs FC Midtjylland (rk=21): 1-0 (MT 1-0, 2H 0-0) | xG=2.39:2.77 | BC=2:3 | Cor=7:6
+      Compo (4-3-3) : Leo Kokubo (#16), Robert-Jan Vanwesemael (#60), Kota Takai (#4), Visar Musliu (#26), Joedrick Pupe (#23), Abdoulaye Sissako (#8), Ryan Merlen (#14), Nelson Ishiwatari (#18), Nathanaël Mbuku (#11), Frédéric Soèllé Soèllé (#19), Ilias Sebaoui (#10)
+      Changements : 72' Frédéric Soèllé Soèllé -> Samed Baždar | 72' Ryan Merlen -> Kaito Matsuzawa | 84' Nathanaël Mbuku -> Arbnor Muja | 84' Joedrick Pupe -> Taiga Hata | 90+4' Robert-Jan Vanwesemael -> Wolke Janssens
+  [3] 2026-11-05 H vs Brann (rk=9): 1-1 (MT 0-0, 2H 1-1) | xG=1.36:0.88 | BC=4:2 | Cor=4:7
+      Compo (4-2-3-1) : Leo Kokubo (#16), Robert-Jan Vanwesemael (#60), Shogo Taniguchi (#5), Visar Musliu (#26), Joedrick Pupe (#23), Abdoulaye Sissako (#8), Nelson Ishiwatari (#18), Nathanaël Mbuku (#11), Shion Shinkawa (#99), Ilias Sebaoui (#10), Frédéric Soèllé Soèllé (#19)
+      Changements : 59' Shion Shinkawa -> Ryan Merlen | 64' Nathanaël Mbuku -> Arbnor Muja | 77' Frédéric Soèllé Soèllé -> Samed Baždar
+  [4] 2026-11-26 A vs Hajduk Split (rk=22): 2-0 (MT 1-0, 2H 1-0) | xG=1.6:1.14 | BC=3:2 | Cor=2:6
+      Compo (4-3-3) : Leo Kokubo (#16), Taiga Hata (#3), Shogo Taniguchi (#5), Visar Musliu (#26), Joedrick Pupe (#23), Robert-Jan Vanwesemael (#60), Nelson Ishiwatari (#18), Abdoulaye Sissako (#8), Shion Shinkawa (#99), Samed Baždar (#9), Ilias Sebaoui (#10)
+      Changements : 59' Shion Shinkawa -> Kaito Matsuzawa | 68' Joedrick Pupe -> Arbnor Muja | 79' Samed Baždar -> Oumar Diouf | 79' Ilias Sebaoui -> Ryan Merlen
+  [5] 2026-12-10 H vs Ajax (rk=10): 2-0 (MT 0-0, 2H 2-0) | xG=2.03:1.45 | BC=5:4 | Cor=1:2
+      Compo (4-2-3-1) : Leo Kokubo (#16), Robert-Jan Vanwesemael (#60), Shogo Taniguchi (#5), Visar Musliu (#26), Joedrick Pupe (#23), Abdoulaye Sissako (#8), Nelson Ishiwatari (#18), Nathanaël Mbuku (#11), Shion Shinkawa (#99), Ilias Sebaoui (#10), Samed Baždar (#9)
+      Changements : 67' Shion Shinkawa -> Arbnor Muja | 67' Nathanaël Mbuku -> Kaito Matsuzawa | 78' Nelson Ishiwatari -> Ryan Merlen | 90' Samed Baždar -> Oumar Diouf | 90' Ilias Sebaoui -> Ryotaro Araki

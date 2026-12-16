@@ -1,0 +1,7995 @@
+{
+  "prefix": "11_crewe_alexandra_vs_salford_city",
+  "match_id": 5838089,
+  "home": "Crewe Alexandra",
+  "away": "Salford City",
+  "home_id": 9784,
+  "away_id": 282326,
+  "competition": "League Two",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "is_finished": false,
+  "stadium_fotmob": {
+    "name": "Mornflake Stadium",
+    "city": "Crewe, Cheshire",
+    "country": "England",
+    "lat": 53.08744555,
+    "long": -2.435799837,
+    "capacity": 10153,
+    "surface": "grass"
+  },
+  "referee_fotmob": {
+    "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+    "text": "Stephen Parkinson",
+    "countryCode": "ENG",
+    "country": "England",
+    "id": 1001073012,
+    "leagueId": 108,
+    "leagueName": "League One",
+    "stats": [
+      {
+        "type": "matches",
+        "value": 18,
+        "valueType": "total"
+      },
+      {
+        "type": "yellowCards",
+        "value": 3.56,
+        "valueType": "perMatch",
+        "average": 3.76,
+        "total": 64,
+        "averageType": "average",
+        "fillPercentage": 46.23,
+        "averagePercentage": 50
+      },
+      {
+        "type": "redCards",
+        "value": 2,
+        "valueType": "total"
+      },
+      {
+        "type": "unknown",
+        "value": 0,
+        "valueType": "total"
+      },
+      {
+        "type": "penalties",
+        "value": 3,
+        "valueType": "total"
+      },
+      {
+        "type": "fouls",
+        "value": 25.56,
+        "valueType": "perMatch",
+        "average": 23.23,
+        "total": 460,
+        "averageType": "above",
+        "fillPercentage": 72.27,
+        "averagePercentage": 50
+      }
+    ]
+  },
+  "lineup_fotmob": {
+    "homeTeam": {
+      "coach": "Lee Bell",
+      "formation": "4-2-3-1",
+      "starters": [
+        "Ian Lawlor",
+        "Lewis Billington",
+        "Luke Offord",
+        "Josh Stephenson",
+        "Reece Hutchinson",
+        "Joe White",
+        "Matús Holícek",
+        "Charlie McNeill",
+        "Owen Lunt",
+        "Jordan Gibson",
+        "Adrien Thibaut"
+      ],
+      "subs": [
+        "Tom Booth",
+        "Joel Tabiner",
+        "Jack Lankester",
+        "Kyle Ure",
+        "James Jones",
+        "Josh March",
+        "Calum Agius"
+      ],
+      "unavailable": []
+    },
+    "awayTeam": {
+      "coach": "Peter Cklamovski",
+      "formation": "5-3-2",
+      "starters": [
+        "Will Norris",
+        "Will Aimson",
+        "Dan Scarr",
+        "Taylor Allen",
+        "Nathan Asiimwe",
+        "Abraham Odoh",
+        "Brendan Sarpong-Wiredu",
+        "Kelly N'Mai",
+        "Joe Powell",
+        "Kallum Cesay",
+        "Macaulay Langstaff"
+      ],
+      "subs": [
+        "Lee Burge",
+        "Luke Garbutt",
+        "Adebola Oluwo",
+        "Kyrell Malcolm",
+        "Jorge Grant",
+        "Matt Butcher",
+        "Daniel Udoh"
+      ],
+      "unavailable": []
+    }
+  },
+  "geo_wiki": {
+    "display_name": "Crewe Alexandra FC, Gresty Road, Crewe, Cheshire East, England, CW2 6DY, United Kingdom",
+    "city": "Crewe",
+    "country": "United Kingdom",
+    "country_code": "gb",
+    "lat": 53.0875,
+    "lon": -2.43583333
+  },
+  "weather": {
+    "time_utc": "2026-12-17T20:00",
+    "temp_c": 8.9,
+    "precip_mm": 0.8,
+    "wind_kmh": 36.7,
+    "gusts_kmh": 65.9
+  },
+  "fh_profile": {
+    "home_h1_mult": 0.962,
+    "away_h1_mult": 0.987,
+    "zero_lock_mult": 0.76,
+    "home_regime": "Sprinter d'entame (1'-30')",
+    "away_regime": "Sprinter d'entame (1'-30')"
+  },
+  "home_records": [
+    {
+      "match_id": "5837865",
+      "utc_time": "2026-08-15T14:00:00.000Z",
+      "is_home": false,
+      "opponent": "Crawley Town",
+      "gf": 1,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 11,
+      "corners_against": 4,
+      "yellow_for": 4,
+      "red_for": 1,
+      "red_against": 2,
+      "fouls_for": 18,
+      "fouls_against": 6,
+      "big_chances_for": 4,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.22,
+      "h1_xg_against": 0.47,
+      "h2_xg_for": 1.98,
+      "h2_xg_against": 0.45,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 3,
+      "h2_bc_against": 1,
+      "h1_shots_for": 3,
+      "h1_shots_against": 5,
+      "h2_shots_for": 15,
+      "h2_shots_against": 4,
+      "h1_sot_for": 1,
+      "h1_sot_against": 2,
+      "h2_sot_for": 4,
+      "h2_sot_against": 2,
+      "h1_cor_for": 3,
+      "h1_cor_against": 2,
+      "h2_cor_for": 8,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 57,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-4-2",
+      "starters": [
+        "Tom Booth (#1)",
+        "Lewis Billington (#2)",
+        "Luke Offord (#6)",
+        "Mickey Demetriou (#5)",
+        "Reece Hutchinson (#3)",
+        "Calum Agius (#20)",
+        "Matús Holícek (#17)",
+        "Joe White (#10)",
+        "Jordan Gibson (#14)",
+        "Josh March (#9)",
+        "Jack Lankester (#7)"
+      ],
+      "substitutions": [
+        {
+          "minute": "57'",
+          "out": "Joe White",
+          "in": "Joel Tabiner",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Jordan Gibson",
+          "in": "Charlie McNeill",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Vito Mannone (#1)",
+        "Kellan Gordon (#2)",
+        "Priestley Farquharson (#6)",
+        "Charlie Barker (#5)",
+        "Ade Adeyemo (#22)",
+        "Jude Arthurs (#20)",
+        "Klaudio Krasniqi (#25)",
+        "Malcolm Ebiowei (#7)",
+        "Louie Watson (#8)",
+        "Stephen Duke-McKenna (#10)",
+        "Gianmarco Di Biase (#14)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "Vito Mannone",
+          "in": "Nicholas Michalski",
+          "injury": true
+        },
+        {
+          "minute": "55'",
+          "out": "Gianmarco Di Biase",
+          "in": "Jonny Russell",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Klaudio Krasniqi",
+          "in": "Pemi Aderoju",
+          "injury": false
+        },
+        {
+          "minute": "73'",
+          "out": "Ade Adeyemo",
+          "in": "Akinwale Joseph Odimayo",
+          "injury": false
+        },
+        {
+          "minute": "73'",
+          "out": "Stephen Duke-McKenna",
+          "in": "Osman Kamara",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5837873",
+      "utc_time": "2026-08-22T14:00:00.000Z",
+      "is_home": true,
+      "opponent": "Northampton Town",
+      "gf": 1,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 7,
+      "corners_against": 6,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 14,
+      "fouls_against": 12,
+      "big_chances_for": 1,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.12,
+      "h1_xg_against": 0.32,
+      "h2_xg_for": 0.37,
+      "h2_xg_against": 0.46,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 2,
+      "h1_shots_against": 5,
+      "h2_shots_for": 4,
+      "h2_shots_against": 10,
+      "h1_sot_for": 1,
+      "h1_sot_against": 2,
+      "h2_sot_for": 2,
+      "h2_sot_against": 4,
+      "h1_cor_for": 3,
+      "h1_cor_against": 0,
+      "h2_cor_for": 4,
+      "h2_cor_against": 6,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 75,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Tom Booth (#1)",
+        "Lewis Billington (#2)",
+        "Luke Offord (#6)",
+        "Josh Stephenson (#12)",
+        "Reece Hutchinson (#3)",
+        "Matús Holícek (#17)",
+        "Joel Tabiner (#11)",
+        "Jack Lankester (#7)",
+        "Calum Agius (#20)",
+        "Jordan Gibson (#14)",
+        "Josh March (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "75'",
+          "out": "Jack Lankester",
+          "in": "Charlie McNeill",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Joel Tabiner",
+          "in": "Kyle Ure",
+          "injury": false
+        },
+        {
+          "minute": "90'",
+          "out": "Jordan Gibson",
+          "in": "Adrien Thibaut",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Zachary Jeacock (#1)",
+        "Janoi Donacien (#44)",
+        "Elliott Moore (#6)",
+        "John Guthrie (#5)",
+        "James Maxwell (#3)",
+        "Harvey Saunders (#32)",
+        "Lee Evans (#8)",
+        "Tyrese Fornah (#14)",
+        "Logan Briggs (#20)",
+        "Connor Lemonheigh-Evans (#24)",
+        "Matthew Warhurst (#9)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "66'",
+          "out": "Logan Briggs",
+          "in": "Joe O'Brien Whitmarsh",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Harvey Saunders",
+          "in": "Elliott List",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Matthew Warhurst",
+          "in": "Sam Hoskins",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5837890",
+      "utc_time": "2026-08-29T11:30:00.000Z",
+      "is_home": false,
+      "opponent": "Port Vale",
+      "gf": 0,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 1,
+      "corners_against": 3,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 16,
+      "fouls_against": 15,
+      "big_chances_for": 0,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.2,
+      "h1_xg_against": 0.7,
+      "h2_xg_for": 0.98,
+      "h2_xg_against": 0.37,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 0,
+      "h2_bc_against": 0,
+      "h1_shots_for": 4,
+      "h1_shots_against": 6,
+      "h2_shots_for": 10,
+      "h2_shots_against": 5,
+      "h1_sot_for": 1,
+      "h1_sot_against": 2,
+      "h2_sot_for": 2,
+      "h2_sot_against": 2,
+      "h1_cor_for": 1,
+      "h1_cor_against": 1,
+      "h2_cor_for": 0,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 78,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Tom Booth (#1)",
+        "Lewis Billington (#2)",
+        "Josh Stephenson (#12)",
+        "Mickey Demetriou (#5)",
+        "Reece Hutchinson (#3)",
+        "Luke Offord (#6)",
+        "Matús Holícek (#17)",
+        "Joel Tabiner (#11)",
+        "Jack Lankester (#7)",
+        "Jordan Gibson (#14)",
+        "Josh March (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "78'",
+          "out": "Jordan Gibson",
+          "in": "Calum Agius",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Jack Lankester",
+          "in": "Joe White",
+          "injury": false
+        },
+        {
+          "minute": "87'",
+          "out": "Josh March",
+          "in": "Charlie McNeill",
+          "injury": false
+        },
+        {
+          "minute": "87'",
+          "out": "Joel Tabiner",
+          "in": "Adrien Thibaut",
+          "injury": false
+        },
+        {
+          "minute": "90+4'",
+          "out": "Mickey Demetriou",
+          "in": "Conor Thomas",
+          "injury": true
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Jackson Smith (#1)",
+        "Jordan Gabriel (#6)",
+        "Cameron Humphreys (#25)",
+        "Connor Hall (#5)",
+        "Liam Gordon (#15)",
+        "Rhys Walters (#38)",
+        "Kyle Dempsey (#10)",
+        "Onel Hernández (#11)",
+        "Ben Garrity (#8)",
+        "Ben Waine (#19)",
+        "Oliver Lynch (#14)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "63'",
+          "out": "Ben Garrity",
+          "in": "Ryan Croasdale",
+          "injury": false
+        },
+        {
+          "minute": "69'",
+          "out": "Ben Waine",
+          "in": "Tyreece Simpson",
+          "injury": false
+        },
+        {
+          "minute": "70'",
+          "out": "Oliver Lynch",
+          "in": "Jaheim Headley",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Rhys Walters",
+          "in": "Matthew Craig",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5837899",
+      "utc_time": "2026-09-01T18:45:00.000Z",
+      "is_home": true,
+      "opponent": "Walsall",
+      "gf": 2,
+      "ga": 2,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 2,
+      "h2_ga": 1,
+      "corners_for": 9,
+      "corners_against": 4,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 14,
+      "big_chances_for": 3,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.39,
+      "h1_xg_against": 1.16,
+      "h2_xg_for": 1.1,
+      "h2_xg_against": 0.66,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 2,
+      "h2_bc_against": 1,
+      "h1_shots_for": 6,
+      "h1_shots_against": 7,
+      "h2_shots_for": 14,
+      "h2_shots_against": 7,
+      "h1_sot_for": 1,
+      "h1_sot_against": 2,
+      "h2_sot_for": 4,
+      "h2_sot_against": 2,
+      "h1_cor_for": 3,
+      "h1_cor_against": 3,
+      "h2_cor_for": 6,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          5,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          8,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 58,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-4-2",
+      "starters": [
+        "Tom Booth (#1)",
+        "Lewis Billington (#2)",
+        "Luke Offord (#6)",
+        "Josh Stephenson (#12)",
+        "Reece Hutchinson (#3)",
+        "Joel Tabiner (#11)",
+        "Matús Holícek (#17)",
+        "Joe White (#10)",
+        "Calum Agius (#20)",
+        "Charlie McNeill (#23)",
+        "Josh March (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "58'",
+          "out": "Charlie McNeill",
+          "in": "Jordan Gibson",
+          "injury": false
+        },
+        {
+          "minute": "58'",
+          "out": "Joel Tabiner",
+          "in": "Jack Lankester",
+          "injury": false
+        },
+        {
+          "minute": "72'",
+          "out": "Lewis Billington",
+          "in": "Mickey Demetriou",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Josh March",
+          "in": "Adrien Thibaut",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Jed Ward (#1)",
+        "Elicha Ahui (#22)",
+        "Declan Skura (#25)",
+        "James Connolly (#4)",
+        "Mason Hancock (#3)",
+        "Charlie Crew (#8)",
+        "Sven Sprangler (#6)",
+        "Lewis Simper (#10)",
+        "Andrew Dallas (#9)",
+        "Reece Smith (#11)",
+        "Aaron Pressley (#19)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "Declan Skura",
+          "in": "Harrison Burke",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Andrew Dallas",
+          "in": "Tai Sodje",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Charlie Crew",
+          "in": "Isaac Moore",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Reece Smith",
+          "in": "Albert Adomah",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5837911",
+      "utc_time": "2026-09-05T14:00:00.000Z",
+      "is_home": true,
+      "opponent": "York City",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 5,
+      "corners_against": 9,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 12,
+      "fouls_against": 10,
+      "big_chances_for": 0,
+      "big_chances_against": 6,
+      "h1_xg_for": 0.62,
+      "h1_xg_against": 1.52,
+      "h2_xg_for": 0.52,
+      "h2_xg_against": 0.99,
+      "h1_bc_for": 0,
+      "h1_bc_against": 3,
+      "h2_bc_for": 0,
+      "h2_bc_against": 3,
+      "h1_shots_for": 10,
+      "h1_shots_against": 12,
+      "h2_shots_for": 7,
+      "h2_shots_against": 15,
+      "h1_sot_for": 5,
+      "h1_sot_against": 1,
+      "h2_sot_for": 1,
+      "h2_sot_against": 5,
+      "h1_cor_for": 1,
+      "h1_cor_against": 3,
+      "h2_cor_for": 4,
+      "h2_cor_against": 6,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 62,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "3-4-3",
+      "starters": [
+        "Tom Booth (#1)",
+        "Lewis Billington (#2)",
+        "Luke Offord (#6)",
+        "Josh Stephenson (#12)",
+        "Calum Agius (#20)",
+        "Matús Holícek (#17)",
+        "Joe White (#10)",
+        "Reece Hutchinson (#3)",
+        "Charlie McNeill (#23)",
+        "Josh March (#9)",
+        "Jack Lankester (#7)"
+      ],
+      "substitutions": [
+        {
+          "minute": "62'",
+          "out": "Matús Holícek",
+          "in": "Adrien Thibaut",
+          "injury": true
+        },
+        {
+          "minute": "62'",
+          "out": "Charlie McNeill",
+          "in": "Joel Tabiner",
+          "injury": false
+        },
+        {
+          "minute": "62'",
+          "out": "Jack Lankester",
+          "in": "Jordan Gibson",
+          "injury": false
+        },
+        {
+          "minute": "62'",
+          "out": "Reece Hutchinson",
+          "in": "Mickey Demetriou",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Joe White",
+          "in": "Kyle Ure",
+          "injury": false
+        }
+      ],
+      "opp_formation": "3-4-2-1",
+      "opp_starters": [
+        "Alfie McNally (#1)",
+        "Ryan Fallowfield (#2)",
+        "Morgan Williams (#24)",
+        "Mark Kitching (#3)",
+        "Joe Felix (#23)",
+        "Alex Hunt (#8)",
+        "Oliver Banks (#28)",
+        "Harry Boyes (#12)",
+        "Joe Grey (#7)",
+        "Alex Newby (#30)",
+        "Ollie Pearce (#10)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "Joe Felix",
+          "in": "Jeff King",
+          "injury": false
+        },
+        {
+          "minute": "56'",
+          "out": "Joe Grey",
+          "in": "Jovan Malcolm",
+          "injury": false
+        },
+        {
+          "minute": "74'",
+          "out": "Alex Hunt",
+          "in": "Arthur Read",
+          "injury": false
+        },
+        {
+          "minute": "85'",
+          "out": "Ollie Pearce",
+          "in": "Craig Hewitt",
+          "injury": false
+        },
+        {
+          "minute": "85'",
+          "out": "Alex Newby",
+          "in": "Zech Medley",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5837920",
+      "utc_time": "2026-09-12T14:00:00.000Z",
+      "is_home": false,
+      "opponent": "Colchester United",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 3,
+      "corners_against": 1,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 17,
+      "fouls_against": 12,
+      "big_chances_for": 2,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.14,
+      "h1_xg_against": 0.18,
+      "h2_xg_for": 0.5,
+      "h2_xg_against": 1.12,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 5,
+      "h1_shots_against": 3,
+      "h2_shots_for": 4,
+      "h2_shots_against": 13,
+      "h1_sot_for": 0,
+      "h1_sot_against": 1,
+      "h2_sot_for": 1,
+      "h2_sot_against": 4,
+      "h1_cor_for": 0,
+      "h1_cor_against": 0,
+      "h2_cor_for": 3,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 54,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Tom Booth (#1)",
+        "Calum Agius (#20)",
+        "Luke Offord (#6)",
+        "Josh Stephenson (#12)",
+        "Lewis Billington (#2)",
+        "Matús Holícek (#17)",
+        "Joe White (#10)",
+        "Joel Tabiner (#11)",
+        "Jack Lankester (#7)",
+        "Jordan Gibson (#14)",
+        "Josh March (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "54'",
+          "out": "Jordan Gibson",
+          "in": "Adrien Thibaut",
+          "injury": false
+        },
+        {
+          "minute": "69'",
+          "out": "Calum Agius",
+          "in": "Charlie McNeill",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Joel Tabiner",
+          "in": "Kyle Ure",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Thimothée Lo-Tutala (#22)",
+        "Rob Hunt (#2)",
+        "Jack Tucker (#5)",
+        "Sean Raggett (#20)",
+        "Ellis Iandolo (#3)",
+        "Moses Sesay (#12)",
+        "Jay Williams (#26)",
+        "Oscar Thorn (#27)",
+        "Jack Payne (#10)",
+        "Harry Anderson (#7)",
+        "Kylian Kouassi (#14)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "69'",
+          "out": "Jay Williams",
+          "in": "Paul Digby",
+          "injury": false
+        },
+        {
+          "minute": "72'",
+          "out": "Kylian Kouassi",
+          "in": "Bradley Ihionvien",
+          "injury": false
+        },
+        {
+          "minute": "73'",
+          "out": "Oscar Thorn",
+          "in": "Jaden Williams",
+          "injury": false
+        },
+        {
+          "minute": "87'",
+          "out": "Moses Sesay",
+          "in": "Frankie Terry",
+          "injury": true
+        },
+        {
+          "minute": "87'",
+          "out": "Jack Payne",
+          "in": "Kane Vincent-Young",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5837935",
+      "utc_time": "2026-09-19T14:00:00.000Z",
+      "is_home": true,
+      "opponent": "Shrewsbury Town",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 6,
+      "corners_against": 9,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 9,
+      "fouls_against": 13,
+      "big_chances_for": 2,
+      "big_chances_against": 3,
+      "h1_xg_for": 0.47,
+      "h1_xg_against": 1.29,
+      "h2_xg_for": 0.48,
+      "h2_xg_against": 0.96,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 2,
+      "h1_shots_for": 4,
+      "h1_shots_against": 7,
+      "h2_shots_for": 6,
+      "h2_shots_against": 14,
+      "h1_sot_for": 2,
+      "h1_sot_against": 2,
+      "h2_sot_for": 2,
+      "h2_sot_against": 4,
+      "h1_cor_for": 3,
+      "h1_cor_against": 6,
+      "h2_cor_for": 3,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 59,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Tom Booth (#1)",
+        "Lewis Billington (#2)",
+        "Luke Offord (#6)",
+        "Mickey Demetriou (#5)",
+        "Josh Stephenson (#12)",
+        "Matús Holícek (#17)",
+        "Joe White (#10)",
+        "Jack Lankester (#7)",
+        "Joel Tabiner (#11)",
+        "Jordan Gibson (#14)",
+        "Josh March (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "59'",
+          "out": "Joe White",
+          "in": "Owen Lunt",
+          "injury": false
+        },
+        {
+          "minute": "66'",
+          "out": "Jack Lankester",
+          "in": "Charlie McNeill",
+          "injury": false
+        },
+        {
+          "minute": "66'",
+          "out": "Jordan Gibson",
+          "in": "Adrien Thibaut",
+          "injury": false
+        },
+        {
+          "minute": "86'",
+          "out": "Joel Tabiner",
+          "in": "Calum Agius",
+          "injury": false
+        }
+      ],
+      "opp_formation": "3-4-1-2",
+      "opp_starters": [
+        "Will Brook (#1)",
+        "Sam Stubbs (#6)",
+        "William Boyle (#5)",
+        "Lee Isaac (#23)",
+        "Luca Hoole (#2)",
+        "Tom Sang (#10)",
+        "Will Gray (#21)",
+        "Kevin Berkoe (#11)",
+        "Isaac Fletcher (#8)",
+        "George Lloyd (#9)",
+        "Kian McMahon-Brown (#18)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "52'",
+          "out": "Lee Isaac",
+          "in": "Arkell Jude-Boyd",
+          "injury": false
+        },
+        {
+          "minute": "70'",
+          "out": "Will Gray",
+          "in": "Michael Golding",
+          "injury": true
+        },
+        {
+          "minute": "81'",
+          "out": "Isaac Fletcher",
+          "in": "Joseph Gbodé",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5837950",
+      "utc_time": "2026-09-26T14:00:00.000Z",
+      "is_home": false,
+      "opponent": "Rotherham United",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 2,
+      "corners_against": 3,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 17,
+      "big_chances_for": 0,
+      "big_chances_against": 0,
+      "h1_xg_for": 0.06,
+      "h1_xg_against": 0.45,
+      "h2_xg_for": 0.29,
+      "h2_xg_against": 0.2,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 0,
+      "h1_shots_for": 2,
+      "h1_shots_against": 5,
+      "h2_shots_for": 3,
+      "h2_shots_against": 7,
+      "h1_sot_for": 0,
+      "h1_sot_against": 2,
+      "h2_sot_for": 0,
+      "h2_sot_against": 2,
+      "h1_cor_for": 2,
+      "h1_cor_against": 0,
+      "h2_cor_for": 0,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 67,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Tom Booth (#1)",
+        "Lewis Billington (#2)",
+        "Luke Offord (#6)",
+        "Josh Stephenson (#12)",
+        "Kyle Ure (#4)",
+        "Matús Holícek (#17)",
+        "Joe White (#10)",
+        "Josh March (#9)",
+        "Joel Tabiner (#11)",
+        "Jordan Gibson (#14)",
+        "Adrien Thibaut (#29)"
+      ],
+      "substitutions": [
+        {
+          "minute": "67'",
+          "out": "Matús Holícek",
+          "in": "Owen Lunt",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Jordan Gibson",
+          "in": "Jack Lankester",
+          "injury": false
+        },
+        {
+          "minute": "73'",
+          "out": "Adrien Thibaut",
+          "in": "Charlie McNeill",
+          "injury": false
+        },
+        {
+          "minute": "73'",
+          "out": "Joe White",
+          "in": "Conor Thomas",
+          "injury": false
+        },
+        {
+          "minute": "84'",
+          "out": "Joel Tabiner",
+          "in": "Luca Moore",
+          "injury": false
+        }
+      ],
+      "opp_formation": "3-1-4-2",
+      "opp_starters": [
+        "Julian Eyestone (#13)",
+        "Denzel Hall (#12)",
+        "Dominic Iorfa (#27)",
+        "Sonny Aljofree (#14)",
+        "Ossama Ashley (#6)",
+        "Aaron Nemane (#23)",
+        "Kian Spence (#8)",
+        "Josh Austerfield (#4)",
+        "Jili Buyabu (#24)",
+        "Tom Bradshaw (#9)",
+        "Paul Mullin (#10)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "57'",
+          "out": "Tom Bradshaw",
+          "in": "Joe Rafferty",
+          "injury": false
+        },
+        {
+          "minute": "58'",
+          "out": "Kian Spence",
+          "in": "Jayce Fitzgerald",
+          "injury": false
+        },
+        {
+          "minute": "58'",
+          "out": "Aaron Nemane",
+          "in": "Marvin Kaleta",
+          "injury": false
+        },
+        {
+          "minute": "90+1'",
+          "out": "Ossama Ashley",
+          "in": "Hamish Douglas",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5837959",
+      "utc_time": "2026-10-03T14:00:00.000Z",
+      "is_home": true,
+      "opponent": "Bristol Rovers",
+      "gf": 3,
+      "ga": 1,
+      "h1_gf": 2,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 1,
+      "corners_for": 3,
+      "corners_against": 5,
+      "yellow_for": 4,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 23,
+      "big_chances_for": 2,
+      "big_chances_against": 1,
+      "h1_xg_for": 1.17,
+      "h1_xg_against": 0.24,
+      "h2_xg_for": 0.43,
+      "h2_xg_against": 0.55,
+      "h1_bc_for": 1,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 7,
+      "h1_shots_against": 6,
+      "h2_shots_for": 2,
+      "h2_shots_against": 9,
+      "h1_sot_for": 3,
+      "h1_sot_against": 0,
+      "h2_sot_for": 1,
+      "h2_sot_against": 4,
+      "h1_cor_for": 3,
+      "h1_cor_against": 1,
+      "h2_cor_for": 0,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 50,
+      "halftime_subs": 0,
+      "bench_gf": 1,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Tom Booth (#1)",
+        "Lewis Billington (#2)",
+        "Luke Offord (#6)",
+        "Josh Stephenson (#12)",
+        "Kyle Ure (#4)",
+        "Owen Lunt (#19)",
+        "Joe White (#10)",
+        "Jack Lankester (#7)",
+        "Joel Tabiner (#11)",
+        "Josh March (#9)",
+        "Adrien Thibaut (#29)"
+      ],
+      "substitutions": [
+        {
+          "minute": "50'",
+          "out": "Joel Tabiner",
+          "in": "Jordan Gibson",
+          "injury": false
+        },
+        {
+          "minute": "62'",
+          "out": "Jack Lankester",
+          "in": "Conor Thomas",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Adrien Thibaut",
+          "in": "Charlie McNeill",
+          "injury": false
+        }
+      ],
+      "opp_formation": "3-4-1-2",
+      "opp_starters": [
+        "Brad Young (#1)",
+        "Kofi Balmer (#4)",
+        "Alfie Kilgour (#5)",
+        "Ciarán Kelly (#17)",
+        "Tom James (#2)",
+        "Richard Smallwood (#21)",
+        "Clinton Mola (#6)",
+        "Jack Sparkes (#3)",
+        "Reiss-Alexander Russell-Denny (#8)",
+        "Bobby Kamwa (#10)",
+        "Ellis Harrison (#19)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "Richard Smallwood",
+          "in": "Keenan Gough",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "Alfie Kilgour",
+          "in": "Philip Sanyaolu",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "Jack Sparkes",
+          "in": "Ben Purrington",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "Reiss-Alexander Russell-Denny",
+          "in": "Shaqai Forde",
+          "injury": false
+        },
+        {
+          "minute": "74'",
+          "out": "Ellis Harrison",
+          "in": "Joe Quigley",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5837976",
+      "utc_time": "2026-10-10T11:30:00.000Z",
+      "is_home": false,
+      "opponent": "Swindon Town",
+      "gf": 1,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 2,
+      "corners_against": 6,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 8,
+      "fouls_against": 9,
+      "big_chances_for": 3,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.29,
+      "h1_xg_against": 0.27,
+      "h2_xg_for": 1.32,
+      "h2_xg_against": 0.36,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 3,
+      "h2_bc_against": 1,
+      "h1_shots_for": 4,
+      "h1_shots_against": 4,
+      "h2_shots_for": 8,
+      "h2_shots_against": 7,
+      "h1_sot_for": 0,
+      "h1_sot_against": 0,
+      "h2_sot_for": 4,
+      "h2_sot_against": 1,
+      "h1_cor_for": 2,
+      "h1_cor_against": 1,
+      "h2_cor_for": 0,
+      "h2_cor_against": 5,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 59,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Tom Booth (#1)",
+        "Lewis Billington (#2)",
+        "Luke Offord (#6)",
+        "Josh Stephenson (#12)",
+        "Kyle Ure (#4)",
+        "Owen Lunt (#19)",
+        "Joe White (#10)",
+        "Jordan Gibson (#14)",
+        "Joel Tabiner (#11)",
+        "Josh March (#9)",
+        "Adrien Thibaut (#29)"
+      ],
+      "substitutions": [
+        {
+          "minute": "59'",
+          "out": "Joe White",
+          "in": "Matús Holícek",
+          "injury": false
+        },
+        {
+          "minute": "59'",
+          "out": "Joel Tabiner",
+          "in": "Conor Thomas",
+          "injury": false
+        },
+        {
+          "minute": "59'",
+          "out": "Adrien Thibaut",
+          "in": "Calum Agius",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Jordan Gibson",
+          "in": "Charlie McNeill",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-3-3",
+      "opp_starters": [
+        "Connor Ripley (#1)",
+        "Mitchell Clark (#2)",
+        "Stephan Negru (#5)",
+        "Sam Inwood (#16)",
+        "Dan Butler (#26)",
+        "Anthony Munda (#27)",
+        "Jack Thomson (#25)",
+        "Ollie Clarke (#8)",
+        "Tom Nichols (#7)",
+        "Aaron Drinan (#23)",
+        "Antwoine Hackford (#29)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "63'",
+          "out": "Tom Nichols",
+          "in": "Joe Snowdon",
+          "injury": false
+        },
+        {
+          "minute": "64'",
+          "out": "Antwoine Hackford",
+          "in": "Louis Millard",
+          "injury": false
+        },
+        {
+          "minute": "64'",
+          "out": "Anthony Munda",
+          "in": "Matthew Virtue",
+          "injury": false
+        },
+        {
+          "minute": "73'",
+          "out": "Ollie Clarke",
+          "in": "Daniel Butterworth",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5837981",
+      "utc_time": "2026-10-17T14:00:00.000Z",
+      "is_home": true,
+      "opponent": "Rochdale",
+      "gf": 3,
+      "ga": 2,
+      "h1_gf": 2,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 2,
+      "corners_for": 1,
+      "corners_against": 7,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 7,
+      "fouls_against": 7,
+      "big_chances_for": 3,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.84,
+      "h1_xg_against": 0.2,
+      "h2_xg_for": 0.85,
+      "h2_xg_against": 0.55,
+      "h1_bc_for": 2,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 7,
+      "h1_shots_against": 7,
+      "h2_shots_for": 3,
+      "h2_shots_against": 6,
+      "h1_sot_for": 3,
+      "h1_sot_against": 0,
+      "h2_sot_for": 1,
+      "h2_sot_against": 3,
+      "h1_cor_for": 1,
+      "h1_cor_against": 5,
+      "h2_cor_for": 0,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Tom Booth (#1)",
+        "Lewis Billington (#2)",
+        "Luke Offord (#6)",
+        "Josh Stephenson (#12)",
+        "Kyle Ure (#4)",
+        "Owen Lunt (#19)",
+        "Joe White (#10)",
+        "Joel Tabiner (#11)",
+        "Matús Holícek (#17)",
+        "Jordan Gibson (#14)",
+        "Josh March (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Matús Holícek",
+          "in": "Conor Thomas",
+          "injury": false
+        },
+        {
+          "minute": "60'",
+          "out": "Joe White",
+          "in": "Calum Agius",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Jordan Gibson",
+          "in": "Stan Dancey",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Kyle Ure",
+          "in": "Reece Hutchinson",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Joel Tabiner",
+          "in": "Adrien Thibaut",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Sam Waller (#20)",
+        "Olutobi Adebayo-Rowling (#13)",
+        "Aden Flint (#44)",
+        "Kaiden Wilson (#3)",
+        "Charlie Tasker (#2)",
+        "Harvey Gilmour (#8)",
+        "Babajide Adeeko (#17)",
+        "Cian Hayes (#7)",
+        "Kane Taylor (#21)",
+        "Glenn Middleton (#45)",
+        "Dajaune Brown (#39)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "63'",
+          "out": "Dajaune Brown",
+          "in": "Emmanuel Dieseruvwe",
+          "injury": false
+        },
+        {
+          "minute": "63'",
+          "out": "Cian Hayes",
+          "in": "Edward Francis",
+          "injury": false
+        },
+        {
+          "minute": "63'",
+          "out": "Charlie Tasker",
+          "in": "Sam Beckwith",
+          "injury": false
+        },
+        {
+          "minute": "79'",
+          "out": "Babajide Adeeko",
+          "in": "Zain Silcott-Duberry",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5837996",
+      "utc_time": "2026-10-20T18:45:00.000Z",
+      "is_home": false,
+      "opponent": "Exeter City",
+      "gf": 0,
+      "ga": 2,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": 6,
+      "corners_against": 3,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 11,
+      "big_chances_for": 0,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.21,
+      "h1_xg_against": 1.01,
+      "h2_xg_for": 0.72,
+      "h2_xg_against": 0.82,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 0,
+      "h2_bc_against": 1,
+      "h1_shots_for": 5,
+      "h1_shots_against": 8,
+      "h2_shots_for": 10,
+      "h2_shots_against": 7,
+      "h1_sot_for": 0,
+      "h1_sot_against": 3,
+      "h2_sot_for": 4,
+      "h2_sot_against": 2,
+      "h1_cor_for": 2,
+      "h1_cor_against": 0,
+      "h2_cor_for": 4,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          4,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 2,
+      "bench_gf": 0,
+      "bench_ga": 1,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Tom Booth (#1)",
+        "Lewis Billington (#2)",
+        "Luke Offord (#6)",
+        "Josh Stephenson (#12)",
+        "Kyle Ure (#4)",
+        "Owen Lunt (#19)",
+        "Joe White (#10)",
+        "Joel Tabiner (#11)",
+        "Matús Holícek (#17)",
+        "Jordan Gibson (#14)",
+        "Josh March (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Kyle Ure",
+          "in": "Reece Hutchinson",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "Joe White",
+          "in": "Charlie McNeill",
+          "injury": false
+        },
+        {
+          "minute": "79'",
+          "out": "Jordan Gibson",
+          "in": "Adrien Thibaut",
+          "injury": false
+        },
+        {
+          "minute": "86'",
+          "out": "Owen Lunt",
+          "in": "Calum Agius",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Jack Bycroft (#1)",
+        "Lakyle Samuel (#2)",
+        "Jack Taylor (#6)",
+        "Jack Fitzwater (#5)",
+        "Luca Woodhouse (#3)",
+        "Jake Doyle-Hayes (#31)",
+        "Charlie Cummins (#16)",
+        "George Birch (#20)",
+        "Taylor Perry (#8)",
+        "Anthony Scully (#25)",
+        "Sonny Cox (#19)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "Jake Doyle-Hayes",
+          "in": "Reece Cole",
+          "injury": false
+        },
+        {
+          "minute": "58'",
+          "out": "Taylor Perry",
+          "in": "Harry Kite",
+          "injury": false
+        },
+        {
+          "minute": "66'",
+          "out": "Anthony Scully",
+          "in": "Josh Gordon",
+          "injury": false
+        },
+        {
+          "minute": "79'",
+          "out": "Sonny Cox",
+          "in": "Vincent Harper",
+          "injury": false
+        },
+        {
+          "minute": "79'",
+          "out": "George Birch",
+          "in": "Ethan Sutherland",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5838006",
+      "utc_time": "2026-10-24T14:00:00.000Z",
+      "is_home": false,
+      "opponent": "Chesterfield",
+      "gf": 1,
+      "ga": 5,
+      "h1_gf": 0,
+      "h1_ga": 5,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 4,
+      "corners_against": 2,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 10,
+      "fouls_against": 7,
+      "big_chances_for": 1,
+      "big_chances_against": 3,
+      "h1_xg_for": 0.0,
+      "h1_xg_against": 1.56,
+      "h2_xg_for": 0.67,
+      "h2_xg_against": 0.42,
+      "h1_bc_for": 0,
+      "h1_bc_against": 3,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 0,
+      "h1_shots_against": 8,
+      "h2_shots_for": 3,
+      "h2_shots_against": 7,
+      "h1_sot_for": 0,
+      "h1_sot_against": 4,
+      "h2_sot_for": 2,
+      "h2_sot_against": 1,
+      "h1_cor_for": 3,
+      "h1_cor_against": 2,
+      "h2_cor_for": 1,
+      "h2_cor_against": 0,
+      "goals_15m": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 2,
+      "bench_gf": 1,
+      "bench_ga": 0,
+      "formation": "5-4-1",
+      "starters": [
+        "Tom Booth (#1)",
+        "Lewis Billington (#2)",
+        "Luke Offord (#6)",
+        "Josh Stephenson (#12)",
+        "Calum Agius (#20)",
+        "Reece Hutchinson (#3)",
+        "Joel Tabiner (#11)",
+        "Matús Holícek (#17)",
+        "Conor Thomas (#8)",
+        "Jordan Gibson (#14)",
+        "Josh March (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Joel Tabiner",
+          "in": "Charlie McNeill",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "Conor Thomas",
+          "in": "Owen Lunt",
+          "injury": false
+        },
+        {
+          "minute": "63'",
+          "out": "Josh March",
+          "in": "Adrien Thibaut",
+          "injury": false
+        },
+        {
+          "minute": "63'",
+          "out": "Reece Hutchinson",
+          "in": "Kyle Ure",
+          "injury": false
+        },
+        {
+          "minute": "74'",
+          "out": "Matús Holícek",
+          "in": "Joe White",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Zachary Hemming (#1)",
+        "Remeao Hutton (#33)",
+        "Alfie Pond (#15)",
+        "Jack Simpson (#6)",
+        "Tom Pearce (#46)",
+        "Tom Naylor (#4)",
+        "George McEachran (#20)",
+        "Liam Mandeville (#7)",
+        "Louie Marsh (#18)",
+        "Josh Koroma (#37)",
+        "Fraser Bryden (#9)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "5'",
+          "out": "Josh Koroma",
+          "in": "Dilan Markanday",
+          "injury": true
+        },
+        {
+          "minute": "60'",
+          "out": "Tom Pearce",
+          "in": "Lewis Gordon",
+          "injury": false
+        },
+        {
+          "minute": "60'",
+          "out": "Fraser Bryden",
+          "in": "Lee Bonis",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Louie Marsh",
+          "in": "Kiano Dyer",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Tom Naylor",
+          "in": "Rafiq Lamptey",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5838017",
+      "utc_time": "2026-10-31T15:00:00.000Z",
+      "is_home": true,
+      "opponent": "Barnet",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 3,
+      "corners_against": 5,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 18,
+      "big_chances_for": 1,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.31,
+      "h1_xg_against": 0.26,
+      "h2_xg_for": 0.41,
+      "h2_xg_against": 0.28,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 4,
+      "h1_shots_against": 3,
+      "h2_shots_for": 5,
+      "h2_shots_against": 6,
+      "h1_sot_for": 0,
+      "h1_sot_against": 1,
+      "h2_sot_for": 2,
+      "h2_sot_against": 1,
+      "h1_cor_for": 0,
+      "h1_cor_against": 1,
+      "h2_cor_for": 3,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 64,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Ian Lawlor (#13)",
+        "Lewis Billington (#2)",
+        "Luke Offord (#6)",
+        "Josh Stephenson (#12)",
+        "Reece Hutchinson (#3)",
+        "Matús Holícek (#17)",
+        "Conor Thomas (#8)",
+        "Josh March (#9)",
+        "Joel Tabiner (#11)",
+        "Jordan Gibson (#14)",
+        "Charlie McNeill (#23)"
+      ],
+      "substitutions": [
+        {
+          "minute": "64'",
+          "out": "Conor Thomas",
+          "in": "Joe White",
+          "injury": false
+        },
+        {
+          "minute": "64'",
+          "out": "Charlie McNeill",
+          "in": "Adrien Thibaut",
+          "injury": false
+        },
+        {
+          "minute": "64'",
+          "out": "Joel Tabiner",
+          "in": "Calum Agius",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-3-3",
+      "opp_starters": [
+        "Matthew Cox (#13)",
+        "Adam Senior (#5)",
+        "Danny Collinge (#4)",
+        "Nikola Tavares (#25)",
+        "Romoney Crichlow-Noble (#3)",
+        "Brandon Comley (#14)",
+        "Oisín Gallagher (#22)",
+        "Nnamdi Ofoborh (#10)",
+        "Tom Knowles (#7)",
+        "Kabongo Tshimanga (#20)",
+        "Charlie Lakin (#8)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "60'",
+          "out": "Nnamdi Ofoborh",
+          "in": "Jake Reeves",
+          "injury": false
+        },
+        {
+          "minute": "61'",
+          "out": "Tom Knowles",
+          "in": "Jack Maskell",
+          "injury": false
+        },
+        {
+          "minute": "61'",
+          "out": "Romoney Crichlow-Noble",
+          "in": "Zac Williams",
+          "injury": true
+        },
+        {
+          "minute": "76'",
+          "out": "Charlie Lakin",
+          "in": "Damola Ajayi",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Kabongo Tshimanga",
+          "in": "Isiah Noel-Williams",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5838029",
+      "utc_time": "2026-11-14T15:00:00.000Z",
+      "is_home": true,
+      "opponent": "Newport County",
+      "gf": 2,
+      "ga": 2,
+      "h1_gf": 0,
+      "h1_ga": 2,
+      "h2_gf": 2,
+      "h2_ga": 0,
+      "corners_for": 4,
+      "corners_against": 6,
+      "yellow_for": 4,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 17,
+      "fouls_against": 12,
+      "big_chances_for": 2,
+      "big_chances_against": 0,
+      "h1_xg_for": 0.13,
+      "h1_xg_against": 0.4,
+      "h2_xg_for": 1.06,
+      "h2_xg_against": 0.21,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 2,
+      "h2_bc_against": 0,
+      "h1_shots_for": 3,
+      "h1_shots_against": 10,
+      "h2_shots_for": 6,
+      "h2_shots_against": 3,
+      "h1_sot_for": 1,
+      "h1_sot_against": 1,
+      "h2_sot_for": 3,
+      "h2_sot_against": 1,
+      "h1_cor_for": 1,
+      "h1_cor_against": 6,
+      "h2_cor_for": 3,
+      "h2_cor_against": 0,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 59,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Ian Lawlor (#13)",
+        "Lewis Billington (#2)",
+        "Luke Offord (#6)",
+        "Josh Stephenson (#12)",
+        "Reece Hutchinson (#3)",
+        "Conor Thomas (#8)",
+        "Matús Holícek (#17)",
+        "Josh March (#9)",
+        "Joe White (#10)",
+        "Jordan Gibson (#14)",
+        "Charlie McNeill (#23)"
+      ],
+      "substitutions": [
+        {
+          "minute": "59'",
+          "out": "Jordan Gibson",
+          "in": "Owen Lunt",
+          "injury": false
+        },
+        {
+          "minute": "59'",
+          "out": "Conor Thomas",
+          "in": "Joel Tabiner",
+          "injury": false
+        },
+        {
+          "minute": "59'",
+          "out": "Josh March",
+          "in": "Adrien Thibaut",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Lewis Billington",
+          "in": "Calum Agius",
+          "injury": false
+        },
+        {
+          "minute": "90+5'",
+          "out": "Matús Holícek",
+          "in": "James Jones",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Jordan Wright (#1)",
+        "Dan Sassi (#34)",
+        "Lee Jenkins (#5)",
+        "Kyle Cameron (#4)",
+        "Matty Jacob (#16)",
+        "Matt Smith (#8)",
+        "Ciarán Brennan (#6)",
+        "Yahya Bamba (#20)",
+        "Aaron Lewis (#18)",
+        "Harrison Biggins (#10)",
+        "Kion Etete (#28)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "70'",
+          "out": "Yahya Bamba",
+          "in": "Michael Adu-Poku",
+          "injury": false
+        },
+        {
+          "minute": "70'",
+          "out": "Matty Jacob",
+          "in": "Thomas Davies",
+          "injury": false
+        },
+        {
+          "minute": "87'",
+          "out": "Kion Etete",
+          "in": "Shaquille Gwengwe",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5838044",
+      "utc_time": "2026-11-21T12:30:00.000Z",
+      "is_home": false,
+      "opponent": "Gillingham",
+      "gf": 3,
+      "ga": 3,
+      "h1_gf": 1,
+      "h1_ga": 2,
+      "h2_gf": 2,
+      "h2_ga": 1,
+      "corners_for": 5,
+      "corners_against": 7,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 15,
+      "fouls_against": 23,
+      "big_chances_for": 3,
+      "big_chances_against": 3,
+      "h1_xg_for": 0.18,
+      "h1_xg_against": 1.69,
+      "h2_xg_for": 1.5,
+      "h2_xg_against": 0.81,
+      "h1_bc_for": 0,
+      "h1_bc_against": 2,
+      "h2_bc_for": 3,
+      "h2_bc_against": 1,
+      "h1_shots_for": 4,
+      "h1_shots_against": 7,
+      "h2_shots_for": 9,
+      "h2_shots_against": 8,
+      "h1_sot_for": 0,
+      "h1_sot_against": 3,
+      "h2_sot_for": 3,
+      "h2_sot_against": 3,
+      "h1_cor_for": 3,
+      "h1_cor_against": 3,
+      "h2_cor_for": 2,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 56,
+      "halftime_subs": 0,
+      "bench_gf": 2,
+      "bench_ga": 1,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Tom Booth (#1)",
+        "Stan Dancey (#30)",
+        "Lewis Billington (#2)",
+        "Josh Stephenson (#12)",
+        "Reece Hutchinson (#3)",
+        "Conor Thomas (#8)",
+        "Joe White (#10)",
+        "Joel Tabiner (#11)",
+        "Owen Lunt (#19)",
+        "Matús Holícek (#17)",
+        "Adrien Thibaut (#29)"
+      ],
+      "substitutions": [
+        {
+          "minute": "56'",
+          "out": "Joe White",
+          "in": "Jordan Gibson",
+          "injury": false
+        },
+        {
+          "minute": "56'",
+          "out": "Joel Tabiner",
+          "in": "Charlie McNeill",
+          "injury": false
+        },
+        {
+          "minute": "56'",
+          "out": "Adrien Thibaut",
+          "in": "Josh March",
+          "injury": false
+        },
+        {
+          "minute": "56'",
+          "out": "Conor Thomas",
+          "in": "Calum Agius",
+          "injury": false
+        },
+        {
+          "minute": "90+1'",
+          "out": "Matús Holícek",
+          "in": "James Jones",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Oliver Wright (#1)",
+        "Nick Freeman (#22)",
+        "Andrew Smith (#5)",
+        "Omar Beckles (#19)",
+        "Conor McManus (#3)",
+        "Armani Little (#8)",
+        "Zane Albarus (#15)",
+        "Harry Waldock (#24)",
+        "James Brophy (#16)",
+        "Ronan Hale (#10)",
+        "Lamin Sillah (#11)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "74'",
+          "out": "Lamin Sillah",
+          "in": "Tom Eaves",
+          "injury": false
+        },
+        {
+          "minute": "74'",
+          "out": "Harry Waldock",
+          "in": "Jack Daley",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Conor McManus",
+          "in": "Garath McCleary",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5838053",
+      "utc_time": "2026-11-28T15:00:00.000Z",
+      "is_home": true,
+      "opponent": "Grimsby Town",
+      "gf": 2,
+      "ga": 3,
+      "h1_gf": 0,
+      "h1_ga": 2,
+      "h2_gf": 2,
+      "h2_ga": 1,
+      "corners_for": 6,
+      "corners_against": 4,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 9,
+      "fouls_against": 11,
+      "big_chances_for": 3,
+      "big_chances_against": 6,
+      "h1_xg_for": 0.28,
+      "h1_xg_against": 1.96,
+      "h2_xg_for": 1.03,
+      "h2_xg_against": 1.6,
+      "h1_bc_for": 0,
+      "h1_bc_against": 3,
+      "h2_bc_for": 3,
+      "h2_bc_against": 3,
+      "h1_shots_for": 5,
+      "h1_shots_against": 11,
+      "h2_shots_for": 7,
+      "h2_shots_against": 13,
+      "h1_sot_for": 1,
+      "h1_sot_against": 5,
+      "h2_sot_for": 3,
+      "h2_sot_against": 3,
+      "h1_cor_for": 4,
+      "h1_cor_against": 2,
+      "h2_cor_for": 2,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 2,
+      "bench_gf": 1,
+      "bench_ga": 0,
+      "formation": "4-1-3-2",
+      "starters": [
+        "Ian Lawlor (#13)",
+        "Stan Dancey (#30)",
+        "Lewis Billington (#2)",
+        "Josh Stephenson (#12)",
+        "Reece Hutchinson (#3)",
+        "Matús Holícek (#17)",
+        "Calum Agius (#20)",
+        "Owen Lunt (#19)",
+        "Joe White (#10)",
+        "Josh March (#9)",
+        "Charlie McNeill (#23)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Stan Dancey",
+          "in": "Jordan Gibson",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "Josh March",
+          "in": "Adrien Thibaut",
+          "injury": false
+        },
+        {
+          "minute": "70'",
+          "out": "Owen Lunt",
+          "in": "Joel Tabiner",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Joe White",
+          "in": "Kyle Ure",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Josh Stephenson",
+          "in": "James Jones",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Christy Pym (#31)",
+        "Harvey Rodgers (#5)",
+        "Maldini Kacurri (#2)",
+        "Cameron McJannet (#17)",
+        "Reece Staunton (#16)",
+        "Géza Dávid Turi (#15)",
+        "Cian Doyle (#8)",
+        "Sonny Finch (#10)",
+        "Mark Shelton (#29)",
+        "Iwan Morgan (#9)",
+        "Josh Andrews (#19)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "61'",
+          "out": "Reece Staunton",
+          "in": "Jayden Sweeney",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Josh Andrews",
+          "in": "Andy Cook",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Sonny Finch",
+          "in": "Charles Vernam",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Iwan Morgan",
+          "in": "Justin Amaluzor",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Mark Shelton",
+          "in": "Finlay Cartwright",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5838063",
+      "utc_time": "2026-12-01T19:45:00.000Z",
+      "is_home": false,
+      "opponent": "Accrington Stanley",
+      "gf": 2,
+      "ga": 0,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 1,
+      "corners_against": 2,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 15,
+      "fouls_against": 20,
+      "big_chances_for": 2,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.8,
+      "h1_xg_against": 0.79,
+      "h2_xg_for": 0.55,
+      "h2_xg_against": 1.02,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 5,
+      "h1_shots_against": 7,
+      "h2_shots_for": 8,
+      "h2_shots_against": 6,
+      "h1_sot_for": 1,
+      "h1_sot_against": 1,
+      "h2_sot_for": 3,
+      "h2_sot_against": 2,
+      "h1_cor_for": 1,
+      "h1_cor_against": 2,
+      "h2_cor_for": 0,
+      "h2_cor_against": 0,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 67,
+      "halftime_subs": 0,
+      "bench_gf": 1,
+      "bench_ga": 0,
+      "formation": "4-3-1-2",
+      "starters": [
+        "Ian Lawlor (#13)",
+        "Calum Agius (#20)",
+        "Lewis Billington (#2)",
+        "Josh Stephenson (#12)",
+        "Reece Hutchinson (#3)",
+        "Owen Lunt (#19)",
+        "Joe White (#10)",
+        "Matús Holícek (#17)",
+        "Jordan Gibson (#14)",
+        "Josh March (#9)",
+        "Charlie McNeill (#23)"
+      ],
+      "substitutions": [
+        {
+          "minute": "67'",
+          "out": "Josh March",
+          "in": "Adrien Thibaut",
+          "injury": false
+        },
+        {
+          "minute": "74'",
+          "out": "Charlie McNeill",
+          "in": "Joel Tabiner",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Jordan Gibson",
+          "in": "Kyle Ure",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Joe White",
+          "in": "James Jones",
+          "injury": false
+        }
+      ],
+      "opp_formation": "3-1-4-2",
+      "opp_starters": [
+        "Louie Moulden (#1)",
+        "Tom Moore (#4)",
+        "Farrend Rawson (#5)",
+        "Joseph Anderson (#22)",
+        "Aidan Borland (#16)",
+        "Donald Love (#2)",
+        "Stefan Mols (#14)",
+        "Alex Henderson (#10)",
+        "Conor Grant (#8)",
+        "Tyler Walton (#23)",
+        "Charlie Caton (#18)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "57'",
+          "out": "Stefan Mols",
+          "in": "Ronan Darcy",
+          "injury": false
+        },
+        {
+          "minute": "58'",
+          "out": "Charlie Caton",
+          "in": "Cole Stockton",
+          "injury": false
+        },
+        {
+          "minute": "69'",
+          "out": "Alex Henderson",
+          "in": "Liam Coyle",
+          "injury": false
+        },
+        {
+          "minute": "79'",
+          "out": "Conor Grant",
+          "in": "David Tutonda",
+          "injury": false
+        },
+        {
+          "minute": "79'",
+          "out": "Aidan Borland",
+          "in": "Charlie Brown",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5838077",
+      "utc_time": "2026-12-12T15:00:00.000Z",
+      "is_home": false,
+      "opponent": "Cheltenham Town",
+      "gf": 2,
+      "ga": 4,
+      "h1_gf": 1,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 3,
+      "corners_for": 3,
+      "corners_against": 3,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 12,
+      "fouls_against": 7,
+      "big_chances_for": 3,
+      "big_chances_against": 5,
+      "h1_xg_for": 0.27,
+      "h1_xg_against": 0.43,
+      "h2_xg_for": 0.94,
+      "h2_xg_against": 2.63,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 3,
+      "h2_bc_against": 4,
+      "h1_shots_for": 6,
+      "h1_shots_against": 6,
+      "h2_shots_for": 9,
+      "h2_shots_against": 13,
+      "h1_sot_for": 2,
+      "h1_sot_against": 1,
+      "h2_sot_for": 2,
+      "h2_sot_against": 8,
+      "h1_cor_for": 1,
+      "h1_cor_against": 0,
+      "h2_cor_for": 2,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 62,
+      "halftime_subs": 0,
+      "bench_gf": 1,
+      "bench_ga": 1,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Ian Lawlor (#13)",
+        "Lewis Billington (#2)",
+        "Luke Offord (#6)",
+        "Josh Stephenson (#12)",
+        "Reece Hutchinson (#3)",
+        "Joe White (#10)",
+        "Matús Holícek (#17)",
+        "Charlie McNeill (#23)",
+        "Owen Lunt (#19)",
+        "Jordan Gibson (#14)",
+        "Adrien Thibaut (#29)"
+      ],
+      "substitutions": [
+        {
+          "minute": "62'",
+          "out": "Jordan Gibson",
+          "in": "Calum Agius",
+          "injury": false
+        },
+        {
+          "minute": "62'",
+          "out": "Adrien Thibaut",
+          "in": "Josh March",
+          "injury": false
+        },
+        {
+          "minute": "63'",
+          "out": "Charlie McNeill",
+          "in": "Jack Lankester",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Reece Hutchinson",
+          "in": "Joel Tabiner",
+          "injury": false
+        },
+        {
+          "minute": "86'",
+          "out": "Owen Lunt",
+          "in": "James Jones",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-1-4-1",
+      "opp_starters": [
+        "Wyll Stanway (#23)",
+        "Ryan Broom (#14)",
+        "Robbie Cundy (#5)",
+        "Pierce Sweeney (#25)",
+        "Jordan Shipley (#26)",
+        "Freddy Willcox (#33)",
+        "Jake Evans (#19)",
+        "Shaun McWilliams (#17)",
+        "Charlie McCann (#8)",
+        "Kirsten Otchere (#9)",
+        "Andreas Weimann (#18)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "62'",
+          "out": "Andreas Weimann",
+          "in": "Jake Bickerstaff",
+          "injury": false
+        },
+        {
+          "minute": "76'",
+          "out": "Jordan Shipley",
+          "in": "George Nurse",
+          "injury": true
+        },
+        {
+          "minute": "76'",
+          "out": "Shaun McWilliams",
+          "in": "Ben Stevenson",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Kirsten Otchere",
+          "in": "George Miller",
+          "injury": false
+        }
+      ]
+    }
+  ],
+  "away_records": [
+    {
+      "match_id": "5837862",
+      "utc_time": "2026-08-15T14:00:00.000Z",
+      "is_home": false,
+      "opponent": "Barnet",
+      "gf": 1,
+      "ga": 3,
+      "h1_gf": 0,
+      "h1_ga": 2,
+      "h2_gf": 1,
+      "h2_ga": 1,
+      "corners_for": 5,
+      "corners_against": 6,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 12,
+      "fouls_against": 20,
+      "big_chances_for": 3,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.33,
+      "h1_xg_against": 1.06,
+      "h2_xg_for": 0.59,
+      "h2_xg_against": 0.56,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 2,
+      "h2_bc_against": 0,
+      "h1_shots_for": 5,
+      "h1_shots_against": 14,
+      "h2_shots_for": 9,
+      "h2_shots_against": 6,
+      "h1_sot_for": 1,
+      "h1_sot_against": 7,
+      "h2_sot_for": 2,
+      "h2_sot_against": 1,
+      "h1_cor_for": 2,
+      "h1_cor_against": 3,
+      "h2_cor_for": 3,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 61,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-4-2",
+      "starters": [
+        "Will Norris (#1)",
+        "Oliver Turton (#20)",
+        "Adebola Oluwo (#22)",
+        "Will Aimson (#4)",
+        "Hayden Carson (#33)",
+        "Luke Molyneux (#43)",
+        "Matt Butcher (#18)",
+        "Joe Powell (#6)",
+        "Kelly N'Mai (#10)",
+        "Kallum Cesay (#21)",
+        "Macaulay Langstaff (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "61'",
+          "out": "Hayden Carson",
+          "in": "Benjamin Woodburn",
+          "injury": false
+        },
+        {
+          "minute": "61'",
+          "out": "Matt Butcher",
+          "in": "Jorge Grant",
+          "injury": false
+        },
+        {
+          "minute": "72'",
+          "out": "Kallum Cesay",
+          "in": "Daniel Udoh",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Luke Molyneux",
+          "in": "Kyrell Malcolm",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Kelly N'Mai",
+          "in": "Abraham Odoh",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-3-3",
+      "opp_starters": [
+        "Matthew Cox (#13)",
+        "Adam Senior (#5)",
+        "Danny Collinge (#4)",
+        "Nikola Tavares (#25)",
+        "Kane Smith (#18)",
+        "Charlie Lakin (#8)",
+        "Nnamdi Ofoborh (#10)",
+        "Oisín Gallagher (#22)",
+        "Kabongo Tshimanga (#20)",
+        "Tom Knowles (#7)",
+        "Idris Kanu (#11)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "68'",
+          "out": "Tom Knowles",
+          "in": "Myles Kenlock",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Idris Kanu",
+          "in": "Brandon Comley",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Oisín Gallagher",
+          "in": "Will Wright",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5837879",
+      "utc_time": "2026-08-22T11:30:00.000Z",
+      "is_home": true,
+      "opponent": "Chesterfield",
+      "gf": 0,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 5,
+      "corners_against": 1,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 12,
+      "fouls_against": 17,
+      "big_chances_for": 1,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.16,
+      "h1_xg_against": 1.77,
+      "h2_xg_for": 0.35,
+      "h2_xg_against": 0.49,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 3,
+      "h1_shots_against": 8,
+      "h2_shots_for": 8,
+      "h2_shots_against": 6,
+      "h1_sot_for": 1,
+      "h1_sot_against": 2,
+      "h2_sot_for": 3,
+      "h2_sot_against": 1,
+      "h1_cor_for": 3,
+      "h1_cor_against": 0,
+      "h2_cor_for": 2,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 61,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-4-1-1",
+      "starters": [
+        "Will Norris (#1)",
+        "Oliver Turton (#20)",
+        "Adebola Oluwo (#22)",
+        "Will Aimson (#4)",
+        "Luke Garbutt (#29)",
+        "Luke Molyneux (#43)",
+        "Jorge Grant (#8)",
+        "Joe Powell (#6)",
+        "Kelly N'Mai (#10)",
+        "Benjamin Woodburn (#7)",
+        "Macaulay Langstaff (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "61'",
+          "out": "Joe Powell",
+          "in": "Brendan Sarpong-Wiredu",
+          "injury": false
+        },
+        {
+          "minute": "61'",
+          "out": "Luke Garbutt",
+          "in": "Daniel Udoh",
+          "injury": false
+        },
+        {
+          "minute": "72'",
+          "out": "Benjamin Woodburn",
+          "in": "Kyrell Malcolm",
+          "injury": false
+        },
+        {
+          "minute": "73'",
+          "out": "Kelly N'Mai",
+          "in": "Abraham Odoh",
+          "injury": false
+        },
+        {
+          "minute": "84'",
+          "out": "Jorge Grant",
+          "in": "Kallum Cesay",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Ryan Boot (#23)",
+        "Remeao Hutton (#33)",
+        "Kyle McFadzean (#5)",
+        "Jack Simpson (#6)",
+        "Lewis Gordon (#19)",
+        "George McEachran (#20)",
+        "Ryan Stirk (#8)",
+        "Dilan Markanday (#24)",
+        "Liam Mandeville (#7)",
+        "Josh Koroma (#37)",
+        "Lee Bonis (#10)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "69'",
+          "out": "George McEachran",
+          "in": "Tom Naylor",
+          "injury": true
+        },
+        {
+          "minute": "77'",
+          "out": "Remeao Hutton",
+          "in": "Junior Eccleston",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Josh Koroma",
+          "in": "Rafiq Lamptey",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Dilan Markanday",
+          "in": "Malik Owolabi-Belewu",
+          "injury": false
+        },
+        {
+          "minute": "84'",
+          "out": "Liam Mandeville",
+          "in": "Fraser Bryden",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5837892",
+      "utc_time": "2026-08-29T14:00:00.000Z",
+      "is_home": false,
+      "opponent": "Shrewsbury Town",
+      "gf": 0,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": 3,
+      "corners_against": 5,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 13,
+      "big_chances_for": 1,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.53,
+      "h1_xg_against": 0.47,
+      "h2_xg_for": 0.45,
+      "h2_xg_against": 0.2,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 6,
+      "h1_shots_against": 5,
+      "h2_shots_for": 8,
+      "h2_shots_against": 3,
+      "h1_sot_for": 1,
+      "h1_sot_against": 1,
+      "h2_sot_for": 0,
+      "h2_sot_against": 1,
+      "h1_cor_for": 0,
+      "h1_cor_against": 2,
+      "h2_cor_for": 3,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          4,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 61,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-4-2",
+      "starters": [
+        "Will Norris (#1)",
+        "Zach Awe (#3)",
+        "Adebola Oluwo (#22)",
+        "Will Aimson (#4)",
+        "Luke Garbutt (#29)",
+        "Luke Molyneux (#43)",
+        "Elliot Bonds (#16)",
+        "Brendan Sarpong-Wiredu (#44)",
+        "Joe Powell (#6)",
+        "Daniel Udoh (#23)",
+        "Macaulay Langstaff (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "61'",
+          "out": "Zach Awe",
+          "in": "Taylor Allen",
+          "injury": false
+        },
+        {
+          "minute": "61'",
+          "out": "Joe Powell",
+          "in": "Kallum Cesay",
+          "injury": false
+        },
+        {
+          "minute": "61'",
+          "out": "Daniel Udoh",
+          "in": "Ryan Graydon",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Brendan Sarpong-Wiredu",
+          "in": "Jorge Grant",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Luke Garbutt",
+          "in": "Kelly N'Mai",
+          "injury": false
+        }
+      ],
+      "opp_formation": "3-4-1-2",
+      "opp_starters": [
+        "Will Brook (#1)",
+        "Thomas Anderson (#26)",
+        "William Boyle (#5)",
+        "Josh Ruffels (#3)",
+        "Luca Hoole (#2)",
+        "Will Gray (#21)",
+        "Tom Sang (#10)",
+        "Kevin Berkoe (#11)",
+        "Jay Turner-Cooke (#7)",
+        "Josh Davison (#13)",
+        "Isaac Fletcher (#8)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "69'",
+          "out": "Jay Turner-Cooke",
+          "in": "Joseph Gbodé",
+          "injury": false
+        },
+        {
+          "minute": "84'",
+          "out": "Josh Davison",
+          "in": "George Lloyd",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5837904",
+      "utc_time": "2026-09-01T18:45:00.000Z",
+      "is_home": true,
+      "opponent": "Newport County",
+      "gf": 2,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 2,
+      "h2_ga": 1,
+      "corners_for": 10,
+      "corners_against": 0,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 19,
+      "big_chances_for": 2,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.95,
+      "h1_xg_against": 0.23,
+      "h2_xg_for": 1.33,
+      "h2_xg_against": 0.19,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 14,
+      "h1_shots_against": 2,
+      "h2_shots_for": 17,
+      "h2_shots_against": 2,
+      "h1_sot_for": 3,
+      "h1_sot_against": 1,
+      "h2_sot_for": 5,
+      "h2_sot_against": 1,
+      "h1_cor_for": 4,
+      "h1_cor_against": 0,
+      "h2_cor_for": 6,
+      "h2_cor_against": 0,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          8,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          10,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 62,
+      "halftime_subs": 0,
+      "bench_gf": 1,
+      "bench_ga": 0,
+      "formation": "5-3-2",
+      "starters": [
+        "Will Norris (#1)",
+        "Will Aimson (#4)",
+        "Adebola Oluwo (#22)",
+        "Taylor Allen (#24)",
+        "Luke Molyneux (#43)",
+        "Abraham Odoh (#14)",
+        "Kallum Cesay (#21)",
+        "Brendan Sarpong-Wiredu (#44)",
+        "Joe Powell (#6)",
+        "Macaulay Langstaff (#9)",
+        "Ryan Graydon (#19)"
+      ],
+      "substitutions": [
+        {
+          "minute": "62'",
+          "out": "Abraham Odoh",
+          "in": "Kelly N'Mai",
+          "injury": false
+        },
+        {
+          "minute": "72'",
+          "out": "Ryan Graydon",
+          "in": "Jorge Grant",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Joe Powell",
+          "in": "Daniel Udoh",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Brendan Sarpong-Wiredu",
+          "in": "Elliot Bonds",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Jordan Wright (#1)",
+        "Cameron Norman (#22)",
+        "Lee Jenkins (#5)",
+        "Kyle Cameron (#4)",
+        "Joe Thomas (#12)",
+        "Cameron Evans (#2)",
+        "Ciarán Brennan (#6)",
+        "Yahya Bamba (#20)",
+        "Harrison Biggins (#10)",
+        "Alfie Merritt (#17)",
+        "Shaquille Gwengwe (#9)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "66'",
+          "out": "Yahya Bamba",
+          "in": "Matt Dibley-Dias",
+          "injury": false
+        },
+        {
+          "minute": "72'",
+          "out": "Cameron Evans",
+          "in": "Kieron Evans",
+          "injury": false
+        },
+        {
+          "minute": "84'",
+          "out": "Alfie Merritt",
+          "in": "Dan Sassi",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5837916",
+      "utc_time": "2026-09-05T11:30:00.000Z",
+      "is_home": true,
+      "opponent": "Port Vale",
+      "gf": 1,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 6,
+      "corners_against": 6,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 18,
+      "big_chances_for": 0,
+      "big_chances_against": 0,
+      "h1_xg_for": 0.04,
+      "h1_xg_against": 0.46,
+      "h2_xg_for": 0.28,
+      "h2_xg_against": 0.21,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 0,
+      "h1_shots_for": 1,
+      "h1_shots_against": 6,
+      "h2_shots_for": 7,
+      "h2_shots_against": 7,
+      "h1_sot_for": 0,
+      "h1_sot_against": 2,
+      "h2_sot_for": 2,
+      "h2_sot_against": 1,
+      "h1_cor_for": 1,
+      "h1_cor_against": 3,
+      "h2_cor_for": 5,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 61,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "5-3-2",
+      "starters": [
+        "Will Norris (#1)",
+        "Will Aimson (#4)",
+        "Adebola Oluwo (#22)",
+        "Taylor Allen (#24)",
+        "Luke Molyneux (#43)",
+        "Abraham Odoh (#14)",
+        "Kallum Cesay (#21)",
+        "Elliot Bonds (#16)",
+        "Joe Powell (#6)",
+        "Ryan Graydon (#19)",
+        "Macaulay Langstaff (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "61'",
+          "out": "Ryan Graydon",
+          "in": "Brendan Sarpong-Wiredu",
+          "injury": false
+        },
+        {
+          "minute": "62'",
+          "out": "Abraham Odoh",
+          "in": "Kelly N'Mai",
+          "injury": false
+        },
+        {
+          "minute": "71'",
+          "out": "Luke Molyneux",
+          "in": "Nathan Asiimwe",
+          "injury": false
+        },
+        {
+          "minute": "71'",
+          "out": "Macaulay Langstaff",
+          "in": "Daniel Udoh",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Joe Powell",
+          "in": "Jorge Grant",
+          "injury": false
+        }
+      ],
+      "opp_formation": "3-4-2-1",
+      "opp_starters": [
+        "Jackson Smith (#1)",
+        "Kyle John (#2)",
+        "Lewis Montsma (#22)",
+        "Connor Hall (#5)",
+        "Jordan Gabriel (#6)",
+        "Kyle Dempsey (#10)",
+        "Ben Garrity (#8)",
+        "Jaheim Headley (#3)",
+        "George Hall (#33)",
+        "Maleace Asamoah (#27)",
+        "Oliver Lynch (#14)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "53'",
+          "out": "Maleace Asamoah",
+          "in": "Onel Hernández",
+          "injury": false
+        },
+        {
+          "minute": "69'",
+          "out": "Kyle John",
+          "in": "Keyrol Figueroa",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Jaheim Headley",
+          "in": "Liam Gordon",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Oliver Lynch",
+          "in": "Ben Waine",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5837927",
+      "utc_time": "2026-09-12T14:00:00.000Z",
+      "is_home": false,
+      "opponent": "Rotherham United",
+      "gf": 3,
+      "ga": 3,
+      "h1_gf": 2,
+      "h1_ga": 2,
+      "h2_gf": 1,
+      "h2_ga": 1,
+      "corners_for": 3,
+      "corners_against": 4,
+      "yellow_for": 1,
+      "red_for": 1,
+      "red_against": 0,
+      "fouls_for": 12,
+      "fouls_against": 17,
+      "big_chances_for": 4,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.55,
+      "h1_xg_against": 1.38,
+      "h2_xg_for": 0.9,
+      "h2_xg_against": 1.09,
+      "h1_bc_for": 3,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 7,
+      "h1_shots_against": 9,
+      "h2_shots_for": 3,
+      "h2_shots_against": 11,
+      "h1_sot_for": 3,
+      "h1_sot_against": 4,
+      "h2_sot_for": 2,
+      "h2_sot_against": 5,
+      "h1_cor_for": 3,
+      "h1_cor_against": 1,
+      "h2_cor_for": 0,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "chances_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 59,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "5-3-2",
+      "starters": [
+        "Will Norris (#1)",
+        "Will Aimson (#4)",
+        "Adebola Oluwo (#22)",
+        "Taylor Allen (#24)",
+        "Luke Molyneux (#43)",
+        "Abraham Odoh (#14)",
+        "Kallum Cesay (#21)",
+        "Brendan Sarpong-Wiredu (#44)",
+        "Joe Powell (#6)",
+        "Ryan Graydon (#19)",
+        "Macaulay Langstaff (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "59'",
+          "out": "Ryan Graydon",
+          "in": "Kelly N'Mai",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Joe Powell",
+          "in": "Jorge Grant",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Brendan Sarpong-Wiredu",
+          "in": "Elliot Bonds",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Kallum Cesay",
+          "in": "Oliver Turton",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Luke Molyneux",
+          "in": "Dan Scarr",
+          "injury": false
+        }
+      ],
+      "opp_formation": "3-4-1-2",
+      "opp_starters": [
+        "Julian Eyestone (#13)",
+        "Denzel Hall (#12)",
+        "Sonny Aljofree (#14)",
+        "Kieran Ngwenya (#5)",
+        "Aaron Nemane (#23)",
+        "Ossama Ashley (#6)",
+        "Brandon Cover (#28)",
+        "Ewan Otoo (#3)",
+        "Josh Austerfield (#4)",
+        "Fábio Tavares (#7)",
+        "Paul Mullin (#10)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "59'",
+          "out": "Fábio Tavares",
+          "in": "George Sebine",
+          "injury": false
+        },
+        {
+          "minute": "66'",
+          "out": "Paul Mullin",
+          "in": "Tom Bradshaw",
+          "injury": false
+        },
+        {
+          "minute": "66'",
+          "out": "Aaron Nemane",
+          "in": "Jili Buyabu",
+          "injury": false
+        },
+        {
+          "minute": "79'",
+          "out": "Ossama Ashley",
+          "in": "Jayce Fitzgerald",
+          "injury": true
+        },
+        {
+          "minute": "79'",
+          "out": "Kieran Ngwenya",
+          "in": "Emmanuel Adegboyega",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5837941",
+      "utc_time": "2026-09-19T14:00:00.000Z",
+      "is_home": true,
+      "opponent": "Swindon Town",
+      "gf": 1,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 12,
+      "corners_against": 5,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 5,
+      "fouls_against": 11,
+      "big_chances_for": 1,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.64,
+      "h1_xg_against": 0.18,
+      "h2_xg_for": 0.61,
+      "h2_xg_against": 0.94,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 11,
+      "h1_shots_against": 7,
+      "h2_shots_for": 10,
+      "h2_shots_against": 5,
+      "h1_sot_for": 0,
+      "h1_sot_against": 0,
+      "h2_sot_for": 6,
+      "h2_sot_against": 1,
+      "h1_cor_for": 6,
+      "h1_cor_against": 3,
+      "h2_cor_for": 6,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 50,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "5-3-2",
+      "starters": [
+        "Will Norris (#1)",
+        "Adebola Oluwo (#22)",
+        "Dan Scarr (#17)",
+        "Taylor Allen (#24)",
+        "Oliver Turton (#20)",
+        "Kelly N'Mai (#10)",
+        "Elliot Bonds (#16)",
+        "Brendan Sarpong-Wiredu (#44)",
+        "Joe Powell (#6)",
+        "Daniel Udoh (#23)",
+        "Macaulay Langstaff (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "50'",
+          "out": "Brendan Sarpong-Wiredu",
+          "in": "Jorge Grant",
+          "injury": true
+        },
+        {
+          "minute": "74'",
+          "out": "Daniel Udoh",
+          "in": "Benjamin Woodburn",
+          "injury": false
+        },
+        {
+          "minute": "74'",
+          "out": "Oliver Turton",
+          "in": "Nathan Asiimwe",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Kelly N'Mai",
+          "in": "Luke Garbutt",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-3-3",
+      "opp_starters": [
+        "Connor Ripley (#1)",
+        "James Ball (#6)",
+        "Stephan Negru (#5)",
+        "Kaelan Majekodunmi (#21)",
+        "Dan Butler (#26)",
+        "Anthony Munda (#27)",
+        "Jack Thomson (#25)",
+        "Ollie Clarke (#8)",
+        "Joseph Hungbo (#15)",
+        "Aaron Drinan (#23)",
+        "Paul Glatzel (#9)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "60'",
+          "out": "Joseph Hungbo",
+          "in": "Tom Nichols",
+          "injury": false
+        },
+        {
+          "minute": "61'",
+          "out": "James Ball",
+          "in": "James Debayo",
+          "injury": false
+        },
+        {
+          "minute": "69'",
+          "out": "Paul Glatzel",
+          "in": "Antwoine Hackford",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Kaelan Majekodunmi",
+          "in": "Daniel Butterworth",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Ollie Clarke",
+          "in": "Billy Kirkman",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5837948",
+      "utc_time": "2026-09-26T16:30:00.000Z",
+      "is_home": false,
+      "opponent": "Oldham Athletic",
+      "gf": 4,
+      "ga": 1,
+      "h1_gf": 2,
+      "h1_ga": 1,
+      "h2_gf": 2,
+      "h2_ga": 0,
+      "corners_for": 5,
+      "corners_against": 11,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 9,
+      "fouls_against": 17,
+      "big_chances_for": 2,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.41,
+      "h1_xg_against": 0.59,
+      "h2_xg_for": 1.26,
+      "h2_xg_against": 0.5,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 2,
+      "h2_bc_against": 0,
+      "h1_shots_for": 9,
+      "h1_shots_against": 11,
+      "h2_shots_for": 8,
+      "h2_shots_against": 9,
+      "h1_sot_for": 4,
+      "h1_sot_against": 3,
+      "h2_sot_for": 3,
+      "h2_sot_against": 0,
+      "h1_cor_for": 3,
+      "h1_cor_against": 2,
+      "h2_cor_for": 2,
+      "h2_cor_against": 9,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 62,
+      "halftime_subs": 0,
+      "bench_gf": 1,
+      "bench_ga": 0,
+      "formation": "3-4-2-1",
+      "starters": [
+        "Will Norris (#1)",
+        "Will Aimson (#4)",
+        "Dan Scarr (#17)",
+        "Taylor Allen (#24)",
+        "Luke Molyneux (#43)",
+        "Brendan Sarpong-Wiredu (#44)",
+        "Joe Powell (#6)",
+        "Abraham Odoh (#14)",
+        "Benjamin Woodburn (#7)",
+        "Kelly N'Mai (#10)",
+        "Macaulay Langstaff (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "62'",
+          "out": "Benjamin Woodburn",
+          "in": "Adebola Oluwo",
+          "injury": false
+        },
+        {
+          "minute": "62'",
+          "out": "Abraham Odoh",
+          "in": "Jorge Grant",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Kelly N'Mai",
+          "in": "Matt Butcher",
+          "injury": false
+        },
+        {
+          "minute": "79'",
+          "out": "Luke Molyneux",
+          "in": "Luke Garbutt",
+          "injury": false
+        },
+        {
+          "minute": "84'",
+          "out": "Macaulay Langstaff",
+          "in": "Daniel Udoh",
+          "injury": false
+        }
+      ],
+      "opp_formation": "5-3-2",
+      "opp_starters": [
+        "Mathew Hudson (#1)",
+        "Lewis Temple (#24)",
+        "Ryan Delaney (#23)",
+        "Manny Monthé (#6)",
+        "Gus Scott-Morriss (#2)",
+        "Jamie Robson (#3)",
+        "Noah Chilvers (#14)",
+        "Oliver Norburn (#8)",
+        "Keenan Appiah-Forson (#7)",
+        "Mike Fondop-Talum (#9)",
+        "Calum Kavanagh (#10)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "Noah Chilvers",
+          "in": "Kane Drummond",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Ryan Delaney",
+          "in": "Elliott Nevitt",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Mike Fondop-Talum",
+          "in": "Favour Fawunmi",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5837965",
+      "utc_time": "2026-10-03T14:00:00.000Z",
+      "is_home": true,
+      "opponent": "Fleetwood Town",
+      "gf": 1,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 12,
+      "corners_against": 4,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 8,
+      "fouls_against": 7,
+      "big_chances_for": 2,
+      "big_chances_against": 0,
+      "h1_xg_for": 0.72,
+      "h1_xg_against": 0.11,
+      "h2_xg_for": 1.31,
+      "h2_xg_against": 0.51,
+      "h1_bc_for": 1,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 6,
+      "h1_shots_against": 4,
+      "h2_shots_for": 9,
+      "h2_shots_against": 10,
+      "h1_sot_for": 0,
+      "h1_sot_against": 1,
+      "h2_sot_for": 3,
+      "h2_sot_against": 1,
+      "h1_cor_for": 4,
+      "h1_cor_against": 3,
+      "h2_cor_for": 8,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 77,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "5-3-2",
+      "starters": [
+        "Will Norris (#1)",
+        "Will Aimson (#4)",
+        "Dan Scarr (#17)",
+        "Taylor Allen (#24)",
+        "Luke Molyneux (#43)",
+        "Abraham Odoh (#14)",
+        "Benjamin Woodburn (#7)",
+        "Brendan Sarpong-Wiredu (#44)",
+        "Jorge Grant (#8)",
+        "Macaulay Langstaff (#9)",
+        "Kelly N'Mai (#10)"
+      ],
+      "substitutions": [
+        {
+          "minute": "12'",
+          "out": "Benjamin Woodburn",
+          "in": "Ryan Graydon",
+          "injury": true
+        },
+        {
+          "minute": "77'",
+          "out": "Abraham Odoh",
+          "in": "Matt Butcher",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Kelly N'Mai",
+          "in": "Adebola Oluwo",
+          "injury": false
+        },
+        {
+          "minute": "87'",
+          "out": "Jorge Grant",
+          "in": "Daniel Udoh",
+          "injury": false
+        },
+        {
+          "minute": "87'",
+          "out": "Luke Molyneux",
+          "in": "Oliver Turton",
+          "injury": false
+        }
+      ],
+      "opp_formation": "3-1-4-2",
+      "opp_starters": [
+        "Jay Lynch (#1)",
+        "Shaun Rooney (#26)",
+        "Rhys Bennett (#6)",
+        "Finley Potter (#5)",
+        "Harrison Neal (#4)",
+        "Lewis McCann (#14)",
+        "Adam Murphy (#15)",
+        "Mark Helm (#10)",
+        "Jake Batty (#24)",
+        "Ched Evans (#17)",
+        "Aaron Loupalo-Bi (#20)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "61'",
+          "out": "Aaron Loupalo-Bi",
+          "in": "Ronan Coughlan",
+          "injury": false
+        },
+        {
+          "minute": "66'",
+          "out": "Adam Murphy",
+          "in": "Josh Robertson",
+          "injury": false
+        },
+        {
+          "minute": "74'",
+          "out": "Jake Batty",
+          "in": "Raffaele Cirino",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Ched Evans",
+          "in": "Will Davies",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5837968",
+      "utc_time": "2026-10-10T14:00:00.000Z",
+      "is_home": false,
+      "opponent": "Cheltenham Town",
+      "gf": 2,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 2,
+      "h2_ga": 0,
+      "corners_for": 4,
+      "corners_against": 4,
+      "yellow_for": 4,
+      "red_for": 0,
+      "red_against": 1,
+      "fouls_for": 11,
+      "fouls_against": 15,
+      "big_chances_for": 2,
+      "big_chances_against": 0,
+      "h1_xg_for": 0.66,
+      "h1_xg_against": 0.1,
+      "h2_xg_for": 0.45,
+      "h2_xg_against": 0.15,
+      "h1_bc_for": 1,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 5,
+      "h1_shots_against": 2,
+      "h2_shots_for": 7,
+      "h2_shots_against": 2,
+      "h1_sot_for": 1,
+      "h1_sot_against": 0,
+      "h2_sot_for": 2,
+      "h2_sot_against": 0,
+      "h1_cor_for": 2,
+      "h1_cor_against": 0,
+      "h2_cor_for": 2,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "3-5-2",
+      "starters": [
+        "Will Norris (#1)",
+        "Will Aimson (#4)",
+        "Dan Scarr (#17)",
+        "Taylor Allen (#24)",
+        "Luke Molyneux (#43)",
+        "Brendan Sarpong-Wiredu (#44)",
+        "Elliot Bonds (#16)",
+        "Jorge Grant (#8)",
+        "Abraham Odoh (#14)",
+        "Ryan Graydon (#19)",
+        "Macaulay Langstaff (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Ryan Graydon",
+          "in": "Kallum Cesay",
+          "injury": false
+        },
+        {
+          "minute": "76'",
+          "out": "Abraham Odoh",
+          "in": "Luke Garbutt",
+          "injury": false
+        },
+        {
+          "minute": "87'",
+          "out": "Luke Molyneux",
+          "in": "Nathan Asiimwe",
+          "injury": false
+        },
+        {
+          "minute": "90+5'",
+          "out": "Macaulay Langstaff",
+          "in": "Daniel Udoh",
+          "injury": false
+        },
+        {
+          "minute": "90+5'",
+          "out": "Brendan Sarpong-Wiredu",
+          "in": "Matt Butcher",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-1-4-1",
+      "opp_starters": [
+        "Wyll Stanway (#23)",
+        "James Wilson (#6)",
+        "Robbie Cundy (#5)",
+        "Pierce Sweeney (#25)",
+        "Jonathan Tomkinson (#3)",
+        "Ben Stevenson (#7)",
+        "Jake Evans (#19)",
+        "Freddy Willcox (#33)",
+        "Jordan Shipley (#26)",
+        "Ryan Broom (#14)",
+        "Andreas Weimann (#18)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "85'",
+          "out": "Ryan Broom",
+          "in": "George Miller",
+          "injury": false
+        },
+        {
+          "minute": "87'",
+          "out": "Jake Evans",
+          "in": "George Nurse",
+          "injury": false
+        },
+        {
+          "minute": "90+2'",
+          "out": "Jordan Shipley",
+          "in": "Kirsten Otchere",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5837987",
+      "utc_time": "2026-10-17T14:00:00.000Z",
+      "is_home": true,
+      "opponent": "Crawley Town",
+      "gf": 2,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 1,
+      "corners_for": 5,
+      "corners_against": 4,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 8,
+      "fouls_against": 15,
+      "big_chances_for": 4,
+      "big_chances_against": 0,
+      "h1_xg_for": 1.21,
+      "h1_xg_against": 0.0,
+      "h2_xg_for": 0.54,
+      "h2_xg_against": 0.61,
+      "h1_bc_for": 3,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 9,
+      "h1_shots_against": 0,
+      "h2_shots_for": 7,
+      "h2_shots_against": 10,
+      "h1_sot_for": 2,
+      "h1_sot_against": 0,
+      "h2_sot_for": 3,
+      "h2_sot_against": 4,
+      "h1_cor_for": 4,
+      "h1_cor_against": 0,
+      "h2_cor_for": 1,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 66,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "5-3-2",
+      "starters": [
+        "Will Norris (#1)",
+        "Will Aimson (#4)",
+        "Dan Scarr (#17)",
+        "Taylor Allen (#24)",
+        "Luke Molyneux (#43)",
+        "Abraham Odoh (#14)",
+        "Matt Butcher (#18)",
+        "Elliot Bonds (#16)",
+        "Jorge Grant (#8)",
+        "Kallum Cesay (#21)",
+        "Macaulay Langstaff (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "66'",
+          "out": "Abraham Odoh",
+          "in": "Luke Garbutt",
+          "injury": false
+        },
+        {
+          "minute": "66'",
+          "out": "Matt Butcher",
+          "in": "Brendan Sarpong-Wiredu",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Kallum Cesay",
+          "in": "Ryan Graydon",
+          "injury": false
+        },
+        {
+          "minute": "84'",
+          "out": "Jorge Grant",
+          "in": "Daniel Udoh",
+          "injury": false
+        },
+        {
+          "minute": "84'",
+          "out": "Luke Molyneux",
+          "in": "Nathan Asiimwe",
+          "injury": false
+        }
+      ],
+      "opp_formation": "3-4-2-1",
+      "opp_starters": [
+        "Vito Mannone (#1)",
+        "Priestley Farquharson (#6)",
+        "Charlie Barker (#5)",
+        "Lewis Richards (#12)",
+        "Ade Adeyemo (#22)",
+        "Nathan Tinsdale (#28)",
+        "Jude Arthurs (#20)",
+        "Kai Jennings (#30)",
+        "Stephen Duke-McKenna (#10)",
+        "Dylan Morgan (#27)",
+        "Gianmarco Di Biase (#14)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "61'",
+          "out": "Priestley Farquharson",
+          "in": "Pele Arganese-McDermott",
+          "injury": true
+        },
+        {
+          "minute": "61'",
+          "out": "Gianmarco Di Biase",
+          "in": "Osman Kamara",
+          "injury": false
+        },
+        {
+          "minute": "61'",
+          "out": "Lewis Richards",
+          "in": "Kellan Gordon",
+          "injury": false
+        },
+        {
+          "minute": "76'",
+          "out": "Stephen Duke-McKenna",
+          "in": "Jonny Russell",
+          "injury": false
+        },
+        {
+          "minute": "76'",
+          "out": "Kai Jennings",
+          "in": "Louie Watson",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5837992",
+      "utc_time": "2026-10-20T18:45:00.000Z",
+      "is_home": false,
+      "opponent": "Bristol Rovers",
+      "gf": 2,
+      "ga": 1,
+      "h1_gf": 2,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": 3,
+      "corners_against": 7,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 14,
+      "fouls_against": 15,
+      "big_chances_for": 0,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.43,
+      "h1_xg_against": 0.2,
+      "h2_xg_for": 0.26,
+      "h2_xg_against": 1.32,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 1,
+      "h1_shots_for": 6,
+      "h1_shots_against": 2,
+      "h2_shots_for": 6,
+      "h2_shots_against": 12,
+      "h1_sot_for": 2,
+      "h1_sot_against": 1,
+      "h2_sot_for": 3,
+      "h2_sot_against": 5,
+      "h1_cor_for": 2,
+      "h1_cor_against": 3,
+      "h2_cor_for": 1,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          4,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 66,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "3-4-2-1",
+      "starters": [
+        "Will Norris (#1)",
+        "Adebola Oluwo (#22)",
+        "Dan Scarr (#17)",
+        "Taylor Allen (#24)",
+        "Luke Molyneux (#43)",
+        "Elliot Bonds (#16)",
+        "Brendan Sarpong-Wiredu (#44)",
+        "Luke Garbutt (#29)",
+        "Kallum Cesay (#21)",
+        "Ryan Graydon (#19)",
+        "Daniel Udoh (#23)"
+      ],
+      "substitutions": [
+        {
+          "minute": "66'",
+          "out": "Luke Garbutt",
+          "in": "Will Aimson",
+          "injury": false
+        },
+        {
+          "minute": "66'",
+          "out": "Ryan Graydon",
+          "in": "Jorge Grant",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Elliot Bonds",
+          "in": "Matt Butcher",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Daniel Udoh",
+          "in": "Macaulay Langstaff",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Luke Molyneux",
+          "in": "Nathan Asiimwe",
+          "injury": false
+        }
+      ],
+      "opp_formation": "3-4-1-2",
+      "opp_starters": [
+        "Brad Young (#1)",
+        "Kofi Balmer (#4)",
+        "Alfie Kilgour (#5)",
+        "Ciarán Kelly (#17)",
+        "Tom James (#2)",
+        "Keenan Gough (#22)",
+        "Clinton Mola (#6)",
+        "Jack Sparkes (#3)",
+        "Shaqai Forde (#7)",
+        "Ellis Harrison (#19)",
+        "Fabrizio Cavegn (#29)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "69'",
+          "out": "Fabrizio Cavegn",
+          "in": "Reiss-Alexander Russell-Denny",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Jack Sparkes",
+          "in": "Arvin Appiah",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Ellis Harrison",
+          "in": "Joe Quigley",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Shaqai Forde",
+          "in": "Bobby Kamwa",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5838013",
+      "utc_time": "2026-10-26T20:00:00.000Z",
+      "is_home": false,
+      "opponent": "Walsall",
+      "gf": 4,
+      "ga": 2,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 3,
+      "h2_ga": 2,
+      "corners_for": 6,
+      "corners_against": 6,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 8,
+      "fouls_against": 15,
+      "big_chances_for": 4,
+      "big_chances_against": 2,
+      "h1_xg_for": 1.82,
+      "h1_xg_against": 0.36,
+      "h2_xg_for": 0.57,
+      "h2_xg_against": 1.77,
+      "h1_bc_for": 2,
+      "h1_bc_against": 0,
+      "h2_bc_for": 2,
+      "h2_bc_against": 2,
+      "h1_shots_for": 13,
+      "h1_shots_against": 4,
+      "h2_shots_for": 8,
+      "h2_shots_against": 5,
+      "h1_sot_for": 5,
+      "h1_sot_against": 2,
+      "h2_sot_for": 3,
+      "h2_sot_against": 2,
+      "h1_cor_for": 4,
+      "h1_cor_against": 1,
+      "h2_cor_for": 2,
+      "h2_cor_against": 5,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          9,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 60,
+      "halftime_subs": 0,
+      "bench_gf": 2,
+      "bench_ga": 1,
+      "formation": "3-4-2-1",
+      "starters": [
+        "Will Norris (#1)",
+        "Will Aimson (#4)",
+        "Dan Scarr (#17)",
+        "Taylor Allen (#24)",
+        "Luke Molyneux (#43)",
+        "Elliot Bonds (#16)",
+        "Brendan Sarpong-Wiredu (#44)",
+        "Abraham Odoh (#14)",
+        "Jorge Grant (#8)",
+        "Kelly N'Mai (#10)",
+        "Macaulay Langstaff (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "60'",
+          "out": "Kelly N'Mai",
+          "in": "Kallum Cesay",
+          "injury": false
+        },
+        {
+          "minute": "60'",
+          "out": "Jorge Grant",
+          "in": "Nathan Asiimwe",
+          "injury": false
+        },
+        {
+          "minute": "73'",
+          "out": "Brendan Sarpong-Wiredu",
+          "in": "Adebola Oluwo",
+          "injury": false
+        },
+        {
+          "minute": "73'",
+          "out": "Abraham Odoh",
+          "in": "Matt Butcher",
+          "injury": false
+        },
+        {
+          "minute": "89'",
+          "out": "Macaulay Langstaff",
+          "in": "Daniel Udoh",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-3-3",
+      "opp_starters": [
+        "Jed Ward (#1)",
+        "Declan Skura (#25)",
+        "James Connolly (#4)",
+        "Ryan Leak (#26)",
+        "Mason Hancock (#3)",
+        "Courtney Clarke (#17)",
+        "Isaac Moore (#15)",
+        "Sven Sprangler (#6)",
+        "Aaron Pressley (#19)",
+        "Tai Sodje (#7)",
+        "Reece Smith (#11)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "58'",
+          "out": "Sven Sprangler",
+          "in": "Charlie Crew",
+          "injury": false
+        },
+        {
+          "minute": "58'",
+          "out": "Courtney Clarke",
+          "in": "Lewis Simper",
+          "injury": false
+        },
+        {
+          "minute": "71'",
+          "out": "Tai Sodje",
+          "in": "Andrew Dallas",
+          "injury": false
+        },
+        {
+          "minute": "71'",
+          "out": "Ryan Leak",
+          "in": "James Furlong",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5838023",
+      "utc_time": "2026-10-31T15:00:00.000Z",
+      "is_home": true,
+      "opponent": "Exeter City",
+      "gf": 2,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 2,
+      "h2_ga": 0,
+      "corners_for": 3,
+      "corners_against": 5,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 10,
+      "big_chances_for": 2,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.24,
+      "h1_xg_against": 0.55,
+      "h2_xg_for": 0.49,
+      "h2_xg_against": 0.18,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 4,
+      "h1_shots_against": 9,
+      "h2_shots_for": 5,
+      "h2_shots_against": 6,
+      "h1_sot_for": 0,
+      "h1_sot_against": 2,
+      "h2_sot_for": 3,
+      "h2_sot_against": 1,
+      "h1_cor_for": 1,
+      "h1_cor_against": 3,
+      "h2_cor_for": 2,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 55,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "5-4-1",
+      "starters": [
+        "Will Norris (#1)",
+        "Adebola Oluwo (#22)",
+        "Dan Scarr (#17)",
+        "Will Aimson (#4)",
+        "Abraham Odoh (#14)",
+        "Luke Garbutt (#29)",
+        "Benjamin Woodburn (#7)",
+        "Elliot Bonds (#16)",
+        "Brendan Sarpong-Wiredu (#44)",
+        "Luke Molyneux (#43)",
+        "Macaulay Langstaff (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "55'",
+          "out": "Luke Molyneux",
+          "in": "Daniel Udoh",
+          "injury": true
+        },
+        {
+          "minute": "69'",
+          "out": "Benjamin Woodburn",
+          "in": "Matt Butcher",
+          "injury": false
+        },
+        {
+          "minute": "86'",
+          "out": "Brendan Sarpong-Wiredu",
+          "in": "Nathan Asiimwe",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Jack Bycroft (#1)",
+        "Lakyle Samuel (#2)",
+        "Jack Taylor (#6)",
+        "Jack Fitzwater (#5)",
+        "Luca Woodhouse (#3)",
+        "Harry Kite (#14)",
+        "Charlie Cummins (#16)",
+        "George Birch (#20)",
+        "Taylor Perry (#8)",
+        "Anthony Scully (#25)",
+        "Sonny Cox (#19)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "69'",
+          "out": "Anthony Scully",
+          "in": "Josh Gordon",
+          "injury": false
+        },
+        {
+          "minute": "69'",
+          "out": "Sonny Cox",
+          "in": "Vincent Harper",
+          "injury": false
+        },
+        {
+          "minute": "74'",
+          "out": "Taylor Perry",
+          "in": "Reece Cole",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "George Birch",
+          "in": "Ethan Sutherland",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Harry Kite",
+          "in": "Liam Oakes",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5838035",
+      "utc_time": "2026-11-14T15:00:00.000Z",
+      "is_home": true,
+      "opponent": "Northampton Town",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 4,
+      "corners_against": 8,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 17,
+      "fouls_against": 13,
+      "big_chances_for": 1,
+      "big_chances_against": 0,
+      "h1_xg_for": 0.18,
+      "h1_xg_against": 0.29,
+      "h2_xg_for": 0.54,
+      "h2_xg_against": 0.32,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 4,
+      "h1_shots_against": 3,
+      "h2_shots_for": 6,
+      "h2_shots_against": 9,
+      "h1_sot_for": 0,
+      "h1_sot_against": 1,
+      "h2_sot_for": 2,
+      "h2_sot_against": 4,
+      "h1_cor_for": 4,
+      "h1_cor_against": 3,
+      "h2_cor_for": 0,
+      "h2_cor_against": 5,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 58,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "5-4-1",
+      "starters": [
+        "Will Norris (#1)",
+        "Adebola Oluwo (#22)",
+        "Dan Scarr (#17)",
+        "Will Aimson (#4)",
+        "Abraham Odoh (#14)",
+        "Luke Garbutt (#29)",
+        "Kallum Cesay (#21)",
+        "Brendan Sarpong-Wiredu (#44)",
+        "Matt Butcher (#18)",
+        "Macaulay Langstaff (#9)",
+        "Daniel Udoh (#23)"
+      ],
+      "substitutions": [
+        {
+          "minute": "58'",
+          "out": "Matt Butcher",
+          "in": "Benjamin Woodburn",
+          "injury": false
+        },
+        {
+          "minute": "58'",
+          "out": "Abraham Odoh",
+          "in": "Taylor Allen",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Daniel Udoh",
+          "in": "Ryan Graydon",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Kallum Cesay",
+          "in": "Joe Powell",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Ross Fitzsimons (#34)",
+        "Conor McCarthy (#15)",
+        "Elliott Moore (#6)",
+        "John Guthrie (#5)",
+        "James Maxwell (#3)",
+        "Joe Wormleighton (#16)",
+        "Connor Lemonheigh-Evans (#24)",
+        "Lee Evans (#8)",
+        "Joe O'Brien Whitmarsh (#4)",
+        "Owen Dale (#19)",
+        "Matthew Warhurst (#9)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "79'",
+          "out": "Joe O'Brien Whitmarsh",
+          "in": "Harvey Saunders",
+          "injury": false
+        },
+        {
+          "minute": "79'",
+          "out": "Matthew Warhurst",
+          "in": "Elliott List",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5838039",
+      "utc_time": "2026-11-21T15:00:00.000Z",
+      "is_home": false,
+      "opponent": "Accrington Stanley",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 1,
+      "corners_for": 2,
+      "corners_against": 9,
+      "yellow_for": 0,
+      "red_for": 2,
+      "red_against": 0,
+      "fouls_for": 10,
+      "fouls_against": 14,
+      "big_chances_for": 0,
+      "big_chances_against": 6,
+      "h1_xg_for": 0.16,
+      "h1_xg_against": 0.77,
+      "h2_xg_for": 0.16,
+      "h2_xg_against": 1.27,
+      "h1_bc_for": 0,
+      "h1_bc_against": 2,
+      "h2_bc_for": 0,
+      "h2_bc_against": 4,
+      "h1_shots_for": 4,
+      "h1_shots_against": 8,
+      "h2_shots_for": 4,
+      "h2_shots_against": 12,
+      "h1_sot_for": 0,
+      "h1_sot_against": 1,
+      "h2_sot_for": 2,
+      "h2_sot_against": 4,
+      "h1_cor_for": 1,
+      "h1_cor_against": 5,
+      "h2_cor_for": 1,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 75,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "3-4-2-1",
+      "starters": [
+        "Will Norris (#1)",
+        "Adebola Oluwo (#22)",
+        "Dan Scarr (#17)",
+        "Will Aimson (#4)",
+        "Luke Garbutt (#29)",
+        "Brendan Sarpong-Wiredu (#44)",
+        "Elliot Bonds (#16)",
+        "Taylor Allen (#24)",
+        "Macaulay Langstaff (#9)",
+        "Joe Powell (#6)",
+        "Daniel Udoh (#23)"
+      ],
+      "substitutions": [
+        {
+          "minute": "75'",
+          "out": "Joe Powell",
+          "in": "Benjamin Woodburn",
+          "injury": false
+        },
+        {
+          "minute": "89'",
+          "out": "Macaulay Langstaff",
+          "in": "Matt Butcher",
+          "injury": false
+        },
+        {
+          "minute": "90+5'",
+          "out": "Luke Garbutt",
+          "in": "Oliver Turton",
+          "injury": false
+        }
+      ],
+      "opp_formation": "3-1-4-2",
+      "opp_starters": [
+        "Louie Moulden (#1)",
+        "Devon Matthews (#17)",
+        "Farrend Rawson (#5)",
+        "Tom Moore (#4)",
+        "Aidan Borland (#16)",
+        "Donald Love (#2)",
+        "Stefan Mols (#14)",
+        "Alex Henderson (#10)",
+        "Conor Grant (#8)",
+        "Charlie Warren (#30)",
+        "Charlie Caton (#18)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "77'",
+          "out": "Stefan Mols",
+          "in": "Ronan Darcy",
+          "injury": false
+        },
+        {
+          "minute": "84'",
+          "out": "Conor Grant",
+          "in": "Cole Stockton",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5838059",
+      "utc_time": "2026-11-28T15:00:00.000Z",
+      "is_home": true,
+      "opponent": "Gillingham",
+      "gf": 1,
+      "ga": 2,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 1,
+      "corners_for": 8,
+      "corners_against": 7,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 8,
+      "fouls_against": 16,
+      "big_chances_for": 1,
+      "big_chances_against": 4,
+      "h1_xg_for": 0.29,
+      "h1_xg_against": 1.19,
+      "h2_xg_for": 0.67,
+      "h2_xg_against": 1.69,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 3,
+      "h1_shots_for": 5,
+      "h1_shots_against": 8,
+      "h2_shots_for": 8,
+      "h2_shots_against": 11,
+      "h1_sot_for": 2,
+      "h1_sot_against": 2,
+      "h2_sot_for": 3,
+      "h2_sot_against": 4,
+      "h1_cor_for": 3,
+      "h1_cor_against": 2,
+      "h2_cor_for": 5,
+      "h2_cor_against": 5,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 68,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "3-4-2-1",
+      "starters": [
+        "Will Norris (#1)",
+        "Adebola Oluwo (#22)",
+        "Dan Scarr (#17)",
+        "Will Aimson (#4)",
+        "Nathan Asiimwe (#2)",
+        "Brendan Sarpong-Wiredu (#44)",
+        "Joe Powell (#6)",
+        "Taylor Allen (#24)",
+        "Kallum Cesay (#21)",
+        "Benjamin Woodburn (#7)",
+        "Macaulay Langstaff (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "68'",
+          "out": "Benjamin Woodburn",
+          "in": "Kelly N'Mai",
+          "injury": false
+        },
+        {
+          "minute": "68'",
+          "out": "Taylor Allen",
+          "in": "Abraham Odoh",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Joe Powell",
+          "in": "Jorge Grant",
+          "injury": false
+        },
+        {
+          "minute": "87'",
+          "out": "Nathan Asiimwe",
+          "in": "Luke Garbutt",
+          "injury": false
+        },
+        {
+          "minute": "87'",
+          "out": "Brendan Sarpong-Wiredu",
+          "in": "Matt Butcher",
+          "injury": false
+        }
+      ],
+      "opp_formation": "3-4-3",
+      "opp_starters": [
+        "Oliver Wright (#1)",
+        "Andrew Smith (#5)",
+        "Omar Beckles (#19)",
+        "Logan Dobbs (#26)",
+        "Nick Freeman (#22)",
+        "Zane Albarus (#15)",
+        "Armani Little (#8)",
+        "Conor McManus (#3)",
+        "James Brophy (#16)",
+        "Tom Eaves (#39)",
+        "Ronan Hale (#10)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "65'",
+          "out": "Conor McManus",
+          "in": "Harry Waldock",
+          "injury": false
+        },
+        {
+          "minute": "65'",
+          "out": "Logan Dobbs",
+          "in": "Jack Daley",
+          "injury": false
+        },
+        {
+          "minute": "76'",
+          "out": "Ronan Hale",
+          "in": "Garath McCleary",
+          "injury": false
+        },
+        {
+          "minute": "76'",
+          "out": "Tom Eaves",
+          "in": "Will Goodwin",
+          "injury": false
+        },
+        {
+          "minute": "87'",
+          "out": "Zane Albarus",
+          "in": "Ethan Coleman",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5838073",
+      "utc_time": "2026-12-05T15:00:00.000Z",
+      "is_home": false,
+      "opponent": "Tranmere Rovers",
+      "gf": 1,
+      "ga": 2,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 1,
+      "corners_for": 6,
+      "corners_against": 10,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 8,
+      "fouls_against": 13,
+      "big_chances_for": 2,
+      "big_chances_against": 3,
+      "h1_xg_for": 0.42,
+      "h1_xg_against": 0.49,
+      "h2_xg_for": 1.18,
+      "h2_xg_against": 0.84,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 2,
+      "h2_bc_against": 2,
+      "h1_shots_for": 5,
+      "h1_shots_against": 5,
+      "h2_shots_for": 10,
+      "h2_shots_against": 12,
+      "h1_sot_for": 0,
+      "h1_sot_against": 1,
+      "h2_sot_for": 3,
+      "h2_sot_against": 5,
+      "h1_cor_for": 2,
+      "h1_cor_against": 2,
+      "h2_cor_for": 4,
+      "h2_cor_against": 8,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 58,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "3-4-2-1",
+      "starters": [
+        "Will Norris (#1)",
+        "Will Aimson (#4)",
+        "Dan Scarr (#17)",
+        "Taylor Allen (#24)",
+        "Nathan Asiimwe (#2)",
+        "Brendan Sarpong-Wiredu (#44)",
+        "Joe Powell (#6)",
+        "Abraham Odoh (#14)",
+        "Kallum Cesay (#21)",
+        "Jorge Grant (#8)",
+        "Macaulay Langstaff (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "58'",
+          "out": "Jorge Grant",
+          "in": "Kelly N'Mai",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Abraham Odoh",
+          "in": "Luke Garbutt",
+          "injury": false
+        },
+        {
+          "minute": "86'",
+          "out": "Brendan Sarpong-Wiredu",
+          "in": "Matt Butcher",
+          "injury": false
+        },
+        {
+          "minute": "86'",
+          "out": "Kallum Cesay",
+          "in": "Daniel Udoh",
+          "injury": false
+        },
+        {
+          "minute": "86'",
+          "out": "Nathan Asiimwe",
+          "in": "Oliver Turton",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Luke McGee (#1)",
+        "Joel Senior (#2)",
+        "Bobby Faulkner (#16)",
+        "George Nevett (#30)",
+        "Jacob Slater (#3)",
+        "Will Vaulks (#6)",
+        "Tom Conlon (#11)",
+        "Dylan Jones (#29)",
+        "Thomas Ince (#10)",
+        "Charlie Whitaker (#7)",
+        "David Kamara (#24)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "67'",
+          "out": "Tom Conlon",
+          "in": "Sam Finley",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "David Kamara",
+          "in": "Jordan Davies",
+          "injury": false
+        },
+        {
+          "minute": "90'",
+          "out": "Charlie Whitaker",
+          "in": "Nathan Smith",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5838084",
+      "utc_time": "2026-12-12T15:00:00.000Z",
+      "is_home": true,
+      "opponent": "Colchester United",
+      "gf": 1,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 4,
+      "corners_against": 11,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 10,
+      "big_chances_for": 0,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.29,
+      "h1_xg_against": 0.39,
+      "h2_xg_for": 0.46,
+      "h2_xg_against": 0.79,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 1,
+      "h1_shots_for": 8,
+      "h1_shots_against": 3,
+      "h2_shots_for": 7,
+      "h2_shots_against": 7,
+      "h1_sot_for": 1,
+      "h1_sot_against": 0,
+      "h2_sot_for": 2,
+      "h2_sot_against": 3,
+      "h1_cor_for": 3,
+      "h1_cor_against": 2,
+      "h2_cor_for": 1,
+      "h2_cor_against": 9,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          6,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 62,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "5-3-2",
+      "starters": [
+        "Will Norris (#1)",
+        "Will Aimson (#4)",
+        "Dan Scarr (#17)",
+        "Taylor Allen (#24)",
+        "Nathan Asiimwe (#2)",
+        "Abraham Odoh (#14)",
+        "Brendan Sarpong-Wiredu (#44)",
+        "Kelly N'Mai (#10)",
+        "Joe Powell (#6)",
+        "Kallum Cesay (#21)",
+        "Macaulay Langstaff (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "62'",
+          "out": "Kelly N'Mai",
+          "in": "Jorge Grant",
+          "injury": false
+        },
+        {
+          "minute": "73'",
+          "out": "Joe Powell",
+          "in": "Matt Butcher",
+          "injury": false
+        },
+        {
+          "minute": "84'",
+          "out": "Abraham Odoh",
+          "in": "Adebola Oluwo",
+          "injury": false
+        },
+        {
+          "minute": "85'",
+          "out": "Macaulay Langstaff",
+          "in": "Daniel Udoh",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Thimothée Lo-Tutala (#22)",
+        "Kane Vincent-Young (#30)",
+        "Jack Tucker (#5)",
+        "Sean Raggett (#20)",
+        "Frankie Terry (#24)",
+        "Ben Perry (#4)",
+        "Teddy Bishop (#8)",
+        "Moses Sesay (#12)",
+        "Jack Payne (#10)",
+        "Adrian Akande (#23)",
+        "Kien Connolly (#39)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "73'",
+          "out": "Kien Connolly",
+          "in": "Jaden Williams",
+          "injury": false
+        },
+        {
+          "minute": "73'",
+          "out": "Teddy Bishop",
+          "in": "Rob Hunt",
+          "injury": false
+        },
+        {
+          "minute": "73'",
+          "out": "Ben Perry",
+          "in": "Milton Oni",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Adrian Akande",
+          "in": "Bradley Ihionvien",
+          "injury": false
+        },
+        {
+          "minute": "90+1'",
+          "out": "Sean Raggett",
+          "in": "Makise Evans",
+          "injury": false
+        }
+      ]
+    }
+  ]
+}

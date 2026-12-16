@@ -1,0 +1,5727 @@
+{
+  "prefix": "01_bengaluru_fc_vs_east_bengal_fc",
+  "match_id": 6362046,
+  "home": "Bengaluru FC",
+  "away": "East Bengal FC",
+  "home_id": 485935,
+  "away_id": 165184,
+  "competition": "Indian Super League",
+  "kickoff_utc": "2026-12-17T14:00:00Z",
+  "is_finished": false,
+  "stadium_fotmob": {
+    "name": "Sree Kanteerava Stadium",
+    "city": "Bangalore",
+    "country": "India",
+    "lat": 12.969650506,
+    "long": 77.59345293,
+    "capacity": 28001,
+    "surface": "grass"
+  },
+  "referee_fotmob": {},
+  "lineup_fotmob": {
+    "homeTeam": {
+      "coach": "Pep Muñoz",
+      "formation": "3-4-2-1",
+      "starters": [
+        "Gurpreet Singh Sandhu",
+        "Menno Koch",
+        "Chinglensana Singh",
+        "Sandro Embalo",
+        "Shivaldo Singh",
+        "Lalremtluanga Fanai",
+        "Manuel De Iriondo",
+        "Ashique Kuruniyan",
+        "Soham Varshneya",
+        "Borja Martínez",
+        "Ryan Williams"
+      ],
+      "subs": [
+        "Sahil Poonia",
+        "Lalthuammawia Ralte",
+        "Roshan Singh",
+        "Nikhil Poojary",
+        "Haobam Meetei",
+        "Vinith Venkatesh",
+        "Suresh Singh Wangjam",
+        "Sunil Chhetri",
+        "Mihailo Perović"
+      ],
+      "unavailable": []
+    },
+    "awayTeam": {
+      "coach": "Antonio López",
+      "formation": "3-4-3",
+      "starters": [
+        "Phurba Lachenpa",
+        "Lalchungnunga",
+        "Diego Živulić",
+        "Sandip Mandi",
+        "Hardik Bhatt",
+        "Raynier Fernandes",
+        "Jeakson Singh",
+        "Jay Gupta",
+        "Bipin Singh",
+        "David Lalhlansanga",
+        "Dani Ramírez"
+      ],
+      "subs": [
+        "Karan Makkar",
+        "Prabhsukhan Singh Gill",
+        "Mohammed Asif Khan",
+        "P V Vishnu",
+        "Rohit Kumar",
+        "Rohit Danu",
+        "Łukasz Zwoliński"
+      ],
+      "unavailable": []
+    }
+  },
+  "geo_wiki": {
+    "display_name": "Vittal Mallya Road, Sampangirama Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",
+    "city": "Bengaluru",
+    "country": "India",
+    "country_code": "in",
+    "lat": 12.9697,
+    "lon": 77.5934
+  },
+  "weather": {
+    "time_utc": "2026-12-17T14:00",
+    "temp_c": 25.5,
+    "precip_mm": 0.0,
+    "wind_kmh": 8.5,
+    "gusts_kmh": 25.9
+  },
+  "fh_profile": {
+    "home_h1_mult": 1.003,
+    "away_h1_mult": 0.897,
+    "zero_lock_mult": 0.773,
+    "home_regime": "Sprinter d'entame (1'-30')",
+    "away_regime": "Sprinter d'entame (1'-30')"
+  },
+  "home_records": [
+    {
+      "match_id": "5159578",
+      "utc_time": "2026-02-15T14:00:00.000Z",
+      "is_home": true,
+      "opponent": "SC Delhi",
+      "gf": 2,
+      "ga": 0,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 3,
+      "corners_against": 5,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 15,
+      "fouls_against": 7,
+      "big_chances_for": 1,
+      "big_chances_against": 1,
+      "h1_xg_for": 1.04,
+      "h1_xg_against": 0.05,
+      "h2_xg_for": 0.25,
+      "h2_xg_against": 0.01,
+      "h1_bc_for": 1,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 1,
+      "h1_shots_for": 5,
+      "h1_shots_against": 2,
+      "h2_shots_for": 4,
+      "h2_shots_against": 1,
+      "h1_sot_for": 2,
+      "h1_sot_against": 1,
+      "h2_sot_for": 3,
+      "h2_sot_against": 0,
+      "h1_cor_for": 2,
+      "h1_cor_against": 2,
+      "h2_cor_for": 1,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 72,
+      "halftime_subs": 0,
+      "bench_gf": 1,
+      "bench_ga": 0,
+      "formation": "5-3-2",
+      "starters": [
+        "Gurpreet Singh Sandhu (#1)",
+        "Chinglensana Singh (#4)",
+        "Nikhil Poojary (#27)",
+        "Suresh Singh Wangjam (#8)",
+        "Rahul Bheke (#2)",
+        "Naorem Roshan Singh (#32)",
+        "Lalremtluanga Fanai (#23)",
+        "Ashique Kuruniyan (#22)",
+        "Brian Sanchez (#10)",
+        "Ryan Williams (#7)",
+        "Sivasakthi Narayanan (#39)"
+      ],
+      "substitutions": [
+        {
+          "minute": "72'",
+          "out": "Ashique Kuruniyan",
+          "in": "Ningthoukhongjam Rishi",
+          "injury": false
+        },
+        {
+          "minute": "72'",
+          "out": "Brian Sanchez",
+          "in": "Sirojiddin Kuziev",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Suresh Singh Wangjam",
+          "in": "Sunil Chhetri",
+          "injury": false
+        },
+        {
+          "minute": "86'",
+          "out": "Lalremtluanga Fanai",
+          "in": "Vinith Venkatesh",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Vishal Yadav (#31)",
+        "Lamgoulen Gou Hangshing (#13)",
+        "Clarence Fernandes (#15)",
+        "Rafael Ribeiro (#33)",
+        "Manoj Mohammed (#41)",
+        "Matija Babovic (#7)",
+        "Mohammed Azhar (#24)",
+        "Abdul Halik Hudu (#43)",
+        "Devendra Murgaokar (#29)",
+        "Augustine Lalrochana (#19)",
+        "Mohammed Aimen (#23)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "74'",
+          "out": "Mohammed Aimen",
+          "in": "Ramhlunchhunga",
+          "injury": false
+        },
+        {
+          "minute": "86'",
+          "out": "Devendra Murgaokar",
+          "in": "Alan Saji",
+          "injury": false
+        },
+        {
+          "minute": "90+4'",
+          "out": "Augustine Lalrochana",
+          "in": "Akshat Mehra",
+          "injury": false
+        },
+        {
+          "minute": "90+5'",
+          "out": "Abdul Halik Hudu",
+          "in": "Ashutosh Mehta",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5159585",
+      "utc_time": "2026-02-22T11:30:00.000Z",
+      "is_home": true,
+      "opponent": "Northeast United FC",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": 5,
+      "corners_against": 9,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 13,
+      "big_chances_for": 0,
+      "big_chances_against": 0,
+      "h1_xg_for": 0.41,
+      "h1_xg_against": 0.67,
+      "h2_xg_for": 0.55,
+      "h2_xg_against": 0.58,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 0,
+      "h1_shots_for": 6,
+      "h1_shots_against": 7,
+      "h2_shots_for": 6,
+      "h2_shots_against": 6,
+      "h1_sot_for": 2,
+      "h1_sot_against": 2,
+      "h2_sot_for": 0,
+      "h2_sot_against": 4,
+      "h1_cor_for": 2,
+      "h1_cor_against": 5,
+      "h2_cor_for": 3,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 65,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 1,
+      "formation": "4-1-4-1",
+      "starters": [
+        "Gurpreet Singh Sandhu (#1)",
+        "Nikhil Poojary (#27)",
+        "Chinglensana Singh (#4)",
+        "Takhellambam Bungson (#66)",
+        "Naorem Roshan Singh (#32)",
+        "Lalremtluanga Fanai (#23)",
+        "Ryan Williams (#7)",
+        "Brian Sanchez (#10)",
+        "Suresh Singh Wangjam (#8)",
+        "Ashique Kuruniyan (#22)",
+        "Sivasakthi Narayanan (#39)"
+      ],
+      "substitutions": [
+        {
+          "minute": "65'",
+          "out": "Sivasakthi Narayanan",
+          "in": "Sunil Chhetri",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Suresh Singh Wangjam",
+          "in": "Vinith Venkatesh",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Ashique Kuruniyan",
+          "in": "Ningthoukhongjam Rishi",
+          "injury": false
+        },
+        {
+          "minute": "89'",
+          "out": "Lalremtluanga Fanai",
+          "in": "Sirojiddin Kuziev",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Gurmeet Singh (#1)",
+        "Robin Yadav (#17)",
+        "Asheer Akhtar (#12)",
+        "Michel Zabaco (#4)",
+        "Buanthanglun Samte (#77)",
+        "Andy (#18)",
+        "Muthu Irulandi Mayakkannan (#13)",
+        "Parthib Gogoi (#11)",
+        "Macarton Louis Nickson (#15)",
+        "Jithin Madathil Subran (#80)",
+        "Jairo Samperio (#7)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "64'",
+          "out": "Parthib Gogoi",
+          "in": "Lalrinzuala Hauhnar",
+          "injury": false
+        },
+        {
+          "minute": "64'",
+          "out": "Macarton Louis Nickson",
+          "in": "Danny Meitei",
+          "injury": false
+        },
+        {
+          "minute": "85'",
+          "out": "Jithin Madathil Subran",
+          "in": "Thoi Singh Huidrom",
+          "injury": false
+        },
+        {
+          "minute": "90'",
+          "out": "Robin Yadav",
+          "in": "Soraisham Dinesh Singh",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5159591",
+      "utc_time": "2026-02-27T14:00:00.000Z",
+      "is_home": true,
+      "opponent": "Punjab FC",
+      "gf": 0,
+      "ga": 2,
+      "h1_gf": 0,
+      "h1_ga": 2,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 4,
+      "corners_against": 6,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 4,
+      "fouls_against": 19,
+      "big_chances_for": 0,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.06,
+      "h1_xg_against": 0.47,
+      "h2_xg_for": 0.52,
+      "h2_xg_against": 0.22,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 0,
+      "h2_bc_against": 0,
+      "h1_shots_for": 2,
+      "h1_shots_against": 7,
+      "h2_shots_for": 6,
+      "h2_shots_against": 7,
+      "h1_sot_for": 0,
+      "h1_sot_against": 3,
+      "h2_sot_for": 1,
+      "h2_sot_against": 2,
+      "h1_cor_for": 3,
+      "h1_cor_against": 5,
+      "h2_cor_for": 1,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 3,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-4-2",
+      "starters": [
+        "Gurpreet Singh Sandhu (#1)",
+        "Nikhil Poojary (#27)",
+        "Chinglensana Singh (#4)",
+        "Takhellambam Bungson (#66)",
+        "Naorem Roshan Singh (#32)",
+        "Sivasakthi Narayanan (#39)",
+        "Suresh Singh Wangjam (#8)",
+        "Lalremtluanga Fanai (#23)",
+        "Ashique Kuruniyan (#22)",
+        "Ryan Williams (#7)",
+        "Brian Sanchez (#10)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Suresh Singh Wangjam",
+          "in": "Sirojiddin Kuziev",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "Chinglensana Singh",
+          "in": "Haobam Meetei",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "Sivasakthi Narayanan",
+          "in": "Sunil Chhetri",
+          "injury": false
+        },
+        {
+          "minute": "71'",
+          "out": "Ashique Kuruniyan",
+          "in": "Ningthoukhongjam Rishi",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Lalremtluanga Fanai",
+          "in": "Vinith Venkatesh",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Arshdeep Singh (#13)",
+        "Khaiminthang Lhungdim (#12)",
+        "Bijoy Varghese (#3)",
+        "Pablo (#27)",
+        "Muhammed Uvais (#2)",
+        "Ricky John Shabong (#6)",
+        "Nikhil Prabhu (#4)",
+        "Manglenthang Kipgen (#19)",
+        "Dani Ramirez (#10)",
+        "Bede Amarachi Osuji (#40)",
+        "Nsungusi Effiong (#9)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "60'",
+          "out": "Bede Amarachi Osuji",
+          "in": "Samir Zeljkovic",
+          "injury": false
+        },
+        {
+          "minute": "60'",
+          "out": "Nikhil Prabhu",
+          "in": "Muhammad Suhail",
+          "injury": false
+        },
+        {
+          "minute": "70'",
+          "out": "Manglenthang Kipgen",
+          "in": "Leon Augustine",
+          "injury": false
+        },
+        {
+          "minute": "86'",
+          "out": "Dani Ramirez",
+          "in": "Princeton Rebello",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5159600",
+      "utc_time": "2026-03-07T11:30:00.000Z",
+      "is_home": false,
+      "opponent": "Mohammedan SC",
+      "gf": 2,
+      "ga": 1,
+      "h1_gf": 2,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": 9,
+      "corners_against": 2,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 8,
+      "big_chances_for": 0,
+      "big_chances_against": 0,
+      "h1_xg_for": 1.05,
+      "h1_xg_against": 0.15,
+      "h2_xg_for": 0.21,
+      "h2_xg_against": 0.43,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 0,
+      "h1_shots_for": 10,
+      "h1_shots_against": 4,
+      "h2_shots_for": 6,
+      "h2_shots_against": 7,
+      "h1_sot_for": 2,
+      "h1_sot_against": 0,
+      "h2_sot_for": 0,
+      "h2_sot_against": 2,
+      "h1_cor_for": 6,
+      "h1_cor_against": 1,
+      "h2_cor_for": 3,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 56,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Gurpreet Singh Sandhu (#1)",
+        "Nikhil Poojary (#27)",
+        "Chinglensana Singh (#4)",
+        "Rahul Bheke (#2)",
+        "Naorem Roshan Singh (#32)",
+        "Sirojiddin Kuziev (#6)",
+        "Lalremtluanga Fanai (#23)",
+        "Braian Sánchez (#10)",
+        "Ryan Williams (#7)",
+        "Sunil Chhetri (#11)",
+        "Ashique Kuruniyan (#22)"
+      ],
+      "substitutions": [
+        {
+          "minute": "56'",
+          "out": "Ashique Kuruniyan",
+          "in": "Vinith Venkatesh",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Sunil Chhetri",
+          "in": "Sivasakthi Narayanan",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Ryan Williams",
+          "in": "Soham Varshneya",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Sirojiddin Kuziev",
+          "in": "Suresh Singh Wangjam",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Braian Sánchez",
+          "in": "Chingambam Shivaldo Singh",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Padam Chettri (#1)",
+        "Joseph Lalmuanama (#43)",
+        "Gaurav Bora (#4)",
+        "Pukhrambam Meitei (#3)",
+        "Sajad Hussain Parray (#6)",
+        "Lalthankima (#10)",
+        "Amarjit Singh Kiyam (#8)",
+        "Mahitosh Roy (#52)",
+        "Tangva Ragui (#40)",
+        "Israfil Dewan (#30)",
+        "Thokchom Adison Singh (#17)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "Sajad Hussain Parray",
+          "in": "Hira Mondal",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "Tangva Ragui",
+          "in": "Lalngaihsaka",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Israfil Dewan",
+          "in": "Md. Fardin Ali Molla",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Thokchom Adison Singh",
+          "in": "Rochharzela",
+          "injury": false
+        },
+        {
+          "minute": "90'",
+          "out": "Joseph Lalmuanama",
+          "in": "Makan Winkle Chote",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5159620",
+      "utc_time": "2026-03-14T14:00:00.000Z",
+      "is_home": true,
+      "opponent": "Mohun Bagan SG",
+      "gf": 0,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 3,
+      "corners_against": 4,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 15,
+      "fouls_against": 10,
+      "big_chances_for": 0,
+      "big_chances_against": 7,
+      "h1_xg_for": 0.16,
+      "h1_xg_against": 0.36,
+      "h2_xg_for": 0.47,
+      "h2_xg_against": 1.28,
+      "h1_bc_for": 0,
+      "h1_bc_against": 2,
+      "h2_bc_for": 0,
+      "h2_bc_against": 5,
+      "h1_shots_for": 3,
+      "h1_shots_against": 7,
+      "h2_shots_for": 7,
+      "h2_shots_against": 9,
+      "h1_sot_for": 1,
+      "h1_sot_against": 2,
+      "h2_sot_for": 3,
+      "h2_sot_against": 2,
+      "h1_cor_for": 3,
+      "h1_cor_against": 1,
+      "h2_cor_for": 0,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 75,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Gurpreet Singh Sandhu (#1)",
+        "Nikhil Poojary (#27)",
+        "Chinglensana Singh (#4)",
+        "Rahul Bheke (#2)",
+        "Naorem Roshan Singh (#32)",
+        "Sirojiddin Kuziev (#6)",
+        "Lalremtluanga Fanai (#23)",
+        "Braian Sánchez (#10)",
+        "Ryan Williams (#7)",
+        "Sunil Chhetri (#11)",
+        "Ashique Kuruniyan (#22)"
+      ],
+      "substitutions": [
+        {
+          "minute": "75'",
+          "out": "Sunil Chhetri",
+          "in": "Monirul Molla",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Braian Sánchez",
+          "in": "Suresh Singh Wangjam",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Lalremtluanga Fanai",
+          "in": "Vinith Venkatesh",
+          "injury": false
+        },
+        {
+          "minute": "90+1'",
+          "out": "Ashique Kuruniyan",
+          "in": "Namgyal Bhutia",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-3-2-1",
+      "opp_starters": [
+        "Vishal Kaith (#1)",
+        "Tekcham Abhishek Singh (#27)",
+        "Tom Aldred (#5)",
+        "Alberto Rodríguez (#21)",
+        "Subhasish Bose (#15)",
+        "Anirudh Thapa (#6)",
+        "Dimitri Petratos (#9)",
+        "Apuia (#45)",
+        "Liston Colaço (#7)",
+        "Manvir Singh (#11)",
+        "Jamie Maclaren (#29)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "88'",
+          "out": "Tekcham Abhishek Singh",
+          "in": "Amey Ranawade",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Tom Aldred",
+          "in": "Jason Cummings",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Manvir Singh",
+          "in": "Mehtab Singh",
+          "injury": false
+        },
+        {
+          "minute": "90+3'",
+          "out": "Liston Colaço",
+          "in": "Kiyan Nassiri",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5159644",
+      "utc_time": "2026-03-22T14:00:00.000Z",
+      "is_home": false,
+      "opponent": "Inter Kashi",
+      "gf": 3,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 1,
+      "h2_gf": 2,
+      "h2_ga": 0,
+      "corners_for": 6,
+      "corners_against": 4,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 9,
+      "fouls_against": 11,
+      "big_chances_for": 1,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.26,
+      "h1_xg_against": 0.25,
+      "h2_xg_for": 0.75,
+      "h2_xg_against": 0.41,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 7,
+      "h1_shots_against": 1,
+      "h2_shots_for": 7,
+      "h2_shots_against": 5,
+      "h1_sot_for": 2,
+      "h1_sot_against": 1,
+      "h2_sot_for": 4,
+      "h2_sot_against": 0,
+      "h1_cor_for": 2,
+      "h1_cor_against": 2,
+      "h2_cor_for": 4,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Gurpreet Singh Sandhu (#1)",
+        "Nikhil Poojary (#27)",
+        "Chinglensana Singh (#4)",
+        "Rahul Bheke (#2)",
+        "Naorem Roshan Singh (#32)",
+        "Sirojiddin Kuziev (#6)",
+        "Lalremtluanga Fanai (#23)",
+        "Braian Sánchez (#10)",
+        "Namgyal Bhutia (#25)",
+        "Sunil Chhetri (#11)",
+        "Ashique Kuruniyan (#22)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Lalremtluanga Fanai",
+          "in": "Suresh Singh Wangjam",
+          "injury": false
+        },
+        {
+          "minute": "76'",
+          "out": "Sunil Chhetri",
+          "in": "Monirul Molla",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Namgyal Bhutia",
+          "in": "Vinith Venkatesh",
+          "injury": false
+        },
+        {
+          "minute": "90+3'",
+          "out": "Ashique Kuruniyan",
+          "in": "Soham Varshneya",
+          "injury": false
+        },
+        {
+          "minute": "90+3'",
+          "out": "Naorem Roshan Singh",
+          "in": "Haobam Meetei",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Lluis Tarrés (#13)",
+        "Sumeet Passi (#25)",
+        "Wayne Vaz (#5)",
+        "Nishchal Chandan (#2)",
+        "Sandip Mandi (#16)",
+        "Nishu Kumar (#22)",
+        "Sergio Llamas (#23)",
+        "Haobam Singh (#6)",
+        "Rohit Danu (#9)",
+        "Alfred Planas (#7)",
+        "Nauris Petkevicius (#11)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "60'",
+          "out": "Nishchal Chandan",
+          "in": "Prasanth Karuthadathkuni",
+          "injury": false
+        },
+        {
+          "minute": "61'",
+          "out": "Nauris Petkevicius",
+          "in": "David Humanes",
+          "injury": false
+        },
+        {
+          "minute": "69'",
+          "out": "Sumeet Passi",
+          "in": "Ashish Jha",
+          "injury": false
+        },
+        {
+          "minute": "84'",
+          "out": "Haobam Singh",
+          "in": "Jayesh Rane",
+          "injury": false
+        },
+        {
+          "minute": "84'",
+          "out": "Alfred Planas",
+          "in": "Seiminlen Doungel",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5159631",
+      "utc_time": "2026-04-04T14:00:00.000Z",
+      "is_home": false,
+      "opponent": "FC Goa",
+      "gf": 2,
+      "ga": 0,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 3,
+      "corners_against": 7,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 14,
+      "fouls_against": 4,
+      "big_chances_for": 0,
+      "big_chances_against": 0,
+      "h1_xg_for": 0.2,
+      "h1_xg_against": 0.66,
+      "h2_xg_for": 0.34,
+      "h2_xg_against": 0.32,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 0,
+      "h1_shots_for": 6,
+      "h1_shots_against": 7,
+      "h2_shots_for": 7,
+      "h2_shots_against": 5,
+      "h1_sot_for": 2,
+      "h1_sot_against": 1,
+      "h2_sot_for": 2,
+      "h2_sot_against": 2,
+      "h1_cor_for": 1,
+      "h1_cor_against": 5,
+      "h2_cor_for": 2,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 66,
+      "halftime_subs": 0,
+      "bench_gf": 1,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Gurpreet Singh Sandhu (#1)",
+        "Nikhil Poojary (#27)",
+        "Rahul Bheke (#2)",
+        "Chinglensana Singh (#4)",
+        "Naorem Roshan Singh (#32)",
+        "Braian Sánchez (#10)",
+        "Sirojiddin Kuziev (#6)",
+        "Suresh Singh Wangjam (#8)",
+        "Ryan Williams (#7)",
+        "Sunil Chhetri (#11)",
+        "Ashique Kuruniyan (#22)"
+      ],
+      "substitutions": [
+        {
+          "minute": "66'",
+          "out": "Ashique Kuruniyan",
+          "in": "Namgyal Bhutia",
+          "injury": false
+        },
+        {
+          "minute": "66'",
+          "out": "Sirojiddin Kuziev",
+          "in": "Soham Varshneya",
+          "injury": false
+        },
+        {
+          "minute": "72'",
+          "out": "Naorem Roshan Singh",
+          "in": "Haobam Meetei",
+          "injury": false
+        },
+        {
+          "minute": "72'",
+          "out": "Braian Sánchez",
+          "in": "Lalremtluanga Fanai",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Sunil Chhetri",
+          "in": "Monirul Molla",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Hrithik Tiwari (#55)",
+        "Boris Singh Thangjam (#17)",
+        "Sandesh Jhingan (#3)",
+        "Pol Moreno (#4)",
+        "Aakash Sangwan (#27)",
+        "Kumam Udanta Singh (#21)",
+        "Sahil Tavora (#15)",
+        "Abdul Rabeeh (#77)",
+        "Dejan Drazic (#71)",
+        "Brison Fernandes (#7)",
+        "Muhammed Nemil Valiyattil (#44)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "57'",
+          "out": "Boris Singh Thangjam",
+          "in": "Raynier Fernandes",
+          "injury": false
+        },
+        {
+          "minute": "68'",
+          "out": "Muhammed Nemil Valiyattil",
+          "in": "Daniel Lalhlimpuia",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Sahil Tavora",
+          "in": "Harsh Patre",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Brison Fernandes",
+          "in": "Mohammad Yasir",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5159639",
+      "utc_time": "2026-04-11T14:00:00.000Z",
+      "is_home": true,
+      "opponent": "Kerala Blasters FC",
+      "gf": 1,
+      "ga": 2,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 2,
+      "corners_for": 6,
+      "corners_against": 7,
+      "yellow_for": 0,
+      "red_for": 1,
+      "red_against": 0,
+      "fouls_for": 2,
+      "fouls_against": 9,
+      "big_chances_for": 0,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.08,
+      "h1_xg_against": 0.15,
+      "h2_xg_for": 0.23,
+      "h2_xg_against": 0.53,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 1,
+      "h1_shots_for": 2,
+      "h1_shots_against": 2,
+      "h2_shots_for": 5,
+      "h2_shots_against": 8,
+      "h1_sot_for": 1,
+      "h1_sot_against": 1,
+      "h2_sot_for": 2,
+      "h2_sot_against": 2,
+      "h1_cor_for": 3,
+      "h1_cor_against": 0,
+      "h2_cor_for": 3,
+      "h2_cor_against": 7,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 61,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 1,
+      "formation": "4-3-3",
+      "starters": [
+        "Gurpreet Singh Sandhu (#1)",
+        "Nikhil Poojary (#27)",
+        "Rahul Bheke (#2)",
+        "Chinglensana Singh (#4)",
+        "Naorem Roshan Singh (#32)",
+        "Braian Sánchez (#10)",
+        "Sirojiddin Kuziev (#6)",
+        "Suresh Singh Wangjam (#8)",
+        "Sunil Chhetri (#11)",
+        "Ryan Williams (#7)",
+        "Ashique Kuruniyan (#22)"
+      ],
+      "substitutions": [
+        {
+          "minute": "61'",
+          "out": "Sunil Chhetri",
+          "in": "Monirul Molla",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Sirojiddin Kuziev",
+          "in": "Lalremtluanga Fanai",
+          "injury": false
+        },
+        {
+          "minute": "87'",
+          "out": "Nikhil Poojary",
+          "in": "Taorem Kelvin Singh",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Arsh Shaikh (#31)",
+        "Muhammed Saheef (#5)",
+        "Fallou Ndiaye (#44)",
+        "Matías Hernández (#21)",
+        "Bikash Yumnam (#63)",
+        "Ebindas Yesudasan (#47)",
+        "Vibin Mohanan (#8)",
+        "Danish Farooq Bhat (#13)",
+        "Freddy Lallawmawma (#6)",
+        "Kévin Yoke (#39)",
+        "Víctor Bertomeu (#7)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "43'",
+          "out": "Matías Hernández",
+          "in": "Karim Benarif",
+          "injury": false
+        },
+        {
+          "minute": "73'",
+          "out": "Vibin Mohanan",
+          "in": "Muhammad Ajsal",
+          "injury": false
+        },
+        {
+          "minute": "73'",
+          "out": "Víctor Bertomeu",
+          "in": "Francisco Feuillassier",
+          "injury": false
+        },
+        {
+          "minute": "90+1'",
+          "out": "Freddy Lallawmawma",
+          "in": "Rowllin Borges",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5159643",
+      "utc_time": "2026-04-16T14:00:00.000Z",
+      "is_home": false,
+      "opponent": "East Bengal FC",
+      "gf": 3,
+      "ga": 3,
+      "h1_gf": 2,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 2,
+      "corners_for": 9,
+      "corners_against": 4,
+      "yellow_for": 4,
+      "red_for": 0,
+      "red_against": 1,
+      "fouls_for": 11,
+      "fouls_against": 9,
+      "big_chances_for": 2,
+      "big_chances_against": 0,
+      "h1_xg_for": 0.51,
+      "h1_xg_against": 0.58,
+      "h2_xg_for": 0.92,
+      "h2_xg_against": 0.71,
+      "h1_bc_for": 1,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 3,
+      "h1_shots_against": 6,
+      "h2_shots_for": 12,
+      "h2_shots_against": 10,
+      "h1_sot_for": 2,
+      "h1_sot_against": 3,
+      "h2_sot_for": 5,
+      "h2_sot_against": 4,
+      "h1_cor_for": 1,
+      "h1_cor_against": 2,
+      "h2_cor_for": 8,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 60,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 1,
+      "formation": "4-3-3",
+      "starters": [
+        "Gurpreet Singh Sandhu (#1)",
+        "Nikhil Poojary (#27)",
+        "Chinglensana Singh (#4)",
+        "Rahul Bheke (#2)",
+        "Naorem Roshan Singh (#32)",
+        "Suresh Singh Wangjam (#8)",
+        "Sirojiddin Kuziev (#6)",
+        "Braian Sánchez (#10)",
+        "Ryan Williams (#7)",
+        "Sunil Chhetri (#11)",
+        "Ashique Kuruniyan (#22)"
+      ],
+      "substitutions": [
+        {
+          "minute": "60'",
+          "out": "Sunil Chhetri",
+          "in": "Soham Varshneya",
+          "injury": false
+        },
+        {
+          "minute": "60'",
+          "out": "Suresh Singh Wangjam",
+          "in": "Lalremtluanga Fanai",
+          "injury": false
+        },
+        {
+          "minute": "71'",
+          "out": "Naorem Roshan Singh",
+          "in": "Haobam Meetei",
+          "injury": false
+        },
+        {
+          "minute": "85'",
+          "out": "Ryan Williams",
+          "in": "Vinith Venkatesh",
+          "injury": false
+        }
+      ],
+      "opp_formation": "3-4-3",
+      "opp_starters": [
+        "Prabhsukhan Singh Gill (#13)",
+        "Kevin Sibille (#6)",
+        "Anwar Ali (#4)",
+        "Jeakson Singh Thounaojam (#25)",
+        "Bipin Singh Thounaojam (#29)",
+        "Souvik Chakrabarti (#23)",
+        "Saúl Crespo (#21)",
+        "P V Vishnu (#7)",
+        "Miguel Figueira (#8)",
+        "Youssef Ezzejjari (#9)",
+        "Edmund Lalrindika (#10)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "67'",
+          "out": "Youssef Ezzejjari",
+          "in": "Anton Søjberg Horup",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Edmund Lalrindika",
+          "in": "Nandha Kumar Sekar",
+          "injury": false
+        },
+        {
+          "minute": "68'",
+          "out": "Anwar Ali",
+          "in": "Mohammad Rakip",
+          "injury": false
+        },
+        {
+          "minute": "89'",
+          "out": "Jeakson Singh Thounaojam",
+          "in": "Vanlalpeka Guite",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5159658",
+      "utc_time": "2026-04-25T11:30:00.000Z",
+      "is_home": true,
+      "opponent": "Mumbai City FC",
+      "gf": 0,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 7,
+      "corners_against": 1,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 8,
+      "fouls_against": 10,
+      "big_chances_for": 0,
+      "big_chances_against": 0,
+      "h1_xg_for": 0.23,
+      "h1_xg_against": 0.16,
+      "h2_xg_for": 0.23,
+      "h2_xg_against": 0.39,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 0,
+      "h1_shots_for": 4,
+      "h1_shots_against": 4,
+      "h2_shots_for": 6,
+      "h2_shots_against": 7,
+      "h1_sot_for": 0,
+      "h1_sot_against": 2,
+      "h2_sot_for": 0,
+      "h2_sot_against": 1,
+      "h1_cor_for": 3,
+      "h1_cor_against": 1,
+      "h2_cor_for": 4,
+      "h2_cor_against": 0,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 54,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Gurpreet Singh Sandhu (#1)",
+        "Nikhil Poojary (#27)",
+        "Rahul Bheke (#2)",
+        "Chinglensana Singh (#4)",
+        "Naorem Roshan Singh (#32)",
+        "Lalremtluanga Fanai (#23)",
+        "Sirojiddin Kuziev (#6)",
+        "Braian Sánchez (#10)",
+        "Ryan Williams (#7)",
+        "Sunil Chhetri (#11)",
+        "Ashique Kuruniyan (#22)"
+      ],
+      "substitutions": [
+        {
+          "minute": "54'",
+          "out": "Nikhil Poojary",
+          "in": "Namgyal Bhutia",
+          "injury": false
+        },
+        {
+          "minute": "61'",
+          "out": "Ryan Williams",
+          "in": "Soham Varshneya",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Sunil Chhetri",
+          "in": "Sivasakthi Narayanan",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Lalremtluanga Fanai",
+          "in": "Suresh Singh Wangjam",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Phurba Lachenpa (#1)",
+        "Valpuia (#3)",
+        "Bijay Chhetri (#17)",
+        "Nuno Reis (#4)",
+        "Akash Mishra (#31)",
+        "Puipuia (#45)",
+        "Joni Kauko (#8)",
+        "Lallianzuala Chhangte (#7)",
+        "Brandon Fernandes (#10)",
+        "PN Noufal (#92)",
+        "Vikram Partap Singh (#6)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "67'",
+          "out": "PN Noufal",
+          "in": "Gyamar Nikum",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Brandon Fernandes",
+          "in": "Lalnuntluanga Bawitlung",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5159668",
+      "utc_time": "2026-05-04T14:00:00.000Z",
+      "is_home": false,
+      "opponent": "Odisha FC",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 9,
+      "corners_against": 1,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 7,
+      "fouls_against": 12,
+      "big_chances_for": 1,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.57,
+      "h1_xg_against": 1.03,
+      "h2_xg_for": 1.49,
+      "h2_xg_against": 0.16,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 7,
+      "h1_shots_against": 10,
+      "h2_shots_for": 11,
+      "h2_shots_against": 2,
+      "h1_sot_for": 1,
+      "h1_sot_against": 6,
+      "h2_sot_for": 6,
+      "h2_sot_against": 2,
+      "h1_cor_for": 5,
+      "h1_cor_against": 1,
+      "h2_cor_for": 4,
+      "h2_cor_against": 0,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Gurpreet Singh Sandhu (#1)",
+        "Haobam Meetei (#18)",
+        "Rahul Bheke (#2)",
+        "Chinglensana Singh (#4)",
+        "Naorem Roshan Singh (#32)",
+        "Braian Sánchez (#10)",
+        "Sirojiddin Kuziev (#6)",
+        "Lalremtluanga Fanai (#23)",
+        "Ryan Williams (#7)",
+        "Sunil Chhetri (#11)",
+        "Sivasakthi Narayanan (#39)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Sunil Chhetri",
+          "in": "Soham Varshneya",
+          "injury": false
+        },
+        {
+          "minute": "70'",
+          "out": "Sirojiddin Kuziev",
+          "in": "Suresh Singh Wangjam",
+          "injury": false
+        },
+        {
+          "minute": "70'",
+          "out": "Sivasakthi Narayanan",
+          "in": "Taorem Kelvin Singh",
+          "injury": false
+        },
+        {
+          "minute": "90'",
+          "out": "Lalremtluanga Fanai",
+          "in": "Vinith Venkatesh",
+          "injury": false
+        },
+        {
+          "minute": "90'",
+          "out": "Naorem Roshan Singh",
+          "in": "Chingambam Shivaldo Singh",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Anuj Kumar (#23)",
+        "Vanlalzuidika Chhakchhuak (#34)",
+        "Thoiba Moirangthem (#24)",
+        "Carlos Delgado (#5)",
+        "Kojam Beyong (#2)",
+        "Edwin Sydney Vanspaul (#33)",
+        "Lalthathanga Khawlhring (#7)",
+        "Heikrujam Singh (#26)",
+        "Lalrinfela Khiangte (#25)",
+        "Isak Vanlalruatfela (#19)",
+        "Rahim Ali (#11)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "56'",
+          "out": "Rahim Ali",
+          "in": "Suhair Vadakkepeedika",
+          "injury": false
+        },
+        {
+          "minute": "56'",
+          "out": "Heikrujam Singh",
+          "in": "Kartik Hantal",
+          "injury": false
+        },
+        {
+          "minute": "85'",
+          "out": "Lalrinfela Khiangte",
+          "in": "Rohit Kumar",
+          "injury": false
+        },
+        {
+          "minute": "90+8'",
+          "out": "Edwin Sydney Vanspaul",
+          "in": "Subham Bhattacharya",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5159672",
+      "utc_time": "2026-05-09T14:00:00.000Z",
+      "is_home": false,
+      "opponent": "Jamshedpur FC",
+      "gf": 1,
+      "ga": 0,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 4,
+      "corners_against": 6,
+      "yellow_for": 4,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 14,
+      "fouls_against": 10,
+      "big_chances_for": 0,
+      "big_chances_against": 0,
+      "h1_xg_for": 0.38,
+      "h1_xg_against": 0.24,
+      "h2_xg_for": 0.06,
+      "h2_xg_against": 0.55,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 0,
+      "h1_shots_for": 7,
+      "h1_shots_against": 5,
+      "h2_shots_for": 2,
+      "h2_shots_against": 9,
+      "h1_sot_for": 3,
+      "h1_sot_against": 3,
+      "h2_sot_for": 1,
+      "h2_sot_against": 1,
+      "h1_cor_for": 4,
+      "h1_cor_against": 1,
+      "h2_cor_for": 0,
+      "h2_cor_against": 5,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 50,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "5-4-1",
+      "starters": [
+        "Gurpreet Singh Sandhu (#1)",
+        "Rahul Bheke (#2)",
+        "Chinglensana Singh (#4)",
+        "Naorem Roshan Singh (#32)",
+        "Haobam Meetei (#18)",
+        "Braian Sánchez (#10)",
+        "Sirojiddin Kuziev (#6)",
+        "Lalremtluanga Fanai (#23)",
+        "Ryan Williams (#7)",
+        "Suresh Singh Wangjam (#8)",
+        "Namgyal Bhutia (#25)"
+      ],
+      "substitutions": [
+        {
+          "minute": "50'",
+          "out": "Naorem Roshan Singh",
+          "in": "Soham Varshneya",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Lalremtluanga Fanai",
+          "in": "Chingambam Shivaldo Singh",
+          "injury": false
+        },
+        {
+          "minute": "84'",
+          "out": "Braian Sánchez",
+          "in": "Vinith Venkatesh",
+          "injury": false
+        },
+        {
+          "minute": "85'",
+          "out": "Namgyal Bhutia",
+          "in": "Sunil Chhetri",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Albino Gomes (#1)",
+        "Sarthak Golui (#23)",
+        "Pratik Chaudhari (#4)",
+        "Lazar Cirkovic (#3)",
+        "Nikhil Barla (#77)",
+        "Nikola Stojanovic (#21)",
+        "Lalhriatpuia Chawngthu (#17)",
+        "Rosenberg Gabriel (#30)",
+        "Madih Talal (#10)",
+        "Mohammed Sanan (#11)",
+        "Messi Bouli (#54)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "54'",
+          "out": "Lazar Cirkovic",
+          "in": "Stephen Eze",
+          "injury": false
+        },
+        {
+          "minute": "74'",
+          "out": "Nikola Stojanovic",
+          "in": "Rei Tachikawa",
+          "injury": false
+        },
+        {
+          "minute": "74'",
+          "out": "Pratik Chaudhari",
+          "in": "Pronay Halder",
+          "injury": false
+        },
+        {
+          "minute": "74'",
+          "out": "Rosenberg Gabriel",
+          "in": "Vincy Barretto",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5159683",
+      "utc_time": "2026-05-16T11:30:00.000Z",
+      "is_home": false,
+      "opponent": "Chennaiyin FC",
+      "gf": 2,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 7,
+      "corners_against": 2,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 6,
+      "fouls_against": 16,
+      "big_chances_for": 2,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.73,
+      "h1_xg_against": 1.12,
+      "h2_xg_for": 0.98,
+      "h2_xg_against": 0.11,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 8,
+      "h1_shots_against": 4,
+      "h2_shots_for": 8,
+      "h2_shots_against": 3,
+      "h1_sot_for": 3,
+      "h1_sot_against": 1,
+      "h2_sot_for": 3,
+      "h2_sot_against": 0,
+      "h1_cor_for": 5,
+      "h1_cor_against": 1,
+      "h2_cor_for": 2,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 1,
+      "bench_ga": 0,
+      "formation": "5-4-1",
+      "starters": [
+        "Gurpreet Singh Sandhu (#1)",
+        "Chinglensana Singh (#4)",
+        "Suresh Singh Wangjam (#8)",
+        "Haobam Meetei (#18)",
+        "Rahul Bheke (#2)",
+        "Chingambam Shivaldo Singh (#51)",
+        "Sirojiddin Kuziev (#6)",
+        "Braian Sánchez (#10)",
+        "Soham Varshneya (#14)",
+        "Lalremtluanga Fanai (#23)",
+        "Ryan Williams (#7)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Sirojiddin Kuziev",
+          "in": "Sivasakthi Narayanan",
+          "injury": false
+        },
+        {
+          "minute": "59'",
+          "out": "Soham Varshneya",
+          "in": "Sunil Chhetri",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Chingambam Shivaldo Singh",
+          "in": "Serto Kom",
+          "injury": false
+        },
+        {
+          "minute": "90'",
+          "out": "Braian Sánchez",
+          "in": "Vinith Venkatesh",
+          "injury": false
+        },
+        {
+          "minute": "90'",
+          "out": "Ryan Williams",
+          "in": "Namgyal Bhutia",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Mohammad Nawaz (#13)",
+        "Eduardo Kau (#33)",
+        "Mandar Rao Dessai (#17)",
+        "Ankit Mukherjee (#6)",
+        "PC Laldinpuia (#4)",
+        "Farukh Choudhary (#71)",
+        "Maheson Singh Tongbram (#21)",
+        "Lalrinliana Hnamte (#8)",
+        "Jitendra Singh (#3)",
+        "Daniel Chima Chukwu (#27)",
+        "Irfan Yadwad (#24)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "53'",
+          "out": "Eduardo Kau",
+          "in": "Pritam Kotal",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Farukh Choudhary",
+          "in": "S Prakadeswaran",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Maheson Singh Tongbram",
+          "in": "Iñigo Martín",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Irfan Yadwad",
+          "in": "Klusner Pereira",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Mandar Rao Dessai",
+          "in": "Imran Khan",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "6361990",
+      "utc_time": "2026-10-10T11:30:00.000Z",
+      "is_home": true,
+      "opponent": "SC Delhi",
+      "gf": 3,
+      "ga": 2,
+      "h1_gf": 1,
+      "h1_ga": 2,
+      "h2_gf": 2,
+      "h2_ga": 0,
+      "corners_for": 7,
+      "corners_against": 1,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 8,
+      "fouls_against": 5,
+      "big_chances_for": 5,
+      "big_chances_against": 2,
+      "h1_xg_for": 1.24,
+      "h1_xg_against": 1.68,
+      "h2_xg_for": 1.73,
+      "h2_xg_against": 0.17,
+      "h1_bc_for": 1,
+      "h1_bc_against": 2,
+      "h2_bc_for": 4,
+      "h2_bc_against": 0,
+      "h1_shots_for": 11,
+      "h1_shots_against": 6,
+      "h2_shots_for": 16,
+      "h2_shots_against": 4,
+      "h1_sot_for": 3,
+      "h1_sot_against": 3,
+      "h2_sot_for": 7,
+      "h2_sot_against": 1,
+      "h1_cor_for": 3,
+      "h1_cor_against": 1,
+      "h2_cor_for": 4,
+      "h2_cor_against": 0,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          8,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 59,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Gurpreet Singh Sandhu (#1)",
+        "Shivaldo Singh (#51)",
+        "Menno Koch (#3)",
+        "Chinglensana Singh (#4)",
+        "Roshan Singh (#32)",
+        "Suresh Singh Wangjam (#8)",
+        "Lalremtluanga Fanai (#23)",
+        "Borja Martínez (#7)",
+        "Ryan Williams (#10)",
+        "Mihailo Perović (#9)",
+        "Ashique Kuruniyan (#22)"
+      ],
+      "substitutions": [
+        {
+          "minute": "59'",
+          "out": "Ashique Kuruniyan",
+          "in": "Manuel De Iriondo",
+          "injury": false
+        },
+        {
+          "minute": "74'",
+          "out": "Suresh Singh Wangjam",
+          "in": "Soham Varshneya",
+          "injury": false
+        },
+        {
+          "minute": "90+4'",
+          "out": "Shivaldo Singh",
+          "in": "Nikhil Poojary",
+          "injury": true
+        }
+      ],
+      "opp_formation": "4-3-3",
+      "opp_starters": [
+        "Nora Fernandes (#20)",
+        "Lamgoulen Gou Hangshing (#19)",
+        "Nduka Junior (#45)",
+        "Duván Viáfara (#28)",
+        "Manoj Mohammed (#41)",
+        "Lalrinliana Hnamte (#4)",
+        "Mohammed Azhar (#24)",
+        "Sanatomba Singh (#25)",
+        "Juan Peña (#10)",
+        "Rodriguinho (#7)",
+        "Mohammed Aimen (#23)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "64'",
+          "out": "Mohammed Aimen",
+          "in": "K Sourav",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Juan Peña",
+          "in": "Richard Ndayishimiye",
+          "injury": false
+        },
+        {
+          "minute": "74'",
+          "out": "Sanatomba Singh",
+          "in": "Thokchom Diamond Singh",
+          "injury": false
+        },
+        {
+          "minute": "74'",
+          "out": "Nduka Junior",
+          "in": "Ashutosh Mehta",
+          "injury": true
+        },
+        {
+          "minute": "74'",
+          "out": "Mohammed Azhar",
+          "in": "Carlos Fortes",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "6361998",
+      "utc_time": "2026-10-17T14:00:00.000Z",
+      "is_home": true,
+      "opponent": "Chennaiyin FC",
+      "gf": 2,
+      "ga": 0,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 3,
+      "corners_against": 7,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 7,
+      "big_chances_for": 3,
+      "big_chances_against": 0,
+      "h1_xg_for": 0.69,
+      "h1_xg_against": 0.45,
+      "h2_xg_for": 1.14,
+      "h2_xg_against": 0.44,
+      "h1_bc_for": 3,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 0,
+      "h1_shots_for": 6,
+      "h1_shots_against": 12,
+      "h2_shots_for": 4,
+      "h2_shots_against": 8,
+      "h1_sot_for": 3,
+      "h1_sot_against": 2,
+      "h2_sot_for": 2,
+      "h2_sot_against": 3,
+      "h1_cor_for": 2,
+      "h1_cor_against": 3,
+      "h2_cor_for": 1,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Gurpreet Singh Sandhu (#1)",
+        "Haobam Meetei (#18)",
+        "Menno Koch (#3)",
+        "Chinglensana Singh (#4)",
+        "Shivaldo Singh (#51)",
+        "Manuel De Iriondo (#5)",
+        "Lalremtluanga Fanai (#23)",
+        "Soham Varshneya (#14)",
+        "Ryan Williams (#10)",
+        "Borja Martínez (#7)",
+        "Mihailo Perović (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Ryan Williams",
+          "in": "Ashique Kuruniyan",
+          "injury": false
+        },
+        {
+          "minute": "63'",
+          "out": "Shivaldo Singh",
+          "in": "Roshan Singh",
+          "injury": false
+        },
+        {
+          "minute": "63'",
+          "out": "Haobam Meetei",
+          "in": "Nikhil Poojary",
+          "injury": false
+        },
+        {
+          "minute": "70'",
+          "out": "Soham Varshneya",
+          "in": "Sunil Chhetri",
+          "injury": true
+        },
+        {
+          "minute": "85'",
+          "out": "Manuel De Iriondo",
+          "in": "Suresh Singh Wangjam",
+          "injury": true
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Mohammad Nawaz (#13)",
+        "Namgyal Bhutia (#27)",
+        "Nuno Reis (#4)",
+        "Emmanuel Imanishimwe (#2)",
+        "Muhammed Saheef (#5)",
+        "S Prakadeswaran (#52)",
+        "Lalhriatpuia Chawngthu (#17)",
+        "Ayush Dev Chhetri (#14)",
+        "Irfan Yadwad (#24)",
+        "Madih Talal (#10)",
+        "Ramon (#7)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "61'",
+          "out": "S Prakadeswaran",
+          "in": "Brison Fernandes",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Irfan Yadwad",
+          "in": "Bryce Miranda",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Namgyal Bhutia",
+          "in": "PC Laldinpuia",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Lalhriatpuia Chawngthu",
+          "in": "Jiteshwor Singh",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Ayush Dev Chhetri",
+          "in": "Shubham Rawat",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "6362008",
+      "utc_time": "2026-10-30T14:00:00.000Z",
+      "is_home": false,
+      "opponent": "Northeast United FC",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 11,
+      "corners_against": 1,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 18,
+      "fouls_against": 8,
+      "big_chances_for": 1,
+      "big_chances_against": 0,
+      "h1_xg_for": 0.66,
+      "h1_xg_against": 0.69,
+      "h2_xg_for": 1.01,
+      "h2_xg_against": 0.7,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 9,
+      "h1_shots_against": 6,
+      "h2_shots_for": 9,
+      "h2_shots_against": 7,
+      "h1_sot_for": 2,
+      "h1_sot_against": 2,
+      "h2_sot_for": 3,
+      "h2_sot_against": 3,
+      "h1_cor_for": 8,
+      "h1_cor_against": 0,
+      "h2_cor_for": 3,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 53,
+      "halftime_subs": 0,
+      "bench_gf": 1,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Gurpreet Singh Sandhu (#1)",
+        "Haobam Meetei (#18)",
+        "Menno Koch (#3)",
+        "Chinglensana Singh (#4)",
+        "Shivaldo Singh (#51)",
+        "Lalremtluanga Fanai (#23)",
+        "Manuel De Iriondo (#5)",
+        "Soham Varshneya (#14)",
+        "Borja Martínez (#7)",
+        "Ashique Kuruniyan (#22)",
+        "Ryan Williams (#10)"
+      ],
+      "substitutions": [
+        {
+          "minute": "53'",
+          "out": "Shivaldo Singh",
+          "in": "Sandro Embalo",
+          "injury": true
+        },
+        {
+          "minute": "71'",
+          "out": "Soham Varshneya",
+          "in": "Sunil Chhetri",
+          "injury": false
+        },
+        {
+          "minute": "72'",
+          "out": "Ashique Kuruniyan",
+          "in": "Suresh Singh Wangjam",
+          "injury": false
+        },
+        {
+          "minute": "90'",
+          "out": "Lalremtluanga Fanai",
+          "in": "Monirul Molla",
+          "injury": false
+        },
+        {
+          "minute": "90'",
+          "out": "Manuel De Iriondo",
+          "in": "Vinith Venkatesh",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Gurmeet Singh (#1)",
+        "Nikhil Barla (#66)",
+        "Eneko Satrústegui (#19)",
+        "Pramveer (#4)",
+        "Abdul Rabeeh (#7)",
+        "Muthu Irulandi Mayakkannan (#13)",
+        "Antonio Moyano (#8)",
+        "Macarton Louis Nickson (#15)",
+        "Jithin Madathil Subran (#80)",
+        "Ethyan González (#9)",
+        "Alaeddine Ajaraie (#14)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "67'",
+          "out": "Jithin Madathil Subran",
+          "in": "Parthib Gogoi",
+          "injury": true
+        },
+        {
+          "minute": "83'",
+          "out": "Macarton Louis Nickson",
+          "in": "Redeem Tlang",
+          "injury": true
+        },
+        {
+          "minute": "90'",
+          "out": "Ethyan González",
+          "in": "Mark Zothanpuia",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "6362015",
+      "utc_time": "2026-11-06T14:00:00.000Z",
+      "is_home": false,
+      "opponent": "FC Goa",
+      "gf": 2,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 2,
+      "corners_against": 3,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 15,
+      "fouls_against": 11,
+      "big_chances_for": 0,
+      "big_chances_against": 0,
+      "h1_xg_for": 1.54,
+      "h1_xg_against": 0.14,
+      "h2_xg_for": 0.3,
+      "h2_xg_against": 0.11,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 0,
+      "h1_shots_for": 9,
+      "h1_shots_against": 3,
+      "h2_shots_for": 4,
+      "h2_shots_against": 4,
+      "h1_sot_for": 4,
+      "h1_sot_against": 1,
+      "h2_sot_for": 2,
+      "h2_sot_against": 1,
+      "h1_cor_for": 1,
+      "h1_cor_against": 0,
+      "h2_cor_for": 1,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 58,
+      "halftime_subs": 0,
+      "bench_gf": 1,
+      "bench_ga": 0,
+      "formation": "4-1-4-1",
+      "starters": [
+        "Gurpreet Singh Sandhu (#1)",
+        "Haobam Meetei (#18)",
+        "Menno Koch (#3)",
+        "Chinglensana Singh (#4)",
+        "Sandro Embalo (#6)",
+        "Manuel De Iriondo (#5)",
+        "Ryan Williams (#10)",
+        "Suresh Singh Wangjam (#8)",
+        "Lalremtluanga Fanai (#23)",
+        "Borja Martínez (#7)",
+        "Sunil Chhetri (#11)"
+      ],
+      "substitutions": [
+        {
+          "minute": "42'",
+          "out": "Suresh Singh Wangjam",
+          "in": "Soham Varshneya",
+          "injury": true
+        },
+        {
+          "minute": "58'",
+          "out": "Sunil Chhetri",
+          "in": "Mihailo Perović",
+          "injury": false
+        },
+        {
+          "minute": "58'",
+          "out": "Borja Martínez",
+          "in": "Ashique Kuruniyan",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Sandro Embalo",
+          "in": "Roshan Singh",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Bob Raj (#45)",
+        "Udanta Singh (#21)",
+        "Sandesh Jhingan (#3)",
+        "Álex Zalaya (#15)",
+        "Akash Singh (#48)",
+        "Álex Vallejo (#5)",
+        "Tomba Singh (#8)",
+        "Muhammed Nemil Valiyattil (#44)",
+        "Francisco Feuillassier (#28)",
+        "Isak Vanlalruatfela (#19)",
+        "Chiki (#9)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "Isak Vanlalruatfela",
+          "in": "Prachit Gaonkar",
+          "injury": false
+        },
+        {
+          "minute": "61'",
+          "out": "Muhammed Nemil Valiyattil",
+          "in": "KC Malsawmsanga",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Francisco Feuillassier",
+          "in": "Jorge Ortíz",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Akash Singh",
+          "in": "Sitroy Carvalho",
+          "injury": true
+        }
+      ]
+    },
+    {
+      "match_id": "6362019",
+      "utc_time": "2026-11-20T14:00:00.000Z",
+      "is_home": true,
+      "opponent": "Mumbai City FC",
+      "gf": 2,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 2,
+      "h2_ga": 0,
+      "corners_for": 4,
+      "corners_against": 4,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 16,
+      "fouls_against": 18,
+      "big_chances_for": 3,
+      "big_chances_against": 0,
+      "h1_xg_for": 0.24,
+      "h1_xg_against": 0.46,
+      "h2_xg_for": 1.32,
+      "h2_xg_against": 0.74,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 3,
+      "h2_bc_against": 0,
+      "h1_shots_for": 3,
+      "h1_shots_against": 7,
+      "h2_shots_for": 6,
+      "h2_shots_against": 9,
+      "h1_sot_for": 1,
+      "h1_sot_against": 2,
+      "h2_sot_for": 3,
+      "h2_sot_against": 3,
+      "h1_cor_for": 4,
+      "h1_cor_against": 3,
+      "h2_cor_for": 0,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 1,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Gurpreet Singh Sandhu (#1)",
+        "Nikhil Poojary (#27)",
+        "Menno Koch (#3)",
+        "Sandro Embalo (#6)",
+        "Roshan Singh (#32)",
+        "Manuel De Iriondo (#5)",
+        "Lalremtluanga Fanai (#23)",
+        "Borja Martínez (#7)",
+        "Soham Varshneya (#14)",
+        "Sunil Chhetri (#11)",
+        "Vinith Venkatesh (#31)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Sunil Chhetri",
+          "in": "Ryan Williams",
+          "injury": false
+        },
+        {
+          "minute": "72'",
+          "out": "Borja Martínez",
+          "in": "Kelvin Singh",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Soham Varshneya",
+          "in": "Yaipharemba Chingakham",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Vinith Venkatesh",
+          "in": "Monirul Molla",
+          "injury": false
+        },
+        {
+          "minute": "87'",
+          "out": "Sandro Embalo",
+          "in": "Chinglensana Singh",
+          "injury": true
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Ashish Sibi (#89)",
+        "Valpuia (#3)",
+        "Bijay Chhetri (#17)",
+        "Carlos Delgado (#5)",
+        "Akash Mishra (#31)",
+        "Zothanpuia (#45)",
+        "Sergio Llamas (#8)",
+        "Hridaya Jain (#19)",
+        "Brandon Fernandes (#10)",
+        "Noufal PN (#92)",
+        "Luka Majcen (#99)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "23'",
+          "out": "Carlos Delgado",
+          "in": "Sahil Panwar",
+          "injury": false
+        },
+        {
+          "minute": "62'",
+          "out": "Brandon Fernandes",
+          "in": "Wilmar Jordán",
+          "injury": false
+        },
+        {
+          "minute": "62'",
+          "out": "Hridaya Jain",
+          "in": "Farukh Choudhary",
+          "injury": false
+        },
+        {
+          "minute": "76'",
+          "out": "Luka Majcen",
+          "in": "Hadrian",
+          "injury": false
+        },
+        {
+          "minute": "76'",
+          "out": "Noufal PN",
+          "in": "Muhammad Ajsal",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "6362029",
+      "utc_time": "2026-12-04T11:30:00.000Z",
+      "is_home": false,
+      "opponent": "Odisha FC",
+      "gf": 2,
+      "ga": 1,
+      "h1_gf": 2,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 8,
+      "corners_against": 2,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 10,
+      "big_chances_for": 2,
+      "big_chances_against": 1,
+      "h1_xg_for": 2.08,
+      "h1_xg_against": 0.59,
+      "h2_xg_for": 0.26,
+      "h2_xg_against": 0.37,
+      "h1_bc_for": 2,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 1,
+      "h1_shots_for": 10,
+      "h1_shots_against": 6,
+      "h2_shots_for": 5,
+      "h2_shots_against": 5,
+      "h1_sot_for": 2,
+      "h1_sot_against": 2,
+      "h2_sot_for": 1,
+      "h2_sot_against": 2,
+      "h1_cor_for": 6,
+      "h1_cor_against": 2,
+      "h2_cor_for": 2,
+      "h2_cor_against": 0,
+      "goals_15m": [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          4,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 61,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "3-4-2-1",
+      "starters": [
+        "Gurpreet Singh Sandhu (#1)",
+        "Menno Koch (#3)",
+        "Chinglensana Singh (#4)",
+        "Sandro Embalo (#6)",
+        "Haobam Meetei (#18)",
+        "Lalremtluanga Fanai (#23)",
+        "Manuel De Iriondo (#5)",
+        "Roshan Singh (#32)",
+        "Soham Varshneya (#14)",
+        "Borja Martínez (#7)",
+        "Ryan Williams (#10)"
+      ],
+      "substitutions": [
+        {
+          "minute": "61'",
+          "out": "Manuel De Iriondo",
+          "in": "Suresh Singh Wangjam",
+          "injury": false
+        },
+        {
+          "minute": "61'",
+          "out": "Soham Varshneya",
+          "in": "Mihailo Perović",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Haobam Meetei",
+          "in": "Shivaldo Singh",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Roshan Singh",
+          "in": "Ashique Kuruniyan",
+          "injury": false
+        },
+        {
+          "minute": "89'",
+          "out": "Borja Martínez",
+          "in": "Vinith Venkatesh",
+          "injury": true
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Hrithik Tiwari (#55)",
+        "Nihal Sudeesh (#77)",
+        "Thoiba Singh (#24)",
+        "Stephen Eze (#66)",
+        "Jeremy Zohminghlua (#23)",
+        "Mahmoud Eid (#93)",
+        "Giorgi Aburjania (#29)",
+        "Puitea (#7)",
+        "Rahul Kannoly Praveen (#10)",
+        "Éverton (#8)",
+        "Lalrinfela Khiangte (#25)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "Lalrinfela Khiangte",
+          "in": "Edwin Sydney Vanspaul",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Rahul Kannoly Praveen",
+          "in": "Rahim Ali",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Mahmoud Eid",
+          "in": "Imran Khan",
+          "injury": false
+        },
+        {
+          "minute": "89'",
+          "out": "Puitea",
+          "in": "Nandha Kumar Sekar",
+          "injury": false
+        },
+        {
+          "minute": "89'",
+          "out": "Giorgi Aburjania",
+          "in": "Suhair VP",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "6362036",
+      "utc_time": "2026-12-09T14:00:00.000Z",
+      "is_home": false,
+      "opponent": "Mohun Bagan SG",
+      "gf": 1,
+      "ga": 0,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 3,
+      "corners_against": 6,
+      "yellow_for": 5,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 17,
+      "fouls_against": 10,
+      "big_chances_for": 1,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.29,
+      "h1_xg_against": 0.06,
+      "h2_xg_for": 0.26,
+      "h2_xg_against": 0.5,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 4,
+      "h1_shots_against": 2,
+      "h2_shots_for": 6,
+      "h2_shots_against": 9,
+      "h1_sot_for": 0,
+      "h1_sot_against": 0,
+      "h2_sot_for": 4,
+      "h2_sot_against": 3,
+      "h1_cor_for": 3,
+      "h1_cor_against": 2,
+      "h2_cor_for": 0,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 60,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "3-4-2-1",
+      "starters": [
+        "Gurpreet Singh Sandhu (#1)",
+        "Menno Koch (#3)",
+        "Chinglensana Singh (#4)",
+        "Sandro Embalo (#6)",
+        "Shivaldo Singh (#51)",
+        "Lalremtluanga Fanai (#23)",
+        "Manuel De Iriondo (#5)",
+        "Ashique Kuruniyan (#22)",
+        "Soham Varshneya (#14)",
+        "Borja Martínez (#7)",
+        "Ryan Williams (#10)"
+      ],
+      "substitutions": [
+        {
+          "minute": "60'",
+          "out": "Soham Varshneya",
+          "in": "Suresh Singh Wangjam",
+          "injury": false
+        },
+        {
+          "minute": "69'",
+          "out": "Ashique Kuruniyan",
+          "in": "Vinith Venkatesh",
+          "injury": false
+        },
+        {
+          "minute": "69'",
+          "out": "Shivaldo Singh",
+          "in": "Haobam Meetei",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Sandro Embalo",
+          "in": "Roshan Singh",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Lalremtluanga Fanai",
+          "in": "Mihailo Perović",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Vishal Kaith (#1)",
+        "Abhishek Singh (#27)",
+        "Rahul Bheke (#2)",
+        "Mehtab Singh (#5)",
+        "Subhasish Bose (#15)",
+        "Anirudh Thapa (#6)",
+        "Apuia (#45)",
+        "Lallianzuala Chhangte (#9)",
+        "Dejan Dražić (#71)",
+        "Liston Colaço (#7)",
+        "Jamie Maclaren (#29)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "18'",
+          "out": "Rahul Bheke",
+          "in": "Alex Saji",
+          "injury": true
+        },
+        {
+          "minute": "46'",
+          "out": "Anirudh Thapa",
+          "in": "Samir Zeljković",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "Lallianzuala Chhangte",
+          "in": "Manvir Singh",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Liston Colaço",
+          "in": "Lee Erwin",
+          "injury": false
+        }
+      ]
+    }
+  ],
+  "away_records": [
+    {
+      "match_id": "6361999",
+      "utc_time": "2026-10-18T11:30:00.000Z",
+      "is_home": false,
+      "opponent": "Churchill Brothers",
+      "gf": 4,
+      "ga": 0,
+      "h1_gf": 2,
+      "h1_ga": 0,
+      "h2_gf": 2,
+      "h2_ga": 0,
+      "corners_for": 1,
+      "corners_against": 3,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 10,
+      "fouls_against": 10,
+      "big_chances_for": 4,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.75,
+      "h1_xg_against": 0.26,
+      "h2_xg_for": 1.89,
+      "h2_xg_against": 0.25,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 4,
+      "h2_bc_against": 1,
+      "h1_shots_for": 8,
+      "h1_shots_against": 5,
+      "h2_shots_for": 13,
+      "h2_shots_against": 8,
+      "h1_sot_for": 2,
+      "h1_sot_against": 0,
+      "h2_sot_for": 5,
+      "h2_sot_against": 2,
+      "h1_cor_for": 0,
+      "h1_cor_against": 2,
+      "h2_cor_for": 1,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 2,
+      "bench_ga": 0,
+      "formation": "4-4-2",
+      "starters": [
+        "Prabhsukhan Singh Gill (#13)",
+        "Lalchungnunga (#5)",
+        "Diego Živulić (#21)",
+        "Anwar Ali (#4)",
+        "Jay Gupta (#27)",
+        "Rohit Danu (#19)",
+        "Mohammed Rashid (#74)",
+        "Jeakson Singh (#25)",
+        "Edmund Lalrindika (#10)",
+        "David Lalhlansanga (#14)",
+        "Dani Ramírez (#11)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Rohit Danu",
+          "in": "Bipin Singh",
+          "injury": false
+        },
+        {
+          "minute": "69'",
+          "out": "David Lalhlansanga",
+          "in": "P V Vishnu",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Dani Ramírez",
+          "in": "Rohit Kumar",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Edmund Lalrindika",
+          "in": "Aké Loba",
+          "injury": true
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Sayad Kadir (#1)",
+        "Anil Gaonkar (#57)",
+        "Melroy Assisi (#21)",
+        "Gaurav Bora (#44)",
+        "Maibam Deny Singh (#20)",
+        "Dramane Salou (#5)",
+        "Wahengbam Angousana Luwang (#6)",
+        "Vincy Barretto (#47)",
+        "Sebastián Gutiérrez (#10)",
+        "Wayde Lekay (#9)",
+        "John Okoli (#19)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "John Okoli",
+          "in": "Stendly Fernandes",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "Melroy Assisi",
+          "in": "Alexandre Yeoule",
+          "injury": false
+        },
+        {
+          "minute": "63'",
+          "out": "Dramane Salou",
+          "in": "Kingslee Fernandes",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Vincy Barretto",
+          "in": "Trijoy Dias",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Wayde Lekay",
+          "in": "Phijam Sanathoi",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "6362002",
+      "utc_time": "2026-10-23T11:30:00.000Z",
+      "is_home": false,
+      "opponent": "Inter Kashi",
+      "gf": 5,
+      "ga": 1,
+      "h1_gf": 4,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 1,
+      "corners_against": 2,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 15,
+      "fouls_against": 15,
+      "big_chances_for": 3,
+      "big_chances_against": 0,
+      "h1_xg_for": 1.82,
+      "h1_xg_against": 0.1,
+      "h2_xg_for": 2.07,
+      "h2_xg_against": 0.08,
+      "h1_bc_for": 2,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 13,
+      "h1_shots_against": 3,
+      "h2_shots_for": 13,
+      "h2_shots_against": 1,
+      "h1_sot_for": 4,
+      "h1_sot_against": 0,
+      "h2_sot_for": 4,
+      "h2_sot_against": 0,
+      "h1_cor_for": 0,
+      "h1_cor_against": 2,
+      "h2_cor_for": 1,
+      "h2_cor_against": 0,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          6,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          7,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 2,
+      "bench_gf": 1,
+      "bench_ga": 0,
+      "formation": "4-4-2",
+      "starters": [
+        "Prabhsukhan Singh Gill (#13)",
+        "Hardik Bhatt (#3)",
+        "Lalchungnunga (#5)",
+        "Anwar Ali (#4)",
+        "Jay Gupta (#27)",
+        "Bipin Singh (#29)",
+        "Mohammed Rashid (#74)",
+        "Rohit Kumar (#6)",
+        "P V Vishnu (#7)",
+        "Aké Loba (#90)",
+        "Dani Ramírez (#11)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Mohammed Rashid",
+          "in": "Jeakson Singh",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "Bipin Singh",
+          "in": "Christopher Ikonomidis",
+          "injury": false
+        },
+        {
+          "minute": "60'",
+          "out": "Aké Loba",
+          "in": "Łukasz Zwoliński",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Jay Gupta",
+          "in": "Sandip Mandi",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Dani Ramírez",
+          "in": "David Lalhlansanga",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Albino Gomes (#32)",
+        "Laldinliana Renthlei (#26)",
+        "Pratik Chaudhari (#4)",
+        "Nishchal Chandan (#2)",
+        "Sajad Hussain Parray (#6)",
+        "Wayne Vaz (#5)",
+        "Jitendra Singh (#14)",
+        "Sumeet Passi (#25)",
+        "Hitesh Sharma (#18)",
+        "Rosenberg Gabriel (#17)",
+        "Ayush Chhikara (#28)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "Sajad Hussain Parray",
+          "in": "Aritra Das",
+          "injury": true
+        },
+        {
+          "minute": "46'",
+          "out": "Rosenberg Gabriel",
+          "in": "Thoi Singh",
+          "injury": false
+        },
+        {
+          "minute": "62'",
+          "out": "Sumeet Passi",
+          "in": "Sreekuttan VS",
+          "injury": false
+        },
+        {
+          "minute": "68'",
+          "out": "Nishchal Chandan",
+          "in": "Gursimrat Gill",
+          "injury": true
+        },
+        {
+          "minute": "81'",
+          "out": "Ayush Chhikara",
+          "in": "Manvir Singh",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "6362017",
+      "utc_time": "2026-11-07T14:00:00.000Z",
+      "is_home": false,
+      "opponent": "Chennaiyin FC",
+      "gf": 3,
+      "ga": 5,
+      "h1_gf": 1,
+      "h1_ga": 3,
+      "h2_gf": 2,
+      "h2_ga": 2,
+      "corners_for": 9,
+      "corners_against": 8,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 9,
+      "fouls_against": 5,
+      "big_chances_for": 3,
+      "big_chances_against": 4,
+      "h1_xg_for": 0.25,
+      "h1_xg_against": 1.45,
+      "h2_xg_for": 1.87,
+      "h2_xg_against": 1.69,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 2,
+      "h2_bc_against": 3,
+      "h1_shots_for": 6,
+      "h1_shots_against": 12,
+      "h2_shots_for": 13,
+      "h2_shots_against": 12,
+      "h1_sot_for": 3,
+      "h1_sot_against": 6,
+      "h2_sot_for": 2,
+      "h2_sot_against": 5,
+      "h1_cor_for": 3,
+      "h1_cor_against": 5,
+      "h2_cor_for": 6,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          7,
+          4
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 2,
+      "bench_gf": 1,
+      "bench_ga": 0,
+      "formation": "4-4-2",
+      "starters": [
+        "Prabhsukhan Singh Gill (#13)",
+        "Lalchungnunga (#5)",
+        "Diego Živulić (#21)",
+        "Sandip Mandi (#34)",
+        "Jay Gupta (#27)",
+        "Bipin Singh (#29)",
+        "Jeakson Singh (#25)",
+        "Mohammed Rashid (#74)",
+        "P V Vishnu (#7)",
+        "Aké Loba (#90)",
+        "Dani Ramírez (#11)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "P V Vishnu",
+          "in": "Edmund Lalrindika",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "Bipin Singh",
+          "in": "Rohit Danu",
+          "injury": false
+        },
+        {
+          "minute": "62'",
+          "out": "Aké Loba",
+          "in": "David Lalhlansanga",
+          "injury": false
+        },
+        {
+          "minute": "62'",
+          "out": "Lalchungnunga",
+          "in": "Hardik Bhatt",
+          "injury": false
+        },
+        {
+          "minute": "86'",
+          "out": "Dani Ramírez",
+          "in": "Rohit Kumar",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Mohammad Nawaz (#13)",
+        "Namgyal Bhutia (#27)",
+        "Nuno Reis (#4)",
+        "PC Laldinpuia (#3)",
+        "Muhammed Saheef (#5)",
+        "Nikola Stojanović (#8)",
+        "Ayush Dev Chhetri (#14)",
+        "Irfan Yadwad (#24)",
+        "Madih Talal (#10)",
+        "Brison Fernandes (#42)",
+        "Ramon (#7)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "36'",
+          "out": "Madih Talal",
+          "in": "Lalhriatpuia Chawngthu",
+          "injury": true
+        },
+        {
+          "minute": "56'",
+          "out": "Brison Fernandes",
+          "in": "Bryce Miranda",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Ramon",
+          "in": "S Prakadeswaran",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Ayush Dev Chhetri",
+          "in": "Glan Martins",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Nikola Stojanović",
+          "in": "Jiteshwor Singh",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "6362018",
+      "utc_time": "2026-11-20T11:30:00.000Z",
+      "is_home": true,
+      "opponent": "SC Delhi",
+      "gf": 2,
+      "ga": 2,
+      "h1_gf": 1,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 1,
+      "corners_for": 9,
+      "corners_against": 3,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 14,
+      "fouls_against": 6,
+      "big_chances_for": 0,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.88,
+      "h1_xg_against": 0.82,
+      "h2_xg_for": 0.42,
+      "h2_xg_against": 1.35,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 0,
+      "h2_bc_against": 1,
+      "h1_shots_for": 16,
+      "h1_shots_against": 2,
+      "h2_shots_for": 7,
+      "h2_shots_against": 6,
+      "h1_sot_for": 4,
+      "h1_sot_against": 1,
+      "h2_sot_for": 1,
+      "h2_sot_against": 4,
+      "h1_cor_for": 6,
+      "h1_cor_against": 0,
+      "h2_cor_for": 3,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 76,
+      "halftime_subs": 0,
+      "bench_gf": 1,
+      "bench_ga": 0,
+      "formation": "4-4-1-1",
+      "starters": [
+        "Prabhsukhan Singh Gill (#13)",
+        "Hardik Bhatt (#3)",
+        "Lalchungnunga (#5)",
+        "Diego Živulić (#21)",
+        "Jay Gupta (#27)",
+        "Bipin Singh (#29)",
+        "Mohammed Rashid (#74)",
+        "Jeakson Singh (#25)",
+        "Edmund Lalrindika (#10)",
+        "Dani Ramírez (#11)",
+        "Łukasz Zwoliński (#99)"
+      ],
+      "substitutions": [
+        {
+          "minute": "76'",
+          "out": "Łukasz Zwoliński",
+          "in": "David Lalhlansanga",
+          "injury": false
+        },
+        {
+          "minute": "76'",
+          "out": "Edmund Lalrindika",
+          "in": "P V Vishnu",
+          "injury": true
+        },
+        {
+          "minute": "76'",
+          "out": "Jeakson Singh",
+          "in": "Aké Loba",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Nora Fernandes (#20)",
+        "Ashutosh Mehta (#6)",
+        "Duván Viáfara (#28)",
+        "Clarence Fernandes (#15)",
+        "Manoj Mohammed (#41)",
+        "Juan Peña (#10)",
+        "Lalrinliana Hnamte (#4)",
+        "Mohammed Azhar (#24)",
+        "Mohammed Aimen (#23)",
+        "Carlos Fortes (#99)",
+        "Rodriguinho (#7)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "13'",
+          "out": "Duván Viáfara",
+          "in": "Nduka Junior",
+          "injury": true
+        },
+        {
+          "minute": "25'",
+          "out": "Clarence Fernandes",
+          "in": "Augustine Lalrochana",
+          "injury": true
+        },
+        {
+          "minute": "46'",
+          "out": "Carlos Fortes",
+          "in": "Richard Ndayishimiye",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "Mohammed Azhar",
+          "in": "Akshat Mehra",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Mohammed Aimen",
+          "in": "Lamgoulen Gou Hangshing",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "6362026",
+      "utc_time": "2026-11-29T14:00:00.000Z",
+      "is_home": true,
+      "opponent": "Mohun Bagan SG",
+      "gf": 0,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": 7,
+      "corners_against": 5,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 10,
+      "big_chances_for": 1,
+      "big_chances_against": 3,
+      "h1_xg_for": 0.62,
+      "h1_xg_against": 0.5,
+      "h2_xg_for": 0.5,
+      "h2_xg_against": 0.72,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 2,
+      "h1_shots_for": 9,
+      "h1_shots_against": 9,
+      "h2_shots_for": 7,
+      "h2_shots_against": 9,
+      "h1_sot_for": 1,
+      "h1_sot_against": 2,
+      "h2_sot_for": 0,
+      "h2_sot_against": 4,
+      "h1_cor_for": 1,
+      "h1_cor_against": 3,
+      "h2_cor_for": 6,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 71,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "3-4-3",
+      "starters": [
+        "Phurba Lachenpa (#1)",
+        "Lalchungnunga (#5)",
+        "Jeakson Singh (#25)",
+        "Sandip Mandi (#34)",
+        "Bipin Singh (#29)",
+        "Rohit Kumar (#6)",
+        "Mohammed Rashid (#74)",
+        "Jay Gupta (#27)",
+        "Dani Ramírez (#11)",
+        "Aké Loba (#90)",
+        "David Lalhlansanga (#14)"
+      ],
+      "substitutions": [
+        {
+          "minute": "71'",
+          "out": "Aké Loba",
+          "in": "P V Vishnu",
+          "injury": false
+        },
+        {
+          "minute": "84'",
+          "out": "Dani Ramírez",
+          "in": "Łukasz Zwoliński",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Vishal Kaith (#1)",
+        "Mehtab Singh (#5)",
+        "Rahul Bheke (#2)",
+        "Alberto Rodríguez (#21)",
+        "Subhasish Bose (#15)",
+        "Anirudh Thapa (#6)",
+        "Apuia (#45)",
+        "Lallianzuala Chhangte (#9)",
+        "Dejan Dražić (#71)",
+        "Manvir Singh (#11)",
+        "Jamie Maclaren (#29)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "59'",
+          "out": "Dejan Dražić",
+          "in": "Liston Colaço",
+          "injury": false
+        },
+        {
+          "minute": "59'",
+          "out": "Manvir Singh",
+          "in": "Samir Zeljković",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Jamie Maclaren",
+          "in": "Lee Erwin",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Apuia",
+          "in": "Deepak Tangri",
+          "injury": false
+        },
+        {
+          "minute": "90+3'",
+          "out": "Anirudh Thapa",
+          "in": "Alex Saji",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "6362030",
+      "utc_time": "2026-12-04T14:00:00.000Z",
+      "is_home": true,
+      "opponent": "Punjab FC",
+      "gf": 0,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 14,
+      "corners_against": 4,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 12,
+      "fouls_against": 4,
+      "big_chances_for": 2,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.27,
+      "h1_xg_against": 0.17,
+      "h2_xg_for": 1.06,
+      "h2_xg_against": 1.1,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 2,
+      "h2_bc_against": 2,
+      "h1_shots_for": 4,
+      "h1_shots_against": 5,
+      "h2_shots_for": 10,
+      "h2_shots_against": 8,
+      "h1_sot_for": 0,
+      "h1_sot_against": 4,
+      "h2_sot_for": 3,
+      "h2_sot_against": 3,
+      "h1_cor_for": 5,
+      "h1_cor_against": 3,
+      "h2_cor_for": 9,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "3-4-3",
+      "starters": [
+        "Phurba Lachenpa (#1)",
+        "Lalchungnunga (#5)",
+        "Jeakson Singh (#25)",
+        "Sandip Mandi (#34)",
+        "Bipin Singh (#29)",
+        "Raynier Fernandes (#20)",
+        "Rohit Kumar (#6)",
+        "Jay Gupta (#27)",
+        "David Lalhlansanga (#14)",
+        "Aké Loba (#90)",
+        "Dani Ramírez (#11)"
+      ],
+      "substitutions": [
+        {
+          "minute": "20'",
+          "out": "Aké Loba",
+          "in": "P V Vishnu",
+          "injury": true
+        },
+        {
+          "minute": "46'",
+          "out": "Rohit Kumar",
+          "in": "Jesin Thonikkara",
+          "injury": false
+        },
+        {
+          "minute": "65'",
+          "out": "David Lalhlansanga",
+          "in": "Łukasz Zwoliński",
+          "injury": false
+        },
+        {
+          "minute": "74'",
+          "out": "Raynier Fernandes",
+          "in": "Rohit Danu",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Muheet Shabir (#78)",
+        "Ngarin Shaiza (#66)",
+        "Bijoy Varghese (#3)",
+        "Patrick Bahanack (#5)",
+        "Muhammed Uvais (#2)",
+        "Diego Raposo (#11)",
+        "Laishram Rishikanta Meitei (#22)",
+        "Ricky John Shabong (#6)",
+        "Konsam Sanathoi Singh (#99)",
+        "Alfred Planas (#10)",
+        "Messi Bouli (#28)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "Bijoy Varghese",
+          "in": "Nikhil Prabhu",
+          "injury": false
+        },
+        {
+          "minute": "61'",
+          "out": "Konsam Sanathoi Singh",
+          "in": "Manglenthang Kipgen",
+          "injury": false
+        },
+        {
+          "minute": "74'",
+          "out": "Diego Raposo",
+          "in": "Bishu Sharma",
+          "injury": false
+        },
+        {
+          "minute": "74'",
+          "out": "Messi Bouli",
+          "in": "Gurkirat Singh",
+          "injury": false
+        },
+        {
+          "minute": "85'",
+          "out": "Alfred Planas",
+          "in": "Suresh Meitei Nongmeikapam",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "6362040",
+      "utc_time": "2026-12-13T11:30:00.000Z",
+      "is_home": false,
+      "opponent": "Mumbai City FC",
+      "gf": 2,
+      "ga": 0,
+      "h1_gf": 2,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 4,
+      "corners_against": 3,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 13,
+      "big_chances_for": 2,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.69,
+      "h1_xg_against": 0.53,
+      "h2_xg_for": 0.72,
+      "h2_xg_against": 0.63,
+      "h1_bc_for": 2,
+      "h1_bc_against": 1,
+      "h2_bc_for": 0,
+      "h2_bc_against": 0,
+      "h1_shots_for": 7,
+      "h1_shots_against": 4,
+      "h2_shots_for": 7,
+      "h2_shots_against": 11,
+      "h1_sot_for": 3,
+      "h1_sot_against": 0,
+      "h2_sot_for": 2,
+      "h2_sot_against": 2,
+      "h1_cor_for": 2,
+      "h1_cor_against": 1,
+      "h2_cor_for": 2,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 66,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-4-2",
+      "starters": [
+        "Phurba Lachenpa (#1)",
+        "Hardik Bhatt (#3)",
+        "Lalchungnunga (#5)",
+        "Sandip Mandi (#34)",
+        "Jay Gupta (#27)",
+        "Bipin Singh (#29)",
+        "Rohit Kumar (#6)",
+        "Jeakson Singh (#25)",
+        "P V Vishnu (#7)",
+        "Łukasz Zwoliński (#99)",
+        "Dani Ramírez (#11)"
+      ],
+      "substitutions": [
+        {
+          "minute": "66'",
+          "out": "Sandip Mandi",
+          "in": "Raynier Fernandes",
+          "injury": true
+        },
+        {
+          "minute": "75'",
+          "out": "Dani Ramírez",
+          "in": "Rohit Danu",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "P V Vishnu",
+          "in": "David Lalhlansanga",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Rohit Kumar",
+          "in": "Danish Farooq Bhat",
+          "injury": true
+        }
+      ],
+      "opp_formation": "3-5-2",
+      "opp_starters": [
+        "Ashish Sibi (#89)",
+        "Lazar Ćirković (#4)",
+        "Carlos Delgado (#5)",
+        "Nathan Rodrigues (#27)",
+        "Farukh Choudhary (#7)",
+        "Sergio Llamas (#8)",
+        "Lalnuntluanga Bawitlung (#14)",
+        "Zothanpuia (#45)",
+        "Akash Mishra (#31)",
+        "Brandon Fernandes (#10)",
+        "Wilmar Jordán (#9)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "Carlos Delgado",
+          "in": "Luka Majcen",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "Brandon Fernandes",
+          "in": "Sahil Panwar",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Farukh Choudhary",
+          "in": "Noufal PN",
+          "injury": false
+        },
+        {
+          "minute": "90+4'",
+          "out": "Zothanpuia",
+          "in": "Bijay Chhetri",
+          "injury": false
+        },
+        {
+          "minute": "90+4'",
+          "out": "Lazar Ćirković",
+          "in": "Hadrian",
+          "injury": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5936 @@
+{
+  "prefix": "02_al_riyadh_vs_al_ittihad",
+  "match_id": 1000021501,
+  "home": "Al Riyadh",
+  "away": "Al Ittihad",
+  "home_id": 582739,
+  "away_id": 8577,
+  "competition": "Saudi Pro League",
+  "kickoff_utc": "2026-12-17T14:45:00Z",
+  "is_finished": false,
+  "stadium_fotmob": {
+    "name": "Prince Faisal bin Fahd Stadium",
+    "city": "Riyadh",
+    "country": "Saudi Arabia",
+    "lat": 24.662608641,
+    "long": 46.73974514,
+    "capacity": 28000,
+    "surface": "grass"
+  },
+  "referee_fotmob": {},
+  "lineup_fotmob": {
+    "homeTeam": {
+      "coach": "Maurício Dulac",
+      "formation": "4-2-3-1",
+      "starters": [
+        "Milan Borjan",
+        "Awad Dahal",
+        "Mohammed Al Khaibari",
+        "Rodrigo Abascal",
+        "Hussain Qassem",
+        "Victor Lekhal",
+        "Kader Keïta",
+        "Teddy Okou",
+        "Hussain Al Shurafaa",
+        "Trezeguet",
+        "Leandro Antunes"
+      ],
+      "subs": [
+        "Emad Fidaa",
+        "Sultan Al Essa",
+        "Sulaiman Hazazi",
+        "Essam Bahri",
+        "Faisal Al Subhi",
+        "Abdulilah Al Tale",
+        "Salman Matar",
+        "Fahad Al Jayzani",
+        "Battal Al Harthi"
+      ],
+      "unavailable": []
+    },
+    "awayTeam": {
+      "coach": "Jens Wissing",
+      "formation": "4-2-3-1",
+      "starters": [
+        "Predrag Rajković",
+        "Muhannad Al Shanqiti",
+        "Danilo Pereira",
+        "Ahmed Sharahili",
+        "Faris Abdi",
+        "Dion Lopy",
+        "Mukhtar Ali",
+        "Marwan Al Sahafi",
+        "Houssem Aouar",
+        "Steven Bergwijn",
+        "George Ilenikhena"
+      ],
+      "subs": [
+        "Mohammed Al Absi",
+        "Ahmed Al Julaydan",
+        "Muath Fagihy",
+        "Jan-Carlo Šimić",
+        "Rakan Kaabi",
+        "Suhaib Al Hawsawi",
+        "Youssef En-Nesyri",
+        "Saleh Al Shehri",
+        "Ahmed Al Ghamdi"
+      ],
+      "unavailable": [
+        "Hassan Kadish (injury)",
+        "Hamed Al Ghamdi (injury)"
+      ]
+    }
+  },
+  "geo_wiki": {
+    "display_name": "Salah El Din Al Ayoubi Road, Al Malaz District, Riyadh, Riyadh governorate, Riyadh Region, 12836, Saudi Arabia",
+    "city": "Riyadh",
+    "country": "Saudi Arabia",
+    "country_code": "sa",
+    "lat": 24.6626,
+    "lon": 46.7397
+  },
+  "weather": {
+    "time_utc": "2026-12-17T14:00",
+    "temp_c": 23.9,
+    "precip_mm": 0.0,
+    "wind_kmh": 7.7,
+    "gusts_kmh": 28.1
+  },
+  "fh_profile": {
+    "home_h1_mult": 1.059,
+    "away_h1_mult": 0.951,
+    "zero_lock_mult": 1.0,
+    "home_regime": "Fragile d'entame (cède tôt)",
+    "away_regime": "Sprinter d'entame (1'-30')"
+  },
+  "home_records": [
+    {
+      "match_id": "5969050",
+      "utc_time": "2026-08-14T18:00:00.000Z",
+      "is_home": false,
+      "opponent": "Al-Ettifaq",
+      "gf": 2,
+      "ga": 4,
+      "h1_gf": 1,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 3,
+      "corners_for": 0,
+      "corners_against": 7,
+      "yellow_for": 1,
+      "red_for": 1,
+      "red_against": 0,
+      "fouls_for": 8,
+      "fouls_against": 11,
+      "big_chances_for": 1,
+      "big_chances_against": 7,
+      "h1_xg_for": 0.66,
+      "h1_xg_against": 0.78,
+      "h2_xg_for": 0.07,
+      "h2_xg_against": 2.03,
+      "h1_bc_for": 1,
+      "h1_bc_against": 3,
+      "h2_bc_for": 0,
+      "h2_bc_against": 4,
+      "h1_shots_for": 4,
+      "h1_shots_against": 12,
+      "h2_shots_for": 3,
+      "h2_shots_against": 9,
+      "h1_sot_for": 3,
+      "h1_sot_against": 5,
+      "h2_sot_for": 1,
+      "h2_sot_against": 7,
+      "h1_cor_for": 0,
+      "h1_cor_against": 3,
+      "h2_cor_for": 0,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 69,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 1,
+      "formation": "4-3-3",
+      "starters": [
+        "Milan Borjan (#82)",
+        "Sultan Al Essa (#2)",
+        "Mohammed Al Khaibari (#67)",
+        "Rodrigo Abascal (#26)",
+        "Sulaiman Hazazi (#12)",
+        "Victor Lekhal (#22)",
+        "Fahad Al Jayzani (#79)",
+        "Bernard Mensah (#43)",
+        "Teddy Okou (#10)",
+        "Leandro Antunes (#77)",
+        "Trezeguet (#7)"
+      ],
+      "substitutions": [
+        {
+          "minute": "11'",
+          "out": "Leandro Antunes",
+          "in": "Faisal Al Subhi",
+          "injury": false
+        },
+        {
+          "minute": "69'",
+          "out": "Victor Lekhal",
+          "in": "Hussain Al Shurafaa",
+          "injury": true
+        },
+        {
+          "minute": "81'",
+          "out": "Teddy Okou",
+          "in": "Hassan Al Ali",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-1-4-1",
+      "opp_starters": [
+        "Turki Ba Al Jawsh (#92)",
+        "Radhi Al Otaibi (#61)",
+        "Jack Hendry (#4)",
+        "Abdullah Khateeb (#70)",
+        "Madallah Al Olayan (#33)",
+        "Ondrej Duda (#11)",
+        "Ziyad Al Ghamdi (#29)",
+        "Yasir Shammari (#58)",
+        "Álvaro Medrán (#10)",
+        "Matija Gluščević (#71)",
+        "Moussa Dembélé (#9)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "Ziyad Al Ghamdi",
+          "in": "Khalid Al Ghannam",
+          "injury": false
+        },
+        {
+          "minute": "64'",
+          "out": "Radhi Al Otaibi",
+          "in": "Meshal Al Alaeli",
+          "injury": false
+        },
+        {
+          "minute": "64'",
+          "out": "Matija Gluščević",
+          "in": "Rayane Messi",
+          "injury": false
+        },
+        {
+          "minute": "79'",
+          "out": "Yasir Shammari",
+          "in": "Bersant Celina",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Madallah Al Olayan",
+          "in": "Abdullah Madu",
+          "injury": true
+        }
+      ]
+    },
+    {
+      "match_id": "5970091",
+      "utc_time": "2026-08-21T16:00:00.000Z",
+      "is_home": true,
+      "opponent": "Al Nassr FC",
+      "gf": 0,
+      "ga": 4,
+      "h1_gf": 0,
+      "h1_ga": 2,
+      "h2_gf": 0,
+      "h2_ga": 2,
+      "corners_for": 3,
+      "corners_against": 9,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 9,
+      "big_chances_for": 1,
+      "big_chances_against": 5,
+      "h1_xg_for": 0.01,
+      "h1_xg_against": 1.13,
+      "h2_xg_for": 0.58,
+      "h2_xg_against": 0.88,
+      "h1_bc_for": 0,
+      "h1_bc_against": 4,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 1,
+      "h1_shots_against": 10,
+      "h2_shots_for": 10,
+      "h2_shots_against": 7,
+      "h1_sot_for": 0,
+      "h1_sot_against": 2,
+      "h2_sot_for": 1,
+      "h2_sot_against": 3,
+      "h1_cor_for": 2,
+      "h1_cor_against": 8,
+      "h2_cor_for": 1,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 62,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 1,
+      "formation": "4-1-4-1",
+      "starters": [
+        "Milan Borjan (#82)",
+        "Sultan Al Essa (#2)",
+        "Hussam Majrashi (#5)",
+        "Mohammed Al Khaibari (#67)",
+        "Sulaiman Hazazi (#12)",
+        "Kader Keïta (#6)",
+        "Teddy Okou (#10)",
+        "Bernard Mensah (#43)",
+        "Fahad Al Jayzani (#79)",
+        "Trezeguet (#7)",
+        "Leandro Antunes (#77)"
+      ],
+      "substitutions": [
+        {
+          "minute": "62'",
+          "out": "Sulaiman Hazazi",
+          "in": "Essam Bahri",
+          "injury": false
+        },
+        {
+          "minute": "62'",
+          "out": "Teddy Okou",
+          "in": "Cheikh Fall",
+          "injury": false
+        },
+        {
+          "minute": "76'",
+          "out": "Fahad Al Jayzani",
+          "in": "Hassan Al Ali",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Leandro Antunes",
+          "in": "Hussain Al Raqwani",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Hussam Majrashi",
+          "in": "Faisal Al Subhi",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Bento (#24)",
+        "Nawaf Bu Washl (#12)",
+        "Abdulelah Al Amri (#5)",
+        "Iñigo Martínez (#26)",
+        "Salem Al Najdi (#83)",
+        "Kingsley Coman (#21)",
+        "Ângelo (#20)",
+        "Abdullah Al Khaibari (#17)",
+        "Sadio Mané (#10)",
+        "Abdullah Al Hamddan (#9)",
+        "João Félix (#79)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "62'",
+          "out": "Abdullah Al Hamddan",
+          "in": "Cristiano Ronaldo",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Sadio Mané",
+          "in": "Aiman Yahya",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Abdulelah Al Amri",
+          "in": "Nader Al Sharari",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Abdullah Al Khaibari",
+          "in": "Ali Al Hassan",
+          "injury": false
+        },
+        {
+          "minute": "85'",
+          "out": "João Félix",
+          "in": "Sami Al Naji",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5970104",
+      "utc_time": "2026-08-25T18:00:00.000Z",
+      "is_home": false,
+      "opponent": "Al Shabab",
+      "gf": 3,
+      "ga": 3,
+      "h1_gf": 2,
+      "h1_ga": 2,
+      "h2_gf": 1,
+      "h2_ga": 1,
+      "corners_for": 4,
+      "corners_against": 10,
+      "yellow_for": 2,
+      "red_for": 1,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 5,
+      "big_chances_for": 4,
+      "big_chances_against": 5,
+      "h1_xg_for": 0.83,
+      "h1_xg_against": 1.51,
+      "h2_xg_for": 0.39,
+      "h2_xg_against": 1.2,
+      "h1_bc_for": 3,
+      "h1_bc_against": 4,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 6,
+      "h1_shots_against": 13,
+      "h2_shots_for": 6,
+      "h2_shots_against": 12,
+      "h1_sot_for": 2,
+      "h1_sot_against": 5,
+      "h2_sot_for": 2,
+      "h2_sot_against": 3,
+      "h1_cor_for": 2,
+      "h1_cor_against": 3,
+      "h2_cor_for": 2,
+      "h2_cor_against": 7,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 79,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-1-4-1",
+      "starters": [
+        "Milan Borjan (#82)",
+        "Sultan Al Essa (#2)",
+        "Mohammed Al Khaibari (#67)",
+        "Rodrigo Abascal (#26)",
+        "Sulaiman Hazazi (#12)",
+        "Kader Keïta (#6)",
+        "Teddy Okou (#10)",
+        "Victor Lekhal (#22)",
+        "Bernard Mensah (#43)",
+        "Leandro Antunes (#77)",
+        "Trezeguet (#7)"
+      ],
+      "substitutions": [
+        {
+          "minute": "79'",
+          "out": "Leandro Antunes",
+          "in": "Essam Bahri",
+          "injury": true
+        },
+        {
+          "minute": "86'",
+          "out": "Teddy Okou",
+          "in": "Hussam Majrashi",
+          "injury": false
+        },
+        {
+          "minute": "89'",
+          "out": "Trezeguet",
+          "in": "Hassan Al Ali",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Mohammed Al Mahasnah (#33)",
+        "Mohammed Al Thani (#17)",
+        "Tin Jedvaj (#4)",
+        "Mamadou Barry (#3)",
+        "Dhari Al Anazi (#21)",
+        "Hammam Al Hammami (#22)",
+        "Thomas Partey (#18)",
+        "Yacine Adli (#29)",
+        "Yannick Carrasco (#10)",
+        "Josh Brownhill (#8)",
+        "Roger Martínez (#9)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "Thomas Partey",
+          "in": "Ali Al Asmari",
+          "injury": false
+        },
+        {
+          "minute": "70'",
+          "out": "Mohammed Al Thani",
+          "in": "Abdullah Matuq",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5970107",
+      "utc_time": "2026-08-28T15:50:00.000Z",
+      "is_home": true,
+      "opponent": "Neom SC",
+      "gf": 1,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 5,
+      "corners_against": 5,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 9,
+      "big_chances_for": 1,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.29,
+      "h1_xg_against": 0.26,
+      "h2_xg_for": 0.46,
+      "h2_xg_against": 0.51,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 6,
+      "h1_shots_against": 5,
+      "h2_shots_for": 4,
+      "h2_shots_against": 7,
+      "h1_sot_for": 0,
+      "h1_sot_against": 1,
+      "h2_sot_for": 3,
+      "h2_sot_against": 2,
+      "h1_cor_for": 3,
+      "h1_cor_against": 4,
+      "h2_cor_for": 2,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-5-1",
+      "starters": [
+        "Milan Borjan (#82)",
+        "Sultan Al Essa (#2)",
+        "Mohammed Al Khaibari (#67)",
+        "Rodrigo Abascal (#26)",
+        "Sulaiman Hazazi (#12)",
+        "Teddy Okou (#10)",
+        "Victor Lekhal (#22)",
+        "Fahad Al Jayzani (#79)",
+        "Bernard Mensah (#43)",
+        "Leandro Antunes (#77)",
+        "Trezeguet (#7)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Fahad Al Jayzani",
+          "in": "Hassan Al Ali",
+          "injury": false
+        },
+        {
+          "minute": "69'",
+          "out": "Trezeguet",
+          "in": "Hussain Al Shurafaa",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Teddy Okou",
+          "in": "Marzouq Tambakti",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Marcin Bułka (#1)",
+        "Khalifah Al Dawsari (#4)",
+        "Malang Sarr (#5)",
+        "Nathan Zézé (#44)",
+        "Islam Hawsawi (#27)",
+        "Giorgos Masouras (#7)",
+        "Alaa Al Hejji (#18)",
+        "Amadou Koné (#72)",
+        "Khalil Al Absi (#14)",
+        "Alexandre Lacazette (#91)",
+        "Haroune Camara (#70)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "65'",
+          "out": "Khalifah Al Dawsari",
+          "in": "Abdulmalik Al Oyayari",
+          "injury": false
+        },
+        {
+          "minute": "65'",
+          "out": "Islam Hawsawi",
+          "in": "Mohannad Abu Taha",
+          "injury": false
+        },
+        {
+          "minute": "74'",
+          "out": "Haroune Camara",
+          "in": "Muhannad Al Saad",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Alaa Al Hejji",
+          "in": "Ahmed Al Anazi",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Khalil Al Absi",
+          "in": "Faisal Al Ghamdi",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5970121",
+      "utc_time": "2026-09-04T18:00:00.000Z",
+      "is_home": false,
+      "opponent": "Al Ahli",
+      "gf": 0,
+      "ga": 5,
+      "h1_gf": 0,
+      "h1_ga": 3,
+      "h2_gf": 0,
+      "h2_ga": 2,
+      "corners_for": 3,
+      "corners_against": 4,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 8,
+      "fouls_against": 11,
+      "big_chances_for": 0,
+      "big_chances_against": 6,
+      "h1_xg_for": 0.27,
+      "h1_xg_against": 1.76,
+      "h2_xg_for": 0.52,
+      "h2_xg_against": 1.7,
+      "h1_bc_for": 0,
+      "h1_bc_against": 3,
+      "h2_bc_for": 0,
+      "h2_bc_against": 3,
+      "h1_shots_for": 6,
+      "h1_shots_against": 9,
+      "h2_shots_for": 6,
+      "h2_shots_against": 7,
+      "h1_sot_for": 1,
+      "h1_sot_against": 5,
+      "h2_sot_for": 0,
+      "h2_sot_against": 3,
+      "h1_cor_for": 2,
+      "h1_cor_against": 2,
+      "h2_cor_for": 1,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          4,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 1,
+      "formation": "4-4-2",
+      "starters": [
+        "Milan Borjan (#82)",
+        "Sultan Al Essa (#2)",
+        "Mohammed Al Khaibari (#67)",
+        "Rodrigo Abascal (#26)",
+        "Sulaiman Hazazi (#12)",
+        "Teddy Okou (#10)",
+        "Victor Lekhal (#22)",
+        "Fahad Al Jayzani (#79)",
+        "Essam Bahri (#14)",
+        "Hassan Al Ali (#11)",
+        "Leandro Antunes (#77)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Fahad Al Jayzani",
+          "in": "Hussain Al Shurafaa",
+          "injury": false
+        },
+        {
+          "minute": "69'",
+          "out": "Leandro Antunes",
+          "in": "Marzouq Tambakti",
+          "injury": true
+        },
+        {
+          "minute": "69'",
+          "out": "Essam Bahri",
+          "in": "Hussain Al Raqwani",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Teddy Okou",
+          "in": "Abdulilah Al Tale",
+          "injury": false
+        },
+        {
+          "minute": "89'",
+          "out": "Hassan Al Ali",
+          "in": "Salman Matar",
+          "injury": true
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Édouard Mendy (#16)",
+        "Mohammed Sulaiman (#5)",
+        "Rayan Hamed (#46)",
+        "Roger Ibañez (#3)",
+        "Saad Yaslam (#31)",
+        "Artem Bondarenko (#19)",
+        "Valentin Atangana Edoa (#6)",
+        "Trincão (#7)",
+        "Eduard Spertsyan (#8)",
+        "Galeno (#13)",
+        "Ivan Toney (#17)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "62'",
+          "out": "Artem Bondarenko",
+          "in": "Ziyad Al Johani",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Eduard Spertsyan",
+          "in": "Saleh Abu Al Shamat",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Galeno",
+          "in": "Feras Al Brikan",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Valentin Atangana Edoa",
+          "in": "Naif Masoud",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Saad Yaslam",
+          "in": "Zakaria Hawsawi",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5970126",
+      "utc_time": "2026-09-07T15:30:00.000Z",
+      "is_home": false,
+      "opponent": "Al Khaleej",
+      "gf": 0,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 4,
+      "corners_against": 6,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 9,
+      "fouls_against": 7,
+      "big_chances_for": 0,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.03,
+      "h1_xg_against": 0.14,
+      "h2_xg_for": 0.29,
+      "h2_xg_against": 0.36,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 1,
+      "h1_shots_for": 1,
+      "h1_shots_against": 3,
+      "h2_shots_for": 7,
+      "h2_shots_against": 7,
+      "h1_sot_for": 0,
+      "h1_sot_against": 0,
+      "h2_sot_for": 1,
+      "h2_sot_against": 1,
+      "h1_cor_for": 3,
+      "h1_cor_against": 1,
+      "h2_cor_for": 1,
+      "h2_cor_against": 5,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 56,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-1-4-1",
+      "starters": [
+        "Milan Borjan (#82)",
+        "Sultan Al Essa (#2)",
+        "Mohammed Al Khaibari (#67)",
+        "Rodrigo Abascal (#26)",
+        "Sulaiman Hazazi (#12)",
+        "Kader Keïta (#6)",
+        "Teddy Okou (#10)",
+        "Victor Lekhal (#22)",
+        "Hussain Al Shurafaa (#19)",
+        "Essam Bahri (#14)",
+        "Trezeguet (#7)"
+      ],
+      "substitutions": [
+        {
+          "minute": "14'",
+          "out": "Trezeguet",
+          "in": "Hassan Al Ali",
+          "injury": true
+        },
+        {
+          "minute": "56'",
+          "out": "Hussain Al Shurafaa",
+          "in": "Fahad Al Jayzani",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Essam Bahri",
+          "in": "Hussain Al Raqwani",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-1-4-1",
+      "opp_starters": [
+        "Anthony Moris (#49)",
+        "Saeed Al Hamsal (#39)",
+        "Kiki Kouyaté (#4)",
+        "Mohammed Al Khabrani (#3)",
+        "Pedro Rebocho (#5)",
+        "Omar Mascarell (#8)",
+        "Nawaf Al Saadi (#18)",
+        "Majed Kanabah (#12)",
+        "Miguel Crespo (#19)",
+        "Angelo Fulgini (#10)",
+        "Thamer Al Khaibri (#90)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "67'",
+          "out": "Miguel Crespo",
+          "in": "Musa Barrow",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Mohammed Al Khabrani",
+          "in": "Abdullah Al Hafith",
+          "injury": false
+        },
+        {
+          "minute": "84'",
+          "out": "Nawaf Al Saadi",
+          "in": "Saleh Al Amri",
+          "injury": false
+        },
+        {
+          "minute": "85'",
+          "out": "Saeed Al Hamsal",
+          "in": "Raed Al Shanqiti",
+          "injury": false
+        },
+        {
+          "minute": "85'",
+          "out": "Majed Kanabah",
+          "in": "Mansour Hamzi",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5970140",
+      "utc_time": "2026-09-13T18:00:00.000Z",
+      "is_home": true,
+      "opponent": "Al Kholood",
+      "gf": 2,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 2,
+      "h2_ga": 0,
+      "corners_for": 0,
+      "corners_against": 11,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 10,
+      "fouls_against": 15,
+      "big_chances_for": 2,
+      "big_chances_against": 0,
+      "h1_xg_for": 0.09,
+      "h1_xg_against": 0.31,
+      "h2_xg_for": 0.97,
+      "h2_xg_against": 0.39,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 2,
+      "h2_bc_against": 0,
+      "h1_shots_for": 2,
+      "h1_shots_against": 5,
+      "h2_shots_for": 9,
+      "h2_shots_against": 10,
+      "h1_sot_for": 0,
+      "h1_sot_against": 1,
+      "h2_sot_for": 5,
+      "h2_sot_against": 2,
+      "h1_cor_for": 0,
+      "h1_cor_against": 4,
+      "h2_cor_for": 0,
+      "h2_cor_against": 7,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 69,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Milan Borjan (#82)",
+        "Fahad Al Jayzani (#79)",
+        "Mohammed Al Khaibari (#67)",
+        "Rodrigo Abascal (#26)",
+        "Sulaiman Hazazi (#12)",
+        "Victor Lekhal (#22)",
+        "Kader Keïta (#6)",
+        "Teddy Okou (#10)",
+        "Hussain Al Shurafaa (#19)",
+        "Essam Bahri (#14)",
+        "Hassan Al Ali (#11)"
+      ],
+      "substitutions": [
+        {
+          "minute": "69'",
+          "out": "Essam Bahri",
+          "in": "Abdulilah Al Tale",
+          "injury": false
+        },
+        {
+          "minute": "69'",
+          "out": "Sulaiman Hazazi",
+          "in": "Hussain Qassem",
+          "injury": false
+        },
+        {
+          "minute": "74'",
+          "out": "Hussain Al Shurafaa",
+          "in": "Hussain Al Raqwani",
+          "injury": true
+        },
+        {
+          "minute": "80'",
+          "out": "Fahad Al Jayzani",
+          "in": "Battal Al Harthi",
+          "injury": true
+        },
+        {
+          "minute": "80'",
+          "out": "Hassan Al Ali",
+          "in": "Osama Al Bawardi",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Hamed Al Shanqiti (#1)",
+        "Ramzi Solan (#15)",
+        "Edgaras Utkus (#5)",
+        "Mansour Camara (#25)",
+        "Shaquille Pinas (#38)",
+        "Seydouba Cissé (#8)",
+        "John Buckley (#6)",
+        "Muhammad Sawaan (#70)",
+        "Iker Kortajarena (#10)",
+        "Coba da Costa (#11)",
+        "Julien Domingues (#22)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "70'",
+          "out": "John Buckley",
+          "in": "Abdulrahman Al Dosari",
+          "injury": false
+        },
+        {
+          "minute": "70'",
+          "out": "Muhammad Sawaan",
+          "in": "Yaseen Al Zubaidi",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Ramzi Solan",
+          "in": "Mohammed Al Rashdi",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5970147",
+      "utc_time": "2026-10-11T13:40:00.000Z",
+      "is_home": false,
+      "opponent": "Al-Fayha",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 9,
+      "corners_against": 5,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 5,
+      "big_chances_for": 1,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.91,
+      "h1_xg_against": 0.35,
+      "h2_xg_for": 0.59,
+      "h2_xg_against": 0.26,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 0,
+      "h2_bc_against": 0,
+      "h1_shots_for": 5,
+      "h1_shots_against": 6,
+      "h2_shots_for": 12,
+      "h2_shots_against": 5,
+      "h1_sot_for": 0,
+      "h1_sot_against": 3,
+      "h2_sot_for": 2,
+      "h2_sot_against": 1,
+      "h1_cor_for": 4,
+      "h1_cor_against": 4,
+      "h2_cor_for": 5,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 2,
+      "bench_gf": 1,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Milan Borjan (#82)",
+        "Sultan Al Essa (#2)",
+        "Hussam Majrashi (#5)",
+        "Rodrigo Abascal (#26)",
+        "Sulaiman Hazazi (#12)",
+        "Kader Keïta (#6)",
+        "Bernard Mensah (#43)",
+        "Teddy Okou (#10)",
+        "Victor Lekhal (#22)",
+        "Essam Bahri (#14)",
+        "Hassan Al Ali (#11)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Sulaiman Hazazi",
+          "in": "Hussain Qassem",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "Essam Bahri",
+          "in": "Trezeguet",
+          "injury": false
+        },
+        {
+          "minute": "60'",
+          "out": "Hussam Majrashi",
+          "in": "Fahad Al Jayzani",
+          "injury": true
+        },
+        {
+          "minute": "76'",
+          "out": "Hassan Al Ali",
+          "in": "Hussain Al Raqwani",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Sultan Al Essa",
+          "in": "Hussain Al Shurafaa",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-3-3",
+      "opp_starters": [
+        "Orlando Mosquera (#52)",
+        "Mohammed Al Baqawi (#22)",
+        "Makhir Al Rashidi (#2)",
+        "Omar Colley (#25)",
+        "Ahmed Bamasud (#24)",
+        "Alfa Semedo (#30)",
+        "Hugo Moura (#5)",
+        "Al Hussain Boulahrech (#6)",
+        "Jason (#23)",
+        "Lázaro (#17)",
+        "Fashion Sakala (#10)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "69'",
+          "out": "Lázaro",
+          "in": "Yago",
+          "injury": false
+        },
+        {
+          "minute": "70'",
+          "out": "Alfa Semedo",
+          "in": "Nawaf Al Harthi",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Al Hussain Boulahrech",
+          "in": "Rayan Enad",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Jason",
+          "in": "Malek Al Abadalmanam",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5970163",
+      "utc_time": "2026-10-20T15:00:00.000Z",
+      "is_home": false,
+      "opponent": "Al Diriyah",
+      "gf": 0,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 9,
+      "corners_against": 2,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 15,
+      "fouls_against": 11,
+      "big_chances_for": 2,
+      "big_chances_against": 4,
+      "h1_xg_for": 0.45,
+      "h1_xg_against": 0.8,
+      "h2_xg_for": 0.43,
+      "h2_xg_against": 0.57,
+      "h1_bc_for": 1,
+      "h1_bc_against": 2,
+      "h2_bc_for": 1,
+      "h2_bc_against": 2,
+      "h1_shots_for": 8,
+      "h1_shots_against": 10,
+      "h2_shots_for": 8,
+      "h2_shots_against": 6,
+      "h1_sot_for": 2,
+      "h1_sot_against": 6,
+      "h2_sot_for": 2,
+      "h2_sot_against": 2,
+      "h1_cor_for": 7,
+      "h1_cor_against": 1,
+      "h2_cor_for": 2,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          4
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 59,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-4-1-1",
+      "starters": [
+        "Milan Borjan (#82)",
+        "Sultan Al Essa (#2)",
+        "Hussam Majrashi (#5)",
+        "Rodrigo Abascal (#26)",
+        "Hussain Qassem (#23)",
+        "Teddy Okou (#10)",
+        "Victor Lekhal (#22)",
+        "Kader Keïta (#6)",
+        "Hassan Al Ali (#11)",
+        "Bernard Mensah (#43)",
+        "Trezeguet (#7)"
+      ],
+      "substitutions": [
+        {
+          "minute": "59'",
+          "out": "Hassan Al Ali",
+          "in": "Awad Dahal",
+          "injury": false
+        },
+        {
+          "minute": "59'",
+          "out": "Sultan Al Essa",
+          "in": "Hussain Al Shurafaa",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Hussam Majrashi",
+          "in": "Hussain Al Raqwani",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Hussain Qassem",
+          "in": "Essam Bahri",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-3-3",
+      "opp_starters": [
+        "Amin Al Bukhari (#97)",
+        "Taher Wadi (#12)",
+        "Berat Djimsiti (#19)",
+        "Chancel Mbemba (#99)",
+        "Hussain Al Sibyani (#16)",
+        "Óscar Rodríguez (#14)",
+        "Abdulelah Al Malki (#88)",
+        "Enzo Millot (#20)",
+        "Lovro Chelfi (#25)",
+        "Darwin Núñez (#29)",
+        "Clayton Diandy (#17)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "Hussain Al Sibyani",
+          "in": "Abdulaziz Al Faraj",
+          "injury": false
+        },
+        {
+          "minute": "66'",
+          "out": "Lovro Chelfi",
+          "in": "Adil Boulbina",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Darwin Núñez",
+          "in": "Meshari Al Nemer",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Abdulelah Al Malki",
+          "in": "Sultan Farhan",
+          "injury": false
+        },
+        {
+          "minute": "90+1'",
+          "out": "Clayton Diandy",
+          "in": "Khalid Al Asiri",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5970179",
+      "utc_time": "2026-10-24T18:00:00.000Z",
+      "is_home": true,
+      "opponent": "Al-Taawoun",
+      "gf": 2,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 1,
+      "corners_for": 2,
+      "corners_against": 10,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 9,
+      "fouls_against": 10,
+      "big_chances_for": 3,
+      "big_chances_against": 0,
+      "h1_xg_for": 0.68,
+      "h1_xg_against": 0.17,
+      "h2_xg_for": 0.81,
+      "h2_xg_against": 0.24,
+      "h1_bc_for": 1,
+      "h1_bc_against": 0,
+      "h2_bc_for": 2,
+      "h2_bc_against": 0,
+      "h1_shots_for": 7,
+      "h1_shots_against": 4,
+      "h2_shots_for": 6,
+      "h2_shots_against": 6,
+      "h1_sot_for": 3,
+      "h1_sot_against": 1,
+      "h2_sot_for": 3,
+      "h2_sot_against": 3,
+      "h1_cor_for": 1,
+      "h1_cor_against": 2,
+      "h2_cor_for": 1,
+      "h2_cor_against": 8,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 68,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 1,
+      "formation": "4-3-3",
+      "starters": [
+        "Milan Borjan (#82)",
+        "Awad Dahal (#32)",
+        "Hussam Majrashi (#5)",
+        "Rodrigo Abascal (#26)",
+        "Hussain Qassem (#23)",
+        "Victor Lekhal (#22)",
+        "Kader Keïta (#6)",
+        "Bernard Mensah (#43)",
+        "Teddy Okou (#10)",
+        "Trezeguet (#7)",
+        "Hussain Al Shurafaa (#19)"
+      ],
+      "substitutions": [
+        {
+          "minute": "17'",
+          "out": "Hussain Al Shurafaa",
+          "in": "Hassan Al Ali",
+          "injury": true
+        },
+        {
+          "minute": "68'",
+          "out": "Awad Dahal",
+          "in": "Fahad Al Jayzani",
+          "injury": false
+        },
+        {
+          "minute": "86'",
+          "out": "Teddy Okou",
+          "in": "Osama Al Bawardi",
+          "injury": false
+        }
+      ],
+      "opp_formation": "5-4-1",
+      "opp_starters": [
+        "Mailson (#1)",
+        "Nasser Al Haleel (#4)",
+        "Zineddine Belaïd (#5)",
+        "Ibrahim Mahnashi (#40)",
+        "Bassam Al Hurayji (#6)",
+        "Marin Petkov (#88)",
+        "Mohammed Al Kuwaykibi (#7)",
+        "Faris Al Ghamdi (#16)",
+        "Aschraf El Mahdioui (#18)",
+        "Parfait Guiagon (#8)",
+        "Abderrazak Hamdallah (#9)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "Bassam Al Hurayji",
+          "in": "Younes El Bahraoui",
+          "injury": false
+        },
+        {
+          "minute": "72'",
+          "out": "Mohammed Al Kuwaykibi",
+          "in": "Rakan Al Tulayhi",
+          "injury": false
+        },
+        {
+          "minute": "72'",
+          "out": "Nasser Al Haleel",
+          "in": "Mohammed Al Saedi",
+          "injury": false
+        },
+        {
+          "minute": "72'",
+          "out": "Parfait Guiagon",
+          "in": "Nedim Bajrami",
+          "injury": false
+        },
+        {
+          "minute": "90'",
+          "out": "Faris Al Ghamdi",
+          "in": "Mohammed Al Aqel",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5970194",
+      "utc_time": "2026-10-29T18:00:00.000Z",
+      "is_home": true,
+      "opponent": "Al Qadsiah",
+      "gf": 0,
+      "ga": 6,
+      "h1_gf": 0,
+      "h1_ga": 2,
+      "h2_gf": 0,
+      "h2_ga": 4,
+      "corners_for": 3,
+      "corners_against": 3,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 10,
+      "fouls_against": 5,
+      "big_chances_for": 1,
+      "big_chances_against": 9,
+      "h1_xg_for": 0.63,
+      "h1_xg_against": 2.06,
+      "h2_xg_for": 0.71,
+      "h2_xg_against": 3.14,
+      "h1_bc_for": 0,
+      "h1_bc_against": 3,
+      "h2_bc_for": 1,
+      "h2_bc_against": 6,
+      "h1_shots_for": 9,
+      "h1_shots_against": 7,
+      "h2_shots_for": 9,
+      "h2_shots_against": 20,
+      "h1_sot_for": 2,
+      "h1_sot_against": 5,
+      "h2_sot_for": 2,
+      "h2_sot_against": 9,
+      "h1_cor_for": 1,
+      "h1_cor_against": 0,
+      "h2_cor_for": 2,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "shots_15m": [
+        [
+          5,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 1,
+      "formation": "3-4-1-2",
+      "starters": [
+        "Milan Borjan (#82)",
+        "Fahad Al Jayzani (#79)",
+        "Hussam Majrashi (#5)",
+        "Rodrigo Abascal (#26)",
+        "Awad Dahal (#32)",
+        "Kader Keïta (#6)",
+        "Victor Lekhal (#22)",
+        "Hussain Qassem (#23)",
+        "Bernard Mensah (#43)",
+        "Teddy Okou (#10)",
+        "Trezeguet (#7)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Awad Dahal",
+          "in": "Hassan Al Ali",
+          "injury": false
+        },
+        {
+          "minute": "64'",
+          "out": "Victor Lekhal",
+          "in": "Sultan Al Essa",
+          "injury": true
+        },
+        {
+          "minute": "71'",
+          "out": "Teddy Okou",
+          "in": "Essam Bahri",
+          "injury": false
+        }
+      ],
+      "opp_formation": "3-5-2",
+      "opp_starters": [
+        "Koen Casteels (#1)",
+        "Yasser Al Shahrani (#12)",
+        "Jehad Thakri (#4)",
+        "Gaston Álvarez (#17)",
+        "Mohammed Abu Al Shamat (#2)",
+        "Tijjani Reijnders (#14)",
+        "Julian Weigl (#5)",
+        "Musab Al Juwayr (#10)",
+        "Christopher Bonsu Baah (#22)",
+        "Julián Quiñones (#33)",
+        "Abdullah Al Salem (#9)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "64'",
+          "out": "Abdullah Al Salem",
+          "in": "Mahamadou Sangaré",
+          "injury": false
+        },
+        {
+          "minute": "64'",
+          "out": "Julian Weigl",
+          "in": "Abdulmalik Al Jaber",
+          "injury": false
+        },
+        {
+          "minute": "65'",
+          "out": "Mohammed Abu Al Shamat",
+          "in": "Turki Al Ammar",
+          "injury": false
+        },
+        {
+          "minute": "71'",
+          "out": "Christopher Bonsu Baah",
+          "in": "Sani Suleiman",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Jehad Thakri",
+          "in": "Ahmed Al Siyahi",
+          "injury": true
+        }
+      ]
+    },
+    {
+      "match_id": "1000021471",
+      "utc_time": "2026-11-26T14:25:00.000Z",
+      "is_home": false,
+      "opponent": "Al Fateh FC",
+      "gf": 0,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": 5,
+      "corners_against": 8,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 12,
+      "fouls_against": 17,
+      "big_chances_for": 2,
+      "big_chances_against": 2,
+      "h1_xg_for": 1.41,
+      "h1_xg_against": 0.46,
+      "h2_xg_for": 0.32,
+      "h2_xg_against": 0.25,
+      "h1_bc_for": 2,
+      "h1_bc_against": 1,
+      "h2_bc_for": 0,
+      "h2_bc_against": 1,
+      "h1_shots_for": 7,
+      "h1_shots_against": 10,
+      "h2_shots_for": 8,
+      "h2_shots_against": 4,
+      "h1_sot_for": 2,
+      "h1_sot_against": 3,
+      "h2_sot_for": 3,
+      "h2_sot_against": 2,
+      "h1_cor_for": 1,
+      "h1_cor_against": 5,
+      "h2_cor_for": 4,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 68,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Milan Borjan (#82)",
+        "Awad Dahal (#32)",
+        "Hussam Majrashi (#5)",
+        "Rodrigo Abascal (#26)",
+        "Hussain Qassem (#23)",
+        "Fahad Al Jayzani (#79)",
+        "Kader Keïta (#6)",
+        "Bernard Mensah (#43)",
+        "Teddy Okou (#10)",
+        "Trezeguet (#7)",
+        "Leandro Antunes (#77)"
+      ],
+      "substitutions": [
+        {
+          "minute": "68'",
+          "out": "Leandro Antunes",
+          "in": "Hassan Al Ali",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Fahad Al Jayzani",
+          "in": "Osama Al Bawardi",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Awad Dahal",
+          "in": "Hussain Al Shurafaa",
+          "injury": false
+        },
+        {
+          "minute": "85'",
+          "out": "Hussain Qassem",
+          "in": "Essam Bahri",
+          "injury": false
+        }
+      ],
+      "opp_formation": "5-4-1",
+      "opp_starters": [
+        "Adrian Šemper (#1)",
+        "Mihai Lixandru (#8)",
+        "Kennedy Boateng (#3)",
+        "Abdulaziz Al Suwailem (#78)",
+        "Ali Alamine (#27)",
+        "Muntathir Al Shaqaq (#63)",
+        "Mourad Batna (#11)",
+        "Zaydou Youssouf (#28)",
+        "Ali Al Hassan (#6)",
+        "Lukás Haraslín (#10)",
+        "Wilfried Kanga (#9)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "79'",
+          "out": "Ali Alamine",
+          "in": "Sattam Al Tumbukti",
+          "injury": true
+        },
+        {
+          "minute": "79'",
+          "out": "Lukás Haraslín",
+          "in": "Abdulelah Al Khaibari",
+          "injury": false
+        },
+        {
+          "minute": "90+2'",
+          "out": "Muntathir Al Shaqaq",
+          "in": "Mohammed Al Sahihi",
+          "injury": true
+        },
+        {
+          "minute": "90+2'",
+          "out": "Zaydou Youssouf",
+          "in": "Robin Kelder",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "1000021482",
+      "utc_time": "2026-12-05T14:40:00.000Z",
+      "is_home": true,
+      "opponent": "Al Hazem",
+      "gf": 2,
+      "ga": 6,
+      "h1_gf": 2,
+      "h1_ga": 3,
+      "h2_gf": 0,
+      "h2_ga": 3,
+      "corners_for": 5,
+      "corners_against": 4,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 13,
+      "big_chances_for": 3,
+      "big_chances_against": 4,
+      "h1_xg_for": 0.94,
+      "h1_xg_against": 1.21,
+      "h2_xg_for": 0.37,
+      "h2_xg_against": 0.9,
+      "h1_bc_for": 2,
+      "h1_bc_against": 2,
+      "h2_bc_for": 1,
+      "h2_bc_against": 2,
+      "h1_shots_for": 4,
+      "h1_shots_against": 5,
+      "h2_shots_for": 6,
+      "h2_shots_against": 3,
+      "h1_sot_for": 2,
+      "h1_sot_against": 3,
+      "h2_sot_for": 3,
+      "h2_sot_against": 2,
+      "h1_cor_for": 1,
+      "h1_cor_against": 2,
+      "h2_cor_for": 4,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 60,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 1,
+      "formation": "4-4-2",
+      "starters": [
+        "Milan Borjan (#82)",
+        "Hussam Majrashi (#5)",
+        "Mohammed Al Khaibari (#67)",
+        "Rodrigo Abascal (#26)",
+        "Hussain Qassem (#23)",
+        "Awad Dahal (#32)",
+        "Bernard Mensah (#43)",
+        "Kader Keïta (#6)",
+        "Trezeguet (#7)",
+        "Teddy Okou (#10)",
+        "Leandro Antunes (#77)"
+      ],
+      "substitutions": [
+        {
+          "minute": "26'",
+          "out": "Mohammed Al Khaibari",
+          "in": "Victor Lekhal",
+          "injury": false
+        },
+        {
+          "minute": "60'",
+          "out": "Trezeguet",
+          "in": "Battal Al Harthi",
+          "injury": true
+        },
+        {
+          "minute": "71'",
+          "out": "Rodrigo Abascal",
+          "in": "Osama Al Bawardi",
+          "injury": false
+        },
+        {
+          "minute": "71'",
+          "out": "Kader Keïta",
+          "in": "Essam Bahri",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Jindřich Staněk (#36)",
+        "Saud Al Rashed (#2)",
+        "Sultan Tanker (#4)",
+        "Abdurahman Al Dakheel (#34)",
+        "Ahmed Al Nakhli (#27)",
+        "Bonheur Mugisha (#17)",
+        "Aboubacar Bah (#24)",
+        "Mohammed Al Hamdani (#77)",
+        "Amir Sayoud (#10)",
+        "Elton Acolatse (#7)",
+        "Afimico Pululu (#9)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "62'",
+          "out": "Elton Acolatse",
+          "in": "Abdulaziz Al Dhuwayhi",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Mohammed Al Hamdani",
+          "in": "Ahmed Al Shamrani",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Amir Sayoud",
+          "in": "Jaser Ateeq",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Afimico Pululu",
+          "in": "Aboubacar Diakité",
+          "injury": false
+        },
+        {
+          "minute": "89'",
+          "out": "Abdurahman Al Dakheel",
+          "in": "Abdullah Al Shanqiti",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "1000021486",
+      "utc_time": "2026-12-10T12:30:00.000Z",
+      "is_home": false,
+      "opponent": "Abha",
+      "gf": 0,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 7,
+      "corners_against": 10,
+      "yellow_for": 1,
+      "red_for": 1,
+      "red_against": 0,
+      "fouls_for": 15,
+      "fouls_against": 7,
+      "big_chances_for": 0,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.12,
+      "h1_xg_against": 0.68,
+      "h2_xg_for": 0.08,
+      "h2_xg_against": 1.05,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 0,
+      "h2_bc_against": 1,
+      "h1_shots_for": 2,
+      "h1_shots_against": 10,
+      "h2_shots_for": 4,
+      "h2_shots_against": 11,
+      "h1_sot_for": 1,
+      "h1_sot_against": 2,
+      "h2_sot_for": 0,
+      "h2_sot_against": 2,
+      "h1_cor_for": 4,
+      "h1_cor_against": 6,
+      "h2_cor_for": 3,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 57,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Milan Borjan (#82)",
+        "Awad Dahal (#32)",
+        "Mohammed Al Khaibari (#67)",
+        "Rodrigo Abascal (#26)",
+        "Hussain Qassem (#23)",
+        "Victor Lekhal (#22)",
+        "Kader Keïta (#6)",
+        "Teddy Okou (#10)",
+        "Hussain Al Shurafaa (#19)",
+        "Trezeguet (#7)",
+        "Leandro Antunes (#77)"
+      ],
+      "substitutions": [
+        {
+          "minute": "57'",
+          "out": "Awad Dahal",
+          "in": "Sultan Al Essa",
+          "injury": false
+        },
+        {
+          "minute": "79'",
+          "out": "Hussain Al Shurafaa",
+          "in": "Fahad Al Jayzani",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-1-4-1",
+      "opp_starters": [
+        "Donovan Léon (#16)",
+        "Mohammed Al Dossary (#23)",
+        "Abdullah Al Fahad (#19)",
+        "Abdou Diallo (#22)",
+        "Safwan Al Johani (#80)",
+        "Loreintz Rosier (#32)",
+        "Alimami Gory (#11)",
+        "Mateo Borrell (#55)",
+        "Nabil Fekir (#10)",
+        "Georges-Kévin N'Koudou (#14)",
+        "Michy Batshuayi (#44)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "38'",
+          "out": "Mateo Borrell",
+          "in": "Feras Al Ghamdi",
+          "injury": true
+        },
+        {
+          "minute": "62'",
+          "out": "Mohammed Al Dossary",
+          "in": "Abdulkarim Darisi",
+          "injury": false
+        },
+        {
+          "minute": "73'",
+          "out": "Feras Al Ghamdi",
+          "in": "Keshim Al Qahtani",
+          "injury": false
+        },
+        {
+          "minute": "86'",
+          "out": "Nabil Fekir",
+          "in": "Nasser Al Daajani",
+          "injury": false
+        },
+        {
+          "minute": "86'",
+          "out": "Michy Batshuayi",
+          "in": "Amar Al Yuhaybi",
+          "injury": false
+        }
+      ]
+    }
+  ],
+  "away_records": [
+    {
+      "match_id": "5969053",
+      "utc_time": "2026-08-15T18:00:00.000Z",
+      "is_home": true,
+      "opponent": "Al Kholood",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": 5,
+      "corners_against": 3,
+      "yellow_for": 1,
+      "red_for": 1,
+      "red_against": 0,
+      "fouls_for": 9,
+      "fouls_against": 13,
+      "big_chances_for": 5,
+      "big_chances_against": 4,
+      "h1_xg_for": 1.64,
+      "h1_xg_against": 0.9,
+      "h2_xg_for": 0.7,
+      "h2_xg_against": 1.36,
+      "h1_bc_for": 3,
+      "h1_bc_against": 2,
+      "h2_bc_for": 2,
+      "h2_bc_against": 2,
+      "h1_shots_for": 7,
+      "h1_shots_against": 6,
+      "h2_shots_for": 8,
+      "h2_shots_against": 5,
+      "h1_sot_for": 3,
+      "h1_sot_against": 2,
+      "h2_sot_for": 1,
+      "h2_sot_against": 3,
+      "h1_cor_for": 4,
+      "h1_cor_against": 3,
+      "h2_cor_for": 1,
+      "h2_cor_against": 0,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Predrag Rajković (#1)",
+        "Ahmed Al Julaydan (#32)",
+        "Stephane Keller (#3)",
+        "Danilo Pereira (#2)",
+        "Faris Abdi (#25)",
+        "Farhah Al Shamrani (#29)",
+        "Dion Lopy (#30)",
+        "Houssem Aouar (#10)",
+        "Moussa Diaby (#19)",
+        "Youssef En-Nesyri (#21)",
+        "Steven Bergwijn (#34)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Farhah Al Shamrani",
+          "in": "Rakan Kaabi",
+          "injury": false
+        },
+        {
+          "minute": "62'",
+          "out": "Moussa Diaby",
+          "in": "Hassan Kadish",
+          "injury": false
+        },
+        {
+          "minute": "62'",
+          "out": "Ahmed Al Julaydan",
+          "in": "Muhannad Al Shanqiti",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Youssef En-Nesyri",
+          "in": "Marwan Al Sahafi",
+          "injury": false
+        },
+        {
+          "minute": "90+3'",
+          "out": "Houssem Aouar",
+          "in": "Ahmed Al Ghamdi",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Hamed Al Shanqiti (#1)",
+        "Ramzi Solan (#15)",
+        "Edgaras Utkus (#5)",
+        "Mansour Camara (#25)",
+        "Shaquille Pinas (#38)",
+        "Seydouba Cissé (#8)",
+        "John Buckley (#6)",
+        "Abdulaziz Al Elewai (#46)",
+        "Abdulrahman Al Dosari (#39)",
+        "Coba da Costa (#11)",
+        "Julien Domingues (#22)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "64'",
+          "out": "Ramzi Solan",
+          "in": "Abdulrahman Al Obaid",
+          "injury": true
+        },
+        {
+          "minute": "73'",
+          "out": "Julien Domingues",
+          "in": "Iker Kortajarena",
+          "injury": false
+        },
+        {
+          "minute": "86'",
+          "out": "Shaquille Pinas",
+          "in": "Sultan Al Shehri",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5970094",
+      "utc_time": "2026-08-21T18:00:00.000Z",
+      "is_home": false,
+      "opponent": "Al Qadsiah",
+      "gf": 1,
+      "ga": 0,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 1,
+      "corners_against": 15,
+      "yellow_for": 0,
+      "red_for": 1,
+      "red_against": 0,
+      "fouls_for": 8,
+      "fouls_against": 11,
+      "big_chances_for": 0,
+      "big_chances_against": 5,
+      "h1_xg_for": 0.11,
+      "h1_xg_against": 0.67,
+      "h2_xg_for": 0.17,
+      "h2_xg_against": 1.94,
+      "h1_bc_for": 0,
+      "h1_bc_against": 2,
+      "h2_bc_for": 0,
+      "h2_bc_against": 3,
+      "h1_shots_for": 4,
+      "h1_shots_against": 7,
+      "h2_shots_for": 1,
+      "h2_shots_against": 19,
+      "h1_sot_for": 2,
+      "h1_sot_against": 1,
+      "h2_sot_for": 0,
+      "h2_sot_against": 8,
+      "h1_cor_for": 1,
+      "h1_cor_against": 4,
+      "h2_cor_for": 0,
+      "h2_cor_against": 11,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-4-2",
+      "starters": [
+        "Predrag Rajković (#1)",
+        "Jan-Carlo Šimić (#4)",
+        "Stephane Keller (#3)",
+        "Hassan Kadish (#15)",
+        "Faris Abdi (#25)",
+        "Houssem Aouar (#10)",
+        "Dion Lopy (#30)",
+        "Rakan Kaabi (#60)",
+        "Steven Bergwijn (#34)",
+        "George Ilenikhena (#9)",
+        "Youssef En-Nesyri (#21)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Rakan Kaabi",
+          "in": "Ahmed Al Ghamdi",
+          "injury": false
+        },
+        {
+          "minute": "57'",
+          "out": "Steven Bergwijn",
+          "in": "Mukhtar Ali",
+          "injury": false
+        },
+        {
+          "minute": "57'",
+          "out": "George Ilenikhena",
+          "in": "Marwan Al Sahafi",
+          "injury": false
+        },
+        {
+          "minute": "87'",
+          "out": "Youssef En-Nesyri",
+          "in": "Ahmed Al Julaydan",
+          "injury": false
+        },
+        {
+          "minute": "90+5'",
+          "out": "Hassan Kadish",
+          "in": "Mohammed Barnawi",
+          "injury": true
+        }
+      ],
+      "opp_formation": "3-1-4-2",
+      "opp_starters": [
+        "Ahmed Al Kassar (#28)",
+        "Jehad Thakri (#4)",
+        "Nacho (#6)",
+        "Gastón Álvarez (#17)",
+        "Julian Weigl (#5)",
+        "Mohammed Abu Al Shamat (#2)",
+        "Otávio (#25)",
+        "Musab Al Juwayr (#10)",
+        "Christopher Bonsu Baah (#22)",
+        "Julián Quiñones (#33)",
+        "Mateo Retegui (#32)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "57'",
+          "out": "Otávio",
+          "in": "Tijjani Reijnders",
+          "injury": false
+        },
+        {
+          "minute": "71'",
+          "out": "Jehad Thakri",
+          "in": "Mohammed Al Qahtani",
+          "injury": false
+        },
+        {
+          "minute": "79'",
+          "out": "Mohammed Abu Al Shamat",
+          "in": "Turki Al Ammar",
+          "injury": false
+        },
+        {
+          "minute": "79'",
+          "out": "Musab Al Juwayr",
+          "in": "Eyad Houssa",
+          "injury": true
+        },
+        {
+          "minute": "80'",
+          "out": "Mateo Retegui",
+          "in": "Abdullah Al Salem",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5970100",
+      "utc_time": "2026-08-24T18:00:00.000Z",
+      "is_home": true,
+      "opponent": "Al Hazem",
+      "gf": 3,
+      "ga": 2,
+      "h1_gf": 2,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 1,
+      "corners_for": 4,
+      "corners_against": 3,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 21,
+      "fouls_against": 11,
+      "big_chances_for": 7,
+      "big_chances_against": 3,
+      "h1_xg_for": 2.19,
+      "h1_xg_against": 0.45,
+      "h2_xg_for": 1.71,
+      "h2_xg_against": 0.34,
+      "h1_bc_for": 4,
+      "h1_bc_against": 1,
+      "h2_bc_for": 3,
+      "h2_bc_against": 2,
+      "h1_shots_for": 10,
+      "h1_shots_against": 3,
+      "h2_shots_for": 5,
+      "h2_shots_against": 5,
+      "h1_sot_for": 4,
+      "h1_sot_against": 1,
+      "h2_sot_for": 2,
+      "h2_sot_against": 1,
+      "h1_cor_for": 3,
+      "h1_cor_against": 0,
+      "h2_cor_for": 1,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 2,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Predrag Rajković (#1)",
+        "Jan-Carlo Šimić (#4)",
+        "Stephane Keller (#3)",
+        "Danilo Pereira (#2)",
+        "Faris Abdi (#25)",
+        "Ahmed Al Ghamdi (#27)",
+        "Mukhtar Ali (#8)",
+        "Marwan Al Sahafi (#22)",
+        "Houssem Aouar (#10)",
+        "Steven Bergwijn (#34)",
+        "Youssef En-Nesyri (#21)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Stephane Keller",
+          "in": "Hassan Kadish",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "Marwan Al Sahafi",
+          "in": "Ahmed Al Julaydan",
+          "injury": false
+        },
+        {
+          "minute": "60'",
+          "out": "Youssef En-Nesyri",
+          "in": "George Ilenikhena",
+          "injury": false
+        },
+        {
+          "minute": "73'",
+          "out": "Jan-Carlo Šimić",
+          "in": "Saleh Al Shehri",
+          "injury": false
+        },
+        {
+          "minute": "85'",
+          "out": "Steven Bergwijn",
+          "in": "Rakan Kaabi",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-1-4-1",
+      "opp_starters": [
+        "Ibrahim Zaied (#23)",
+        "Saud Al Rashed (#2)",
+        "Sultan Tanker (#4)",
+        "Abdurahman Al Dakheel (#34)",
+        "Amine Ben Hamida (#3)",
+        "Bonheur Mugisha (#17)",
+        "Abdulaziz Al Dhuwayhi (#22)",
+        "Aboubacar Bah (#24)",
+        "Sofiane Bendebka (#28)",
+        "Ahmed Al Nakhli (#27)",
+        "Afimico Pululu (#9)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "65'",
+          "out": "Ahmed Al Nakhli",
+          "in": "Mohammed Al Hamdani",
+          "injury": false
+        },
+        {
+          "minute": "65'",
+          "out": "Abdulaziz Al Dhuwayhi",
+          "in": "Ahmed Al Shamrani",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Saud Al Rashed",
+          "in": "Farhan Al Azzmi",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Aboubacar Bah",
+          "in": "Mohammed Issa",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Amine Ben Hamida",
+          "in": "Aboubacar Diakité",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5970113",
+      "utc_time": "2026-08-29T18:00:00.000Z",
+      "is_home": false,
+      "opponent": "Al Fateh FC",
+      "gf": 0,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 10,
+      "corners_against": 1,
+      "yellow_for": 5,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 15,
+      "fouls_against": 10,
+      "big_chances_for": 4,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.98,
+      "h1_xg_against": 0.14,
+      "h2_xg_for": 1.12,
+      "h2_xg_against": 0.86,
+      "h1_bc_for": 2,
+      "h1_bc_against": 0,
+      "h2_bc_for": 2,
+      "h2_bc_against": 1,
+      "h1_shots_for": 10,
+      "h1_shots_against": 3,
+      "h2_shots_for": 14,
+      "h2_shots_against": 8,
+      "h1_sot_for": 4,
+      "h1_sot_against": 1,
+      "h2_sot_for": 4,
+      "h2_sot_against": 6,
+      "h1_cor_for": 5,
+      "h1_cor_against": 0,
+      "h2_cor_for": 5,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          6,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 63,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Predrag Rajković (#1)",
+        "Ahmed Al Julaydan (#32)",
+        "Danilo Pereira (#2)",
+        "Hassan Kadish (#15)",
+        "Faris Abdi (#25)",
+        "Mukhtar Ali (#8)",
+        "Dion Lopy (#30)",
+        "Marwan Al Sahafi (#22)",
+        "Houssem Aouar (#10)",
+        "Steven Bergwijn (#34)",
+        "Youssef En-Nesyri (#21)"
+      ],
+      "substitutions": [
+        {
+          "minute": "63'",
+          "out": "Faris Abdi",
+          "in": "Muath Fagihy",
+          "injury": false
+        },
+        {
+          "minute": "63'",
+          "out": "Ahmed Al Julaydan",
+          "in": "Jan-Carlo Šimić",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Mukhtar Ali",
+          "in": "Ahmed Al Ghamdi",
+          "injury": false
+        },
+        {
+          "minute": "68'",
+          "out": "Marwan Al Sahafi",
+          "in": "George Ilenikhena",
+          "injury": false
+        },
+        {
+          "minute": "89'",
+          "out": "Steven Bergwijn",
+          "in": "Farhah Al Shamrani",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Adrian Šemper (#1)",
+        "Saeed Baattia (#15)",
+        "Kennedy Boateng (#3)",
+        "Marwane Saadane (#17)",
+        "Abdulelah Al Khaibari (#16)",
+        "Zaydou Youssouf (#28)",
+        "Mihai Lixandru (#8)",
+        "Fahad Al Zubaidi (#7)",
+        "Faisal Al Abdulwahed (#80)",
+        "Lukás Haraslín (#10)",
+        "Wilfried Kanga (#9)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "65'",
+          "out": "Fahad Al Zubaidi",
+          "in": "Saad Al Sharfa",
+          "injury": true
+        },
+        {
+          "minute": "65'",
+          "out": "Faisal Al Abdulwahed",
+          "in": "Abdul Rahman Al Khaibari",
+          "injury": false
+        },
+        {
+          "minute": "89'",
+          "out": "Wilfried Kanga",
+          "in": "Abdulaziz Al Suwailem",
+          "injury": false
+        },
+        {
+          "minute": "89'",
+          "out": "Abdulelah Al Khaibari",
+          "in": "Ziyad Al Jari",
+          "injury": false
+        },
+        {
+          "minute": "90'",
+          "out": "Saeed Baattia",
+          "in": "Ali Al Masoud",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5970125",
+      "utc_time": "2026-09-05T18:00:00.000Z",
+      "is_home": true,
+      "opponent": "Al Nassr FC",
+      "gf": 2,
+      "ga": 1,
+      "h1_gf": 2,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 3,
+      "corners_against": 14,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 8,
+      "fouls_against": 14,
+      "big_chances_for": 3,
+      "big_chances_against": 5,
+      "h1_xg_for": 1.02,
+      "h1_xg_against": 0.57,
+      "h2_xg_for": 0.83,
+      "h2_xg_against": 1.08,
+      "h1_bc_for": 2,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 4,
+      "h1_shots_for": 9,
+      "h1_shots_against": 3,
+      "h2_shots_for": 6,
+      "h2_shots_against": 13,
+      "h1_sot_for": 3,
+      "h1_sot_against": 3,
+      "h2_sot_for": 0,
+      "h2_sot_against": 5,
+      "h1_cor_for": 3,
+      "h1_cor_against": 3,
+      "h2_cor_for": 0,
+      "h2_cor_against": 11,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          7,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          8
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Predrag Rajković (#1)",
+        "Ahmed Al Julaydan (#32)",
+        "Danilo Pereira (#2)",
+        "Hassan Kadish (#15)",
+        "Faris Abdi (#25)",
+        "Dion Lopy (#30)",
+        "Mukhtar Ali (#8)",
+        "Ahmed Al Ghamdi (#27)",
+        "Houssem Aouar (#10)",
+        "Steven Bergwijn (#34)",
+        "George Ilenikhena (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Mukhtar Ali",
+          "in": "Richard Ríos",
+          "injury": true
+        },
+        {
+          "minute": "53'",
+          "out": "Ahmed Al Julaydan",
+          "in": "Muhannad Al Shanqiti",
+          "injury": true
+        },
+        {
+          "minute": "67'",
+          "out": "Ahmed Al Ghamdi",
+          "in": "Marwan Al Sahafi",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "George Ilenikhena",
+          "in": "Youssef En-Nesyri",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Steven Bergwijn",
+          "in": "Rakan Kaabi",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-1-1",
+      "opp_starters": [
+        "Nawaf Al Aqidi (#1)",
+        "Nawaf Bu Washl (#12)",
+        "Mohamed Simakan (#3)",
+        "Abdulelah Al Amri (#5)",
+        "Salem Al Najdi (#83)",
+        "Kingsley Coman (#21)",
+        "Ângelo (#20)",
+        "Samú (#11)",
+        "Sadio Mané (#10)",
+        "João Félix (#79)",
+        "Cristiano Ronaldo (#7)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "60'",
+          "out": "Kingsley Coman",
+          "in": "Aiman Yahya",
+          "injury": true
+        },
+        {
+          "minute": "60'",
+          "out": "Salem Al Najdi",
+          "in": "Saad Al Nasser",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Ângelo",
+          "in": "Abdullah Al Hamddan",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Samú",
+          "in": "Abdullah Al Khaibari",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5970130",
+      "utc_time": "2026-09-08T18:00:00.000Z",
+      "is_home": true,
+      "opponent": "Al-Fayha",
+      "gf": 2,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 4,
+      "corners_against": 2,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 12,
+      "fouls_against": 7,
+      "big_chances_for": 2,
+      "big_chances_against": 0,
+      "h1_xg_for": 1.23,
+      "h1_xg_against": 0.3,
+      "h2_xg_for": 1.18,
+      "h2_xg_against": 0.32,
+      "h1_bc_for": 1,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 10,
+      "h1_shots_against": 6,
+      "h2_shots_for": 11,
+      "h2_shots_against": 9,
+      "h1_sot_for": 5,
+      "h1_sot_against": 3,
+      "h2_sot_for": 2,
+      "h2_sot_against": 1,
+      "h1_cor_for": 1,
+      "h1_cor_against": 1,
+      "h2_cor_for": 3,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 1,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Mohammed Al Absi (#50)",
+        "Jan-Carlo Šimić (#4)",
+        "Danilo Pereira (#2)",
+        "Hassan Kadish (#15)",
+        "Faris Abdi (#25)",
+        "Dion Lopy (#30)",
+        "Richard Ríos (#5)",
+        "Ahmed Al Ghamdi (#27)",
+        "Houssem Aouar (#10)",
+        "Steven Bergwijn (#34)",
+        "George Ilenikhena (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Steven Bergwijn",
+          "in": "Marwan Al Sahafi",
+          "injury": false
+        },
+        {
+          "minute": "62'",
+          "out": "Jan-Carlo Šimić",
+          "in": "Muhannad Al Shanqiti",
+          "injury": false
+        },
+        {
+          "minute": "62'",
+          "out": "Ahmed Al Ghamdi",
+          "in": "Youssef En-Nesyri",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Houssem Aouar",
+          "in": "Muath Fagihy",
+          "injury": false
+        },
+        {
+          "minute": "86'",
+          "out": "George Ilenikhena",
+          "in": "Rakan Kaabi",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-1-1",
+      "opp_starters": [
+        "Orlando Mosquera (#52)",
+        "Mohammed Al Baqawi (#22)",
+        "Paulo Oliveira (#15)",
+        "Makhir Al Rashidi (#2)",
+        "Ahmed Bamasud (#24)",
+        "Jason (#23)",
+        "Hugo Moura (#5)",
+        "Al Hussain Boulahrech (#6)",
+        "Fashion Sakala (#10)",
+        "Alfa Semedo (#30)",
+        "Lázaro (#17)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "81'",
+          "out": "Al Hussain Boulahrech",
+          "in": "Malek Al Abadalmanam",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Mohammed Al Baqawi",
+          "in": "Rayan Enad",
+          "injury": false
+        },
+        {
+          "minute": "90'",
+          "out": "Paulo Oliveira",
+          "in": "Ziyad Al Sahafi",
+          "injury": false
+        },
+        {
+          "minute": "90'",
+          "out": "Ahmed Bamasud",
+          "in": "Turki Al Jaadi",
+          "injury": false
+        },
+        {
+          "minute": "90+1'",
+          "out": "Alfa Semedo",
+          "in": "Mansor Al Beshe",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5970137",
+      "utc_time": "2026-09-11T15:45:00.000Z",
+      "is_home": false,
+      "opponent": "Al-Faisaly",
+      "gf": 3,
+      "ga": 1,
+      "h1_gf": 2,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 1,
+      "corners_for": 3,
+      "corners_against": 4,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 13,
+      "fouls_against": 8,
+      "big_chances_for": 2,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.72,
+      "h1_xg_against": 0.47,
+      "h2_xg_for": 0.58,
+      "h2_xg_against": 0.64,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 8,
+      "h1_shots_against": 5,
+      "h2_shots_for": 4,
+      "h2_shots_against": 5,
+      "h1_sot_for": 3,
+      "h1_sot_against": 0,
+      "h2_sot_for": 1,
+      "h2_sot_against": 2,
+      "h1_cor_for": 3,
+      "h1_cor_against": 0,
+      "h2_cor_for": 0,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 63,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 1,
+      "formation": "4-4-2",
+      "starters": [
+        "Predrag Rajković (#1)",
+        "Muhannad Al Shanqiti (#13)",
+        "Danilo Pereira (#2)",
+        "Hassan Kadish (#15)",
+        "Faris Abdi (#25)",
+        "Ahmed Al Ghamdi (#27)",
+        "Dion Lopy (#30)",
+        "Richard Ríos (#5)",
+        "Steven Bergwijn (#34)",
+        "George Ilenikhena (#9)",
+        "Youssef En-Nesyri (#21)"
+      ],
+      "substitutions": [
+        {
+          "minute": "63'",
+          "out": "George Ilenikhena",
+          "in": "Georginio Wijnaldum",
+          "injury": false
+        },
+        {
+          "minute": "63'",
+          "out": "Richard Ríos",
+          "in": "Mukhtar Ali",
+          "injury": false
+        },
+        {
+          "minute": "72'",
+          "out": "Faris Abdi",
+          "in": "Muath Fagihy",
+          "injury": false
+        },
+        {
+          "minute": "72'",
+          "out": "Youssef En-Nesyri",
+          "in": "Saleh Al Shehri",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Steven Bergwijn",
+          "in": "Marwan Al Sahafi",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-1-4-1",
+      "opp_starters": [
+        "Fernando Pacheco (#1)",
+        "Yaseen Barnawi (#2)",
+        "Abdoulaye Seck (#4)",
+        "Andrei Girotto (#5)",
+        "Mohammed Al Shanqiti (#50)",
+        "Eid Al Muwallad (#6)",
+        "Christian Bassogog (#13)",
+        "Flávio (#8)",
+        "Abdulrahman Al Sharif (#77)",
+        "Jaime Seoane (#20)",
+        "Alexandre Mendy (#19)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "Eid Al Muwallad",
+          "in": "Théo Bongonda",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Mohammed Al Shanqiti",
+          "in": "Hussain Al Zarie",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Christian Bassogog",
+          "in": "Abdulaziz Al Bishi",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Abdulrahman Al Sharif",
+          "in": "Ayman Fallatah",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Jaime Seoane",
+          "in": "Saud Haddad",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5970149",
+      "utc_time": "2026-10-10T18:00:00.000Z",
+      "is_home": false,
+      "opponent": "Al Hilal",
+      "gf": 2,
+      "ga": 3,
+      "h1_gf": 1,
+      "h1_ga": 2,
+      "h2_gf": 1,
+      "h2_ga": 1,
+      "corners_for": 4,
+      "corners_against": 9,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 14,
+      "big_chances_for": 2,
+      "big_chances_against": 4,
+      "h1_xg_for": 0.27,
+      "h1_xg_against": 1.37,
+      "h2_xg_for": 0.85,
+      "h2_xg_against": 0.89,
+      "h1_bc_for": 1,
+      "h1_bc_against": 2,
+      "h2_bc_for": 1,
+      "h2_bc_against": 2,
+      "h1_shots_for": 3,
+      "h1_shots_against": 7,
+      "h2_shots_for": 4,
+      "h2_shots_against": 9,
+      "h1_sot_for": 2,
+      "h1_sot_against": 5,
+      "h2_sot_for": 3,
+      "h2_sot_against": 2,
+      "h1_cor_for": 2,
+      "h1_cor_against": 6,
+      "h2_cor_for": 2,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          5
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 58,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Predrag Rajković (#1)",
+        "Muhannad Al Shanqiti (#13)",
+        "Danilo Pereira (#2)",
+        "Jan-Carlo Šimić (#4)",
+        "Faris Abdi (#25)",
+        "Dion Lopy (#30)",
+        "Ahmed Al Ghamdi (#27)",
+        "Marwan Al Sahafi (#22)",
+        "Houssem Aouar (#10)",
+        "Steven Bergwijn (#34)",
+        "Youssef En-Nesyri (#21)"
+      ],
+      "substitutions": [
+        {
+          "minute": "58'",
+          "out": "Marwan Al Sahafi",
+          "in": "Georginio Wijnaldum",
+          "injury": false
+        },
+        {
+          "minute": "69'",
+          "out": "Faris Abdi",
+          "in": "Muath Fagihy",
+          "injury": false
+        },
+        {
+          "minute": "69'",
+          "out": "Muhannad Al Shanqiti",
+          "in": "Ahmed Al Julaydan",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Ahmed Al Ghamdi",
+          "in": "Mukhtar Ali",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Houssem Aouar",
+          "in": "Saleh Al Shehri",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Yassine Bounou (#37)",
+        "Mohammed Mahzari (#2)",
+        "Hassan Al Tambakti (#87)",
+        "Kalidou Koulibaly (#3)",
+        "Théo Hernández (#19)",
+        "Gabriel Martinelli (#7)",
+        "Rúben Neves (#8)",
+        "Nasser Al Dawsari (#6)",
+        "Crysencio Summerville (#38)",
+        "Saïmon Bouabré (#70)",
+        "Ollie Watkins (#11)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "67'",
+          "out": "Saïmon Bouabré",
+          "in": "Mohamed Kanno",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Théo Hernández",
+          "in": "Moteb Al Harbi",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Ollie Watkins",
+          "in": "Sultan Mandash",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Nasser Al Dawsari",
+          "in": "Murad Al Hawsawi",
+          "injury": false
+        },
+        {
+          "minute": "90'",
+          "out": "Hassan Al Tambakti",
+          "in": "Ali Lajami",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5970164",
+      "utc_time": "2026-10-20T18:00:00.000Z",
+      "is_home": false,
+      "opponent": "Al-Ettifaq",
+      "gf": 4,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 1,
+      "h2_gf": 3,
+      "h2_ga": 0,
+      "corners_for": 7,
+      "corners_against": 2,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 11,
+      "big_chances_for": 6,
+      "big_chances_against": 3,
+      "h1_xg_for": 0.54,
+      "h1_xg_against": 1.0,
+      "h2_xg_for": 2.38,
+      "h2_xg_against": 0.75,
+      "h1_bc_for": 1,
+      "h1_bc_against": 2,
+      "h2_bc_for": 5,
+      "h2_bc_against": 1,
+      "h1_shots_for": 9,
+      "h1_shots_against": 5,
+      "h2_shots_for": 10,
+      "h2_shots_against": 4,
+      "h1_sot_for": 3,
+      "h1_sot_against": 3,
+      "h2_sot_for": 5,
+      "h2_sot_against": 1,
+      "h1_cor_for": 3,
+      "h1_cor_against": 2,
+      "h2_cor_for": 4,
+      "h2_cor_against": 0,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 64,
+      "halftime_subs": 0,
+      "bench_gf": 2,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Predrag Rajković (#1)",
+        "Muhannad Al Shanqiti (#13)",
+        "Saad Al Mosa (#6)",
+        "Danilo Pereira (#2)",
+        "Faris Abdi (#25)",
+        "Richard Ríos (#5)",
+        "Mukhtar Ali (#8)",
+        "Georginio Wijnaldum (#23)",
+        "Houssem Aouar (#10)",
+        "Steven Bergwijn (#34)",
+        "George Ilenikhena (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "64'",
+          "out": "Saad Al Mosa",
+          "in": "Ahmed Al Ghamdi",
+          "injury": false
+        },
+        {
+          "minute": "73'",
+          "out": "George Ilenikhena",
+          "in": "Youssef En-Nesyri",
+          "injury": false
+        },
+        {
+          "minute": "73'",
+          "out": "Steven Bergwijn",
+          "in": "Marwan Al Sahafi",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Houssem Aouar",
+          "in": "Saleh Al Shehri",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Georginio Wijnaldum",
+          "in": "Muath Fagihy",
+          "injury": false
+        }
+      ],
+      "opp_formation": "5-3-2",
+      "opp_starters": [
+        "Marek Rodák (#1)",
+        "Abdullah Khateeb (#70)",
+        "Pedro Henrique (#5)",
+        "Jack Hendry (#4)",
+        "Radhi Al Otaibi (#61)",
+        "Meshal Al Alaeli (#13)",
+        "Yasir Shammari (#58)",
+        "Abdoulaye Kanté (#42)",
+        "Ondrej Duda (#11)",
+        "Matija Gluščević (#71)",
+        "Sultan Harun (#99)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "42'",
+          "out": "Radhi Al Otaibi",
+          "in": "Madallah Al Olayan",
+          "injury": true
+        },
+        {
+          "minute": "46'",
+          "out": "Sultan Harun",
+          "in": "Bersant Celina",
+          "injury": false
+        },
+        {
+          "minute": "55'",
+          "out": "Meshal Al Alaeli",
+          "in": "Khalid Al Ghannam",
+          "injury": false
+        },
+        {
+          "minute": "55'",
+          "out": "Matija Gluščević",
+          "in": "Moussa Dembélé",
+          "injury": false
+        },
+        {
+          "minute": "76'",
+          "out": "Yasir Shammari",
+          "in": "Abdulelah Hawsawi",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5970175",
+      "utc_time": "2026-10-23T15:30:00.000Z",
+      "is_home": true,
+      "opponent": "Al Diriyah",
+      "gf": 2,
+      "ga": 0,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 8,
+      "corners_against": 7,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 1,
+      "fouls_for": 7,
+      "fouls_against": 7,
+      "big_chances_for": 4,
+      "big_chances_against": 1,
+      "h1_xg_for": 1.24,
+      "h1_xg_against": 0.23,
+      "h2_xg_for": 1.59,
+      "h2_xg_against": 0.75,
+      "h1_bc_for": 2,
+      "h1_bc_against": 0,
+      "h2_bc_for": 2,
+      "h2_bc_against": 1,
+      "h1_shots_for": 8,
+      "h1_shots_against": 5,
+      "h2_shots_for": 12,
+      "h2_shots_against": 7,
+      "h1_sot_for": 4,
+      "h1_sot_against": 1,
+      "h2_sot_for": 3,
+      "h2_sot_against": 0,
+      "h1_cor_for": 3,
+      "h1_cor_against": 3,
+      "h2_cor_for": 5,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 2,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Predrag Rajković (#1)",
+        "Muhannad Al Shanqiti (#13)",
+        "Saad Al Mosa (#6)",
+        "Danilo Pereira (#2)",
+        "Faris Abdi (#25)",
+        "Richard Ríos (#5)",
+        "Mukhtar Ali (#8)",
+        "Georginio Wijnaldum (#23)",
+        "Houssem Aouar (#10)",
+        "Ahmed Al Ghamdi (#27)",
+        "George Ilenikhena (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Saad Al Mosa",
+          "in": "Dion Lopy",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "George Ilenikhena",
+          "in": "Youssef En-Nesyri",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Georginio Wijnaldum",
+          "in": "Marwan Al Sahafi",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Ahmed Al Ghamdi",
+          "in": "Muath Fagihy",
+          "injury": false
+        },
+        {
+          "minute": "90'",
+          "out": "Houssem Aouar",
+          "in": "Mohammed Fallatah",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Amin Al Bukhari (#97)",
+        "Taher Wadi (#12)",
+        "Berat Djimsiti (#19)",
+        "Chancel Mbemba (#99)",
+        "Hussain Al Sibyani (#16)",
+        "Hussain Al Qahtani (#52)",
+        "Enzo Millot (#20)",
+        "Lovro Chelfi (#25)",
+        "Óscar Rodríguez (#14)",
+        "Adil Boulbina (#10)",
+        "Meshari Al Nemer (#75)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "58'",
+          "out": "Lovro Chelfi",
+          "in": "Clayton Diandy",
+          "injury": false
+        },
+        {
+          "minute": "58'",
+          "out": "Hussain Al Sibyani",
+          "in": "Khalid Al Asiri",
+          "injury": false
+        },
+        {
+          "minute": "58'",
+          "out": "Meshari Al Nemer",
+          "in": "Darwin Núñez",
+          "injury": false
+        },
+        {
+          "minute": "58'",
+          "out": "Hussain Al Qahtani",
+          "in": "Abdulelah Al Malki",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Óscar Rodríguez",
+          "in": "Abdulaziz Al Faraj",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5970182",
+      "utc_time": "2026-10-30T12:30:00.000Z",
+      "is_home": false,
+      "opponent": "Abha",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 1,
+      "corners_for": 7,
+      "corners_against": 4,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 7,
+      "fouls_against": 15,
+      "big_chances_for": 3,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.37,
+      "h1_xg_against": 0.0,
+      "h2_xg_for": 0.86,
+      "h2_xg_against": 0.51,
+      "h1_bc_for": 1,
+      "h1_bc_against": 0,
+      "h2_bc_for": 2,
+      "h2_bc_against": 2,
+      "h1_shots_for": 4,
+      "h1_shots_against": 0,
+      "h2_shots_for": 6,
+      "h2_shots_against": 7,
+      "h1_sot_for": 1,
+      "h1_sot_against": 0,
+      "h2_sot_for": 2,
+      "h2_sot_against": 5,
+      "h1_cor_for": 3,
+      "h1_cor_against": 2,
+      "h2_cor_for": 4,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 71,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 1,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Predrag Rajković (#1)",
+        "Muhannad Al Shanqiti (#13)",
+        "Saad Al Mosa (#6)",
+        "Danilo Pereira (#2)",
+        "Faris Abdi (#25)",
+        "Richard Ríos (#5)",
+        "Mukhtar Ali (#8)",
+        "Georginio Wijnaldum (#23)",
+        "Houssem Aouar (#10)",
+        "Steven Bergwijn (#34)",
+        "Youssef En-Nesyri (#21)"
+      ],
+      "substitutions": [
+        {
+          "minute": "8'",
+          "out": "Richard Ríos",
+          "in": "Ahmed Al Ghamdi",
+          "injury": true
+        },
+        {
+          "minute": "71'",
+          "out": "Youssef En-Nesyri",
+          "in": "George Ilenikhena",
+          "injury": false
+        },
+        {
+          "minute": "71'",
+          "out": "Steven Bergwijn",
+          "in": "Marwan Al Sahafi",
+          "injury": false
+        },
+        {
+          "minute": "89'",
+          "out": "Faris Abdi",
+          "in": "Muath Fagihy",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-1-1",
+      "opp_starters": [
+        "Donovan Léon (#16)",
+        "Mohammed Al Dossary (#23)",
+        "Juriën Gaari (#3)",
+        "Abdullah Al Fahad (#19)",
+        "Mohammed Al Zaid (#39)",
+        "Alimami Gory (#11)",
+        "Loreintz Rosier (#32)",
+        "Feras Al Ghamdi (#7)",
+        "Abdulkarim Darisi (#17)",
+        "Nasser Al Daajani (#8)",
+        "Keshim Al Qahtani (#20)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "57'",
+          "out": "Abdulkarim Darisi",
+          "in": "Kamil Boumedmed",
+          "injury": false
+        },
+        {
+          "minute": "68'",
+          "out": "Keshim Al Qahtani",
+          "in": "Amar Al Yuhaybi",
+          "injury": false
+        },
+        {
+          "minute": "68'",
+          "out": "Feras Al Ghamdi",
+          "in": "Mateo Borrell",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Loreintz Rosier",
+          "in": "Faisal Al Subiani",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "1000021473",
+      "utc_time": "2026-11-27T17:30:00.000Z",
+      "is_home": true,
+      "opponent": "Neom SC",
+      "gf": 1,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 6,
+      "corners_against": 4,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 5,
+      "fouls_against": 5,
+      "big_chances_for": 5,
+      "big_chances_against": 3,
+      "h1_xg_for": 1.06,
+      "h1_xg_against": 0.95,
+      "h2_xg_for": 1.76,
+      "h2_xg_against": 0.47,
+      "h1_bc_for": 2,
+      "h1_bc_against": 2,
+      "h2_bc_for": 3,
+      "h2_bc_against": 1,
+      "h1_shots_for": 10,
+      "h1_shots_against": 3,
+      "h2_shots_for": 7,
+      "h2_shots_against": 6,
+      "h1_sot_for": 2,
+      "h1_sot_against": 2,
+      "h2_sot_for": 2,
+      "h2_sot_against": 1,
+      "h1_cor_for": 4,
+      "h1_cor_against": 1,
+      "h2_cor_for": 2,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 3,
+      "bench_gf": 1,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Predrag Rajković (#1)",
+        "Muhannad Al Shanqiti (#13)",
+        "Saad Al Mosa (#6)",
+        "Danilo Pereira (#2)",
+        "Faris Abdi (#25)",
+        "Dion Lopy (#30)",
+        "Mukhtar Ali (#8)",
+        "Marwan Al Sahafi (#22)",
+        "Houssem Aouar (#10)",
+        "Steven Bergwijn (#34)",
+        "George Ilenikhena (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "George Ilenikhena",
+          "in": "Youssef En-Nesyri",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "Steven Bergwijn",
+          "in": "Ahmed Al Ghamdi",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "Marwan Al Sahafi",
+          "in": "Georginio Wijnaldum",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Houssem Aouar",
+          "in": "Muath Fagihy",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Luís Maximiano (#81)",
+        "Abdulmalik Al Oyayari (#15)",
+        "Malang Sarr (#5)",
+        "Nathan Zézé (#44)",
+        "Islam Hawsawi (#27)",
+        "Muhannad Al Saad (#77)",
+        "Alaa Al Hejji (#18)",
+        "Faisal Al Ghamdi (#8)",
+        "Giorgos Masouras (#7)",
+        "Haroune Camara (#70)",
+        "Mohannad Abu Taha (#19)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "Haroune Camara",
+          "in": "Alexandre Lacazette",
+          "injury": false
+        },
+        {
+          "minute": "66'",
+          "out": "Muhannad Al Saad",
+          "in": "Khalil Al Absi",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Islam Hawsawi",
+          "in": "Valentín Vada",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Alaa Al Hejji",
+          "in": "Ahmed Al Anazi",
+          "injury": false
+        },
+        {
+          "minute": "87'",
+          "out": "Faisal Al Ghamdi",
+          "in": "Abbas Al Hassan",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "1000021480",
+      "utc_time": "2026-12-04T12:55:00.000Z",
+      "is_home": false,
+      "opponent": "Al Khaleej",
+      "gf": 2,
+      "ga": 2,
+      "h1_gf": 1,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 1,
+      "corners_for": 7,
+      "corners_against": 5,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 12,
+      "fouls_against": 9,
+      "big_chances_for": 4,
+      "big_chances_against": 5,
+      "h1_xg_for": 2.03,
+      "h1_xg_against": 1.29,
+      "h2_xg_for": 0.94,
+      "h2_xg_against": 0.34,
+      "h1_bc_for": 3,
+      "h1_bc_against": 3,
+      "h2_bc_for": 1,
+      "h2_bc_against": 2,
+      "h1_shots_for": 11,
+      "h1_shots_against": 12,
+      "h2_shots_for": 6,
+      "h2_shots_against": 8,
+      "h1_sot_for": 5,
+      "h1_sot_against": 3,
+      "h2_sot_for": 1,
+      "h2_sot_against": 2,
+      "h1_cor_for": 2,
+      "h1_cor_against": 4,
+      "h2_cor_for": 5,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "chances_15m": [
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Predrag Rajković (#1)",
+        "Muhannad Al Shanqiti (#13)",
+        "Jan-Carlo Šimić (#4)",
+        "Danilo Pereira (#2)",
+        "Faris Abdi (#25)",
+        "Dion Lopy (#30)",
+        "Ahmed Al Ghamdi (#27)",
+        "Georginio Wijnaldum (#23)",
+        "Houssem Aouar (#10)",
+        "Marwan Al Sahafi (#22)",
+        "Youssef En-Nesyri (#21)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Muhannad Al Shanqiti",
+          "in": "Ahmed Al Julaydan",
+          "injury": false
+        },
+        {
+          "minute": "61'",
+          "out": "Marwan Al Sahafi",
+          "in": "George Ilenikhena",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Faris Abdi",
+          "in": "Muath Fagihy",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Anthony Moris (#49)",
+        "Ahmed Asiri (#13)",
+        "Abdullah Al Hafith (#17)",
+        "Mohammed Al Khabrani (#3)",
+        "Pedro Rebocho (#5)",
+        "Miguel Crespo (#19)",
+        "Omar Mascarell (#8)",
+        "Mansour Hamzi (#15)",
+        "Angelo Fulgini (#10)",
+        "Musa Barrow (#99)",
+        "Joshua King (#7)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "75'",
+          "out": "Mohammed Al Khabrani",
+          "in": "Ali Al Shaafi",
+          "injury": true
+        },
+        {
+          "minute": "84'",
+          "out": "Pedro Rebocho",
+          "in": "Saeed Al Hamsal",
+          "injury": false
+        },
+        {
+          "minute": "84'",
+          "out": "Musa Barrow",
+          "in": "Mateo Benegas",
+          "injury": false
+        },
+        {
+          "minute": "84'",
+          "out": "Mansour Hamzi",
+          "in": "Saleh Al Amri",
+          "injury": false
+        },
+        {
+          "minute": "90+5'",
+          "out": "Miguel Crespo",
+          "in": "Majed Kanabah",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "1000021488",
+      "utc_time": "2026-12-11T17:30:00.000Z",
+      "is_home": true,
+      "opponent": "Al Ahli",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 14,
+      "corners_against": 4,
+      "yellow_for": 4,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 17,
+      "fouls_against": 17,
+      "big_chances_for": 3,
+      "big_chances_against": 3,
+      "h1_xg_for": 0.45,
+      "h1_xg_against": 0.98,
+      "h2_xg_for": 1.04,
+      "h2_xg_against": 0.56,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 2,
+      "h2_bc_against": 2,
+      "h1_shots_for": 10,
+      "h1_shots_against": 5,
+      "h2_shots_for": 9,
+      "h2_shots_against": 8,
+      "h1_sot_for": 4,
+      "h1_sot_against": 1,
+      "h2_sot_for": 1,
+      "h2_sot_against": 3,
+      "h1_cor_for": 7,
+      "h1_cor_against": 1,
+      "h2_cor_for": 7,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 69,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Predrag Rajković (#1)",
+        "Muhannad Al Shanqiti (#13)",
+        "Danilo Pereira (#2)",
+        "Ahmed Sharahili (#20)",
+        "Faris Abdi (#25)",
+        "Dion Lopy (#30)",
+        "Mukhtar Ali (#8)",
+        "Marwan Al Sahafi (#22)",
+        "Houssem Aouar (#10)",
+        "Steven Bergwijn (#34)",
+        "George Ilenikhena (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "69'",
+          "out": "George Ilenikhena",
+          "in": "Youssef En-Nesyri",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Ahmed Sharahili",
+          "in": "Jan-Carlo Šimić",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Mukhtar Ali",
+          "in": "Ahmed Al Ghamdi",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-3-3",
+      "opp_starters": [
+        "Édouard Mendy (#16)",
+        "Mohammed Abdulrahman (#29)",
+        "Merih Demiral (#28)",
+        "Mohammed Sulaiman (#5)",
+        "Saad Yaslam (#31)",
+        "Ziyad Al Johani (#30)",
+        "Valentin Atangana Edoa (#6)",
+        "Eduard Spertsyan (#8)",
+        "Trincão (#7)",
+        "Ivan Toney (#17)",
+        "Galeno (#13)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "60'",
+          "out": "Ziyad Al Johani",
+          "in": "Feras Al Brikan",
+          "injury": false
+        },
+        {
+          "minute": "60'",
+          "out": "Trincão",
+          "in": "Matheus Gonçalves",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Mohammed Abdulrahman",
+          "in": "Saeed Baattia",
+          "injury": false
+        }
+      ]
+    }
+  ]
+}

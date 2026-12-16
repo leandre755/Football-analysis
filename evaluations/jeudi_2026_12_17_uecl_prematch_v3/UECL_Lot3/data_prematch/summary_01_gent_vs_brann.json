@@ -1,0 +1,4736 @@
+{
+  "prefix": "01_gent_vs_brann",
+  "match_id": 6112412,
+  "home": "Gent",
+  "away": "Brann",
+  "home_id": 9991,
+  "away_id": 8468,
+  "competition": "Conference League",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "is_finished": false,
+  "stadium_fotmob": {
+    "name": "Planet Group Arena",
+    "city": "Gent",
+    "country": "Belgium",
+    "lat": 51.016110303,
+    "long": 3.733849525,
+    "capacity": 20185,
+    "surface": "grass"
+  },
+  "referee_fotmob": {
+    "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/mne.png",
+    "text": "Nikola Dabanović",
+    "countryCode": "MNE",
+    "country": "Montenegro",
+    "id": 1001069271,
+    "leagueId": 536,
+    "leagueName": "Saudi Pro League",
+    "stats": [
+      {
+        "type": "matches",
+        "value": 9,
+        "valueType": "total"
+      },
+      {
+        "type": "yellowCards",
+        "value": 3.11,
+        "valueType": "perMatch",
+        "average": 4.1,
+        "total": 28,
+        "averageType": "below",
+        "fillPercentage": 37.95,
+        "averagePercentage": 50
+      },
+      {
+        "type": "redCards",
+        "value": 0,
+        "valueType": "total"
+      },
+      {
+        "type": "unknown",
+        "value": 0,
+        "valueType": "total"
+      },
+      {
+        "type": "penalties",
+        "value": 4,
+        "valueType": "total"
+      },
+      {
+        "type": "fouls",
+        "value": 21.89,
+        "valueType": "perMatch",
+        "average": 23.25,
+        "total": 197,
+        "averageType": "below",
+        "fillPercentage": 45.23,
+        "averagePercentage": 50
+      }
+    ]
+  },
+  "lineup_fotmob": {
+    "homeTeam": {
+      "coach": "Rik De Mil",
+      "formation": "4-2-3-1",
+      "starters": [
+        "Davy Roef",
+        "Matisse Samoise",
+        "Maksim Paskotši",
+        "Siebe van der Heyden",
+        "Tiago Araújo",
+        "Leonardo Lopes",
+        "Mathias Delorge",
+        "Hyllarion Goore",
+        "Abdelkahar Kadri",
+        "Momodou Sonko",
+        "Josué Vergara"
+      ],
+      "subs": [
+        "Kjell Peersman",
+        "Abdoul Ayindé",
+        "Gilles De Meyer",
+        "Matties Volckaert",
+        "Mohammed El Âdfaoui",
+        "Aimé Omgba",
+        "Max Dean",
+        "Ibrahima Cisse",
+        "El Hadji Seck"
+      ],
+      "unavailable": [
+        "Tibe De Vlieger (injury)",
+        "Christian Burgess (injury)",
+        "Michel-Ange Balikwisha (injury)",
+        "Mouhamed Ngom (injury)"
+      ]
+    },
+    "awayTeam": {
+      "coach": "Eirik Horneland",
+      "formation": "4-3-3",
+      "starters": [
+        "Simen Vidtun Nilsen",
+        "Leo Cornic",
+        "Neraysho Kasanwirjo",
+        "Vetle Dragsnes",
+        "Joachim Soltvedt",
+        "Kristian Eriksen",
+        "Niklas Jensen Wassberg",
+        "Brage Haugen",
+        "Sævar Atli Magnússon",
+        "Bård Finne",
+        "Niklas Castro"
+      ],
+      "subs": [
+        "Mathias Dyngeland",
+        "Andreas Wilhelmsen",
+        "Torjus Oestervold Mellingen",
+        "Eggert Guðmundsson",
+        "Kristall Ingason",
+        "Sondre Vindenes",
+        "Noah Holm",
+        "Ulrik Mathisen"
+      ],
+      "unavailable": [
+        "Fredrik Pallesen Knudsen (injury)",
+        "Jonas Torsvik (injury)",
+        "Sondre Tronstad (injury)",
+        "Nana Boakye (injury)",
+        "Thore Pedersen (injury)",
+        "Jacob Lungi Sørensen (injury)",
+        "Kjartan Kjartansson (injury)",
+        "Sakarias Opsahl (injury)"
+      ]
+    }
+  },
+  "geo_wiki": {
+    "display_name": "Ottergemsesteenweg-Zuid, Ghent, Gent, East Flanders, Flanders, 9000, Belgium",
+    "city": "Ghent",
+    "country": "Belgium",
+    "country_code": "be",
+    "lat": 51.01611111,
+    "lon": 3.73416667
+  },
+  "weather": {
+    "time_utc": "2026-12-17T20:00",
+    "temp_c": 5.5,
+    "precip_mm": 0.0,
+    "wind_kmh": 9.4,
+    "gusts_kmh": 19.8
+  },
+  "fh_profile": {
+    "home_h1_mult": 1.219,
+    "away_h1_mult": 1.067,
+    "zero_lock_mult": 1.26,
+    "home_regime": "Verrou frais (0 - 0 fréquent)",
+    "away_regime": "Verrou frais (0 - 0 fréquent)"
+  },
+  "home_records": [
+    {
+      "match_id": "5789179",
+      "utc_time": "2026-07-23T18:30:00.000Z",
+      "is_home": false,
+      "opponent": "LNZ Cherkasy",
+      "gf": 0,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 4,
+      "corners_against": 3,
+      "yellow_for": null,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": null,
+      "fouls_against": null,
+      "big_chances_for": null,
+      "big_chances_against": null,
+      "h1_xg_for": null,
+      "h1_xg_against": null,
+      "h2_xg_for": null,
+      "h2_xg_against": null,
+      "h1_bc_for": null,
+      "h1_bc_against": null,
+      "h2_bc_for": null,
+      "h2_bc_against": null,
+      "h1_shots_for": null,
+      "h1_shots_against": null,
+      "h2_shots_for": null,
+      "h2_shots_against": null,
+      "h1_sot_for": null,
+      "h1_sot_against": null,
+      "h2_sot_for": null,
+      "h2_sot_against": null,
+      "h1_cor_for": null,
+      "h1_cor_against": null,
+      "h2_cor_for": null,
+      "h2_cor_against": null,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 59,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Davy Roef (#33)",
+        "Mouhamed Ngom (#5)",
+        "Christian Burgess (#16)",
+        "Siebe van der Heyden (#44)",
+        "Tiago Araújo (#20)",
+        "Leonardo Lopes (#22)",
+        "Lászlo Bénes (#8)",
+        "Mathias Delorge (#17)",
+        "Hyllarion Goore (#45)",
+        "Wilfried Kanga (#7)",
+        "Josué Vergara (#47)"
+      ],
+      "substitutions": [
+        {
+          "minute": "59'",
+          "out": "Lászlo Bénes",
+          "in": "Abdelkahar Kadri",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Hyllarion Goore",
+          "in": "Momodou Sonko",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Mathias Delorge",
+          "in": "Tibe De Vlieger",
+          "injury": false
+        },
+        {
+          "minute": "90+2'",
+          "out": "Wilfried Kanga",
+          "in": "Max Dean",
+          "injury": false
+        },
+        {
+          "minute": "90+2'",
+          "out": "Mouhamed Ngom",
+          "in": "Matties Volckaert",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-3-3",
+      "opp_starters": [
+        "Oleksiy Palamarchuk (#12)",
+        "Gennadiy Pasich (#11)",
+        "Nazarii Muravskyi (#34)",
+        "Roman Didyk (#29)",
+        "Oleksandr Drambaev (#14)",
+        "Adam Yakubu (#8)",
+        "Artur Ryabov (#16)",
+        "Yevgeniy Pastukh (#19)",
+        "Mark Assinor (#90)",
+        "Cody David (#99)",
+        "Denys Kuzyk (#17)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "55'",
+          "out": "Cody David",
+          "in": "Artur Mykytyshyn",
+          "injury": false
+        },
+        {
+          "minute": "68'",
+          "out": "Denys Kuzyk",
+          "in": "Tedi Cara",
+          "injury": false
+        },
+        {
+          "minute": "68'",
+          "out": "Yevgeniy Pastukh",
+          "in": "Talles Brener",
+          "injury": false
+        },
+        {
+          "minute": "89'",
+          "out": "Mark Assinor",
+          "in": "Danylo Kravchuk",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5789228",
+      "utc_time": "2026-07-30T18:30:00.000Z",
+      "is_home": true,
+      "opponent": "LNZ Cherkasy",
+      "gf": 0,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 5,
+      "corners_against": 5,
+      "yellow_for": null,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": null,
+      "fouls_against": null,
+      "big_chances_for": null,
+      "big_chances_against": null,
+      "h1_xg_for": null,
+      "h1_xg_against": null,
+      "h2_xg_for": null,
+      "h2_xg_against": null,
+      "h1_bc_for": null,
+      "h1_bc_against": null,
+      "h2_bc_for": null,
+      "h2_bc_against": null,
+      "h1_shots_for": null,
+      "h1_shots_against": null,
+      "h2_shots_for": null,
+      "h2_shots_against": null,
+      "h1_sot_for": null,
+      "h1_sot_against": null,
+      "h2_sot_for": null,
+      "h2_sot_against": null,
+      "h1_cor_for": null,
+      "h1_cor_against": null,
+      "h2_cor_for": null,
+      "h2_cor_against": null,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Davy Roef (#33)",
+        "Mouhamed Ngom (#5)",
+        "Christian Burgess (#16)",
+        "Siebe van der Heyden (#44)",
+        "Tiago Araújo (#20)",
+        "Leonardo Lopes (#22)",
+        "Lászlo Bénes (#8)",
+        "Mathias Delorge (#17)",
+        "Hyllarion Goore (#45)",
+        "Josué Vergara (#47)",
+        "Max Dean (#21)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Lászlo Bénes",
+          "in": "Tibe De Vlieger",
+          "injury": false
+        },
+        {
+          "minute": "70'",
+          "out": "Josué Vergara",
+          "in": "Ibrahima Cisse",
+          "injury": false
+        },
+        {
+          "minute": "84'",
+          "out": "Mathias Delorge",
+          "in": "Momodou Sonko",
+          "injury": false
+        },
+        {
+          "minute": "84'",
+          "out": "Max Dean",
+          "in": "Abdelkahar Kadri",
+          "injury": false
+        },
+        {
+          "minute": "105+1'",
+          "out": "Mouhamed Ngom",
+          "in": "Matties Volckaert",
+          "injury": false
+        },
+        {
+          "minute": "117'",
+          "out": "Hyllarion Goore",
+          "in": "El Hadji Seck",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-3-3",
+      "opp_starters": [
+        "Oleksiy Palamarchuk (#12)",
+        "Gennadiy Pasich (#11)",
+        "Oleg Gorin (#25)",
+        "Nazarii Muravskyi (#34)",
+        "Oleksandr Drambaev (#14)",
+        "Adam Yakubu (#8)",
+        "Yevgeniy Pastukh (#19)",
+        "Artur Ryabov (#16)",
+        "Mark Assinor (#90)",
+        "Cody David (#99)",
+        "Denys Kuzyk (#17)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "68'",
+          "out": "Cody David",
+          "in": "Artur Mykytyshyn",
+          "injury": false
+        },
+        {
+          "minute": "106'",
+          "out": "Mark Assinor",
+          "in": "Danylo Kravchuk",
+          "injury": false
+        },
+        {
+          "minute": "110'",
+          "out": "Gennadiy Pasich",
+          "in": "Andriy Kitela",
+          "injury": false
+        },
+        {
+          "minute": "110'",
+          "out": "Artur Ryabov",
+          "in": "Talles Brener",
+          "injury": false
+        },
+        {
+          "minute": "120'",
+          "out": "Yevgeniy Pastukh",
+          "in": "Yegor Tverdokhlib",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5955342",
+      "utc_time": "2026-08-06T17:00:00.000Z",
+      "is_home": false,
+      "opponent": "IFK Göteborg",
+      "gf": 1,
+      "ga": 0,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 3,
+      "corners_against": 2,
+      "yellow_for": null,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": null,
+      "fouls_against": null,
+      "big_chances_for": null,
+      "big_chances_against": null,
+      "h1_xg_for": null,
+      "h1_xg_against": null,
+      "h2_xg_for": null,
+      "h2_xg_against": null,
+      "h1_bc_for": null,
+      "h1_bc_against": null,
+      "h2_bc_for": null,
+      "h2_bc_against": null,
+      "h1_shots_for": null,
+      "h1_shots_against": null,
+      "h2_shots_for": null,
+      "h2_shots_against": null,
+      "h1_sot_for": null,
+      "h1_sot_against": null,
+      "h2_sot_for": null,
+      "h2_sot_against": null,
+      "h1_cor_for": null,
+      "h1_cor_against": null,
+      "h2_cor_for": null,
+      "h2_cor_against": null,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 67,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-4-2",
+      "starters": [
+        "Davy Roef (#33)",
+        "Mouhamed Ngom (#5)",
+        "Christian Burgess (#16)",
+        "Siebe van der Heyden (#44)",
+        "Tiago Araújo (#20)",
+        "Matties Volckaert (#57)",
+        "Tibe De Vlieger (#27)",
+        "Mathias Delorge (#17)",
+        "Hyllarion Goore (#45)",
+        "Lászlo Bénes (#8)",
+        "Josué Vergara (#47)"
+      ],
+      "substitutions": [
+        {
+          "minute": "67'",
+          "out": "Josué Vergara",
+          "in": "Ibrahima Cisse",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Lászlo Bénes",
+          "in": "Abdelkahar Kadri",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Mathias Delorge",
+          "in": "Leonardo Lopes",
+          "injury": false
+        },
+        {
+          "minute": "86'",
+          "out": "Mouhamed Ngom",
+          "in": "Maksim Paskotši",
+          "injury": false
+        },
+        {
+          "minute": "87'",
+          "out": "Hyllarion Goore",
+          "in": "El Hadji Seck",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-3-3",
+      "opp_starters": [
+        "Viktor Andersson (#12)",
+        "Alexander Jallow (#17)",
+        "Rockson Yeboah (#4)",
+        "Hjörtur Hermannsson (#6)",
+        "Noah Tolf (#22)",
+        "Kolbeinn Thórdarson (#23)",
+        "Sam Larsson (#8)",
+        "David Kruse (#15)",
+        "Sebastian Clemmensen (#7)",
+        "Adam Bergmark Wiberg (#29)",
+        "Tobias Heintz (#14)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "78'",
+          "out": "Kolbeinn Thórdarson",
+          "in": "Oliver Maansson",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Tobias Heintz",
+          "in": "Tiago Coimbra",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Hjörtur Hermannsson",
+          "in": "August Erlingmark",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5955372",
+      "utc_time": "2026-08-13T18:30:00.000Z",
+      "is_home": true,
+      "opponent": "IFK Göteborg",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": 7,
+      "corners_against": 3,
+      "yellow_for": null,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": null,
+      "fouls_against": null,
+      "big_chances_for": null,
+      "big_chances_against": null,
+      "h1_xg_for": null,
+      "h1_xg_against": null,
+      "h2_xg_for": null,
+      "h2_xg_against": null,
+      "h1_bc_for": null,
+      "h1_bc_against": null,
+      "h2_bc_for": null,
+      "h2_bc_against": null,
+      "h1_shots_for": null,
+      "h1_shots_against": null,
+      "h2_shots_for": null,
+      "h2_shots_against": null,
+      "h1_sot_for": null,
+      "h1_sot_against": null,
+      "h2_sot_for": null,
+      "h2_sot_against": null,
+      "h1_cor_for": null,
+      "h1_cor_against": null,
+      "h2_cor_for": null,
+      "h2_cor_against": null,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 65,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 1,
+      "formation": "4-3-3",
+      "starters": [
+        "Davy Roef (#33)",
+        "Mouhamed Ngom (#5)",
+        "Christian Burgess (#16)",
+        "Siebe van der Heyden (#44)",
+        "Tiago Araújo (#20)",
+        "Matties Volckaert (#57)",
+        "Tibe De Vlieger (#27)",
+        "Mathias Delorge (#17)",
+        "Lászlo Bénes (#8)",
+        "Josué Vergara (#47)",
+        "Hyllarion Goore (#45)"
+      ],
+      "substitutions": [
+        {
+          "minute": "65'",
+          "out": "Hyllarion Goore",
+          "in": "Momodou Sonko",
+          "injury": false
+        },
+        {
+          "minute": "65'",
+          "out": "Lászlo Bénes",
+          "in": "Abdelkahar Kadri",
+          "injury": false
+        },
+        {
+          "minute": "76'",
+          "out": "Mathias Delorge",
+          "in": "Leonardo Lopes",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-3-3",
+      "opp_starters": [
+        "Viktor Andersson (#12)",
+        "Alexander Jallow (#17)",
+        "August Erlingmark (#3)",
+        "Hjörtur Hermannsson (#6)",
+        "Noah Tolf (#22)",
+        "Oliver Maansson (#24)",
+        "David Kruse (#15)",
+        "Sam Larsson (#8)",
+        "Sebastian Clemmensen (#7)",
+        "Adam Bergmark Wiberg (#29)",
+        "Tobias Heintz (#14)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "41'",
+          "out": "Tobias Heintz",
+          "in": "Tiago Coimbra",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "Alexander Jallow",
+          "in": "Felix Eriksson",
+          "injury": false
+        },
+        {
+          "minute": "60'",
+          "out": "Oliver Maansson",
+          "in": "Kolbeinn Thórdarson",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Adam Bergmark Wiberg",
+          "in": "Saidou Alioum",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Sam Larsson",
+          "in": "Filip Ottosson",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5988063",
+      "utc_time": "2026-08-20T18:30:00.000Z",
+      "is_home": true,
+      "opponent": "Hibernian",
+      "gf": 0,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 7,
+      "corners_against": 2,
+      "yellow_for": null,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": null,
+      "fouls_against": null,
+      "big_chances_for": null,
+      "big_chances_against": null,
+      "h1_xg_for": null,
+      "h1_xg_against": null,
+      "h2_xg_for": null,
+      "h2_xg_against": null,
+      "h1_bc_for": null,
+      "h1_bc_against": null,
+      "h2_bc_for": null,
+      "h2_bc_against": null,
+      "h1_shots_for": null,
+      "h1_shots_against": null,
+      "h2_shots_for": null,
+      "h2_shots_against": null,
+      "h1_sot_for": null,
+      "h1_sot_against": null,
+      "h2_sot_for": null,
+      "h2_sot_against": null,
+      "h1_cor_for": null,
+      "h1_cor_against": null,
+      "h2_cor_for": null,
+      "h2_cor_against": null,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 64,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "3-5-2",
+      "starters": [
+        "Davy Roef (#33)",
+        "Mouhamed Ngom (#5)",
+        "Christian Burgess (#16)",
+        "Siebe van der Heyden (#44)",
+        "Matties Volckaert (#57)",
+        "Mathias Delorge (#17)",
+        "Lászlo Bénes (#8)",
+        "Tibe De Vlieger (#27)",
+        "Tiago Araújo (#20)",
+        "Momodou Sonko (#11)",
+        "Josué Vergara (#47)"
+      ],
+      "substitutions": [
+        {
+          "minute": "64'",
+          "out": "Lászlo Bénes",
+          "in": "Kyrell Wilson",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Christian Burgess",
+          "in": "Maksim Paskotsi",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Josué Vergara",
+          "in": "Ibrahima Cisse",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Momodou Sonko",
+          "in": "El Hadji Seck",
+          "injury": false
+        },
+        {
+          "minute": "89'",
+          "out": "Mathias Delorge",
+          "in": "Leonardo Lopes",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-3-3",
+      "opp_starters": [
+        "Raphael Sallinger (#1)",
+        "Felix Passlack (#25)",
+        "Warren O'Hora (#5)",
+        "Jason Kerr (#6)",
+        "Adam Mayor (#3)",
+        "Josh Mulligan (#8)",
+        "Miguel Chaiwa (#14)",
+        "Jordan Obita (#21)",
+        "Owen Elding (#7)",
+        "Nathan Lowe (#9)",
+        "Josh Campbell (#32)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "64'",
+          "out": "Josh Campbell",
+          "in": "Jamie McGrath",
+          "injury": false
+        },
+        {
+          "minute": "64'",
+          "out": "Owen Elding",
+          "in": "Martin Boyle",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Miguel Chaiwa",
+          "in": "Joe Newell",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5988087",
+      "utc_time": "2026-08-27T19:00:00.000Z",
+      "is_home": false,
+      "opponent": "Hibernian",
+      "gf": 3,
+      "ga": 2,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 2,
+      "h2_ga": 2,
+      "corners_for": 6,
+      "corners_against": 6,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 1,
+      "fouls_for": 9,
+      "fouls_against": 8,
+      "big_chances_for": 3,
+      "big_chances_against": 3,
+      "h1_xg_for": 0.46,
+      "h1_xg_against": 0.36,
+      "h2_xg_for": 0.69,
+      "h2_xg_against": 0.81,
+      "h1_bc_for": 1,
+      "h1_bc_against": 1,
+      "h2_bc_for": 2,
+      "h2_bc_against": 2,
+      "h1_shots_for": 7,
+      "h1_shots_against": 6,
+      "h2_shots_for": 6,
+      "h2_shots_against": 8,
+      "h1_sot_for": 3,
+      "h1_sot_against": 2,
+      "h2_sot_for": 2,
+      "h2_sot_against": 4,
+      "h1_cor_for": 1,
+      "h1_cor_against": 4,
+      "h2_cor_for": 5,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 63,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "3-4-3",
+      "starters": [
+        "Davy Roef (#33)",
+        "Mouhamed Ngom (#5)",
+        "Christian Burgess (#16)",
+        "Siebe van der Heyden (#44)",
+        "Matties Volckaert (#57)",
+        "Tibe De Vlieger (#27)",
+        "Mathias Delorge (#17)",
+        "Tiago Araújo (#20)",
+        "Abdelkahar Kadri (#37)",
+        "Josué Vergara (#47)",
+        "Momodou Sonko (#11)"
+      ],
+      "substitutions": [
+        {
+          "minute": "63'",
+          "out": "Abdelkahar Kadri",
+          "in": "Kyrell Wilson",
+          "injury": false
+        },
+        {
+          "minute": "63'",
+          "out": "Momodou Sonko",
+          "in": "El Hadji Seck",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Tibe De Vlieger",
+          "in": "László Bénes",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Siebe van der Heyden",
+          "in": "Leonardo Lopes",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Matties Volckaert",
+          "in": "Ibrahima Cisse",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-3-3",
+      "opp_starters": [
+        "Raphael Sallinger (#1)",
+        "Felix Passlack (#25)",
+        "Warren O'Hora (#5)",
+        "Jason Kerr (#6)",
+        "Jordan Obita (#21)",
+        "Josh Mulligan (#8)",
+        "Miguel Chaiwa (#14)",
+        "Adam Mayor (#3)",
+        "Martin Boyle (#10)",
+        "Nathan Lowe (#9)",
+        "Jamie McGrath (#17)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "76'",
+          "out": "Martin Boyle",
+          "in": "Ante Šuto",
+          "injury": false
+        },
+        {
+          "minute": "83'",
+          "out": "Jamie McGrath",
+          "in": "Callum Wright",
+          "injury": false
+        },
+        {
+          "minute": "90'",
+          "out": "Felix Passlack",
+          "in": "Kanayochukwu Megwa",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "6112413",
+      "utc_time": "2026-10-15T16:45:00.000Z",
+      "is_home": true,
+      "opponent": "AGF",
+      "gf": 1,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 11,
+      "corners_against": 2,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 10,
+      "fouls_against": 15,
+      "big_chances_for": 5,
+      "big_chances_against": 0,
+      "h1_xg_for": 0.93,
+      "h1_xg_against": 0.07,
+      "h2_xg_for": 1.31,
+      "h2_xg_against": 0.16,
+      "h1_bc_for": 2,
+      "h1_bc_against": 0,
+      "h2_bc_for": 3,
+      "h2_bc_against": 0,
+      "h1_shots_for": 10,
+      "h1_shots_against": 1,
+      "h2_shots_for": 12,
+      "h2_shots_against": 3,
+      "h1_sot_for": 1,
+      "h1_sot_against": 1,
+      "h2_sot_for": 3,
+      "h2_sot_against": 0,
+      "h1_cor_for": 6,
+      "h1_cor_against": 2,
+      "h2_cor_for": 5,
+      "h2_cor_against": 0,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 1,
+      "bench_ga": 0,
+      "formation": "3-1-4-2",
+      "starters": [
+        "Davy Roef (#33)",
+        "Christian Burgess (#16)",
+        "Siebe van der Heyden (#44)",
+        "Maksim Paskotši (#3)",
+        "Tibe De Vlieger (#27)",
+        "Michel-Ange Balikwisha (#7)",
+        "Matties Volckaert (#57)",
+        "Mathias Delorge (#17)",
+        "Tiago Araújo (#20)",
+        "Ibrahima Cisse (#75)",
+        "Momodou Sonko (#11)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Siebe van der Heyden",
+          "in": "Mamadou Diallo",
+          "injury": false
+        },
+        {
+          "minute": "66'",
+          "out": "Matties Volckaert",
+          "in": "Hyllarion Goore",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Mathias Delorge",
+          "in": "Leonardo Lopes",
+          "injury": false
+        }
+      ],
+      "opp_formation": "3-5-2",
+      "opp_starters": [
+        "Mads Hedenstad Christiansen (#21)",
+        "Colin Rösler (#25)",
+        "Daníel Grétarsson (#3)",
+        "Eric Kahl (#19)",
+        "Jacob Andersen (#26)",
+        "Callum McCowatt (#18)",
+        "Markus Solbakken (#7)",
+        "Kristian Arnstad (#10)",
+        "Mikael Anderson (#23)",
+        "Stefen Tchamche (#27)",
+        "James Bogere (#28)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "21'",
+          "out": "Mikael Anderson",
+          "in": "Frederik Emmery",
+          "injury": true
+        },
+        {
+          "minute": "46'",
+          "out": "Daníel Grétarsson",
+          "in": "Tobias Mølgaard",
+          "injury": false
+        },
+        {
+          "minute": "62'",
+          "out": "Kristian Arnstad",
+          "in": "Magnus Knudsen",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Eric Kahl",
+          "in": "Frederik Tingager",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Markus Solbakken",
+          "in": "Jens Jønsson",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "6112390",
+      "utc_time": "2026-10-22T19:00:00.000Z",
+      "is_home": false,
+      "opponent": "Braga",
+      "gf": 0,
+      "ga": 2,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": 3,
+      "corners_against": 6,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 9,
+      "fouls_against": 11,
+      "big_chances_for": 0,
+      "big_chances_against": 3,
+      "h1_xg_for": 0.11,
+      "h1_xg_against": 0.9,
+      "h2_xg_for": 0.34,
+      "h2_xg_against": 1.71,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 0,
+      "h2_bc_against": 2,
+      "h1_shots_for": 4,
+      "h1_shots_against": 5,
+      "h2_shots_for": 6,
+      "h2_shots_against": 17,
+      "h1_sot_for": 0,
+      "h1_sot_against": 3,
+      "h2_sot_for": 1,
+      "h2_sot_against": 7,
+      "h1_cor_for": 2,
+      "h1_cor_against": 3,
+      "h2_cor_for": 1,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          1,
+          8
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 63,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 1,
+      "formation": "4-3-3",
+      "starters": [
+        "Davy Roef (#33)",
+        "Maksim Paskotši (#3)",
+        "Christian Burgess (#16)",
+        "Siebe van der Heyden (#44)",
+        "Tiago Araújo (#20)",
+        "Hyllarion Goore (#45)",
+        "Tibe De Vlieger (#27)",
+        "Mathias Delorge (#17)",
+        "Michel-Ange Balikwisha (#7)",
+        "Ibrahima Cisse (#75)",
+        "Momodou Sonko (#11)"
+      ],
+      "substitutions": [
+        {
+          "minute": "41'",
+          "out": "Michel-Ange Balikwisha",
+          "in": "Lászlo Bénes",
+          "injury": false
+        },
+        {
+          "minute": "63'",
+          "out": "Hyllarion Goore",
+          "in": "El Hadji Seck",
+          "injury": false
+        },
+        {
+          "minute": "63'",
+          "out": "Mathias Delorge",
+          "in": "Leonardo Lopes",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Maksim Paskotši",
+          "in": "Kyrell Wilson",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Momodou Sonko",
+          "in": "Gilles De Meyer",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Bernardo Fontes (#31)",
+        "Víctor Gómez (#2)",
+        "Gustaf Lagerbielke (#14)",
+        "Adrian Barišić (#37)",
+        "Bright Arrey-Mbi (#26)",
+        "Pau Víctor (#10)",
+        "João Moutinho (#8)",
+        "Jean-Baptiste Gorby (#29)",
+        "Gabriel Silva (#11)",
+        "Ricardo Horta (#21)",
+        "Jovan Milošević (#17)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "61'",
+          "out": "Jovan Milošević",
+          "in": "Mario Dorgeles",
+          "injury": false
+        },
+        {
+          "minute": "71'",
+          "out": "Gabriel Silva",
+          "in": "Gabri Martínez",
+          "injury": false
+        },
+        {
+          "minute": "71'",
+          "out": "Jean-Baptiste Gorby",
+          "in": "Demir Tıknaz",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Adrian Barišić",
+          "in": "Sergio Barcia",
+          "injury": false
+        },
+        {
+          "minute": "89'",
+          "out": "Ricardo Horta",
+          "in": "Denis Huseinbašić",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "6112477",
+      "utc_time": "2026-11-05T17:45:00.000Z",
+      "is_home": false,
+      "opponent": "KuPS",
+      "gf": 0,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 7,
+      "corners_against": 3,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 18,
+      "big_chances_for": 3,
+      "big_chances_against": 0,
+      "h1_xg_for": 1.71,
+      "h1_xg_against": 0.17,
+      "h2_xg_for": 0.44,
+      "h2_xg_against": 0.23,
+      "h1_bc_for": 3,
+      "h1_bc_against": 0,
+      "h2_bc_for": 0,
+      "h2_bc_against": 0,
+      "h1_shots_for": 11,
+      "h1_shots_against": 3,
+      "h2_shots_for": 9,
+      "h2_shots_against": 3,
+      "h1_sot_for": 0,
+      "h1_sot_against": 0,
+      "h2_sot_for": 3,
+      "h2_sot_against": 1,
+      "h1_cor_for": 4,
+      "h1_cor_against": 1,
+      "h2_cor_for": 3,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 79,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "3-4-3",
+      "starters": [
+        "Davy Roef (#33)",
+        "Matties Volckaert (#57)",
+        "Maksim Paskotši (#3)",
+        "Siebe van der Heyden (#44)",
+        "Hyllarion Goore (#45)",
+        "Tibe De Vlieger (#27)",
+        "Mathias Delorge (#17)",
+        "Tiago Araújo (#20)",
+        "Abdelkahar Kadri (#37)",
+        "Josué Vergara (#47)",
+        "Momodou Sonko (#11)"
+      ],
+      "substitutions": [
+        {
+          "minute": "79'",
+          "out": "Momodou Sonko",
+          "in": "Gilles De Meyer",
+          "injury": false
+        },
+        {
+          "minute": "79'",
+          "out": "Abdelkahar Kadri",
+          "in": "El Hadji Seck",
+          "injury": false
+        },
+        {
+          "minute": "85'",
+          "out": "Josué Vergara",
+          "in": "Kyrell Wilson",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Johannes Kreidl (#1)",
+        "Saku Savolainen (#6)",
+        "Taneli Hämäläinen (#33)",
+        "Arttu Lötjönen (#23)",
+        "Niilo Kujasalo (#13)",
+        "Samuel Pasanen (#14)",
+        "Valentín Gasc (#10)",
+        "Ayman Aiki (#15)",
+        "Petteri Pennanen (#8)",
+        "Bob Nii Armah (#24)",
+        "Piotr Parzyszek (#20)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "23'",
+          "out": "Bob Nii Armah",
+          "in": "Gustav Engvall",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Ayman Aiki",
+          "in": "Saku Heiskanen",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Samuel Pasanen",
+          "in": "Julius Eskesen",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Piotr Parzyszek",
+          "in": "Tommi Jyry",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "6112411",
+      "utc_time": "2026-11-26T20:00:00.000Z",
+      "is_home": true,
+      "opponent": "FK Crvena Zvezda",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 1,
+      "corners_for": 3,
+      "corners_against": 10,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 12,
+      "fouls_against": 12,
+      "big_chances_for": 1,
+      "big_chances_against": 0,
+      "h1_xg_for": 0.14,
+      "h1_xg_against": 0.46,
+      "h2_xg_for": 0.29,
+      "h2_xg_against": 0.89,
+      "h1_bc_for": 0,
+      "h1_bc_against": 0,
+      "h2_bc_for": 1,
+      "h2_bc_against": 0,
+      "h1_shots_for": 4,
+      "h1_shots_against": 11,
+      "h2_shots_for": 6,
+      "h2_shots_against": 13,
+      "h1_sot_for": 2,
+      "h1_sot_against": 1,
+      "h2_sot_for": 1,
+      "h2_sot_against": 2,
+      "h1_cor_for": 1,
+      "h1_cor_against": 6,
+      "h2_cor_for": 2,
+      "h2_cor_against": 4,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 60,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "3-4-2-1",
+      "starters": [
+        "Davy Roef (#33)",
+        "Matties Volckaert (#57)",
+        "Maksim Paskotši (#3)",
+        "Siebe van der Heyden (#44)",
+        "Matisse Samoise (#18)",
+        "Leonardo Lopes (#22)",
+        "Mathias Delorge (#17)",
+        "Tiago Araújo (#20)",
+        "Abdelkahar Kadri (#37)",
+        "Momodou Sonko (#11)",
+        "Josué Vergara (#47)"
+      ],
+      "substitutions": [
+        {
+          "minute": "60'",
+          "out": "Matisse Samoise",
+          "in": "Hyllarion Goore",
+          "injury": false
+        },
+        {
+          "minute": "72'",
+          "out": "Abdelkahar Kadri",
+          "in": "Aimé Omgba",
+          "injury": false
+        },
+        {
+          "minute": "87'",
+          "out": "Josué Vergara",
+          "in": "Ibrahima Cisse",
+          "injury": false
+        },
+        {
+          "minute": "87'",
+          "out": "Aimé Omgba",
+          "in": "Gilles De Meyer",
+          "injury": false
+        },
+        {
+          "minute": "87'",
+          "out": "Momodou Sonko",
+          "in": "Mamadou Diallo",
+          "injury": false
+        }
+      ],
+      "opp_formation": "3-5-1-1",
+      "opp_starters": [
+        "Matheus (#1)",
+        "Matej Gashtarov (#60)",
+        "Stefan Gudelj (#45)",
+        "Yuta Nakayama (#3)",
+        "Vladimir Lučić (#37)",
+        "Rade Krunić (#33)",
+        "Mahmudu Bajo (#6)",
+        "Tomás Händel (#20)",
+        "Mirko Ivanić (#4)",
+        "Mohammad Abu Fani (#15)",
+        "Vasilije Kostov (#22)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "64'",
+          "out": "Vasilije Kostov",
+          "in": "Osman Bukari",
+          "injury": false
+        },
+        {
+          "minute": "64'",
+          "out": "Mahmudu Bajo",
+          "in": "Mihailo Ristić",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Vladimir Lučić",
+          "in": "Marko Arnautović",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Mihailo Ristić",
+          "in": "Miloš Veljković",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Mirko Ivanić",
+          "in": "Ye-Geon Kim",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "6112538",
+      "utc_time": "2026-12-10T20:00:00.000Z",
+      "is_home": false,
+      "opponent": "Thun",
+      "gf": 3,
+      "ga": 2,
+      "h1_gf": 2,
+      "h1_ga": 2,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 3,
+      "corners_against": 4,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 13,
+      "big_chances_for": 3,
+      "big_chances_against": 3,
+      "h1_xg_for": 1.78,
+      "h1_xg_against": 0.37,
+      "h2_xg_for": 0.67,
+      "h2_xg_against": 0.83,
+      "h1_bc_for": 2,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 2,
+      "h1_shots_for": 13,
+      "h1_shots_against": 5,
+      "h2_shots_for": 8,
+      "h2_shots_against": 9,
+      "h1_sot_for": 7,
+      "h1_sot_against": 3,
+      "h2_sot_for": 3,
+      "h2_sot_against": 1,
+      "h1_cor_for": 2,
+      "h1_cor_against": 1,
+      "h2_cor_for": 1,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          8,
+          0
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 61,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Davy Roef (#33)",
+        "Matisse Samoise (#18)",
+        "Maksim Paskotši (#3)",
+        "Siebe van der Heyden (#44)",
+        "Tiago Araújo (#20)",
+        "Hyllarion Goore (#45)",
+        "Leonardo Lopes (#22)",
+        "Mathias Delorge (#17)",
+        "Abdelkahar Kadri (#37)",
+        "Ibrahima Cisse (#75)",
+        "Momodou Sonko (#11)"
+      ],
+      "substitutions": [
+        {
+          "minute": "61'",
+          "out": "Ibrahima Cisse",
+          "in": "Josué Vergara",
+          "injury": false
+        },
+        {
+          "minute": "61'",
+          "out": "Abdelkahar Kadri",
+          "in": "El Hadji Seck",
+          "injury": false
+        },
+        {
+          "minute": "79'",
+          "out": "Matisse Samoise",
+          "in": "Gilles De Meyer",
+          "injury": false
+        },
+        {
+          "minute": "79'",
+          "out": "Hyllarion Goore",
+          "in": "Matties Volckaert",
+          "injury": false
+        },
+        {
+          "minute": "90'",
+          "out": "Tiago Araújo",
+          "in": "Abdoul Ayindé",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Niklas Steffen (#1)",
+        "Fabio Fehr (#47)",
+        "Nicolas Bürgy (#5)",
+        "Marco Bürki (#23)",
+        "Tom Strannegård (#18)",
+        "Nils Reichmuth (#70)",
+        "Justin Roth (#16)",
+        "Nassim Zoukit (#13)",
+        "Nico Maier (#30)",
+        "Brighton Labeau (#96)",
+        "Furkan Dursun (#9)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "Justin Roth",
+          "in": "Mattias Käit",
+          "injury": false
+        },
+        {
+          "minute": "61'",
+          "out": "Furkan Dursun",
+          "in": "Riccardo Braschi",
+          "injury": false
+        },
+        {
+          "minute": "71'",
+          "out": "Nils Reichmuth",
+          "in": "Patrik Kristal",
+          "injury": false
+        },
+        {
+          "minute": "79'",
+          "out": "Nico Maier",
+          "in": "Marc Gutbub",
+          "injury": false
+        },
+        {
+          "minute": "79'",
+          "out": "Tom Strannegård",
+          "in": "Olivier Mambwa",
+          "injury": false
+        }
+      ]
+    }
+  ],
+  "away_records": [
+    {
+      "match_id": "5789162",
+      "utc_time": "2026-07-23T17:00:00.000Z",
+      "is_home": false,
+      "opponent": "Universitatea Cluj",
+      "gf": 2,
+      "ga": 2,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 2,
+      "corners_for": 5,
+      "corners_against": 9,
+      "yellow_for": null,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": null,
+      "fouls_against": null,
+      "big_chances_for": null,
+      "big_chances_against": null,
+      "h1_xg_for": null,
+      "h1_xg_against": null,
+      "h2_xg_for": null,
+      "h2_xg_against": null,
+      "h1_bc_for": null,
+      "h1_bc_against": null,
+      "h2_bc_for": null,
+      "h2_bc_against": null,
+      "h1_shots_for": null,
+      "h1_shots_against": null,
+      "h2_shots_for": null,
+      "h2_shots_against": null,
+      "h1_sot_for": null,
+      "h1_sot_against": null,
+      "h2_sot_for": null,
+      "h2_sot_against": null,
+      "h1_cor_for": null,
+      "h1_cor_against": null,
+      "h2_cor_for": null,
+      "h2_cor_against": null,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 66,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 2,
+      "formation": "4-1-4-1",
+      "starters": [
+        "Mathias Dyngeland (#1)",
+        "Denzel De Roeve (#21)",
+        "Fredrik Pallesen Knudsen (#3)",
+        "Thore Pedersen (#23)",
+        "Joachim Soltvedt (#17)",
+        "Niklas Jensen Wassberg (#25)",
+        "Ulrik Mathisen (#14)",
+        "Kristall Ingason (#10)",
+        "Felix Horn Myhre (#8)",
+        "Niklas Castro (#9)",
+        "Noah Holm (#29)"
+      ],
+      "substitutions": [
+        {
+          "minute": "66'",
+          "out": "Niklas Castro",
+          "in": "Eggert Gudmundsson",
+          "injury": false
+        },
+        {
+          "minute": "66'",
+          "out": "Denzel De Roeve",
+          "in": "Jonas Torsvik",
+          "injury": false
+        },
+        {
+          "minute": "66'",
+          "out": "Ulrik Mathisen",
+          "in": "Sævar Atli Magnusson",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Kristall Ingason",
+          "in": "Markus Haaland",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Noah Holm",
+          "in": "Bård Finne",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Neophytos Michael (#46)",
+        "Dino Mikanovic (#24)",
+        "Iulian Cristea (#6)",
+        "Dorin Codrea (#8)",
+        "Alexandru Chipciu (#27)",
+        "Mouhamadou Drammeh (#7)",
+        "Ovidiu Bic (#94)",
+        "Jug Stanojev (#33)",
+        "Dan Nistor (#10)",
+        "Marius Stefanescu (#14)",
+        "Alibek Aliev (#25)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "61'",
+          "out": "Mouhamadou Drammeh",
+          "in": "Pedro Pinho",
+          "injury": false
+        },
+        {
+          "minute": "61'",
+          "out": "Jug Stanojev",
+          "in": "Issouf Macalou",
+          "injury": false
+        },
+        {
+          "minute": "61'",
+          "out": "Dan Nistor",
+          "in": "Adams Friday",
+          "injury": false
+        },
+        {
+          "minute": "61'",
+          "out": "Alibek Aliev",
+          "in": "Jovo Lukic",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5789211",
+      "utc_time": "2026-07-30T17:00:00.000Z",
+      "is_home": true,
+      "opponent": "Universitatea Cluj",
+      "gf": 3,
+      "ga": 1,
+      "h1_gf": 2,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 6,
+      "corners_against": 3,
+      "yellow_for": null,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": null,
+      "fouls_against": null,
+      "big_chances_for": null,
+      "big_chances_against": null,
+      "h1_xg_for": null,
+      "h1_xg_against": null,
+      "h2_xg_for": null,
+      "h2_xg_against": null,
+      "h1_bc_for": null,
+      "h1_bc_against": null,
+      "h2_bc_for": null,
+      "h2_bc_against": null,
+      "h1_shots_for": null,
+      "h1_shots_against": null,
+      "h2_shots_for": null,
+      "h2_shots_against": null,
+      "h1_sot_for": null,
+      "h1_sot_against": null,
+      "h2_sot_for": null,
+      "h2_sot_against": null,
+      "h1_cor_for": null,
+      "h1_cor_against": null,
+      "h2_cor_for": null,
+      "h2_cor_against": null,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 69,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Mathias Dyngeland (#1)",
+        "Denzel De Roeve (#21)",
+        "Fredrik Pallesen Knudsen (#3)",
+        "Thore Pedersen (#23)",
+        "Joachim Soltvedt (#17)",
+        "Niklas Jensen Wassberg (#25)",
+        "Jacob Lungi Sørensen (#18)",
+        "Felix Horn Myhre (#8)",
+        "Ulrik Mathisen (#14)",
+        "Noah Holm (#29)",
+        "Niklas Castro (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "69'",
+          "out": "Ulrik Mathisen",
+          "in": "Eggert Gudmundsson",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Niklas Jensen Wassberg",
+          "in": "Kristian Eriksen",
+          "injury": false
+        },
+        {
+          "minute": "85'",
+          "out": "Noah Holm",
+          "in": "Sævar Atli Magnusson",
+          "injury": false
+        },
+        {
+          "minute": "85'",
+          "out": "Niklas Castro",
+          "in": "Kristall Ingason",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Neophytos Michael (#46)",
+        "Dino Mikanovic (#24)",
+        "Iulian Cristea (#6)",
+        "Dorin Codrea (#8)",
+        "Alexandru Chipciu (#27)",
+        "Mouhamadou Drammeh (#7)",
+        "Ovidiu Bic (#94)",
+        "Issouf Macalou (#19)",
+        "Marius Stefanescu (#14)",
+        "Jug Stanojev (#33)",
+        "Jovo Lukic (#17)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "Marius Stefanescu",
+          "in": "Dan Nistor",
+          "injury": false
+        },
+        {
+          "minute": "68'",
+          "out": "Dino Mikanovic",
+          "in": "Oucasse Mendy",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Jovo Lukic",
+          "in": "Alibek Aliev",
+          "injury": false
+        },
+        {
+          "minute": "86'",
+          "out": "Ovidiu Bic",
+          "in": "Pedro Pinho",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5955337",
+      "utc_time": "2026-08-05T17:00:00.000Z",
+      "is_home": true,
+      "opponent": "Apollon Limassol",
+      "gf": 0,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 1,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": 7,
+      "corners_against": 4,
+      "yellow_for": null,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": null,
+      "fouls_against": null,
+      "big_chances_for": null,
+      "big_chances_against": null,
+      "h1_xg_for": null,
+      "h1_xg_against": null,
+      "h2_xg_for": null,
+      "h2_xg_against": null,
+      "h1_bc_for": null,
+      "h1_bc_against": null,
+      "h2_bc_for": null,
+      "h2_bc_against": null,
+      "h1_shots_for": null,
+      "h1_shots_against": null,
+      "h2_shots_for": null,
+      "h2_shots_against": null,
+      "h1_sot_for": null,
+      "h1_sot_against": null,
+      "h2_sot_for": null,
+      "h2_sot_against": null,
+      "h1_cor_for": null,
+      "h1_cor_against": null,
+      "h2_cor_for": null,
+      "h2_cor_against": null,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 68,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Mathias Dyngeland (#1)",
+        "Denzel De Roeve (#21)",
+        "Fredrik Pallesen Knudsen (#3)",
+        "Thore Pedersen (#23)",
+        "Joachim Soltvedt (#17)",
+        "Kristall Ingason (#10)",
+        "Jacob Lungi Sørensen (#18)",
+        "Eggert Gudmundsson (#19)",
+        "Kristian Eriksen (#16)",
+        "Noah Holm (#29)",
+        "Niklas Castro (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "68'",
+          "out": "Kristall Ingason",
+          "in": "Niklas Jensen Wassberg",
+          "injury": false
+        },
+        {
+          "minute": "68'",
+          "out": "Noah Holm",
+          "in": "Sævar Atli Magnusson",
+          "injury": false
+        },
+        {
+          "minute": "86'",
+          "out": "Eggert Gudmundsson",
+          "in": "Bård Finne",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-3-3",
+      "opp_starters": [
+        "Phillipp Kühn (#22)",
+        "Bruno Gaspar (#76)",
+        "Leonidas Konomis (#37)",
+        "Josef Kvida (#44)",
+        "Giorgios Malekkides (#14)",
+        "Ivan Ljubic (#77)",
+        "Gaétan Weissbeck (#27)",
+        "Morgan Brown (#5)",
+        "Daniel Escriche (#30)",
+        "Alen Ozbolt (#9)",
+        "Brandon (#23)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "57'",
+          "out": "Leonidas Konomis",
+          "in": "Emanuel Aiwu",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Gaétan Weissbeck",
+          "in": "Garry Rodrigues",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Alen Ozbolt",
+          "in": "Clinton Duodu",
+          "injury": false
+        },
+        {
+          "minute": "86'",
+          "out": "Brandon",
+          "in": "Nearchos Zinonos",
+          "injury": false
+        },
+        {
+          "minute": "86'",
+          "out": "Daniel Escriche",
+          "in": "Konstantinos Balogiannis",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5955367",
+      "utc_time": "2026-08-11T17:00:00.000Z",
+      "is_home": false,
+      "opponent": "Apollon Limassol",
+      "gf": 4,
+      "ga": 2,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 3,
+      "h2_ga": 2,
+      "corners_for": 1,
+      "corners_against": 9,
+      "yellow_for": null,
+      "red_for": 1,
+      "red_against": 0,
+      "fouls_for": null,
+      "fouls_against": null,
+      "big_chances_for": null,
+      "big_chances_against": null,
+      "h1_xg_for": null,
+      "h1_xg_against": null,
+      "h2_xg_for": null,
+      "h2_xg_against": null,
+      "h1_bc_for": null,
+      "h1_bc_against": null,
+      "h2_bc_for": null,
+      "h2_bc_against": null,
+      "h1_shots_for": null,
+      "h1_shots_against": null,
+      "h2_shots_for": null,
+      "h2_shots_against": null,
+      "h1_sot_for": null,
+      "h1_sot_against": null,
+      "h2_sot_for": null,
+      "h2_sot_against": null,
+      "h1_cor_for": null,
+      "h1_cor_against": null,
+      "h2_cor_for": null,
+      "h2_cor_against": null,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 74,
+      "halftime_subs": 0,
+      "bench_gf": 2,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Mathias Dyngeland (#1)",
+        "Denzel De Roeve (#21)",
+        "Fredrik Pallesen Knudsen (#3)",
+        "Thore Pedersen (#23)",
+        "Joachim Soltvedt (#17)",
+        "Eggert Gudmundsson (#19)",
+        "Jacob Lungi Sørensen (#18)",
+        "Niklas Jensen Wassberg (#25)",
+        "Kristall Ingason (#10)",
+        "Kristian Eriksen (#16)",
+        "Niklas Castro (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "74'",
+          "out": "Eggert Gudmundsson",
+          "in": "Noah Holm",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Joachim Soltvedt",
+          "in": "Vetle Dragsnes",
+          "injury": false
+        },
+        {
+          "minute": "89'",
+          "out": "Niklas Jensen Wassberg",
+          "in": "Bård Finne",
+          "injury": false
+        },
+        {
+          "minute": "89'",
+          "out": "Niklas Castro",
+          "in": "Sævar Atli Magnusson",
+          "injury": false
+        },
+        {
+          "minute": "106'",
+          "out": "Fredrik Pallesen Knudsen",
+          "in": "Cheikh Mbacke Diop",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Phillipp Kühn (#22)",
+        "Bruno Gaspar (#76)",
+        "Leonidas Konomis (#37)",
+        "Josef Kvida (#44)",
+        "Giorgios Malekkides (#14)",
+        "Morgan Brown (#5)",
+        "Ivan Ljubic (#77)",
+        "Daniel Escriche (#30)",
+        "Gaétan Weissbeck (#27)",
+        "Brandon (#23)",
+        "Alen Ozbolt (#9)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "74'",
+          "out": "Alen Ozbolt",
+          "in": "Gustavo Assunção",
+          "injury": false
+        },
+        {
+          "minute": "74'",
+          "out": "Brandon",
+          "in": "Iké Ugbo",
+          "injury": false
+        },
+        {
+          "minute": "90'",
+          "out": "Bruno Gaspar",
+          "in": "Andreas Siikis",
+          "injury": false
+        },
+        {
+          "minute": "90'",
+          "out": "Josef Kvida",
+          "in": "Emanuel Aiwu",
+          "injury": false
+        },
+        {
+          "minute": "90+2'",
+          "out": "Daniel Escriche",
+          "in": "Konstantinos Balogiannis",
+          "injury": false
+        },
+        {
+          "minute": "106'",
+          "out": "Gaétan Weissbeck",
+          "in": "Clinton Duodu",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5988064",
+      "utc_time": "2026-08-20T17:45:00.000Z",
+      "is_home": false,
+      "opponent": "PAOK Thessaloniki",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 1,
+      "corners_for": 3,
+      "corners_against": 8,
+      "yellow_for": 3,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 5,
+      "big_chances_for": 2,
+      "big_chances_against": 7,
+      "h1_xg_for": 0.27,
+      "h1_xg_against": 1.35,
+      "h2_xg_for": 0.98,
+      "h2_xg_against": 1.0,
+      "h1_bc_for": 0,
+      "h1_bc_against": 5,
+      "h2_bc_for": 2,
+      "h2_bc_against": 2,
+      "h1_shots_for": 3,
+      "h1_shots_against": 16,
+      "h2_shots_for": 3,
+      "h2_shots_against": 7,
+      "h1_sot_for": 0,
+      "h1_sot_against": 3,
+      "h2_sot_for": 1,
+      "h2_sot_against": 3,
+      "h1_cor_for": 1,
+      "h1_cor_against": 3,
+      "h2_cor_for": 2,
+      "h2_cor_against": 5,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 86,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 1,
+      "formation": "4-3-3",
+      "starters": [
+        "Mathias Dyngeland (#1)",
+        "Denzel De Roeve (#21)",
+        "Fredrik Pallesen Knudsen (#3)",
+        "Vetle Dragsnes (#20)",
+        "Joachim Soltvedt (#17)",
+        "Thore Pedersen (#23)",
+        "Jacob Lungi Sørensen (#18)",
+        "Niklas Jensen Wassberg (#25)",
+        "Kristian Eriksen (#16)",
+        "Bård Finne (#11)",
+        "Eggert Guðmundsson (#19)"
+      ],
+      "substitutions": [
+        {
+          "minute": "86'",
+          "out": "Thore Pedersen",
+          "in": "Kjartan Kjartansson",
+          "injury": false
+        },
+        {
+          "minute": "90+3'",
+          "out": "Bård Finne",
+          "in": "Lars Bjørnerud Remmem",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Jirí Pavlenka (#1)",
+        "Jonjoe Kenny (#3)",
+        "Aritz Elustondo (#6)",
+        "Pantelis Hatzidiakos (#4)",
+        "Dimitrios Giannoulis (#13)",
+        "Christos Zafeiris (#20)",
+        "Baptiste Santamaría (#7)",
+        "Dimitrios Chatsidis (#52)",
+        "Mohamed Mady Camara (#2)",
+        "Taison (#11)",
+        "Anestis Mythou (#56)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "56'",
+          "out": "Anestis Mythou",
+          "in": "Cherif Ndiaye",
+          "injury": false
+        },
+        {
+          "minute": "65'",
+          "out": "Dimitrios Giannoulis",
+          "in": "Abdul Rahman Baba",
+          "injury": false
+        },
+        {
+          "minute": "65'",
+          "out": "Taison",
+          "in": "Tom Louchet",
+          "injury": false
+        },
+        {
+          "minute": "65'",
+          "out": "Baptiste Santamaría",
+          "in": "Greg Taylor",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Mohamed Mady Camara",
+          "in": "Shola Shoretire",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "5988088",
+      "utc_time": "2026-08-27T17:00:00.000Z",
+      "is_home": true,
+      "opponent": "PAOK Thessaloniki",
+      "gf": 3,
+      "ga": 2,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 2,
+      "h2_ga": 2,
+      "corners_for": 12,
+      "corners_against": 1,
+      "yellow_for": null,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": null,
+      "fouls_against": null,
+      "big_chances_for": null,
+      "big_chances_against": null,
+      "h1_xg_for": null,
+      "h1_xg_against": null,
+      "h2_xg_for": null,
+      "h2_xg_against": null,
+      "h1_bc_for": null,
+      "h1_bc_against": null,
+      "h2_bc_for": null,
+      "h2_bc_against": null,
+      "h1_shots_for": null,
+      "h1_shots_against": null,
+      "h2_shots_for": null,
+      "h2_shots_against": null,
+      "h1_sot_for": null,
+      "h1_sot_against": null,
+      "h2_sot_for": null,
+      "h2_sot_against": null,
+      "h1_cor_for": null,
+      "h1_cor_against": null,
+      "h2_cor_for": null,
+      "h2_cor_against": null,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 69,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Mathias Dyngeland (#1)",
+        "Denzel De Roeve (#21)",
+        "Fredrik Pallesen Knudsen (#3)",
+        "Thore Pedersen (#23)",
+        "Joachim Soltvedt (#17)",
+        "Kristian Eriksen (#16)",
+        "Jacob Lungi Sørensen (#18)",
+        "Eggert Gudmundsson (#19)",
+        "Kristall Ingason (#10)",
+        "Noah Holm (#29)",
+        "Niklas Castro (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "69'",
+          "out": "Joachim Soltvedt",
+          "in": "Vetle Dragsnes",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Eggert Gudmundsson",
+          "in": "Niklas Jensen Wassberg",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Kristall Ingason",
+          "in": "Ulrik Mathisen",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Jirí Pavlenka (#1)",
+        "Jonjoe Kenny (#3)",
+        "Pantelis Hatzidiakos (#4)",
+        "Giannis Michailidis (#5)",
+        "Dimitrios Giannoulis (#13)",
+        "Christos Zafeiris (#20)",
+        "Baptiste Santamaría (#7)",
+        "Dimitrios Chatsidis (#52)",
+        "Tom Louchet (#23)",
+        "Shola Shoretire (#47)",
+        "Cherif Ndiaye (#27)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "58'",
+          "out": "Baptiste Santamaría",
+          "in": "Greg Taylor",
+          "injury": false
+        },
+        {
+          "minute": "58'",
+          "out": "Shola Shoretire",
+          "in": "Dimitrios Pelkas",
+          "injury": false
+        },
+        {
+          "minute": "76'",
+          "out": "Tom Louchet",
+          "in": "Abdul Rahman Baba",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Cherif Ndiaye",
+          "in": "Anestis Mythou",
+          "injury": false
+        },
+        {
+          "minute": "80'",
+          "out": "Dimitrios Chatsidis",
+          "in": "Taison",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "6112493",
+      "utc_time": "2026-10-15T19:00:00.000Z",
+      "is_home": true,
+      "opponent": "Lincoln Red Imps FC",
+      "gf": 2,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 2,
+      "h2_ga": 1,
+      "corners_for": 17,
+      "corners_against": 2,
+      "yellow_for": 2,
+      "red_for": 1,
+      "red_against": 1,
+      "fouls_for": 12,
+      "fouls_against": 15,
+      "big_chances_for": 3,
+      "big_chances_against": 1,
+      "h1_xg_for": 0.52,
+      "h1_xg_against": 0.14,
+      "h2_xg_for": 1.86,
+      "h2_xg_against": 0.71,
+      "h1_bc_for": 1,
+      "h1_bc_against": 0,
+      "h2_bc_for": 2,
+      "h2_bc_against": 1,
+      "h1_shots_for": 5,
+      "h1_shots_against": 3,
+      "h2_shots_for": 14,
+      "h2_shots_against": 4,
+      "h1_sot_for": 3,
+      "h1_sot_against": 1,
+      "h2_sot_for": 7,
+      "h2_sot_against": 2,
+      "h1_cor_for": 7,
+      "h1_cor_against": 0,
+      "h2_cor_for": 10,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 66,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Simen Vidtun Nilsen (#12)",
+        "Thore Pedersen (#23)",
+        "Fredrik Pallesen Knudsen (#3)",
+        "Neraysho Kasanwirjo (#21)",
+        "Joachim Soltvedt (#17)",
+        "Kristall Ingason (#10)",
+        "Jacob Lungi Sørensen (#18)",
+        "Eggert Guðmundsson (#19)",
+        "Niklas Jensen Wassberg (#25)",
+        "Sævar Atli Magnusson (#22)",
+        "Niklas Castro (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "66'",
+          "out": "Thore Pedersen",
+          "in": "Jonas Torsvik",
+          "injury": false
+        },
+        {
+          "minute": "71'",
+          "out": "Niklas Jensen Wassberg",
+          "in": "Noah Holm",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Niklas Castro",
+          "in": "Kristian Eriksen",
+          "injury": false
+        }
+      ],
+      "opp_formation": "5-3-2",
+      "opp_starters": [
+        "Jaylan Hankins (#13)",
+        "Gabri Cardozo (#5)",
+        "Joe (#23)",
+        "Christian Rutjens (#3)",
+        "Julliani Eersteling (#66)",
+        "Nano (#21)",
+        "Toni (#18)",
+        "Graeme Torrilla (#22)",
+        "Mandi (#8)",
+        "Kike Gómez (#9)",
+        "Álvaro Romero (#11)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "67'",
+          "out": "Kike Gómez",
+          "in": "Manu Toledano",
+          "injury": false
+        },
+        {
+          "minute": "67'",
+          "out": "Toni",
+          "in": "Yussef Flalhi Idrissi",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Álvaro Romero",
+          "in": "Facundo Álvarez",
+          "injury": false
+        },
+        {
+          "minute": "84'",
+          "out": "Mandi",
+          "in": "Nico Pinto",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "6112545",
+      "utc_time": "2026-10-22T16:45:00.000Z",
+      "is_home": false,
+      "opponent": "FK Kauno Žalgiris",
+      "gf": 4,
+      "ga": 1,
+      "h1_gf": 3,
+      "h1_ga": 1,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 4,
+      "corners_against": 1,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 18,
+      "fouls_against": 12,
+      "big_chances_for": 4,
+      "big_chances_against": 4,
+      "h1_xg_for": 2.21,
+      "h1_xg_against": 1.02,
+      "h2_xg_for": 0.97,
+      "h2_xg_against": 0.62,
+      "h1_bc_for": 3,
+      "h1_bc_against": 2,
+      "h2_bc_for": 1,
+      "h2_bc_against": 2,
+      "h1_shots_for": 13,
+      "h1_shots_against": 4,
+      "h2_shots_for": 8,
+      "h2_shots_against": 8,
+      "h1_sot_for": 5,
+      "h1_sot_against": 1,
+      "h2_sot_for": 3,
+      "h2_sot_against": 1,
+      "h1_cor_for": 2,
+      "h1_cor_against": 1,
+      "h2_cor_for": 2,
+      "h2_cor_against": 0,
+      "goals_15m": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          3
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "chances_15m": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 68,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Simen Vidtun Nilsen (#12)",
+        "Jonas Torsvik (#15)",
+        "Fredrik Pallesen Knudsen (#3)",
+        "Jacob Lungi Sørensen (#18)",
+        "Joachim Soltvedt (#17)",
+        "Kristall Ingason (#10)",
+        "Niklas Jensen Wassberg (#25)",
+        "Eggert Guðmundsson (#19)",
+        "Sævar Atli Magnusson (#22)",
+        "Noah Holm (#29)",
+        "Niklas Castro (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "68'",
+          "out": "Sævar Atli Magnusson",
+          "in": "Kristian Eriksen",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Jonas Torsvik",
+          "in": "Thore Pedersen",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Joachim Soltvedt",
+          "in": "Vetle Dragsnes",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Niklas Castro",
+          "in": "Julian Lægreid",
+          "injury": false
+        },
+        {
+          "minute": "88'",
+          "out": "Eggert Guðmundsson",
+          "in": "Bård Finne",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-1-4-1",
+      "opp_starters": [
+        "Tomas Švedkauskas (#55)",
+        "Joris Moutachy (#45)",
+        "Anton Tolordava (#3)",
+        "Rokas Lekiatas (#77)",
+        "Nosa Iyobosa Edokpolor (#37)",
+        "Anthony Kalik (#20)",
+        "Fabien Ourega (#70)",
+        "Ivan Fiolić (#17)",
+        "Gratas Sirgėdas (#10)",
+        "Léo Ribeiro (#15)",
+        "Renan (#19)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "Léo Ribeiro",
+          "in": "Leon Kreković",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "Rokas Lekiatas",
+          "in": "Aldayr Hernández",
+          "injury": false
+        },
+        {
+          "minute": "46'",
+          "out": "Ivan Fiolić",
+          "in": "Vykintas Slivka",
+          "injury": false
+        },
+        {
+          "minute": "63'",
+          "out": "Fabien Ourega",
+          "in": "Motiejus Burba",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Renan",
+          "in": "Gabriel Debeljuh",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "6112490",
+      "utc_time": "2026-11-05T20:00:00.000Z",
+      "is_home": false,
+      "opponent": "St.Truiden",
+      "gf": 1,
+      "ga": 1,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 1,
+      "corners_for": 7,
+      "corners_against": 4,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 10,
+      "fouls_against": 13,
+      "big_chances_for": 2,
+      "big_chances_against": 4,
+      "h1_xg_for": 0.1,
+      "h1_xg_against": 0.5,
+      "h2_xg_for": 0.78,
+      "h2_xg_against": 0.86,
+      "h1_bc_for": 0,
+      "h1_bc_against": 2,
+      "h2_bc_for": 2,
+      "h2_bc_against": 2,
+      "h1_shots_for": 3,
+      "h1_shots_against": 5,
+      "h2_shots_for": 6,
+      "h2_shots_against": 12,
+      "h1_sot_for": 1,
+      "h1_sot_against": 1,
+      "h2_sot_for": 4,
+      "h2_sot_against": 4,
+      "h1_cor_for": 3,
+      "h1_cor_against": 2,
+      "h2_cor_for": 4,
+      "h2_cor_against": 2,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Simen Vidtun Nilsen (#12)",
+        "Leo Cornic (#2)",
+        "Fredrik Pallesen Knudsen (#3)",
+        "Thore Pedersen (#23)",
+        "Jonas Torsvik (#15)",
+        "Kristall Ingason (#10)",
+        "Neraysho Kasanwirjo (#21)",
+        "Niklas Jensen Wassberg (#25)",
+        "Ulrik Mathisen (#14)",
+        "Noah Holm (#29)",
+        "Niklas Castro (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Thore Pedersen",
+          "in": "Kristian Eriksen",
+          "injury": false
+        },
+        {
+          "minute": "63'",
+          "out": "Niklas Castro",
+          "in": "Sævar Atli Magnússon",
+          "injury": false
+        },
+        {
+          "minute": "63'",
+          "out": "Jonas Torsvik",
+          "in": "Joachim Soltvedt",
+          "injury": false
+        },
+        {
+          "minute": "87'",
+          "out": "Ulrik Mathisen",
+          "in": "Vetle Dragsnes",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Leo Kokubo (#16)",
+        "Robert-Jan Vanwesemael (#60)",
+        "Shogo Taniguchi (#5)",
+        "Visar Musliu (#26)",
+        "Joedrick Pupe (#23)",
+        "Abdoulaye Sissako (#8)",
+        "Nelson Ishiwatari (#18)",
+        "Nathanaël Mbuku (#11)",
+        "Shion Shinkawa (#99)",
+        "Ilias Sebaoui (#10)",
+        "Frédéric Soèllé Soèllé (#19)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "59'",
+          "out": "Shion Shinkawa",
+          "in": "Ryan Merlen",
+          "injury": false
+        },
+        {
+          "minute": "64'",
+          "out": "Nathanaël Mbuku",
+          "in": "Arbnor Muja",
+          "injury": false
+        },
+        {
+          "minute": "77'",
+          "out": "Frédéric Soèllé Soèllé",
+          "in": "Samed Baždar",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "6112494",
+      "utc_time": "2026-11-26T17:45:00.000Z",
+      "is_home": true,
+      "opponent": "AGF",
+      "gf": 1,
+      "ga": 4,
+      "h1_gf": 0,
+      "h1_ga": 2,
+      "h2_gf": 1,
+      "h2_ga": 2,
+      "corners_for": 3,
+      "corners_against": 5,
+      "yellow_for": 0,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 9,
+      "fouls_against": 15,
+      "big_chances_for": 1,
+      "big_chances_against": 5,
+      "h1_xg_for": 0.36,
+      "h1_xg_against": 1.41,
+      "h2_xg_for": 1.24,
+      "h2_xg_against": 0.83,
+      "h1_bc_for": 0,
+      "h1_bc_against": 4,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 6,
+      "h1_shots_against": 6,
+      "h2_shots_for": 6,
+      "h2_shots_against": 8,
+      "h1_sot_for": 0,
+      "h1_sot_against": 3,
+      "h2_sot_for": 3,
+      "h2_sot_against": 3,
+      "h1_cor_for": 3,
+      "h1_cor_against": 2,
+      "h2_cor_for": 0,
+      "h2_cor_against": 3,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": -1,
+      "first_tactical_sub_min": 46,
+      "halftime_subs": 1,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Mathias Dyngeland (#1)",
+        "Leo Cornic (#2)",
+        "Fredrik Pallesen Knudsen (#3)",
+        "Neraysho Kasanwirjo (#21)",
+        "Joachim Soltvedt (#17)",
+        "Kristall Ingason (#10)",
+        "Niklas Jensen Wassberg (#25)",
+        "Jonas Torsvik (#15)",
+        "Ulrik Mathisen (#14)",
+        "Noah Holm (#29)",
+        "Niklas Castro (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "46'",
+          "out": "Joachim Soltvedt",
+          "in": "Kristian Eriksen",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Ulrik Mathisen",
+          "in": "Brage Haugen",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Niklas Castro",
+          "in": "Sævar Atli Magnússon",
+          "injury": false
+        },
+        {
+          "minute": "75'",
+          "out": "Noah Holm",
+          "in": "Julian Lægreid",
+          "injury": false
+        }
+      ],
+      "opp_formation": "3-4-2-1",
+      "opp_starters": [
+        "Mads Hedenstad Christiansen (#21)",
+        "Tobias Mølgaard (#14)",
+        "Colin Rösler (#25)",
+        "Daníel Grétarsson (#3)",
+        "Jacob Andersen (#26)",
+        "Kristian Arnstad (#10)",
+        "Magnus Knudsen (#4)",
+        "Gift Links (#11)",
+        "Tobias Bech (#31)",
+        "Callum McCowatt (#18)",
+        "Stefen Tchamche (#27)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "65'",
+          "out": "Stefen Tchamche",
+          "in": "James Bogere",
+          "injury": false
+        },
+        {
+          "minute": "65'",
+          "out": "Callum McCowatt",
+          "in": "Markus Solbakken",
+          "injury": false
+        },
+        {
+          "minute": "73'",
+          "out": "Tobias Mølgaard",
+          "in": "Luka Callø",
+          "injury": false
+        },
+        {
+          "minute": "73'",
+          "out": "Jacob Andersen",
+          "in": "Rasmus Carstensen",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Kristian Arnstad",
+          "in": "Sebastian Jørgensen",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "6112492",
+      "utc_time": "2026-12-10T17:45:00.000Z",
+      "is_home": true,
+      "opponent": "Braga",
+      "gf": 1,
+      "ga": 0,
+      "h1_gf": 0,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 3,
+      "corners_against": 8,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 12,
+      "fouls_against": 19,
+      "big_chances_for": 1,
+      "big_chances_against": 2,
+      "h1_xg_for": 0.0,
+      "h1_xg_against": 0.17,
+      "h2_xg_for": 0.64,
+      "h2_xg_against": 0.72,
+      "h1_bc_for": 0,
+      "h1_bc_against": 1,
+      "h2_bc_for": 1,
+      "h2_bc_against": 1,
+      "h1_shots_for": 0,
+      "h1_shots_against": 3,
+      "h2_shots_for": 7,
+      "h2_shots_against": 8,
+      "h1_sot_for": 0,
+      "h1_sot_against": 1,
+      "h2_sot_for": 1,
+      "h2_sot_against": 2,
+      "h1_cor_for": 0,
+      "h1_cor_against": 3,
+      "h2_cor_for": 3,
+      "h2_cor_against": 5,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 0,
+      "first_tactical_sub_min": 77,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Simen Vidtun Nilsen (#12)",
+        "Leo Cornic (#2)",
+        "Neraysho Kasanwirjo (#21)",
+        "Vetle Dragsnes (#20)",
+        "Joachim Soltvedt (#17)",
+        "Kristall Ingason (#10)",
+        "Niklas Jensen Wassberg (#25)",
+        "Eggert Guðmundsson (#19)",
+        "Ulrik Mathisen (#14)",
+        "Noah Holm (#29)",
+        "Niklas Castro (#9)"
+      ],
+      "substitutions": [
+        {
+          "minute": "77'",
+          "out": "Eggert Guðmundsson",
+          "in": "Kristian Eriksen",
+          "injury": false
+        },
+        {
+          "minute": "85'",
+          "out": "Niklas Castro",
+          "in": "Julian Lægreid",
+          "injury": false
+        },
+        {
+          "minute": "85'",
+          "out": "Kristall Ingason",
+          "in": "Sævar Atli Magnússon",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-2-3-1",
+      "opp_starters": [
+        "Bernardo Fontes (#31)",
+        "Diogo Travassos (#7)",
+        "Adrian Barišić (#37)",
+        "Sergio Barcia (#22)",
+        "Adrian Bajrami (#44)",
+        "Demir Tıknaz (#34)",
+        "João Moutinho (#8)",
+        "Pau Víctor (#10)",
+        "Ricardo Horta (#21)",
+        "Gabri Martínez (#77)",
+        "Fran Navarro (#9)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "56'",
+          "out": "Pau Víctor",
+          "in": "Denis Huseinbašić",
+          "injury": false
+        },
+        {
+          "minute": "68'",
+          "out": "Fran Navarro",
+          "in": "Jovan Milošević",
+          "injury": false
+        },
+        {
+          "minute": "68'",
+          "out": "Ricardo Horta",
+          "in": "Mario Dorgeles",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Gabri Martínez",
+          "in": "Gabriel Silva",
+          "injury": false
+        },
+        {
+          "minute": "81'",
+          "out": "Demir Tıknaz",
+          "in": "Diego Rodrigues",
+          "injury": false
+        }
+      ]
+    }
+  ]
+}

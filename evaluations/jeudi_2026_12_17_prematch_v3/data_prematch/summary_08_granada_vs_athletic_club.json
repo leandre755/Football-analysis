@@ -1,0 +1,982 @@
+{
+  "prefix": "08_granada_vs_athletic_club",
+  "match_id": 1000025109,
+  "home": "Granada",
+  "away": "Athletic Club",
+  "home_id": 7878,
+  "away_id": 8315,
+  "competition": "Copa del Rey",
+  "kickoff_utc": "2026-12-17T20:00:00Z",
+  "is_finished": false,
+  "stadium_fotmob": {
+    "name": "Estadio Nuevo Los Cármenes",
+    "city": "Granada",
+    "country": "Spain",
+    "lat": 37.152945803,
+    "long": -3.595737219,
+    "capacity": 22524,
+    "surface": "grass"
+  },
+  "referee_fotmob": {},
+  "lineup_fotmob": {
+    "homeTeam": {
+      "coach": "José Pacheta",
+      "formation": "4-4-2",
+      "starters": [
+        "Alberto Flores",
+        "Sergio López",
+        "Benedikt Gimber",
+        "Bourama Dembele",
+        "Pablo Jimenez",
+        "Mario Jiménez",
+        "Rubén Alcaraz",
+        "Dylan Rodriguez",
+        "José Arnáiz",
+        "Jorge Pascual",
+        "Alejandro Marqués"
+      ],
+      "subs": [
+        "Raúl Lizoain",
+        "Manu Lama",
+        "Diego Hormigo",
+        "Juanjo",
+        "Baïla Diallo",
+        "Pedro Alemañ",
+        "Manuel Maza",
+        "Gerard Gumbau",
+        "Abdoul Kader Bamba",
+        "Chinaza Onouha",
+        "Sergio Rodelas"
+      ],
+      "unavailable": [
+        "Pablo Jimenez (injury)",
+        "Pau Casadesús (injury)"
+      ]
+    },
+    "awayTeam": {
+      "coach": "Edin Terzić",
+      "formation": "4-2-3-1",
+      "starters": [
+        "Unai Simón",
+        "Jesús Areso",
+        "Aitor Paredes",
+        "Yeray Álvarez",
+        "Yuri Berchiche",
+        "Beñat Gerenabarrena",
+        "Iñigo Ruiz de Galarreta",
+        "Alex Berenguer",
+        "Peio Canales",
+        "Robert Navarro",
+        "Iñaki Williams"
+      ],
+      "subs": [
+        "Álex Padilla",
+        "Aymeric Laporte",
+        "Beñat Larrea",
+        "Hugo Rincón",
+        "Johaneko Louis-Jean",
+        "Alejandro Rego",
+        "Álvaro Djaló",
+        "Beñat Prados",
+        "Mikel Jauregizar",
+        "Oihan Sancet",
+        "Christian Imga",
+        "Nico Serrano",
+        "Nico Williams",
+        "Txus Vizcay"
+      ],
+      "unavailable": [
+        "Aymeric Laporte (injury)",
+        "Alex Berenguer (injury)",
+        "Yuri Berchiche (injury)",
+        "Daniel Vivian (injury)",
+        "Unai Eguiluz (injury)",
+        "Gorka Guruzeta (injury)"
+      ]
+    }
+  },
+  "geo_wiki": {
+    "display_name": "Calle Torre de Comares, Campus, Zaidín - Vergeles, Zaidín, Granada, Comarca de la Vega de Granada, Granada, Andalusia, 18007, Spain",
+    "city": "Granada",
+    "country": "Spain",
+    "country_code": "es",
+    "lat": 37.15305556,
+    "lon": -3.59583333
+  },
+  "weather": {
+    "time_utc": "2026-12-17T20:00",
+    "temp_c": 6.8,
+    "precip_mm": 0.0,
+    "wind_kmh": 2.7,
+    "gusts_kmh": 9.0
+  },
+  "fh_profile": {
+    "home_h1_mult": 1.0,
+    "away_h1_mult": 1.0,
+    "zero_lock_mult": 1.0,
+    "home_regime": "Échantillon court",
+    "away_regime": "Échantillon court"
+  },
+  "home_records": [
+    {
+      "match_id": "6386051",
+      "utc_time": "2026-10-29T18:30:00.000Z",
+      "is_home": false,
+      "opponent": "Cieza",
+      "gf": 3,
+      "ga": 0,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 2,
+      "h2_ga": 0,
+      "corners_for": null,
+      "corners_against": null,
+      "yellow_for": null,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": null,
+      "fouls_against": null,
+      "big_chances_for": null,
+      "big_chances_against": null,
+      "h1_xg_for": null,
+      "h1_xg_against": null,
+      "h2_xg_for": null,
+      "h2_xg_against": null,
+      "h1_bc_for": null,
+      "h1_bc_against": null,
+      "h2_bc_for": null,
+      "h2_bc_against": null,
+      "h1_shots_for": null,
+      "h1_shots_against": null,
+      "h2_shots_for": null,
+      "h2_shots_against": null,
+      "h1_sot_for": null,
+      "h1_sot_against": null,
+      "h2_sot_for": null,
+      "h2_sot_against": null,
+      "h1_cor_for": null,
+      "h1_cor_against": null,
+      "h2_cor_for": null,
+      "h2_cor_against": null,
+      "goals_15m": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 62,
+      "halftime_subs": 0,
+      "bench_gf": 1,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Raúl Lizoain (#13)",
+        "Pau Casadesús (#2)",
+        "Benedikt Gimber (#23)",
+        "Bourama Dembele (#35)",
+        "Diego Pampín (#16)",
+        "Mario Jiménez (#27)",
+        "Dylan Rodriguez (#32)",
+        "Diego Hormigo (#3)",
+        "Owen Emeka (#36)",
+        "Chinaza Onouha (#19)",
+        "Abdoul Kader Bamba (#17)"
+      ],
+      "substitutions": [
+        {
+          "minute": "62'",
+          "out": "Pau Casadesús",
+          "in": "Jorge Pascual",
+          "injury": false
+        },
+        {
+          "minute": "62'",
+          "out": "Chinaza Onouha",
+          "in": "Gerard Gumbau",
+          "injury": false
+        },
+        {
+          "minute": "62'",
+          "out": "Abdoul Kader Bamba",
+          "in": "Sergio López",
+          "injury": false
+        },
+        {
+          "minute": "71'",
+          "out": "Mario Jiménez",
+          "in": "Angelo Garcia",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Dylan Rodriguez",
+          "in": "Manuel Maza",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Ángel De la Calzada (#13)",
+        "Vicente Agulló (#2)",
+        "Edu Luna (#4)",
+        "Antón Quindimil (#23)",
+        "Ebuka Nwenyi (#5)",
+        "Nil Calderó (#7)",
+        "Aitor Hidalgo (#6)",
+        "Younous Tassembedo (#18)",
+        "Pitu (#22)",
+        "Diego Rodríguez (#9)",
+        "Marcal Casadevall (#20)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "57'",
+          "out": "Nil Calderó",
+          "in": "Dawda",
+          "injury": false
+        },
+        {
+          "minute": "58'",
+          "out": "Diego Rodríguez",
+          "in": "Saul Gracia",
+          "injury": false
+        },
+        {
+          "minute": "58'",
+          "out": "Marcal Casadevall",
+          "in": "Domi Pujante",
+          "injury": false
+        },
+        {
+          "minute": "66'",
+          "out": "Aitor Hidalgo",
+          "in": "Javi Vera",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Pitu",
+          "in": "Hugo Bernal",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "1000024660",
+      "utc_time": "2026-12-02T19:00:00.000Z",
+      "is_home": false,
+      "opponent": "Almería",
+      "gf": 2,
+      "ga": 0,
+      "h1_gf": 2,
+      "h1_ga": 0,
+      "h2_gf": 0,
+      "h2_ga": 0,
+      "corners_for": null,
+      "corners_against": null,
+      "yellow_for": null,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": null,
+      "fouls_against": null,
+      "big_chances_for": null,
+      "big_chances_against": null,
+      "h1_xg_for": null,
+      "h1_xg_against": null,
+      "h2_xg_for": null,
+      "h2_xg_against": null,
+      "h1_bc_for": null,
+      "h1_bc_against": null,
+      "h2_bc_for": null,
+      "h2_bc_against": null,
+      "h1_shots_for": null,
+      "h1_shots_against": null,
+      "h2_shots_for": null,
+      "h2_shots_against": null,
+      "h1_sot_for": null,
+      "h1_sot_against": null,
+      "h2_sot_for": null,
+      "h2_sot_against": null,
+      "h1_cor_for": null,
+      "h1_cor_against": null,
+      "h2_cor_for": null,
+      "h2_cor_against": null,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 67,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-3-3",
+      "starters": [
+        "Raúl Lizoain (#13)",
+        "Diego Hormigo (#3)",
+        "Benedikt Gimber (#23)",
+        "Bourama Dembele (#35)",
+        "Angelo Garcia (#33)",
+        "Sergio Rodelas (#7)",
+        "Rubén Alcaraz (#4)",
+        "Dylan Rodriguez (#32)",
+        "Mario Jiménez (#27)",
+        "Alejandro Marqués (#9)",
+        "José Arnáiz (#11)"
+      ],
+      "substitutions": [
+        {
+          "minute": "67'",
+          "out": "Sergio Rodelas",
+          "in": "Chinaza Onouha",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "Alejandro Marqués",
+          "in": "Diego Pampín",
+          "injury": false
+        },
+        {
+          "minute": "78'",
+          "out": "José Arnáiz",
+          "in": "Abdoul Kader Bamba",
+          "injury": false
+        },
+        {
+          "minute": "85'",
+          "out": "Rubén Alcaraz",
+          "in": "Gerard Gumbau",
+          "injury": false
+        },
+        {
+          "minute": "85'",
+          "out": "Angelo Garcia",
+          "in": "Baïla Diallo",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Áron Yaakobishvili (#31)",
+        "Daijiro Chirino (#22)",
+        "Chumi (#21)",
+        "Álex Muñoz (#3)",
+        "Jon Morcillo (#7)",
+        "Álex Sola (#20)",
+        "Stefan Džodić (#29)",
+        "Gui Guedes (#8)",
+        "Adrián Embarba (#23)",
+        "Léo Baptistão (#12)",
+        "Thalys (#9)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "66'",
+          "out": "Stefan Džodić",
+          "in": "Javi Muñoz",
+          "injury": false
+        },
+        {
+          "minute": "66'",
+          "out": "Gui Guedes",
+          "in": "Mikel Vesga",
+          "injury": false
+        },
+        {
+          "minute": "71'",
+          "out": "Thalys",
+          "in": "Quim Junyent",
+          "injury": false
+        },
+        {
+          "minute": "71'",
+          "out": "Daijiro Chirino",
+          "in": "Sergio Arribas",
+          "injury": false
+        }
+      ]
+    }
+  ],
+  "away_records": [
+    {
+      "match_id": "6428917",
+      "utc_time": "2026-10-29T20:00:00.000Z",
+      "is_home": false,
+      "opponent": "AE Prat",
+      "gf": 6,
+      "ga": 1,
+      "h1_gf": 3,
+      "h1_ga": 1,
+      "h2_gf": 3,
+      "h2_ga": 0,
+      "corners_for": 7,
+      "corners_against": 1,
+      "yellow_for": 1,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 11,
+      "fouls_against": 14,
+      "big_chances_for": 9,
+      "big_chances_against": 1,
+      "h1_xg_for": 1.97,
+      "h1_xg_against": 0.47,
+      "h2_xg_for": 2.05,
+      "h2_xg_against": 0.07,
+      "h1_bc_for": 5,
+      "h1_bc_against": 1,
+      "h2_bc_for": 4,
+      "h2_bc_against": 0,
+      "h1_shots_for": 11,
+      "h1_shots_against": 3,
+      "h2_shots_for": 14,
+      "h2_shots_against": 3,
+      "h1_sot_for": 7,
+      "h1_sot_against": 1,
+      "h2_sot_for": 5,
+      "h2_sot_against": 1,
+      "h1_cor_for": 3,
+      "h1_cor_against": 0,
+      "h2_cor_for": 4,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 60,
+      "halftime_subs": 0,
+      "bench_gf": 3,
+      "bench_ga": 0,
+      "formation": "4-2-3-1",
+      "starters": [
+        "Álex Padilla (#13)",
+        "Jesús Areso (#12)",
+        "Yeray Álvarez (#5)",
+        "Aitor Paredes (#4)",
+        "Johaneko Louis-Jean (#31)",
+        "Beñat Prados (#6)",
+        "Alejandro Rego (#20)",
+        "Nico Serrano (#22)",
+        "Mikel Jauregizar (#18)",
+        "Robert Navarro (#23)",
+        "Maroan Sannadi (#21)"
+      ],
+      "substitutions": [
+        {
+          "minute": "60'",
+          "out": "Maroan Sannadi",
+          "in": "Txus Vizcay",
+          "injury": false
+        },
+        {
+          "minute": "60'",
+          "out": "Beñat Prados",
+          "in": "Christian Imga",
+          "injury": false
+        },
+        {
+          "minute": "60'",
+          "out": "Johaneko Louis-Jean",
+          "in": "Aritz Conde",
+          "injury": false
+        },
+        {
+          "minute": "79'",
+          "out": "Aitor Paredes",
+          "in": "Beñat Gerenabarrena",
+          "injury": false
+        },
+        {
+          "minute": "86'",
+          "out": "Robert Navarro",
+          "in": "Selton Sánchez",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-1-1",
+      "opp_starters": [
+        "Pablo Romero (#1)",
+        "David Adán (#2)",
+        "Carlos García (#5)",
+        "Jan Jou (#25)",
+        "Jordi Buyreu (#24)",
+        "Marc Font (#16)",
+        "Uri González (#4)",
+        "Albert Morral (#18)",
+        "Álex Plaza (#11)",
+        "Gustavo Reinke (#6)",
+        "Raúl Inocencio (#17)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "60'",
+          "out": "Raúl Inocencio",
+          "in": "Kim Keonwoo",
+          "injury": false
+        },
+        {
+          "minute": "61'",
+          "out": "Marc Font",
+          "in": "Pau Moliner",
+          "injury": false
+        },
+        {
+          "minute": "71'",
+          "out": "Albert Morral",
+          "in": "Adri Rivas",
+          "injury": false
+        },
+        {
+          "minute": "71'",
+          "out": "David Adán",
+          "in": "Javi López",
+          "injury": false
+        },
+        {
+          "minute": "82'",
+          "out": "Carlos García",
+          "in": "Álex Otero",
+          "injury": false
+        }
+      ]
+    },
+    {
+      "match_id": "1000024639",
+      "utc_time": "2026-12-01T20:00:00.000Z",
+      "is_home": false,
+      "opponent": "Numancia",
+      "gf": 2,
+      "ga": 0,
+      "h1_gf": 1,
+      "h1_ga": 0,
+      "h2_gf": 1,
+      "h2_ga": 0,
+      "corners_for": 6,
+      "corners_against": 2,
+      "yellow_for": 2,
+      "red_for": 0,
+      "red_against": 0,
+      "fouls_for": 14,
+      "fouls_against": 14,
+      "big_chances_for": 4,
+      "big_chances_against": 0,
+      "h1_xg_for": 0.78,
+      "h1_xg_against": 0.08,
+      "h2_xg_for": 1.54,
+      "h2_xg_against": 0.07,
+      "h1_bc_for": 1,
+      "h1_bc_against": 0,
+      "h2_bc_for": 3,
+      "h2_bc_against": 0,
+      "h1_shots_for": 11,
+      "h1_shots_against": 3,
+      "h2_shots_for": 10,
+      "h2_shots_against": 4,
+      "h1_sot_for": 2,
+      "h1_sot_against": 0,
+      "h2_sot_for": 4,
+      "h2_sot_against": 0,
+      "h1_cor_for": 3,
+      "h1_cor_against": 1,
+      "h2_cor_for": 3,
+      "h2_cor_against": 1,
+      "goals_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shots_15m": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "chances_15m": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "h1_first_goal": 1,
+      "first_tactical_sub_min": 57,
+      "halftime_subs": 0,
+      "bench_gf": 0,
+      "bench_ga": 0,
+      "formation": "4-4-2",
+      "starters": [
+        "Álex Padilla (#13)",
+        "Jesús Areso (#12)",
+        "Alejandro Rego (#20)",
+        "Yeray Álvarez (#5)",
+        "Johaneko Louis-Jean (#31)",
+        "Nico Serrano (#22)",
+        "Mikel Jauregizar (#18)",
+        "Beñat Prados (#6)",
+        "Álvaro Djaló (#25)",
+        "Peio Canales (#28)",
+        "Robert Navarro (#23)"
+      ],
+      "substitutions": [
+        {
+          "minute": "57'",
+          "out": "Álvaro Djaló",
+          "in": "Txus Vizcay",
+          "injury": false
+        },
+        {
+          "minute": "57'",
+          "out": "Peio Canales",
+          "in": "Iñigo Ruiz de Galarreta",
+          "injury": false
+        },
+        {
+          "minute": "57'",
+          "out": "Yeray Álvarez",
+          "in": "Aitor Paredes",
+          "injury": false
+        },
+        {
+          "minute": "79'",
+          "out": "Nico Serrano",
+          "in": "Alex Berenguer",
+          "injury": false
+        },
+        {
+          "minute": "85'",
+          "out": "Beñat Prados",
+          "in": "Oihan Sancet",
+          "injury": false
+        }
+      ],
+      "opp_formation": "4-4-2",
+      "opp_starters": [
+        "Guille Súnico (#13)",
+        "Marcos Lopes (#22)",
+        "Fran González (#5)",
+        "Borja López (#23)",
+        "Sebastien Lauture (#12)",
+        "Pablo Cortés (#18)",
+        "César Moreno (#14)",
+        "Mouhamadou Gning (#8)",
+        "Sebastián Flores (#27)",
+        "Amin Bouzaig (#10)",
+        "Víctor Charlez (#11)"
+      ],
+      "opp_substitutions": [
+        {
+          "minute": "46'",
+          "out": "Guille Súnico",
+          "in": "Iván Martínez",
+          "injury": true
+        },
+        {
+          "minute": "65'",
+          "out": "Víctor Charlez",
+          "in": "Jorge Domínguez",
+          "injury": false
+        },
+        {
+          "minute": "65'",
+          "out": "Amin Bouzaig",
+          "in": "Iker Leon",
+          "injury": false
+        },
+        {
+          "minute": "65'",
+          "out": "Pablo Cortés",
+          "in": "Aitor Aranzabe",
+          "injury": false
+        },
+        {
+          "minute": "72'",
+          "out": "César Moreno",
+          "in": "Luis Roldán",
+          "injury": false
+        }
+      ]
+    }
+  ]
+}
