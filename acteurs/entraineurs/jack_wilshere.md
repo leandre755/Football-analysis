@@ -12,8 +12,9 @@
 - **Habitudes en coupe nationale (`Piste 26`)** : sur le `06/12/2026`, onze attendu identique au `11/11` du match de championnat du `01/12` (Catégorie 1, gardien n°1 `James Shea` conservé, `Keeley` sur le banc) : pas de rotation de coupe annoncée.
 
 ## Tendances temporaires (à re-vérifier avant chaque match)
+- **Rotation au milieu et devant en coupe nationale** (`15/12/2026`, `1` cas : FA Cup du `06/12`, `5` changements) : à vérifier au prochain tour avant de l'ériger en habitude (`Piste 39`).
 - Surveiller la fraîcheur physique d'un groupe reconduit à `11/11` avant de se déplacer à Blackpool ; la série est montée à `10` matchs sans défaite toutes compétitions au `06/12`.
 
 ## Journal des matchs marquants
-- **`06/12/2026` — AFC Fylde – Luton Town (FA Cup)** : reconduit le même `11/11` qu'au `01/12`, en Catégorie 1 de coupe ; gestion prudente en avance à l'extérieur, série de `10` matchs sans défaite.
+- **`06/12/2026` — AFC Fylde `2 - 4` Luton Town (FA Cup)** : *(corrigé le `15/12/2026` d'après la reverse)* la fiche d'avant-match attendait le même `11/11` qu'au `01/12` ; en réalité, **`5` changements** (`Keeley`, `Ashby`, `Odoffin`, `Donley`, `Marshall` entrent ; la sentinelle `Walsh` et le buteur `Wells` sortent du onze). Rotation de coupe au milieu et devant ([reverse](../../evaluations/reverse_analyse_dimanche_2026_12_06/12_reverse_afc_fylde_vs_luton.md), `Piste 39`).
 - **`28/11/2026` — Luton Town – Oxford United (`2 - 2`)** : Reconduction à `11/11` et réaction offensive pour revenir au score.

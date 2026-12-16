@@ -9,7 +9,7 @@
 
 ## Tendances temporaires (à re-vérifier avant chaque match)
 - **Déficit de finition** : `1` but sur `2,21` attendu en M-1, `0` sur `1,79` à Chivas ; le volume ne se convertit pas.
-- **Contexte d'agrégat** : mené `1 - 2` après la manche aller, il doit gagner par `1` but pour arracher la prolongation et par `2` pour se qualifier ; les règles exactes ne sont pas documentées dans le pack.
+- **Contexte d'agrégat (corrigé le `15/12/2026`)** : mené `1 - 2` après la manche aller de la demi-finale de l'Apertura 2026. En quarts et demies de Liguilla, il n'y a ni prolongation ni tirs au but : **le mieux classé de la saison régulière passe à égalité au cumul** ([TUDN](https://www.tudn.com/futbol/liga-mx/cual-es-el-criterio-de-desempate-en-los-cuartos-de-final-del-apertura-2026-de-liga-mx)), et Cruz Azul était `2e` contre `5e` pour Toluca. Une victoire par `1` but suffisait donc ; il gagne `2 - 0` et se qualifie `3 - 2` au cumul.
 
 ## Journal des matchs marquants
 - **`06/12/2026` — Cruz Azul – Toluca** : `4` réceptions toutes avec but, `0` cage inviolée chez lui, contre un Toluca sans victoire en `4` déplacements (`0V-3N-1D`, `5 : 7`).

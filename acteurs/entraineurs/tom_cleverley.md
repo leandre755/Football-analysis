@@ -14,4 +14,5 @@
 - Sort d'une série de `4` matchs sans victoire (`M-4` à `M-1`) avant la bascule positive des retours annoncés pour recevoir Bromley.
 
 ## Journal des matchs marquants
+- **`06/12/2026` — Crewe `3 - 2` Plymouth (FA Cup, `2 - 2` à la `90e`, `101e` en prolongation)** : *(ajout du `15/12/2026`)* aligne `James Storer` dans les cages à la place de `Murphy Cooper` et fait entrer `Mwaro`, `Mitchell`, `Watts` et `Ibrahim` : gardien de coupe et rotation à prévoir aux prochains tours ([reverse](../../evaluations/reverse_analyse_dimanche_2026_12_06/13_reverse_crewe_vs_plymouth.md), `Piste 39`).
 - **`28–30/11/2026` — Conférence d'avant-match** : Confirmation du retour dans le groupe de `5` titulaires potentiels.
