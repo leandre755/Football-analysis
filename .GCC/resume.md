@@ -3,7 +3,7 @@
 ## 🎯 Functional Outcome & Task Reality
 - **Requested Task**: fiabiliser l'analyse des matchs de coupe à élimination directe (match sec, aller-retour, phase de ligue), demande du mainteneur du `15/12/2026`, propositions acceptées en entier.
 - **Functional Status**: SUCCESS (intégration méthode) — validation terrain à venir.
-- **Behavioral Proof**: registre rétroactif `evaluations/coupes/registre_validation.md` (`14` fiches rejugées sur la `90e` : `13` de coupe nationale et `Cruz Azul – Toluca`, `10` réussies) ; relecture indépendante Verrou 3 en `4` tours, chaque tour corrigé et consigné dans `.GCC/branches/test.md` (tour 4 : `1` bloquant et `7` mineurs).
+- **Behavioral Proof**: registre rétroactif `evaluations/coupes/registre_validation.md` (`14` fiches rejugées sur la `90e` : `13` de coupe nationale et `Cruz Azul – Toluca`, `10` réussies) ; relecture indépendante Verrou 3 en `5` tours (plafond), chaque tour corrigé et consigné dans `.GCC/branches/test.md` ; les corrections du tour 5 (`1` bloquant, `7` mineurs) ne sont pas re-relues par un tour vierge : pas de zéro défaut final revendiqué.
 
 ## ⚡ Technical Diffs / Atomic Modifications
 - **File**: `methode/03_synthese_et_rendu.md` — **Scope**: nouvelle sous-section « Règles propres aux matchs à élimination directe (`R1` à `R6`) », statut coupon clarifié (éligibilité inchangée), TL;DR §2 bis (annonces sur la `90e`, `null — observation restreinte`), liste des pistes de la structure canonique.
