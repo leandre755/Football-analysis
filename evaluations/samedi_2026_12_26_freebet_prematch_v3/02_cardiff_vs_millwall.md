@@ -100,7 +100,7 @@
   3. *Irrégularité* : notre bilan de calibration du `15/12` montre que les prédictions « une équipe marque » réussissent moins souvent que leur fréquence habituelle (`64 %` pour `74 %`). Ici il faut deux buteurs différents.
   4. *Résultat* : chance estimée `6,6 / 10`. Apport : `−0,6` (notre lecture retire de la confiance au point de départ à cause de l'absence de `Coburn`).
   5. *Fluidité* : `Note A` à `5,0`. Le chemin (match ouvert, deux défenses perméables) est lisible même si le vainqueur ne l'est pas.
-- **Observation (hors prédiction)** : « Cardiff gagne » vaut environ `5,0 / 10` (vainqueur peu lisible).
+- **Observation (hors prédiction)** : « Cardiff gagne » vaut environ `5,0 / 10` (vainqueur peu lisible) ; `5,2 / 10` après le pack Gemini (section 7).
 
 ---
 
@@ -127,6 +127,17 @@ Les deux équipes marquent ; score central `2 - 1` pour Cardiff, avec un nul `1 
 | `Dykes` titulaire, avec `Arconte` ou `Cundle` (finisseurs obligatoires de Millwall) | Compo officielle | Si `Dykes` est absent : réanalyser, le « Millwall marque » s'affaiblit | inconnu |
 | Défense de remplacement de Cardiff (`Fish`, `Ng`, `Chambers` absents) | Compo officielle | Si deux titulaires reviennent : réanalyser | inconnu |
 | Millwall en `4-4-2`, pas en `5-4-1` défensif | Compo officielle | Si `5-4-1` : Millwall moins présent devant, réanalyser | inconnu |
+
+---
+
+## 7. Mise à jour du 25/12 à 13 h 45 UTC avec le pack Gemini (données pures, `0` cote)
+
+- **Arbitre** : `Simon Hooper`, `4,49` cartons jaunes par match (au-dessus de la moyenne de `3,89`) et `9` penaltys en `35` matchs : un déclencheur de but possible des deux côtés. **Météo** : `9 °C`, rafales à `46` km/h, proches du seuil de `50` km/h (ballons longs de Millwall plus difficiles à contrôler).
+- **Absents confirmés** : Cardiff sans `Fish`, `Ng`, `Lawlor`, `Chambers` ; Millwall sans `Coburn`, `Kelly`, `Marschall`.
+- **Buts attendus de Cardiff à domicile** : il crée beaucoup chez lui (`3,61` contre Stoke, `3,78` contre Watford, `4,61` contre Burnley, `6,08` contre Southampton le `12/12` avec la défense de remplacement) et concède environ `1,5` but attendu par réception. Le `11e` match non lu est une victoire `5 - 4` contre Burnley : les deux équipes ont marqué dans `9` de ses `11` réceptions.
+- **Millwall dehors** : environ `1,5` but attendu créé et `1,5` concédé par déplacement ; il a marqué dans `9` déplacements sur `11` avec d'autres buteurs que `Coburn`.
+- **Boussole** (passe ajustée) : les deux équipes marquent `68 %` ; victoire de Cardiff `51 %`, nul `21 %`, Millwall `28 %`.
+- **Verdict** : prédiction gardée (« les deux équipes marquent »), Note B gardée à `6,6 / 10`. L'observation « Cardiff gagne » passe de `5,0` à `5,2 / 10` (sa domination dans les occasions à domicile est plus nette que le seul score ne le montrait).
 
 ---
 

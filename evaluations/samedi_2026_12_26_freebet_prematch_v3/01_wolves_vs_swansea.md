@@ -135,6 +135,17 @@ Victoire de Wolves, score central `2 - 1`. Les Lignes 1, 4 et 6 vont dans le mê
 
 ---
 
+## 7. Mise à jour du 25/12 à 13 h 45 UTC avec le pack Gemini (données pures, `0` cote)
+
+- **Entraîneur** : le pack nomme `Carlos Morais` pour Wolves, la presse et notre mémoire `acteurs` (`07/12`) nomment `César Peixoto`. Point à vérifier ; il ne change pas le plan de jeu décrit ici. **Arbitre** : `Lewis Smith` (`3,55` cartons jaunes par match, dans la moyenne ; `6` penaltys en `42` matchs). **Météo** : `7 °C`, `1` mm de pluie, rafales à `38` km/h, sous le seuil de `50` km/h.
+- **Absents confirmés par le pack** : Wolves sans `Djiga`, `James`, `Konan`, `Jiménez` ; Swansea sans `Stamenić`, `Fulton`, `Parente`, `Yeo`, `Idah`, `Franco`, `Burgess`. La Ligne 6 tient.
+- **Buts attendus à domicile de Wolves** : il domine presque toutes ses réceptions dans les occasions (par exemple `2,66` contre `0,83` face à Stoke, `1,95` contre `0,29` face à West Brom, `3,76` contre `0,58` face à Derby, `1,39` contre `0,99` face à Southampton). Il concède en moyenne moins d'un but attendu chez lui, parce que son double pivot coupe les sorties de balle adverses. Seule réception où il a été battu dans les occasions : aucune ; sa défaite contre Bolton (`1 - 3`) est venue avec `2,62` buts attendus contre `1,60`, un match de finition.
+- **Swansea dehors** : il crée environ `1,3` but attendu par déplacement, mais concède beaucoup contre les équipes du haut (`3,89` à QPR, `2,91` à Birmingham, `2,84` à Middlesbrough). Le `11e` déplacement non lu est une défaite `2 - 1` à Birmingham (`5e`).
+- **Boussole** (passe ajustée) : victoire de Wolves `53 %`, nul `22 %`, Swansea `25 %` ; les deux équipes marquent `55 %`. La boussole ne connaît pas l'absence des trois milieux de Swansea.
+- **Verdict** : prédiction gardée (« Wolves gagne »), Note B gardée à `6,3 / 10` : les buts attendus confirment le contrôle de Wolves chez lui, la boussole reste un peu plus basse.
+
+---
+
 ## En bref (TL;DR)
 
 1. **Scénario le plus probable** : Wolves domine le ballon, punit les pertes de balle d'un milieu de Swansea amputé de ses trois titulaires et gagne, malgré un but probable de Swansea.

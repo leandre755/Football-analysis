@@ -126,6 +126,15 @@ QPR ne perd pas ; victoire courte `1 - 0` au centre, nul `0 - 0` ou `1 - 1` en v
 
 ---
 
+## 7. Mise à jour du 25/12 à 13 h 45 UTC avec le pack Gemini (données pures, `0` cote)
+
+- **Absents confirmés** : QPR sans `Lloyd`, `Cirkin`, `Poku`, `Clarke-Salter`, `Dunne`, `Mbengue` ; Bristol City sans `Pring`, `Twine`, `Tolaj`, `McNally` (`Tolaj` confirmé absent). Entraîneur de Bristol au pack : `Louis Carey` (intérim).
+- **Buts attendus** : QPR domine les visiteurs du bas chez lui dans les occasions (`1,81` contre `0,19` face à Bolton, `1,76` contre `0,15` face à Burnley, `3,89` contre `0,43` face à Swansea), mais a encaissé dans `9` réceptions sur `11` malgré peu d'occasions concédées. Bristol a créé très peu lors de ses `4` derniers déplacements (`0,55`, `0,37`, `1,17`, `0,59`). Le `11e` déplacement non lu est une défaite `2 - 0` à Middlesbrough.
+- **Boussole** (passe ajustée) : QPR `51 %`, nul `23 %`, Bristol `27 %` ; les deux équipes marquent `54 %`.
+- **Verdict** : prédiction gardée (« QPR ne perd pas »), Note B gardée à `7,6 / 10` ; toujours en observation (Note A sous `5`).
+
+---
+
 ## En bref (TL;DR)
 
 1. **Scénario** : QPR domine le ballon contre un Bristol en crise et regroupé ; but probable après la pause.

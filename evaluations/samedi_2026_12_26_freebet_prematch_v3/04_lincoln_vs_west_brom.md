@@ -95,9 +95,9 @@
   1. *Point de départ* : `7,3 / 10`, fréquence mesurée de ses matchs sans défaite à l'extérieur (`8` sur `11`).
   2. *Causes du jour* : ses trois défaites dehors sont venues contre le top `4`, profil que Lincoln (`19e`) n'a pas ; Lincoln marque peu chez lui (`12` buts en `11` réceptions, muet contre Blackburn, West Ham, Wolves, et lors du match non lu, déduit des totaux comme une défaite `0 - 1`) parce qu'il joue sans le ballon (`38 %`) et vit des ballons longs vers `Hackett`, plan qu'il gardera ce soir ; en face, la défense de West Brom a encaissé `12` buts en `11` déplacements, dont `3` à Middlesbrough (`1er`) ; contre les équipes hors du top `4` (Norwich, Derby, Wrexham, Preston, West Ham, Bolton, Portsmouth), jamais plus d'`1` but, grâce à son pressing et à sa charnière habituelle (`Mepham`, `Phillips`), annoncée ce soir. Sans `Price`, il a pris `13` points sur `18` contre Bolton (`13e`), Bristol City (`22e`), Portsmouth (`14e`), Cardiff (`16e`), Stoke (`4e`, seule défaite) et Sheffield United (`10e`), des adversaires du même profil que Lincoln sauf Stoke. Son plan tient sans `Price` (`13` points sur `18`).
   3. *Irrégularité* : le bloc de Lincoln a tenu Wolves et battu Stoke chez lui en novembre et décembre ; un but sur balle arrêtée suffit à faire tomber West Brom.
-  4. *Résultat* : chance estimée `7,8 / 10`. Apport : `+0,5`.
+  4. *Résultat* : chance estimée `7,8 / 10`. Apport : `+0,5`. Après le pack Gemini (section 7) : `7,4 / 10`, apport `+0,1`.
   5. *Fluidité* : `Note A` à `5,0`, chemin lisible (West Brom domine, Lincoln défend).
-- **Observation** : « West Brom gagne » vaut environ `5,3 / 10` : le bloc de Lincoln et la finition sans `Price` laissent le nul très présent.
+- **Observation** : « West Brom gagne » vaut environ `5,3 / 10` : le bloc de Lincoln et la finition sans `Price` laissent le nul très présent. Après le pack Gemini : `5,0 / 10`.
 
 ---
 
@@ -126,6 +126,16 @@ West Brom ne perd pas ; victoire `0 - 1` au centre, `0 - 0` comme variante si la
 
 ---
 
+## 7. Mise à jour du 25/12 à 13 h 45 UTC avec le pack Gemini (données pures, `0` cote)
+
+- **Arbitre** : `Will Finnie` (`3,48` cartons jaunes par match, `3` rouges en `23` matchs). **Météo** : `9 °C`, rafales à `37` km/h.
+- **Absents confirmés** : Lincoln sans `McGrandles`, `Darikwa` ; West Brom sans `Townsend`, `Collyer`, `Pereira`, `Price`, `Diakité`, `Galves`. `Price` est bien absent.
+- **Buts attendus** : Lincoln n'est pas aussi passif chez lui que sa possession le laisse croire : il a souvent créé autant ou plus que ses visiteurs (`2,33` contre Portsmouth, `1,92` contre Southampton, `2,11` contre Swansea, `0,99` contre `0,95` face à Wolves), mais a converti peu (`12` buts). West Brom dehors crée beaucoup même sans `Price` (`4,21` à Swansea, `1,94` à Bolton, `1,77` à Portsmouth, `1,64` à Stoke). Le match non lu de Lincoln est une défaite `0 - 1` contre Wrexham.
+- **Boussole** (passe ajustée) : West Brom `47 %`, nul `24 %`, Lincoln `29 %` ; les deux équipes marquent `57 %`.
+- **Verdict** : prédiction gardée (« West Brom ne perd pas »), mais Note B ramenée de `7,8` à `7,4 / 10` : Lincoln crée plus chez lui que prévu, ce qui rend une victoire locale plus plausible. L'observation « West Brom gagne » passe de `5,3` à `5,0 / 10`.
+
+---
+
 ## En bref (TL;DR)
 
 1. **Scénario** : West Brom domine un Lincoln regroupé ; but probable après la pause, première période fermée.
@@ -137,7 +147,7 @@ West Brom ne perd pas ; victoire `0 - 1` au centre, `0 - 0` comme variante si la
    - `MT / Fin` : `X / V2`. `1re MT / 2e MT` : `X / V2`. Lisibilité du rythme : moyenne.
 3. **Prédiction causale** :
    - *Condition et cause* : West Brom n'a perdu dehors que contre le top `4` parce que son pressing et sa défense tiennent contre les autres ; Lincoln (`19e`) n'a pas ce profil et marque peu face à la deuxième défense du championnat ; le plan de West Brom tient sans `Price`.
-   - *Conséquence* : **West Brom ne perd pas.** Note B `7,8 / 10`, Note A `5,0 / 10`.
+   - *Conséquence* : **West Brom ne perd pas.** Note B `7,4 / 10` (après le pack Gemini du `25/12`), Note A `5,0 / 10`.
 4. **Conditions** : section 6.
 
 [modèle non exposé — Claude Code (Claude Duet)]

@@ -27,21 +27,27 @@ Type de pari : **Combiné** (imposé par le freebet ; un Système serait plus s�
 |---|---|---|---|---|---|---|---|
 | 1 | `15 h 00` | Stoke – Wrexham | **Les deux équipes marquent : Non** | `1,72` (de `1,66` à `1,72` selon les bookmakers) | `6,0 / 10` | Stoke gagne chez lui par sa défense (`7` buts encaissés en `11` réceptions) ; Wrexham dehors, sans `O'Hare` ni `Windass`, a été muet `5` fois sur `11`. | Balles arrêtées de Wrexham et `Kieffer Moore` |
 | 2 | `15 h 00` | Wolves – Swansea | **Les deux équipes marquent : Oui** | `1,76` (de `1,72` à `1,78`) | `5,6 / 10` | Wolves a marqué dans ses `11` réceptions avec `Fer López` et `Armstrong` ; Swansea a marqué dans `9` de ses `10` déplacements lus avec `Eom`, `Vipotnik`, `Opoku`. | Le double pivot de Wolves a gardé sa cage inviolée contre West Brom et Middlesbrough |
-| 3 | `15 h 00` | Lincoln – West Brom | **Victoire de West Brom** | `1,95` (de `1,91` à `1,97`) | `5,3 / 10` | Ses `3` défaites dehors sont venues contre le top `4` ; il a pris `13` points sur `18` sans `Price`. | Le bloc bas de Lincoln a tenu Wolves `0 - 0` |
-| 4 | `15 h 00` | Cardiff – Millwall | **Victoire de Cardiff** | `2,10` (de `2,03` à `2,10`) | `5,0 / 10` | `28` buts en `11` réceptions, `Moylan` (`16` buts) et `Salech` ; Millwall n'a gagné dehors que chez des équipes du bas. | `4` nuls de Cardiff chez lui et une défense sans `5` titulaires |
+| 3 | `15 h 00` | Lincoln – West Brom | **Victoire de West Brom** | `1,95` (de `1,91` à `1,97`) | `5,0 / 10` | Ses `3` défaites dehors sont venues contre le top `4` ; il a pris `13` points sur `18` sans `Price`. | Le bloc bas de Lincoln a tenu Wolves `0 - 0` |
+| 4 | `15 h 00` | Cardiff – Millwall | **Victoire de Cardiff** | `2,10` (de `2,03` à `2,10`) | `5,2 / 10` | `28` buts en `11` réceptions, `Moylan` (`16` buts) et `Salech` ; Millwall n'a gagné dehors que chez des équipes du bas. | `4` nuls de Cardiff chez lui et une défense sans `5` titulaires |
 
 - **Cote totale** : `1,72 × 1,76 × 1,95 × 2,10 ≈ 12,40`.
 - **Gain possible avec 444 XOF de freebet** : environ `5 060` XOF si MelBet ne rend pas la mise du freebet (cas habituel), `5 500` XOF sinon.
-- **Chance estimée que les 4 passent** : environ `9 %`, soit à peu près `1` fois sur `11`. Le marché donne environ `8 %` : notre lecture n'ajoute presque rien.
+- **Chance estimée que les 4 passent** : environ `9 %` (`0,60 × 0,56 × 0,50 × 0,52`), soit à peu près `1` fois sur `11`. Le marché donne environ `8 %` : notre lecture n'ajoute presque rien.
 - **Variante plus risquée et mieux payée** : remplacer la sélection 1 par la **victoire de Stoke** (`2,25`, chance estimée `5,0 / 10`) : cote totale environ `16,2`, chance environ `7 %`.
 
 ## 2 bis. Raisonnement des sélections 1 et 2 (écrit après la lecture des cotes)
 - **Stoke – Wrexham, les deux équipes ne marquent pas toutes les deux (`6,0 / 10`)** : au moins une équipe a été muette dans `5` des `9` réceptions lues de Stoke et `4` des `8` déplacements lus de Wrexham. Stoke gagne chez lui par sa défense (victoires `1 - 0` contre Norwich, QPR et West Brom) ; Wrexham dehors se replie, joue long vers `Moore` et reste sans `O'Hare` ni `Windass`. Frein : les balles arrêtées de Wrexham, et les `3` buts encaissés par Stoke à Burnley le `19/12`.
 - **Wolves – Swansea, les deux équipes marquent (`5,6 / 10`)** : les deux équipes ont marqué dans `6` des `11` réceptions de Wolves et `7` des `10` déplacements lus de Swansea. Wolves a marqué dans ses `11` réceptions avec `Fer López` et `Armstrong` ; Swansea a marqué dans `9` déplacements sur `10` avec `Eom`, `Vipotnik` et `Opoku`, tous annoncés. Frein : le double pivot de Wolves a gardé sa cage inviolée contre West Brom et Middlesbrough.
 
+## 2 ter. Contrôle du `25/12` à `13 h 45` UTC avec le pack Gemini
+- **Coupon inchangé.** La boussole des données pures donne : sélection 1, « pas les deux buteurs » `62 %` (nous : `60 %`) ; sélection 2, « les deux équipes marquent » `55 %` (nous : `56 %`) ; sélection 3, victoire de West Brom `47 %` (nous passons de `53 %` à `50 %`, Lincoln crée plus chez lui que prévu) ; sélection 4, victoire de Cardiff `51 %` (nous passons de `50 %` à `52 %`, sa domination dans les occasions à domicile est nette).
+- **Absents confirmés** par le pack pour les `4` matchs, identiques aux fiches.
+- **Cotes 1xBet** relevées par Gemini à `13 h 38` UTC : exactement `1,72`, `1,76`, `1,95` et `2,10`. MelBet utilise en général des cotes très proches de 1xBet, sans garantie : la vérification sur MelBet reste nécessaire.
+- **Remplaçants possibles** si une cote MelBet tombe sous `1,70` : victoire de Stoke (`2,25` chez 1xBet) à la place de la sélection 1 ; « les deux équipes marquent : Non » sur QPR – Bristol City (`2,05` chez 1xBet, `46 %` selon la boussole) à la place de la sélection 2.
+
 ## 3. Sources et heure des cotes
 - Comparateur SportyTrader, pages de match lues le `25/12/2026` entre `05 h 30` et `09 h 10` UTC ; les bookmakers ne sont pas nommés sur ces pages. Les cotes MelBet ne sont pas lisibles depuis ce cloud : **chaque cote est à revérifier sur MelBet**, en particulier la sélection 1 dont certaines cotes sont à `1,66`–`1,69`.
-- Si une sélection est sous `1,70` sur MelBet : remplacer la sélection 1 par la victoire de Stoke ; pas de remplacement solide pour la sélection 2 : « les deux équipes marquent : Non » sur QPR – Bristol City est coté environ `2,05`, mais sa chance n'est pas estimée (`null`).
+- Si une sélection est sous `1,70` sur MelBet : remplacer la sélection 1 par la victoire de Stoke ; remplacer la sélection 2 par « les deux équipes marquent : Non » sur QPR – Bristol City (environ `2,05`, `46 %` selon la boussole, voir section 2 ter).
 - À vérifier aussi : que MelBet accepte « les deux équipes marquent » dans ce freebet (ce n'est ni un total ni un handicap, mais seule l'offre fait foi).
 
 ## 4. Points de contrôle à la sortie des compositions (vers `14 h 00` UTC, le `26/12`)

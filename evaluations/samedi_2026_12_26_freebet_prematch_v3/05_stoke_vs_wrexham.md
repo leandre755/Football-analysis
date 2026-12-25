@@ -94,7 +94,7 @@
   1. *Point de départ* : `8,2 / 10` (`9` matchs sans défaite sur `11` à domicile).
   2. *Causes* : la défense de Stoke a tenu chez lui contre le milieu et le haut du tableau (Norwich, QPR, West Brom battus `1 - 0`) ; ses deux défaites à domicile sont venues contre Swansea et Middlesbrough. Wrexham dehors joue en repli et long vers `Moore` ; il a été muet `5` fois sur `11` (dont Swansea `0 - 0`, West Ham `6 - 0`, Bolton `1 - 0` parmi les déplacements lus), et ses créateurs `O'Hare` et `Windass` manquent toujours ce soir.
   3. *Irrégularité* : balles arrêtées de Wrexham et `Moore`.
-  4. *Résultat* : `7,8 / 10`. Apport `−0,4`.
+  4. *Résultat* : `7,8 / 10`. Apport `−0,4`. Après le pack Gemini (section 7) : `7,5 / 10`, apport `−0,7`.
   5. *Fluidité* : `Note A` sous `5`, prédiction en observation, hors coupon.
 - **Observation** : « Stoke gagne » vaut environ `5,0 / 10`.
 
@@ -123,6 +123,16 @@ Stoke ne perd pas ; `1 - 0` au centre, `0 - 0` ou `1 - 1` en variante.
 
 ---
 
+## 7. Mise à jour du 25/12 à 13 h 45 UTC avec le pack Gemini (données pures, `0` cote)
+
+- **Entraîneur de Stoke** : `Mark Robins` (`4-2-3-1` au dernier match ; `3-4-3` la majeure partie de la saison). **Arbitre** : `David Webb`, `2,71` cartons jaunes par match, sous la moyenne de `3,81`. **Météo** : `7 °C`, rafales à `38` km/h.
+- **Absents confirmés** : Stoke sans `Soumaré`, `Cissé`, `Ampah` ; Wrexham sans `O'Hare`, `Smith`, `Windass`, `Revan`.
+- **Buts attendus** : Stoke concède environ `1,0` but attendu par réception (`0,09` contre Preston, `0,36` contre Sheffield United, `0,61` contre Charlton) et en crée environ `1,3` ; Wrexham dehors crée environ `1,0` (`0,44` à West Ham, `0,64` à Sheffield United, `0,80` à Bolton) et concède autant. Match de peu d'occasions des deux côtés. Les `2` victoires non lues de Stoke à domicile sont `2 - 0` contre Preston et `1 - 0` contre Birmingham, sans but encaissé.
+- **Boussole** (passe ajustée) : Stoke `46 %`, nul `27 %`, Wrexham `27 %` ; les deux équipes marquent `38 %`.
+- **Verdict** : prédiction gardée (« Stoke ne perd pas »), Note B ramenée de `7,8` à `7,5 / 10` (la boussole donne `73 %`) ; toujours en observation (Note A sous `5`).
+
+---
+
 ## En bref (TL;DR)
 
 1. **Scénario le plus probable** : match fermé ; Stoke attend et cherche un but sur transition ou balle arrêtée, Wrexham se replie et joue long vers `Moore`. Un but peut suffire.
@@ -134,7 +144,7 @@ Stoke ne perd pas ; `1 - 0` au centre, `0 - 0` ou `1 - 1` en variante.
    - `MT / Fin` : `X / V1`. `1re MT / 2e MT` : `X / V1`. Lisibilité du rythme : faible.
 3. **Prédiction causale** :
    - *Condition et cause* : Stoke n'a perdu chez lui que contre Swansea et Middlesbrough, et a battu `1 - 0` des visiteurs du milieu et du haut ; Wrexham dehors se replie, joue long vers `Moore` et reste privé de ses créateurs `O'Hare` et `Windass`, comme lors de ses déplacements muets à Bolton et Swansea.
-   - *Conséquence* : **Stoke ne perd pas.** Note B `7,8 / 10`, Note A `4,5 / 10` : en observation, hors coupon.
+   - *Conséquence* : **Stoke ne perd pas.** Note B `7,5 / 10` (après le pack Gemini du `25/12`), Note A `4,5 / 10` : en observation, hors coupon.
 4. **Conditions** : section 6, à revérifier environ une heure avant le coup d'envoi.
 
 [modèle non exposé — Claude Code (Claude Duet)]
