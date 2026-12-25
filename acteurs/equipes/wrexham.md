@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`08/12/2026` — Wrexham vs Charlton Athletic (avant-match)** : blessés : pistons `Kaboré` et `Cacace`, attaquants `Smith`, `Windass`, `O'Hare` ; `Sheaf` à la fois dans le onze et sur la liste des blessés FotMob. Détail : [fiche d'avant-match](../../evaluations/mardi_2026_12_08_prematch_v3/06_wrexham_vs_charlton.md).
+- **`26/12/2026` — Stoke City vs Wrexham (avant-match)** : dehors `2` victoires, `5` nuls, `4` défaites au `25/12`, muet `5` fois sur `11` ; `O'Hare`, `Windass`, `Revan` toujours absents. [fiche](../../evaluations/samedi_2026_12_26_freebet_prematch_v3/05_stoke_vs_wrexham.md).

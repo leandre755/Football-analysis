@@ -12,3 +12,4 @@
 
 ## Journal des matchs marquants
 - **`08/12/2026` — West Bromwich Albion vs Cardiff City (avant-match)** : une page BBC du pack attribue l'équipe à `John Mousinho` : erreur de gabarit, `Morrison` est bien l'entraîneur. Détail : [fiche d'avant-match](../../evaluations/mardi_2026_12_08_prematch_v3/05_west_brom_vs_cardiff.md).
+- **`26/12/2026` — Lincoln City vs West Bromwich Albion (avant-match)** : sans `Price`, `13` points sur `18` au `25/12` ; ses `3` défaites dehors sont toutes contre le top `4`. Absents `Collyer`, `Townsend`, `Galves`, `Diakité`, `Pereira`. [fiche](../../evaluations/samedi_2026_12_26_freebet_prematch_v3/04_lincoln_vs_west_brom.md).

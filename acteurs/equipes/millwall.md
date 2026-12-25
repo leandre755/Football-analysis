@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`08/12/2026` — Millwall vs Sheffield United (avant-match)** : absents : `Osei-Tutu`, `Crama`, `Leonard` ; victoire `2 - 1` contre Watford le `05/12` après une série de défaites. Détail : [fiche d'avant-match](../../evaluations/mardi_2026_12_08_prematch_v3/02_millwall_vs_sheffield_utd.md).
+- **`26/12/2026` — Cardiff City vs Millwall (avant-match)** : `Coburn` (meilleur buteur, `4`), `Kelly`, `Luongo` absents ; trois nuls de suite, dont `1 - 1` à Wolves. Dehors : `3` buts ou plus encaissés à Southampton, Blackburn, Birmingham et West Brom. [fiche](../../evaluations/samedi_2026_12_26_freebet_prematch_v3/02_cardiff_vs_millwall.md).

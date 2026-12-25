@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`08/12/2026` — West Bromwich Albion vs Cardiff City (avant-match)** : quatre défenseurs absents (`Ng`, `Osho`, `Lawlor`, `Chambers`) et `Isaak Davies`. Détail : [fiche d'avant-match](../../evaluations/mardi_2026_12_08_prematch_v3/05_west_brom_vs_cardiff.md).
+- **`26/12/2026` — Cardiff City vs Millwall (avant-match)** : défense de remplacement depuis le `08/12` (`J. Colwill`, `Bielik`, `Bagan`, `Scanlon`), `1` but encaissé à chaque match depuis ; `Moylan` à `16` buts au `25/12`. [fiche](../../evaluations/samedi_2026_12_26_freebet_prematch_v3/02_cardiff_vs_millwall.md).

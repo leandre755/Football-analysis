@@ -9,3 +9,4 @@
 
 ## Journal des matchs marquants
 - **`08/12/2026` — Swansea City vs Bolton Wanderers (avant-match)** : `Idah` blessé ; onze FotMob périmé, composition à confirmer. Détail : [fiche d'avant-match](../../evaluations/mardi_2026_12_08_prematch_v3/04_swansea_vs_bolton.md).
+- **`26/12/2026` — Wolverhampton Wanderers vs Swansea City (avant-match)** : trois milieux axiaux absents (`Franco`, `Stamenic`, `Fulton`), plus `Idah`, `Burgess`, `Yeo`, `Parente`. Sous `Alexandersson` : `1` victoire en `4` (à Bristol City). [fiche](../../evaluations/samedi_2026_12_26_freebet_prematch_v3/01_wolves_vs_swansea.md).

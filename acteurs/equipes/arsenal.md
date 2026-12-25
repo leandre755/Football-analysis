@@ -22,3 +22,4 @@
 ## Mise à jour pré-match `2026-12-06` (avant déplacement à Tottenham, `14e` j. Premier League)
 - **Profil extérieur en deux temps (`Piste 13` / `Piste 19`)** : sur `4` déplacements de la fenêtre (`Forest 1 - 0`, `Liverpool 1 - 0`, `Newcastle 2 - 2`, `Brentford 1 - 1`), Arsenal mène `3` fois sur `4` à la pause (`3 : 0`, jamais mené en `1re` MT) mais recule en `2e` MT quand il mène (`1 : 3`, `8.8` tirs subis après le repos contre `5.2` avant).
 - **Concession de corners dehors (`Ligne 7`)** : `6.00` corners concédés par voyage (`4.00` obtenus), dominé aux corners sur `3` déplacements sur `4` (et `3 - 3` à Brentford), avec `David Raya` sur `3` matchs négatifs consécutifs (`-0.71`, `-0.75`, `-0.18`).
+- **`27/12/2026` — Crystal Palace vs Arsenal (avant-match)** : `Saka` absent ; dehors `4` victoires (`1 - 0` ou `2 - 0`), `3` nuls de suite, `1` défaite (Brighton). [fiche](../../evaluations/samedi_2026_12_26_freebet_prematch_v3/06_crystal_palace_vs_arsenal_27_12.md).

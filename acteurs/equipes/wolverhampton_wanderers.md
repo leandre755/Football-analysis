@@ -11,3 +11,4 @@
 
 ## Journal des matchs marquants
 - **`08/12/2026` — Queens Park Rangers vs Wolverhampton Wanderers (avant-match)** : blessés : `Djiga` (genou, `28/11`), `Konan`, `Jiménez`, `Bellegarde` ; `Bueno` incertain. Détail : [fiche d'avant-match](../../evaluations/mardi_2026_12_08_prematch_v3/03_qpr_vs_wolves.md).
+- **`26/12/2026` — Wolverhampton Wanderers vs Swansea City (avant-match)** : au `25/12`, `7` victoires, `3` nuls, `1` défaite à domicile, buteur dans ses `11` réceptions ; les `4` visiteurs du top `6` reçus ont tous été battus. Absents `Djiga`, `Jiménez`, `Konan`. Défaite `3 - 1` à Norwich le `19/12`. [fiche](../../evaluations/samedi_2026_12_26_freebet_prematch_v3/01_wolves_vs_swansea.md).
