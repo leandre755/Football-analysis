@@ -1,6 +1,6 @@
 # Registre de validation des matchs à élimination directe
 
-Créé le `15/12/2026` (règles `R1`–`R6` de [`methode/03`](../../methode/03_synthese_et_rendu.md), pistes `26`, `27`, `28a`/`28b`/`28c`, `37`–`41` de [`methode/04`](../../methode/04_pistes_a_prouver.md)). Une ligne par match de coupe reversé (une ligne par paire pour un aller-retour, avec les deux fiches). Branche A pure : aucune cote.
+Créé le `15/12/2026` (règles `R1`–`R6` de [`methode/03`](../../methode/03_synthese_et_rendu.md), pistes `26`, `27`, `28a`/`28b`/`28c`, `40`–`44` de [`methode/04`](../../methode/04_pistes_a_prouver.md)). Une ligne par match de coupe reversé (une ligne par paire pour un aller-retour, avec les deux fiches). Branche A pure : aucune cote.
 
 **Formats** (pour le comptage ; l'éligibilité au coupon reste celle de [`methode/03`](../../methode/03_synthese_et_rendu.md), « Statut coupon ») : `SEC-PRO` (match sec entre clubs pros, `0`–`1` division d'écart) · `SEC-2+` (match sec avec `2` divisions d'écart ou plus) · `ALLER` · `RETOUR` · `PHASE-LIGUE` (deux dernières journées) · `PLAYOFF` (play-off de championnat).
 

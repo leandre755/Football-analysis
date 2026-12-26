@@ -61,9 +61,9 @@ Toutes les compétitions ci-dessous fournissent en direct l'ensemble complet des
 | **Égypte** | `Premier League` | `D1` complète. |
 | **Afrique du Sud** | `Premier Soccer League` | `D1` complète. |
 | **Coupes UEFA** | `Ligue des Champions`, `Ligue Europa`, `Ligue Conférence` | Uniquement à partir des seuils `>= 6` matchs (`>= 3` dom./ext.) — exclure les premières journées sans historique. |
-| **Coupes Amériques & Monde** | `Copa Libertadores`, `CONCACAF Champions Cup`, `FIFA Club World Cup`, `Campeones Cup` | Sous réserve de l'historique minimal ou du protocole coupe (`Pistes 26–28` et `37–41`, règles `R1`–`R6` de [`03`](03_synthese_et_rendu.md)). |
+| **Coupes Amériques & Monde** | `Copa Libertadores`, `CONCACAF Champions Cup`, `FIFA Club World Cup`, `Campeones Cup` | Sous réserve de l'historique minimal ou du protocole coupe (`Pistes 26–28` et `40–44`, règles `R1`–`R6` de [`03`](03_synthese_et_rendu.md)). |
 
-### D. Coupes nationales et Supercoupes complètes (`18` — protocole expérimental `Pistes 26–28` et `37–41`, hors coupon, règles `R1`–`R6` de [`03`](03_synthese_et_rendu.md))
+### D. Coupes nationales et Supercoupes complètes (`18` — protocole expérimental `Pistes 26–28` et `40–44`, hors coupon, règles `R1`–`R6` de [`03`](03_synthese_et_rendu.md))
 
 | Pays | Coupes nationales (`8/8`) | Supercoupes (`8/8`) | Remarque utile |
 |---|---|---|---|
@@ -91,7 +91,7 @@ Toutes les compétitions ci-dessous fournissent en direct l'ensemble complet des
 > | Coupes UEFA (élimination) | finale | — | barrages, huitièmes, quarts, demies ; **sans but à l'extérieur** ; prolongation puis tirs au but ; les `9–16` reçoivent au retour des barrages, le top `8` au retour des huitièmes | [Vavel](https://www.vavel.com/en/international-football/2026/11/19/1279797-champions-league-knockout-play-off-rules-seeding-draw-pairs-explained.html) |
 > | `Liga MX` Liguilla (play-offs) | — | quarts et demies : **le mieux classé de la saison régulière passe**, sans prolongation ; finale : prolongation puis tirs au but | quarts, demies, finale | [TUDN](https://www.tudn.com/futbol/liga-mx/cual-es-el-criterio-de-desempate-en-los-cuartos-de-final-del-apertura-2026-de-liga-mx) |
 >
-> Les play-offs de championnat (Liguilla et équivalents) passent par les mêmes règles `R1`–`R6` et les `Pistes 28a`/`28b` ; l'éligibilité reste celle du championnat. Les phases de ligue européennes (`36` équipes) se lisent avec la [`Piste 40`](04_pistes_a_prouver.md) aux deux dernières journées.
+> Les play-offs de championnat (Liguilla et équivalents) passent par les mêmes règles `R1`–`R6` et les `Pistes 28a`/`28b` ; l'éligibilité reste celle du championnat. Les phases de ligue européennes (`36` équipes) se lisent avec la [`Piste 43`](04_pistes_a_prouver.md) aux deux dernières journées.
 
 ### E. Compétitions de sélections nationales complètes (`9`)
 

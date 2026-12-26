@@ -18,6 +18,9 @@ import re
 import sys
 from collections import Counter
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import carnet_calibration  # noqa: E402  (même dossier)
+
 LABEL_RE = re.compile(r"\b(V1|V2|X)\s*/\s*(V1|V2|X)\b")
 SCORE_RE = re.compile(r"(\d+)\s*-\s*(\d+)")
 
@@ -65,19 +68,20 @@ def base_rate(event: str, home: str, away: str):
     is_away = bool(first(a) and first(a) in e)
     side = "home" if is_home and not is_away else ("away" if is_away and not is_home else None)
     table = {
-        "home": {"ne perd pas": 69, "gagne": 44, "marque": 78, "au plus 1 but": 53,
-                 "avant la pause": 49, "1re mi-temps": 49, "après la pause": 59, "2e mi-temps": 59},
-        "away": {"ne perd pas": 56, "gagne": 31, "marque": 72, "au plus 1 but": 62,
-                 "avant la pause": 43, "1re mi-temps": 43, "après la pause": 52, "2e mi-temps": 52},
+        "home": {"ne perd pas": 69, "gagne": 44, "au plus 1 but": 53,
+                 "avant la pause": 49, "1re mi-temps": 49, "après la pause": 59, "2e mi-temps": 59, "marque": 78},
+        "away": {"ne perd pas": 56, "gagne": 31, "au plus 1 but": 62,
+                 "avant la pause": 43, "1re mi-temps": 43, "après la pause": 52, "2e mi-temps": 52, "marque": 72},
     }
     if "les deux équipes marquent" in e:
         return 56.0
     if "3 buts ou moins" in e:
         return 67.0
-    if "au moins 3 buts" in e or "3 buts ou plus" in e:
-        return 56.0
-    if "au moins 2 buts" in e or "2 buts ou plus" in e:
-        return 79.0
+    if not side or "dans le match" in e:
+        if "au moins 3 buts" in e or "3 buts ou plus" in e:
+            return 56.0
+        if "au moins 2 buts" in e or "2 buts ou plus" in e:
+            return 79.0
     if "moins de 3 buts" in e:
         return 44.0
     if "0 - 0 à la pause" in e:
@@ -85,8 +89,12 @@ def base_rate(event: str, home: str, away: str):
     if "au moins un but après la pause" in e:
         return 81.0
     if side:
+        if re.search(r"(marque|encaisse) au moins [2-9]", e):
+            return None
         for key, rate in table[side].items():
             if key in e:
+                if key == "gagne" and "ne gagne pas" in e:
+                    return 100.0 - rate
                 return 100.0 - rate if "ne marque pas" in e else float(rate)
     return None
 
@@ -95,6 +103,8 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--reverse", required=True)
     parser.add_argument("--label", default="campagne")
+    parser.add_argument("--sans-carnet", action="store_true",
+                        help="ne pas verser les prédictions jugées dans le carnet de calibration cumulé")
     args = parser.parse_args()
     try:
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -125,7 +135,7 @@ def main() -> int:
         pair = first_label_pair(preds.get(stem, {}).get(field_pred))
         return pair if pair else first_label_pair(resumes.get(stem, {}).get(field_resume))
 
-    n = postponed = 0
+    n = n_ht = postponed = 0
     fin_exact = mt_exact = fin_label_ok = mt_label_ok = mtfin_ok = halves_ok = 0
     total_goals_pred = total_goals_real = one_goal_miss = 0
     abs_error_fin: list[int] = []
@@ -134,6 +144,8 @@ def main() -> int:
     piste_counter: Counter = Counter()
     verdict_counter: Counter = Counter()
     rows = []
+    calib: list[dict] = []
+    reflex_mt00 = reflex_11 = reflex_home = goals_ht_pred = goals_ht_real = 0
 
     for stem in sorted(preds):
         data = results.get(stem, {})
@@ -148,34 +160,47 @@ def main() -> int:
                          "?", "?", "?", "non joué", pred.get("note_b")))
             continue
         n += 1
-        ht = tuple(data.get("ht") or (0, 0))
+        ht = tuple(data["ht"]) if data.get("ht") else None
         ps_mt = annonce_score(stem, "mt", "mt_annonce")
         ps_fin = annonce_score(stem, "final", "fin_annonce")
         pair = annonce_pair(stem, "mt_fin", "mt_fin_annonce")
         halves_pair = annonce_pair(stem, "halves", "halves_annonce")
-        real_mt, real_fin = label(ht), label(ft)
-        real_halves = (label(ht), label((ft[0] - ht[0], ft[1] - ht[1])))
-        mt_e, fin_e = ps_mt == ht, ps_fin == ft
-        mt_ok = bool(pair) and pair[0] == real_mt
+        real_fin = label(ft)
+        fin_e = ps_fin == ft
         fin_ok = bool(pair) and pair[1] == real_fin
-        # Si MT/Fin annoncé absent mais scores annoncés présents, dériver les issues.
-        if not pair and ps_mt and ps_fin:
-            mt_ok, fin_ok = label(ps_mt) == real_mt, label(ps_fin) == real_fin
-            pair = (label(ps_mt), label(ps_fin))
-        if not halves_pair and ps_mt and ps_fin:
-            halves_pair = (label(ps_mt), label((ps_fin[0] - ps_mt[0], ps_fin[1] - ps_mt[1])))
-        mt_exact += mt_e
+        if not pair and ps_fin:
+            fin_ok = label(ps_fin) == real_fin
         fin_exact += fin_e
-        mt_label_ok += mt_ok
         fin_label_ok += fin_ok
-        mtfin_ok += mt_ok and fin_ok
-        halves_ok += bool(halves_pair) and halves_pair == real_halves
+        if ht is not None:
+            n_ht += 1
+            real_mt = label(ht)
+            real_halves = (real_mt, label((ft[0] - ht[0], ft[1] - ht[1])))
+            mt_e = ps_mt == ht
+            mt_ok = bool(pair) and pair[0] == real_mt
+            # Si MT/Fin annoncé absent mais scores annoncés présents, dériver les issues.
+            if not pair and ps_mt:
+                mt_ok = label(ps_mt) == real_mt
+                if ps_fin:
+                    pair = (label(ps_mt), label(ps_fin))
+            if not halves_pair and ps_mt and ps_fin:
+                halves_pair = (label(ps_mt), label((ps_fin[0] - ps_mt[0], ps_fin[1] - ps_mt[1])))
+            mt_exact += mt_e
+            mt_label_ok += mt_ok
+            mtfin_ok += mt_ok and fin_ok
+            halves_ok += bool(halves_pair) and halves_pair == real_halves
+            reflex_mt00 += ht == (0, 0)
+            goals_ht_real += ht[0] + ht[1]
+            if ps_mt:
+                goals_ht_pred += ps_mt[0] + ps_mt[1]
         if ps_fin:
             total_goals_pred += ps_fin[0] + ps_fin[1]
             err = abs(ps_fin[0] - ft[0]) + abs(ps_fin[1] - ft[1])
             abs_error_fin.append(err)
             one_goal_miss += err == 1
         total_goals_real += ft[0] + ft[1]
+        reflex_11 += ft == (1, 1)
+        reflex_home += ft[0] > ft[1]
         verdict = res.get("event_verdict")
         note_b = pred.get("note_b") if pred.get("note_b") is not None else res.get("note_b")
         if verdict:
@@ -183,13 +208,19 @@ def main() -> int:
             if verdict in ("Réussite", "Échec", "Partiel"):
                 br = base_rate(res.get("event", ""), data.get("home", ""), data.get("away", ""))
                 by_palier.setdefault(palier(note_b), []).append((verdict == "Réussite", br))
+                if verdict in ("Réussite", "Échec") and note_b is not None:
+                    calib.append({"campagne": args.label, "match": stem, "evenement": res.get("event", ""),
+                                  "type": carnet_calibration.type_evenement(res.get("event", "")),
+                                  "note_b": float(note_b), "note_a": pred.get("note_a"), "frequence": br,
+                                  "reussite": int(verdict == "Réussite"),
+                                  "vu_dans_fiche": res.get("vu_dans_fiche")})
         for c in res.get("causes", []) or []:
             cause_counter[str(c)] += 1
         for p in res.get("pistes_trompeuses", []) or []:
             piste_counter[str(p)] += 1
         rows.append((short, f"{data.get('home')} - {data.get('away')}", pred.get("prediction"),
                      verdict or "-", f"{ps_mt[0]}-{ps_mt[1]}" if ps_mt else "?",
-                     f"{ht[0]}-{ht[1]}", f"{ps_fin[0]}-{ps_fin[1]}" if ps_fin else "?",
+                     f"{ht[0]}-{ht[1]}" if ht is not None else "?", f"{ps_fin[0]}-{ps_fin[1]}" if ps_fin else "?",
                      f"{ft[0]}-{ft[1]}", note_b))
 
     lines = [f"# Agrégat automatique — {args.label}", ""]
@@ -199,13 +230,20 @@ def main() -> int:
         "",
         f"- Matchs joués confrontés : `{n}` · non joués/reportés : `{postponed}`",
         f"- Score final exact : `{fin_exact}/{n}` ({pct(fin_exact, n)})",
-        f"- Score à la mi-temps exact : `{mt_exact}/{n}` ({pct(mt_exact, n)})",
+        f"- Score à la mi-temps exact : `{mt_exact}/{n_ht}` ({pct(mt_exact, n_ht)})",
         f"- Issue finale juste : `{fin_label_ok}/{n}` ({pct(fin_label_ok, n)})",
-        f"- Issue à la pause juste : `{mt_label_ok}/{n}` ({pct(mt_label_ok, n)})",
-        f"- `MT / Fin` juste : `{mtfin_ok}/{n}` ({pct(mtfin_ok, n)})",
-        f"- `1re MT / 2e MT` juste : `{halves_ok}/{n}` ({pct(halves_ok, n)})",
+        f"- Issue à la pause juste : `{mt_label_ok}/{n_ht}` ({pct(mt_label_ok, n_ht)})",
+        f"- `MT / Fin` juste : `{mtfin_ok}/{n_ht}` ({pct(mtfin_ok, n_ht)})",
+        f"- `1re MT / 2e MT` juste : `{halves_ok}/{n_ht}` ({pct(halves_ok, n_ht)})",
         f"- Buts annoncés au total : `{total_goals_pred}` contre `{total_goals_real}` réels",
         f"- Écart final d'un seul but : `{one_goal_miss}/{n}` matchs",
+        f"- Buts annoncés avant la pause : `{goals_ht_pred}` contre `{goals_ht_real}` réels (sur `{n_ht}` matchs avec score MT)",
+        "",
+        "### Comparaison aux réflexes sans analyse (methode/05, `15/12/2026`)",
+        "",
+        f"- Score de pause exact : nous `{pct(mt_exact, n_ht)}` · « toujours `0 - 0` » `{pct(reflex_mt00, n_ht)}`",
+        f"- Score final exact : nous `{pct(fin_exact, n)}` · « toujours `1 - 1` » `{pct(reflex_11, n)}`",
+        f"- Issue finale : nous `{pct(fin_label_ok, n)}` · « toujours domicile » `{pct(reflex_home, n)}`",
     ]
     if abs_error_fin:
         lines.append(f"- Erreur moyenne sur le score final (somme des écarts par équipe) : `{(sum(abs_error_fin)/len(abs_error_fin)):.2f}` (somme des écarts `{sum(abs_error_fin)}` sur `{len(abs_error_fin)}` matchs)")
@@ -238,6 +276,17 @@ def main() -> int:
             fails = sum(1 for s in members if resumes[s].get("event_verdict") == "Échec")
             lines.append(f"- `Piste {piste}` : `{count}` matchs · événements `{ok}` réussites / `{fails}` échecs")
         lines.append("")
+    if calib:
+        lines += ["## Bilan de calibration de la campagne (repères fixes, methode/05 §1)", ""]
+        lines += carnet_calibration.section_calibration(calib, "Cette campagne")
+        vus = [c for c in calib if not c["reussite"]
+                and str(c.get("vu_dans_fiche") or "").strip().lower().startswith("oui")]
+        if any(c.get("vu_dans_fiche") is not None for c in calib):
+            lines += [f"- Échecs dont la cause était déjà écrite dans la fiche (Cause n°21) : `{len(vus)}`", ""]
+        if not args.sans_carnet:
+            cumul = carnet_calibration.ajouter(calib)
+            lines += [f"Versé au [carnet de calibration](../../outils_reverse/carnet_calibration.md) "
+                      f"(`{len(cumul)}` prédictions au total).", ""]
     lines += ["## Tableau des matchs", "",
               "| Match | Prédiction | Verdict | MT prédit | MT réel | Fin prédite | Fin réelle | Note B |",
               "|---|---|---|---|---|---|---|---:|"]

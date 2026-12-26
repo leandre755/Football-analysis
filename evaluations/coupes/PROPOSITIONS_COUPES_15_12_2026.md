@@ -1,6 +1,6 @@
 # Fiabiliser l'analyse des matchs de coupe à élimination directe — propositions
 
-*Document de propositions rédigé le 15/12/2026 et accepté en entier par le mainteneur le même jour (« je te laisse tout gérer »). Les règles `R1`–`R6` sont intégrées dans `methode/03`, les pistes `28a`/`28b`/`28c` et `37`–`41` dans `methode/04`, le tableau des règlements dans `methode/09` §1.D. Ce fichier garde le raisonnement complet ; en cas d'écart, les fichiers de `methode/` font foi.*
+*Document de propositions rédigé le 15/12/2026 et accepté en entier par le mainteneur le même jour (« je te laisse tout gérer »). Les règles `R1`–`R6` sont intégrées dans `methode/03`, les pistes `28a`/`28b`/`28c` et `40`–`44` dans `methode/04`, le tableau des règlements dans `methode/09` §1.D. Les pistes, numérotées `37` à `41` dans la première version, sont devenues `40` à `44` le `26/12/2026`, car `main` avait déjà des `Pistes 37` à `39`. Ce fichier garde le raisonnement complet ; en cas d'écart, les fichiers de `methode/` font foi.*
 
 *Périmètre : matchs secs de coupe nationale, séries aller-retour (coupes nationales, coupes d'Europe, play-offs de championnat comme la Liguilla mexicaine) et phases de ligue des coupes d'Europe. La précision des notes en général est traitée dans un autre fil : ce document ne touche pas au calcul de la note, sauf pour dire comment une coupe pourrait un jour sortir du statut « hors coupon ».*
 
@@ -17,7 +17,7 @@
 3. **Ce que je propose** :
    - `6` règles de fiche, la principale étant un **bloc « Règlement et besoins »** obligatoire en en-tête ;
    - le **découpage de la `Piste 28`** en trois pistes (aller, retour, finale) ;
-   - **`5` nouvelles pistes** (`37` à `41`) : fin de match selon le règlement, prolongation, rotation de coupe prévue par l'historique de l'entraîneur, enjeu de classement des dernières journées de phase de ligue, croisement aller → retour.
+   - **`5` nouvelles pistes** (`40` à `44`) : fin de match selon le règlement, prolongation, rotation de coupe prévue par l'historique de l'entraîneur, enjeu de classement des dernières journées de phase de ligue, croisement aller → retour.
 4. **Premier banc d'essai possible** : la dernière journée de phase de ligue de Ligue Conférence, jeudi `17/12/2026`, pour la piste sur l'enjeu de classement. Puis les coupes nationales de janvier et les doubles confrontations de février.
 
 ---
@@ -104,7 +104,7 @@ La règle dit « hors coupon jusqu'à promotion », mais sans dire ce qui prouve
 
 1. **Ce qui arrive à égalité règle la fin de match.**
    - Avec des **tirs au but directs à la `90e`** (Coupe de la Ligue anglaise jusqu'aux quarts, Coppa Italia jusqu'aux quarts), l'outsider a une porte de sortie à `90` minutes. À `0 - 0` vers la `70e`, il a intérêt à fermer encore plus, et le favori n'a que `20` minutes pour forcer : siège, corners, tirs de loin.
-   - Avec une **prolongation de `30` minutes**, le favori sait qu'il a du temps et un banc plus profond. Il prend moins de risques à la `80e`, et le but décisif glisse souvent dans la prolongation, quand les jambes de l'outsider lâchent. Exemple de glissement après la `90e` : la `112e` de Barnet, dont la cause est surtout le défaut de finition d'un siège (voir `Piste 37`) ; à Crewe (`101e`), c'est au contraire l'outsider qui gagne la prolongation contre Plymouth à dix (`Piste 38`).
+   - Avec une **prolongation de `30` minutes**, le favori sait qu'il a du temps et un banc plus profond. Il prend moins de risques à la `80e`, et le but décisif glisse souvent dans la prolongation, quand les jambes de l'outsider lâchent. Exemple de glissement après la `90e` : la `112e` de Barnet, dont la cause est surtout le défaut de finition d'un siège (voir `Piste 40`) ; à Crewe (`101e`), c'est au contraire l'outsider qui gagne la prolongation contre Plymouth à dix (`Piste 41`).
    - *Ce qui l'éteint* : un but tôt dans le match.
 2. **L'écart de division et le terrain imposé.** En Copa del Rey et en DFB-Pokal, l'équipe de division inférieure reçoit. Cela veut dire petit stade plein, pelouse parfois moins bonne et voyage pour le favori. Cela s'ajoute à la `Piste 26` mais n'est pas la même chose : le terrain est un réducteur que le tirage impose, pas un mérite de l'équipe qui reçoit.
 3. **La rotation se décide sur le calendrier et sur l'enjeu du championnat, pas sur le prestige de la coupe.** Un entraîneur qui joue sa place en championnat dans `72` heures fait tourner. Un club sans objectif en championnat aligne ses titulaires. La meilleure prévision reste ce qu'il a fait aux tours précédents, dans une situation semblable.
@@ -220,7 +220,7 @@ La `Piste 28` mélange trois situations qui n'ont pas la même mécanique. Je pr
 - **`28b` — Match retour : le cumul comme point de départ.** Reprend le point 2 de l'ancienne `28` et ajoute le **critère d'égalité** (R1), les **états de qualification** (R3), et les deux branches du retour avec gros écart (§2.2 point 8). *Cas de départ* : `Cruz Azul 2 - 0 Toluca` (relu avec le bon règlement), Midtjylland–Copenhague retour (date à vérifier), `Aston Villa 3 - 2 PSG` (référence). *Annonce vérifiable* : l'équipe qui doit marquer a plus de tirs et de corners en `1re` mi-temps que sa moyenne ; si elle encaisse en premier, l'écart final dépasse l'écart prévu.
 - **`28c` — Finale sur terrain neutre ou « faux neutre ».** Le point 3 de l'ancienne `28`, sans changement.
 
-### Piste 37 — Fin de match sec selon le règlement : tirs au but directs contre prolongation
+### Piste 43 — Fin de match sec selon le règlement : tirs au but directs contre prolongation
 
 - **Constat de départ** : la `Piste 27` décrit la fin de match sec sans distinguer ce qui arrive à égalité. Or la Coupe de la Ligue anglaise et la Coppa Italia (jusqu'aux quarts) vont aux tirs au but dès la `90e`, alors que la FA Cup, la Copa del Rey et les retours européens passent par `30` minutes de prolongation.
 - **Mécanisme** :
@@ -231,7 +231,7 @@ La `Piste 28` mélange trois situations qui n'ont pas la même mécanique. Je pr
 - **Frontières** : un but avant la `60e` éteint la piste. Elle ne vaut qu'entre deux équipes dont l'une est nettement plus forte.
 - **Suite à donner** : compter sur tous les matchs secs du registre, avec le minutage des buts et des corners.
 
-### Piste 38 — La prolongation : banc, fraîcheur et peur de perdre
+### Piste 44 — La prolongation : banc, fraîcheur et peur de perdre
 
 - **Constat de départ** : nos coupes reversées ont plusieurs décisions après la `90e` (Barnet à la `112e`, Crewe à la `101e`, Leverkusen–Leipzig `3 - 3` puis `4 - 5`). Aucune piste ne dit qui gagne la prolongation.
 - **Mécanisme** : en prolongation, ce qui compte est la qualité des derniers entrants, l'état physique (repos des `10` derniers jours, minutes jouées par les titulaires) et le gardien. L'équipe de division inférieure, souvent semi-professionnelle, perd en vitesse de course.
@@ -239,7 +239,7 @@ La `Piste 28` mélange trois situations qui n'ont pas la même mécanique. Je pr
 - **Annonce vérifiable** : dans le bloc « Si égalité à la `90e` » (R2), qui marque le premier en prolongation, ou qui passe aux tirs au but.
 - **Frontières** : la piste ne joue que si le match va en prolongation : elle ne doit jamais changer l'annonce à la `90e`.
 
-### Piste 39 — Rotation de coupe prévue par l'historique de l'entraîneur
+### Piste 42 — Rotation de coupe prévue par l'historique de l'entraîneur
 
 - **Constat de départ** : Luton et Plymouth ont fait tourner alors que les fiches attendaient leur onze habituel ; Como a fait tourner comme dans la version d'alerte de sa fiche, mais la prédiction n'a pas été refaite (§1.2, Manque 3).
 - **Mécanisme** : un entraîneur répète ses choix. Il garde le même gardien de coupe, fait tourner le même nombre de joueurs avant un match de championnat important, et ménage les mêmes cadres. Le calendrier (match d'après dans moins de `96` heures, enjeu du championnat) dit quand il le fera.
@@ -248,7 +248,7 @@ La `Piste 28` mélange trois situations qui n'ont pas la même mécanique. Je pr
 - **Frontières** : un nouvel entraîneur n'a pas d'historique (`Piste 7`) : la fiche le dit et présente les deux versions à égalité.
 - **Suite à donner** : à consigner dans `acteurs/entraineurs/` (gardien de coupe, nombre de changements, contexte), pour que la prévision s'améliore à chaque tour.
 
-### Piste 40 — Enjeu de classement aux deux dernières journées de phase de ligue européenne
+### Piste 43 — Enjeu de classement aux deux dernières journées de phase de ligue européenne
 
 - **Constat de départ** : la Ligue Conférence finit sa phase de ligue le `17/12/2026`. Les autres coupes d'Europe finissent la leur en janvier. Aucune fiche européenne du `10/12` n'a mesuré l'enjeu comptable.
 - **Mécanisme** : les quatre situations du §2.3 point 11. Ce qui produit l'effet sur le terrain, c'est la composition (rotation des équipes déjà fixées) et la prise de risque en `2e` période selon le classement en direct.
@@ -260,7 +260,7 @@ La `Piste 28` mélange trois situations qui n'ont pas la même mécanique. Je pr
 - **Frontières** : une équipe sans banc (`Piste 6`, modération) ne peut pas faire tourner ; un club pour qui l'Europe est l'objectif de la saison joue même déjà qualifié.
 - **Suite à donner** : la journée du `17/12` donne d'un coup jusqu'à `18` matchs à observer ; les dernières journées de Ligue des Champions et de Ligue Europa en janvier en donnent d'autres.
 
-### Piste 41 — Lire l'aller pour prévoir le retour (causes, pas score)
+### Piste 44 — Lire l'aller pour prévoir le retour (causes, pas score)
 
 - **Constat de départ** : nos fiches de retour reprennent le score de l'aller sans dire comment il est né.
 - **Mécanisme** : un écart à l'aller né de coups de pied arrêtés, d'un carton rouge ou d'un gardien en surrégime (`Ligne 5`) ne se reproduit pas forcément ; un écart né d'une vraie domination de jeu (grosses occasions, territoire) a plus de chances de se répéter. Les blessures, les suspensions et l'adaptation tactique entre les deux manches changent les forces.
@@ -272,13 +272,13 @@ La `Piste 28` mélange trois situations qui n'ont pas la même mécanique. Je pr
 ## 5. Ce que la fiche de coupe doit contenir en plus de la fiche normale
 
 1. **En-tête** : le bloc « Règlement et besoins » (R1), sourcé et daté.
-2. **Section `0`** : le tableau d'historique de coupe des deux entraîneurs et les deux compositions possibles (R4, `Piste 39`).
+2. **Section `0`** : le tableau d'historique de coupe des deux entraîneurs et les deux compositions possibles (R4, `Piste 42`).
 3. **Section `1` (`Lignes 1` à `7`)** :
    - `Ligne 1` : dire si le terrain vient d'un mérite ou du tirage (la division inférieure qui reçoit) ;
    - `Ligne 3` : rappeler que la coupe a son propre échantillon ;
    - `Ligne 4` : pondérer plus fort en phase de ligue.
-4. **Section `2` (pistes)** : `26`, `27`, `28a/b/c` selon le format, et `37` à `41` quand elles s'appliquent.
-5. **Pour un retour** : un paragraphe « Ce que l'aller nous apprend » (`Piste 41`).
+4. **Section `2` (pistes)** : `26`, `27`, `28a/b/c` selon le format, et `40` à `44` quand elles s'appliquent.
+5. **Pour un retour** : un paragraphe « Ce que l'aller nous apprend » (`Piste 44`).
 6. **Section `5` (Synthèse)** : le scénario par états de qualification (R3), puis le bloc « Si égalité à la `90e` » (R2).
 7. **En bref (TL;DR)** : la mention « annonces sur la `90e` plus les arrêts de jeu » et, pour un club aveugle, « observation restreinte » (R5).
 8. **Reverse** : les deux lignes « règlement et besoins » et « composition » (R6).
@@ -308,16 +308,16 @@ Le calcul de la note lui-même reste dans l'autre fil.
 
 | Quand | Matchs | Ce qu'on teste |
 |---|---|---|
-| Tout de suite, sans analyse préalable | Les `7` coupes du mardi `15/12` (`5` Copa del Rey, `1` Coppa Italia, `1` Coupe de la Ligue anglaise) | Seulement R1 et `Piste 39` en **test à l'aveugle partiel** : écrire le règlement et la composition prévue à partir des données d'avant-match du pack, puis comparer. On ne juge pas de prédiction de score, puisqu'aucune n'a été faite avant le match. |
-| Jeudi `17/12` | Dernière journée de Ligue Conférence | `Piste 40` (enjeu de classement), R1 point 7 |
-| Janvier 2027 | Coupes nationales (Copa del Rey, Coppa Italia, FA Cup), demies aller-retour de la Coupe de la Ligue anglaise, dernières journées de Ligue des Champions et Ligue Europa | R1 à R6, `Pistes 37` à `41`, `28a/b` |
+| Tout de suite, sans analyse préalable | Les `7` coupes du mardi `15/12` (`5` Copa del Rey, `1` Coppa Italia, `1` Coupe de la Ligue anglaise) | Seulement R1 et `Piste 42` en **test à l'aveugle partiel** : écrire le règlement et la composition prévue à partir des données d'avant-match du pack, puis comparer. On ne juge pas de prédiction de score, puisqu'aucune n'a été faite avant le match. |
+| Jeudi `17/12` | Dernière journée de Ligue Conférence | `Piste 43` (enjeu de classement), R1 point 7 |
+| Janvier 2027 | Coupes nationales (Copa del Rey, Coppa Italia, FA Cup), demies aller-retour de la Coupe de la Ligue anglaise, dernières journées de Ligue des Champions et Ligue Europa | R1 à R6, `Pistes 40` à `44`, `28a/b` |
 | Février 2027 | Barrages européens en aller-retour | `28a`, `28b`, `41` sur des paires complètes |
 
 ---
 
 ## 7. Ce que j'intégrerais au dépôt si tu dis oui
 
-- `methode/04` : découpage de la `Piste 28` en `28a/b/c`, ajout des `Pistes 37` à `41`.
+- `methode/04` : découpage de la `Piste 28` en `28a/b/c`, ajout des `Pistes 40` à `44`.
 - `methode/03` : règles R1 à R6 dans la structure canonique et le TL;DR (synchronisation obligatoire dans le même tour, selon ta règle).
 - `methode/09` §1.D : renvoi vers R1 et tableau des règlements, avec une ligne pour les play-offs de championnat (Liguilla).
 - `methode/05` : les deux lignes de reverse de R6 et la règle de la `90e`.
