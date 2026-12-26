@@ -1,0 +1,113 @@
+# 05 — Crystal Palace vs Manchester United (Premier League, 15e journée)
+
+> **Branche A — analyse pure, zéro cote.** Méthode : dépôt `leandre755/Football-analysis`, `main`, commit `69b4617` du `12/12/2026 22:46` UTC. Leçons de la reverse du `12/12` appliquées (lecture d'ensemble d'abord, absences datées). **Statut** : fiche écrite le `13/12` vers `06:10` UTC, **avant les compositions officielles** (attendues vers `18:00` UTC). Compositions \= probables. **Corrigée à `07:45` UTC** (tour 2\) : défaites `0 - 4` de United neutralisées ; Lammens n'est en difficulté qu'avec ces deux matchs ; note revue de `7,0` à `6,5`, prédiction inchangée. **Reprise au tour 3 (`13/12`, vers `14:00` UTC)** : nouvelles d'équipe du `10` au `13/12` relues ; chaque chiffre passé au filtre de la règle du mainteneur du `13/12` (moteurs, adversaires, présence ce soir ; un chiffre produit sous l'entraîneur précédent n'a pas sa cause présente ce soir) ; scores `1 - 1` / `2 - 2` → `1 - 0` / `1 - 1`, variante `2 - 3` retirée, note `6,5` → `6,0`, prédiction (les deux équipes marquent) maintenue. Compositions toujours **probables**.
+
+## En-tête
+
+- **Coup d'envoi** : dimanche `13/12/2026`, `19:00` UTC (= Londres et Abidjan), Selhurst Park (`25 486` places). Horaire vérifié sur footballwebpages et le pack.  
+- **Éligibilité** : `Premier League` ; Palace `14` matchs dont `6` à domicile, United `14` dont `7` à l'extérieur → **éligible**.  
+- **Météo** (pack) : `10,8` °C, sec, vent `9` km/h. **Arbitre** : non trouvé.  
+- **Données** : pack `Dimanche_2026-12-13_Lot7_v2` (`#70`, collecte du `07/12`) ; presse du `8` au `12/12` (cpfc.co.uk, beloud, britbrief, readmanutd, fantasyfootballscout, squawka) ; tour 3 : 3addedminutes (`10/12`), centredevils (`10/12`), readmanutd (`11/12`), ysscores (conférence de Pochettino, `11/12`), beloud reprenant la BBC (conférence de Frank, `12/12`), thefalse9, Sports Mole et RotoWire (`12/12`), FotMob (compositions probables, lu le `13/12`). Fiches du pack : [`fiches_pack/05_*`](http://fiches_pack/).  
+- **Deux entraîneurs récents** : Thomas Frank à Palace (premier match le `21/11` à Coventry), Mauricio Pochettino à United (nommé le `13/11`, premier match le `22/11` à Liverpool selon le pack). Chaque entraîneur compte `4` matchs de championnat dans le pack. Les chiffres produits avant leur arrivée n'ont pas leur cause présente ce soir : ils sont retirés ou gardés à poids nul (règle du `13/12`, Piste 7).
+
+## 0\. Lecture d'entraîneur
+
+- **Calendrier** : Palace a fait `2 - 2` à Jagiellonia jeudi `10/12` (Ligue Europa, nord de la Pologne, sous la neige) : environ `72` h de repos avec le voyage. United a fait `1 - 1` contre Leipzig mardi `08/12` : `5` jours.  
+- **Palace (Thomas Frank)** : jeudi, Frank a reposé Mateta, Wharton, Kamada, Richards et Mingueza (entrés entre la `58e` et la `76e`). `Pino` revient de suspension (BBC via beloud, `12/12`). `Strand Larsen`, buteur jeudi, a pris un coup à la cheville et est sorti à la `58e` (centredevils) : **incertain** (Sports Mole, RotoWire, FotMob). `Chilwell`, malade, n'a pas fait le voyage en Pologne : **incertain** (thefalse9, Sports Mole, FotMob). `Mitchell` (genou) : incertain selon FotMob et thefalse9, absent selon Sports Mole. `Sarr` (aine) : incertain, peu probable comme titulaire (thefalse9). `Riad` (genou) : absent. `Guessand` : noté absent au tour 1, mais il ne figure sur aucune des listes du `12–13/12` : statut inconnu. Le pack listait `Tomiyasu` absent, mais il a joué `58` minutes jeudi : **absence périmée, non comptée** (cause n°22).  
+- **United (Pochettino)** : absents `Yoro` (ischio-jambiers, blessé tôt contre Coventry le `05/12`), `Lisandro Martínez` (« hors des calculs » selon Pochettino le `11/12` ; il a manqué Coventry et Leipzig : son absence est **aussi récente que celle de Yoro**, et non ancienne comme l'écrivait la fiche), `Šeško`, `Baleba`, `Ugarte` (anciens). `Rashford` (hanche) : évalué samedi, au mieux sur le banc (readmanutd). `Mainoo` (malade) : incertain. `Maguire` et `Tielemans` ont purgé leur suspension et sont disponibles (3addedminutes) ; Maguire est titulaire dans les onze probables de Sports Mole et RotoWire, remplaçant dans ceux de FotMob et thefalse9 (Pochettino a salué la paire de Ligt–Heaven contre Leipzig).  
+- **Compositions probables** (les officielles sortent vers `18:00` UTC, après cette fiche) :  
+  - Palace (`3-4-2-1`) : Henderson ; Richards, Disasi, Canvot ; Mingueza (ou Khalaili), Wharton, Kamada, Chilwell (s'il est remis ; sinon Ahanor) ; Pino, Osorio (ou McNeil) ; Mateta.  
+  - United (`4-2-3-1`) : Lammens ; Dalot, de Ligt, Heaven (ou Maguire), Shaw ; Andrey Santos, Tielemans ; Mbeumo, Fernandes, Mount ; Cunha. Écarts avec le tour 2 : Dalot à droite (dans les `4` onze probables lus, Mazraoui dans aucun), Mount à gauche et Cunha en pointe (Zirkzee en alternative).  
+- **Sûr / probable / inconnu** : sûr : Yoro et Martínez absents, Pino et Tielemans disponibles. Probable : Mateta titulaire, Rashford au mieux remplaçant. Inconnu : Strand Larsen, Chilwell, Maguire titulaire ou non, Mainoo. Autre composition qui change le scénario : Strand Larsen apte et associé à Mateta en `3-4-1-2` (onze de thefalse9) : deux attaquants contre la charnière recomposée de United.
+
+## 1\. Check-list Active
+
+### Ligne 1 — Domicile contre extérieur
+
+- **État du signal** : `Signal faible` (les séries du terrain sont presque toutes d'avant les deux entraîneurs).  
+- **Preuve** : Palace à domicile : `6` réceptions (City, Ipswich, Forest, Newcastle, Liverpool, Hull), dont `5` sous l'entraîneur précédent : **retirées** (configuration et entraîneur absents ce soir). Sous Frank, une seule réception : Hull (9e) `2 - 3`, `1,14` but attendu créé et `1,28` concédé, Palace mené `0 - 1` à la pause ; le pack ne dit pas comment les buts sont venus : un match, poids nul. United à l'extérieur : `7` déplacements, dont `5` avant Pochettino : **retirés**. Sous Pochettino : Liverpool (5e) `0 - 4`, joué à `10` dès la `8e` minute (Yoro expulsé, pack) : hors norme, écarté ; Newcastle (12e) `1 - 2`, `1,40` créé, `1,97` concédé.  
+- **Cause** : ce qui porte le match ce soir n'est pas une série de terrain mais deux défenses sous leur nouvel entraîneur (Lignes 2, 5 et 6). *Création* de Palace sous Frank : `1,17` but attendu par match (Coventry 14e `1,73`, Hull 9e `1,14`, Chelsea 7e `1,18`, Villa 11e `0,62`), en `3-4-2-1`, contre des adversaires tous mieux classés que United ; le « `1,38` avant Frank » du tour 2 est retiré (hors pack, d'avant Frank). *Conversion* : `8` buts pour `4,67` attendus ; à Coventry, Strand Larsen (`0,86` attendu, `1` but) et Pino (`0,50`, `1` but) ; à Villa, `3` buts avant la pause pour `0,62` attendu sur tout le match, sans que le pack dise comment : écrit, **poids nul**. Ce surplus de conversion n'est donc pas prolongé.
+
+### Ligne 2 — Forme sur 6 matchs
+
+- **État du signal** : `Signal modéré`.  
+- **Preuve** : Palace sous Frank, championnat (scores donnés Palace d'abord) : à Coventry (14e) `2 - 3`, contre Hull (9e) `2 - 3`, à Chelsea (7e) `1 - 2`, à Villa (11e) `3 - 3` (Palace menait `3 - 0` à la pause) ; Ligue Europa : Jagiellonia `2 - 2`. *Moteur côté buts encaissés* : le `3-4-2-1` de Frank laisse `1,28` à `2,06` buts attendus par match (`7,13` en `4`), contre des adversaires classés de la 7e à la 14e ; Frank, son système, Henderson et la charnière Richards–Disasi–Canvot sont là ce soir, face à une attaque de United moins bien classée (19e). *Côté buts marqués* : voir Ligne 1 (Villa à poids nul). La série « les deux équipes ont marqué dans les `4` » est un résultat : elle ne compte que par ces moteurs, pas par sa longueur. United sous Pochettino, championnat (United d'abord) : à Liverpool (5e) `0 - 4` à `10` contre `11` dès la `8e` (écarté), contre Brentford (6e) `0 - 4` avec `2,39` buts attendus créés et `2,43` concédés (muet malgré la création ; le pack ne dit pas pourquoi), à Newcastle (12e) `1 - 2`, contre Coventry (14e) `3 - 1` ; Ligue des champions : Leipzig `1 - 1` (`28` tirs adverses selon la presse). *Création* : à `11` contre `11`, United a créé `1,40` à `2,39` buts attendus par match contre des 6e à 14e, avec Fernandes, Mbeumo et Cunha, tous là ce soir. *Conversion* : `4` buts sur `6,00` attendus dans ces `3` matchs, sans Šeško (absent ce soir aussi) : en dessous de la création.
+
+### Ligne 3 — Cloisonnement
+
+- **État du signal** : `Cloison vérifiée` (coupes d'Europe : fatigue et forme sous le nouvel entraîneur seulement).
+
+### Ligne 4 — Poids des adversaires
+
+- **État du signal** : `Signal modéré`.  
+- **Preuve** : Palace 20e (`8` points), United 19e (`11`) : match de relégation. Le match de référence du tour 2, Palace – Ipswich `2 - 3`, est **retiré** : joué sous l'entraîneur précédent de Palace et absent du pack. Aucun des deux nouveaux entraîneurs n'a encore affronté un adversaire du bas du classement : les adversaires de Palace sous Frank étaient 7e à 14e, ceux de United sous Pochettino 5e à 14e. Le plus proche du profil du jour, pour les deux, est Coventry (14e) : Palace y a perdu `2 - 3` (créé `1,73`, concédé `2,06`), United l'a battu `3 - 1` à domicile (créé `2,21`, concédé `1,18`, Yoro sorti tôt). Ce soir, chaque attaque affronte une défense plus faible que celles de ses matchs récents, et chaque défense une attaque plus faible : le poids des adversaires ne tranche pas à lui seul.
+
+### Ligne 5 — Gardiens et scores trompeurs
+
+- **État du signal** : `Signal modéré`.  
+- **Preuve** : *Création* : Palace sous Frank `0,62` à `1,73` buts attendus par match (adversaires 7e à 14e) ; United sous Pochettino, à `11` contre `11`, `1,40` à `2,39` créés et `1,18` à `2,43` concédés (adversaires 6e à 14e). Les chiffres « `0,61` contre Ipswich » et « `2,60` contre Liverpool » sont **retirés** (d'avant Frank).  
+- *Conversion* : `Henderson`, sur ses `4` matchs sous Frank, est à `-0,49` but par rapport à la qualité des tirs cadrés (Coventry `-0,20`, Hull `-0,12`, Chelsea `+0,89`, Villa `-1,06`) ; le `-1,32` du tour 2 comptait Liverpool (`-0,83`, avant Frank) : **retiré**. Henderson est donc proche de la normale, en déficit surtout à Villa : pas de cause de buts contre lui. `Lammens`, sous Pochettino hors les deux `0 - 4`, est à `+1,16` (Newcastle 12e `+0,34`, Coventry 14e `+0,82`) : il a arrêté plus que la qualité des tirs ; il est là ce soir, ce qui freine la conversion de Palace. Le « `-0,21` » du tour 2 comptait Villa (avant Pochettino) : remplacé. Les séries de cages inviolées sur la saison (« `0` en `14` » pour United, « `1` en `14` » pour Palace) sont **retirées** : faites surtout sous les entraîneurs précédents. Sous les nouveaux, aucune des deux n'a gardé sa cage inviolée en championnat (`4` matchs chacune), produit par les buts attendus concédés ci-dessus ; côté United, ce moteur est plutôt renforcé ce soir par l'absence des deux centraux titulaires (Ligne 6).
+
+### Ligne 6 — Feuille de match
+
+- **État du signal** : `Signal modéré`.  
+- **Preuve** : `Impact_Absences` (pack) lu des deux côtés. Absences nouvelles qui comptent : **Yoro** (titulaire dans les deux matchs du pack où il figure, expulsé à la `8e` à Liverpool) et **Martínez** (titulaire à Liverpool, contre Brentford et à Newcastle sous Pochettino ; absent depuis le `05/12`). United joue donc sans ses deux défenseurs centraux titulaires, avec de Ligt et Heaven (paire de Leipzig, `28` tirs concédés selon la presse) ou Maguire. Ligne `Maguire` du pack (avec lui `1,33` point et `2,16` buts attendus concédés en `3` matchs ; sans lui `0,00` et `3,16` en `2`) : **retirée comme cause** : le « avec » compte Villa (avant Pochettino), le « sans » est dominé par Liverpool joué à `10` dès la `8e`. Ligne `Martínez` (avec lui `2,92` concédés, sans lui `2,03`) : **retirée** pour la même raison (le « sans » compte Villa, avant Pochettino) ; son absence, elle, est récente et compte. Ligne `Strand Larsen` (avec lui `1,56` but attendu créé par match, sans lui `0,90`) : le « sans » est fait de Chelsea et Villa à l'extérieur, le « avec » compte Liverpool avant Frank : la différence mêle joueur, terrain et entraîneur, **poids nul**. Côté Palace, Mateta, Wharton, Kamada, Richards et Mingueza n'ont joué qu'entre `14` et `32` minutes jeudi : frais ; la fatigue touche ceux qui ont démarré en Pologne (Tomiyasu, Strand Larsen).
+
+### Ligne 7 — Corners
+
+- **État du signal** : `Neutre` (boussole corners `5,28` contre `5,87`, calculée surtout sur des matchs d'avant les deux entraîneurs : repère sans poids), non retenu.
+
+## 2\. Pistes à l'essai appliquées
+
+- **Piste 7 (nouvel entraîneur)** : Frank et Pochettino ont chacun `4` matchs de championnat et `1` match européen : tous les chiffres d'avant leur arrivée sont retirés ou mis à poids nul (règle du `13/12`). Ce qui reste : Palace concède `1,28` à `2,06` buts attendus par match dans le `3-4-2-1` de Frank (adversaires 7e à 14e) ; United, à `11` contre `11`, crée `1,40` à `2,39` et concède `1,18` à `2,43` (adversaires 6e à 14e). Annonce : les deux équipes se créent des situations ; la conversion se juge à part (Ligne 5, Verrou 1).  
+- **Piste 5 (fatigue)** : Palace à `72` h d'un match dans la neige ; Mateta, Wharton, Kamada, Richards et Mingueza ont peu joué jeudi, Tomiyasu et Strand Larsen ont démarré. Que Palace ait encaissé après la pause dans ses `4` matchs sous Frank (`8` de ses `11` buts encaissés) est un résultat dont le pack ne donne pas le comment (à Villa, Palace menait `3 - 0` : effet du score possible, non prouvé) : écrit, **poids nul**. Annonce : sans effet prévu sur le score ; à vérifier sur le terrain : baisse d'intensité des joueurs qui ont démarré jeudi.  
+- **Piste 1 (défense recomposée)** : United sans Yoro ni Martínez, ses deux centraux titulaires sous Pochettino, absents tous les deux depuis le `05/12` (le tour 2 classait Martínez parmi les absences anciennes : corrigé). La nouvelle charnière (de Ligt avec Heaven ou Maguire) n'a joué qu'un match complet depuis, contre Leipzig. Annonce : Palace se crée au moins `2` vraies occasions (création seule : ce n'est pas une prédiction de but).  
+- **Piste 29 (entame)** : les étiquettes du pack (Palace `Fragile d'entame (cède tôt)`, United `Équilibré`) sont calculées sur la saison, surtout avant les deux entraîneurs : **poids nul** ; le « Palace mené à la pause dans `4` réceptions sur `6` » est **retiré** (`5` de ces réceptions sont d'avant Frank). Sous Frank, Palace a marqué avant la pause à Coventry (`2`) et à Villa (`3`, comment absent du pack) et encaissé avant la pause à Coventry et contre Hull ; sous Pochettino, à `11` contre `11`, United a encaissé avant la pause contre Brentford (`0 - 2`) et à Newcastle (`0 - 1`), et marqué avant la pause seulement contre Coventry (`3 - 0`, à domicile, contre le 14e). Régime retenu : brèche à froid côté United (charnière recomposée face à Mateta, frais, et Pino) ; pas de verrou frais (aucune des deux ne ferme ses `30` premières minutes) : `1 - 0` à la pause, lisibilité faible.  
+- Autres pistes : sans effet prévu.
+
+## 3\. Audit des 5 derniers matchs, dynamiques et tactique
+
+### A. Décryptage
+
+- **Palace** : sous Frank, Palace crée peu (`1,17` but attendu par match contre des 7e à 14e) et concède beaucoup (`1,78` par match) ; ses `8` buts dépassent sa création, surtout à cause de Villa (`3` buts pour `0,62` attendu, comment absent du pack : poids nul). Le `0 - 3` encaissé après la pause à Villa est un résultat sans comment dans le pack : poids nul.  
+- **United** : sous Pochettino, deux défaites `0 - 4` (à Liverpool à `10` dès la `8e` ; contre Brentford malgré `2,39` buts attendus créés), puis `1 - 2` à Newcastle et `3 - 1` contre Coventry ; Leipzig `1 - 1` malgré `28` tirs adverses (presse). Création régulière à `11` contre `11`, conversion en dessous (`4` buts sur `6,00` attendus).
+
+### B. Dynamiques
+
+| CONTINUENT | S'ARRÊTENT |
+| :---- | :---- |
+| Palace concède des situations dans le `3-4-2-1` de Frank (`1,28` à `2,06` buts attendus par match ; Frank, Henderson et la charnière à trois sont là ce soir) | La fraîcheur de ceux qui ont démarré jeudi en Pologne (Tomiyasu, Strand Larsen) |
+| United joue sans ses deux centraux titulaires (Yoro, Martínez) et crée au moins `1,40` but attendu à `11` contre `11` | Le surplus de conversion de Palace (Villa, poids nul) et les séries de la saison d'avant les deux entraîneurs (retirées) |
+
+### C. Tactique
+
+1. **Systèmes** : `3-4-2-1` de Palace contre `4-2-3-1` de United.  
+2. **Couloirs** : les pistons de Palace (Mingueza, Chilwell ou Ahanor) contre des latéraux de United qui montent (Dalot, Shaw) : espaces dans les deux sens.  
+3. **Buts par phase** : non utilisables dans le pack sur ce match.
+
+## 4\. Garde-fou, Verrous, Boussole et Note
+
+- **Lecture d'ensemble d'abord** : signaux qui restent après le filtre : deux défenses qui concèdent des situations sous leur nouvel entraîneur (Palace `1,28` à `2,06` buts attendus par match contre des 7e à 14e ; United `1,18` à `2,43` à `11` contre `11` contre des 6e à 14e, et ce soir sans Yoro ni Martínez). Retirés : « une cage inviolée en `28` matchs à eux deux », « Henderson `-1,32` », « United muet dans `2` de ses `6` déplacements » (tous d'avant les entraîneurs actuels). Signaux contraires : Lammens au-dessus de la normale sous Pochettino (`+1,16` hors écarts), United qui convertit en dessous de sa création (`4` sur `6,00`), Palace qui ne crée que `1,17` par match. Le match a des buts des deux côtés, sans emballement : `1 - 1`.  
+- **Verrou 1** : Palace `1` (plancher `1`, plafond `2`). *Création* : `1,17` but attendu par match sous Frank contre des adversaires mieux classés que United, face ce soir à une charnière recomposée. *Conversion* : Mateta frais, Pino de retour (buteur à Coventry pour `0,50` attendu), Strand Larsen incertain ; en face, Lammens à `+1,16` sous Pochettino hors écarts : un but, le deuxième moins probable. United `1` (plancher `1`, plafond `2`). *Création* : `1,40` à `2,39` buts attendus par match à `11` contre `11` sous Pochettino ; le « Fernandes `1,40` attendu sur `2` matchs » du tour 2 est **retiré** (il compte un match d'avant Pochettino et un penalty de `0,79`). *Conversion* : `4` buts sur `6,00` attendus, Šeško absent, Cunha en pointe, Fernandes et Mbeumo alignés ; Henderson proche de la normale sous Frank (`-0,49`) : un but.  
+- **Verrou 2** : `1 - 0` à la pause puis `1 - 1` → seconde période `0 - 1`.  
+- **Boussole** (pack ; calculée surtout sur des matchs d'avant les deux entraîneurs : repère, pas cause) : les deux marquent `64` à `65 %` ; `3` buts ou plus `65` à `68 %` ; scores `1 - 1` et `2 - 1` (`8 %`).  
+- **Note B** :  
+  1. *Point de départ* : `56 %` (« les deux équipes marquent », fréquence habituelle mesurée sur `1 789` matchs) et `64` à `65 %` (boussole neutre, faite surtout de matchs d'avant les deux entraîneurs) → départ `60 %`, soit `6,0`.  
+  2. *Causes du jour* : United sans ses deux centraux titulaires (Yoro, Martínez), charnière qui n'a joué qu'un match ensemble (`+0,3`) ; le `3-4-2-1` de Frank concède `1,28` à `2,06` buts attendus par match contre des 7e à 14e, ses porteurs (Frank, Henderson, Richards, Disasi, Canvot) sont là ce soir, face aux créateurs de United alignés (Fernandes, Mbeumo, Cunha) (`+0,3`) ; Mateta frais et Pino de retour contre cette charnière (`+0,2`) ; Lammens au-dessus de la normale sous Pochettino, qui freine la conversion de Palace (`-0,2`) → total `+0,6`.  
+  3. *Irrégularité* : deux entraîneurs à `4` matchs de championnat, aucun contre un adversaire du bas du classement ; United convertit en dessous de sa création (`4` sur `6,00`) ; compositions probables avec Strand Larsen, Chilwell et Maguire incertains (`-0,6`).  
+  4. *Chance estimée et apport* : `6,0 + 0,6 - 0,6 = 6,0` sur `10` ; apport `0,0` : cas courant, notre lecture n'ajoute rien. Palier `Piégeux / partagé`. La baisse depuis `6,5` vient du retrait des causes qui reposaient sur des chiffres d'avant les deux entraîneurs, pas d'une baisse automatique.
+
+## 5\. Synthèse finale
+
+1. **Scénario probable** : Palace, à domicile en `3-4-2-1`, attaque la charnière recomposée de United avec Mateta, frais, et Pino ; Lammens limite les dégâts : `1 - 0` à la pause. Après la pause, United, mené, pousse avec Fernandes, Mbeumo et Cunha contre une défense de Palace qui a concédé des situations dans chaque match sous Frank ; Henderson, proche de la normale, n'empêche pas l'égalisation : `1 - 1`. Pas de variante : le `2 - 3` du tour 2 reposait sur une chute physique de Palace après l'heure dont le comment n'est pas dans les données (poids nul) et sur une fatigue qui touche peu les titulaires prévus.  
+2. **Conclusion logique** : Lignes 2, 5 et 6 et Pistes 1 et 7 mènent aux buts des deux côtés, sans match à gros score : `1 - 1`. Visuels « Joueurs à surveiller » non disponibles dans la partie du pack téléchargée.  
+3. **Points de fragilité** : deux entraîneurs à `4` matchs de championnat, jamais contre un adversaire du bas du classement ; compositions probables, officielles vers `18:00` UTC (Strand Larsen, Chilwell, Maguire) ; Lammens en forme, qui peut fermer sa cage ; United qui convertit en dessous de sa création ; un United prudent comme à Newcastle. À la composition officielle, vérifier les créateurs et finisseurs obligatoires des deux camps : Mateta et Pino pour Palace, Fernandes, Mbeumo et Cunha pour United ; si l'un manque, réanalyser.
+
+## En bref (TL;DR)
+
+1. **Scénario** : match ouvert entre deux défenses qui concèdent des situations sous leurs nouveaux entraîneurs, United privé de ses deux centraux titulaires ; un but de chaque côté.  
+2. **Scores** (compositions probables, officielles vers `18:00` UTC) : mi-temps `Avantage domicile à la pause (1 - 0)` ; final `Match nul (1 - 1)`, sans variante. `MT / Fin` : `V1 / X`. `1re MT / 2e MT` : `V1 / V2`. Lisibilité du rythme : `Faible — bascule ouverte`.  
+3. **Prédiction causale** : sous Thomas Frank, le `3-4-2-1` de Palace (Henderson, Richards, Disasi, Canvot, tous là ce soir) concède `1,28` à `2,06` buts attendus par match contre des adversaires classés 7e à 14e, et les créateurs de United qui ont produit `1,40` à `2,39` buts attendus à `11` contre `11` sous Pochettino (Fernandes, Mbeumo, Cunha) sont alignés. En face, United joue sans Yoro ni Martínez, ses deux centraux titulaires, contre Mateta, frais, et Pino, de retour. Conversion : Henderson proche de la normale sous Frank (`-0,49`), Lammens au-dessus sous Pochettino (`+1,16` hors écarts), ce qui limite Palace à un but → **les deux équipes marquent**.  
+4. **Note B** : `6,0 / 10` (palier `Piégeux / partagé`).
+
+\[Claude — Claude Duet\]
