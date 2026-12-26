@@ -220,7 +220,7 @@ La `Piste 28` mélange trois situations qui n'ont pas la même mécanique. Je pr
 - **`28b` — Match retour : le cumul comme point de départ.** Reprend le point 2 de l'ancienne `28` et ajoute le **critère d'égalité** (R1), les **états de qualification** (R3), et les deux branches du retour avec gros écart (§2.2 point 8). *Cas de départ* : `Cruz Azul 2 - 0 Toluca` (relu avec le bon règlement), Midtjylland–Copenhague retour (date à vérifier), `Aston Villa 3 - 2 PSG` (référence). *Annonce vérifiable* : l'équipe qui doit marquer a plus de tirs et de corners en `1re` mi-temps que sa moyenne ; si elle encaisse en premier, l'écart final dépasse l'écart prévu.
 - **`28c` — Finale sur terrain neutre ou « faux neutre ».** Le point 3 de l'ancienne `28`, sans changement.
 
-### Piste 43 — Fin de match sec selon le règlement : tirs au but directs contre prolongation
+### Piste 40 — Fin de match sec selon le règlement : tirs au but directs contre prolongation
 
 - **Constat de départ** : la `Piste 27` décrit la fin de match sec sans distinguer ce qui arrive à égalité. Or la Coupe de la Ligue anglaise et la Coppa Italia (jusqu'aux quarts) vont aux tirs au but dès la `90e`, alors que la FA Cup, la Copa del Rey et les retours européens passent par `30` minutes de prolongation.
 - **Mécanisme** :
@@ -231,7 +231,7 @@ La `Piste 28` mélange trois situations qui n'ont pas la même mécanique. Je pr
 - **Frontières** : un but avant la `60e` éteint la piste. Elle ne vaut qu'entre deux équipes dont l'une est nettement plus forte.
 - **Suite à donner** : compter sur tous les matchs secs du registre, avec le minutage des buts et des corners.
 
-### Piste 44 — La prolongation : banc, fraîcheur et peur de perdre
+### Piste 41 — La prolongation : banc, fraîcheur et peur de perdre
 
 - **Constat de départ** : nos coupes reversées ont plusieurs décisions après la `90e` (Barnet à la `112e`, Crewe à la `101e`, Leverkusen–Leipzig `3 - 3` puis `4 - 5`). Aucune piste ne dit qui gagne la prolongation.
 - **Mécanisme** : en prolongation, ce qui compte est la qualité des derniers entrants, l'état physique (repos des `10` derniers jours, minutes jouées par les titulaires) et le gardien. L'équipe de division inférieure, souvent semi-professionnelle, perd en vitesse de course.
