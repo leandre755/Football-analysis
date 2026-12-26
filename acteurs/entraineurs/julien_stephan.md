@@ -10,3 +10,4 @@
 
 ## Journal des matchs marquants
 - **`08/12/2026` — Queens Park Rangers vs Wolverhampton Wanderers (avant-match)** : même onze et même plan annoncés. Détail : [fiche d'avant-match](../../evaluations/mardi_2026_12_08_prematch_v3/03_qpr_vs_wolves.md).
+- **`26/12/2026` — QPR `1 - 1` Bristol City** : `4-4-2` ; double changement offensif à la `63e` (Dembélé, Saito), deux entrées offensives à la `76e` dont le buteur Alemayehu. Détail : [reverse](../../evaluations/reverse_analyse_samedi_2026_12_26/03_reverse_qpr_vs_bristol_city.md).
