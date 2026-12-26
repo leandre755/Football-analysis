@@ -7,3 +7,4 @@
 
 ## Journal des matchs marquants
 - **`08/12/2026` — Millwall vs Sheffield United (avant-match)** : titulaire attendu. Détail : [fiche d'avant-match](../../evaluations/mardi_2026_12_08_prematch_v3/02_millwall_vs_sheffield_utd.md).
+- **`26/12/2026` — Cardiff `0 - 1` Millwall** : titulaire, tout le match, cage inviolée ; arrêts sur Rubin Colwill, Turnbull (de loin), Moylan (`59e`) et Tanner (`70e`). Détail : [reverse](../../evaluations/reverse_analyse_samedi_2026_12_26/02_reverse_cardiff_vs_millwall.md).

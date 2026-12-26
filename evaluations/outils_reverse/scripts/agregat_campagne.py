@@ -279,7 +279,8 @@ def main() -> int:
     if calib:
         lines += ["## Bilan de calibration de la campagne (repères fixes, methode/05 §1)", ""]
         lines += carnet_calibration.section_calibration(calib, "Cette campagne")
-        vus = [c for c in calib if not c["reussite"] and c.get("vu_dans_fiche")]
+        vus = [c for c in calib if not c["reussite"]
+                and str(c.get("vu_dans_fiche") or "").strip().lower().startswith("oui")]
         if any(c.get("vu_dans_fiche") is not None for c in calib):
             lines += [f"- Échecs dont la cause était déjà écrite dans la fiche (Cause n°21) : `{len(vus)}`", ""]
         if not args.sans_carnet:
