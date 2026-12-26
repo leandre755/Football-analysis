@@ -6,7 +6,7 @@ Branche A pure : aucune cote, aucun conseil de pari.
 Les campagnes du canal Claude Duet (13/12, 15/12, 16/12, 17/12/2026) n'ont pas de
 dossier `data_previsions/` ni de résumé de lot JSON : leur prédiction de référence,
 sa Note B et le verdict de la reverse sont écrits dans
-`evaluations/outils_reverse/registre_suivi_reverse_canal.md`. Ce script lit ce
+`evaluations/SUIVI_DES_REVERSES.md`. Ce script lit ce
 registre et verse chaque prédiction jugée (« PASSÉE » ou « RATÉE ») dans le carnet,
 sans Note A ni fréquence habituelle (non relevées dans le registre). Les matchs
 « sans prédiction » et ceux en attente sont ignorés. La campagne du 26/12, qui a
@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import carnet_calibration  # noqa: E402  (même dossier)
 
-REGISTRE = carnet_calibration.OUTILS / "registre_suivi_reverse_canal.md"
+REGISTRE = carnet_calibration.OUTILS.parent / "SUIVI_DES_REVERSES.md"
 CAMPAGNES = {
     "2026-12-13": "dimanche 13/12 (canal)",
     "2026-12-15": "mardi 15/12 (canal)",

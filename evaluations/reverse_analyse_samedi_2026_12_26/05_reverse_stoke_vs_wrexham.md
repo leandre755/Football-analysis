@@ -65,12 +65,12 @@
 
 ## 4. Ce que la note aurait dû dire
 
-- **Note B `7,5 / 10` sur « Stoke ne perd pas »** : échec. Un seul match ne calibre pas une note (`05` §1.5), mais l'angle mort était visible avant le coup d'envoi : la note aurait dû retirer la confiance que donnait la série de victoires `1 - 0`, puisque la fiche annonçait elle-même un visiteur en bloc bas et une défaite de Stoke contre un bloc bas ; que ce profil retire le moteur de ces victoires reste une hypothèse à vérifier (`Piste 38`, construction des buts de Wrexham non décrite). La mise en observation (Note A sous `5`, règle du `15/12`) était juste : la fiche disait le match peu lisible.
+- **Note B `7,5 / 10` sur « Stoke ne perd pas »** : échec. Un seul match ne calibre pas une note (`05` §1.5), mais l'angle mort était visible avant le coup d'envoi : la note aurait dû retirer la confiance que donnait la série de victoires `1 - 0`, puisque la fiche annonçait elle-même un visiteur en bloc bas et une défaite de Stoke contre un bloc bas ; que ce profil retire le moteur de ces victoires reste une hypothèse à vérifier (`Piste 39`, construction des buts de Wrexham non décrite). La mise en observation (Note A sous `5`, règle du `15/12`) était juste : la fiche disait le match peu lisible.
 - **Note A `4,5 / 10`** : juste ; aucun des trois scores écrits n'est tombé.
 
 ## 5. Leçon
 
-Une équipe qui gagne sans le ballon (bloc, transitions, victoires `1 - 0`) ne garde peut-être pas ce rendement contre un visiteur qui refuse le ballon, puisqu'on lui donne alors le rôle qu'elle joue d'habitude le moins (hypothèse à vérifier, `Piste 38`). Avant de prolonger ses victoires à domicile, il faut regarder qui avait le ballon dans ces matchs et dans ses défaites contre des blocs bas, et le croiser avec le plan annoncé du visiteur.
+Une équipe qui gagne sans le ballon (bloc, transitions, victoires `1 - 0`) ne garde peut-être pas ce rendement contre un visiteur qui refuse le ballon, puisqu'on lui donne alors le rôle qu'elle joue d'habitude le moins (hypothèse à vérifier, `Piste 39`). Avant de prolonger ses victoires à domicile, il faut regarder qui avait le ballon dans ces matchs et dans ses défaites contre des blocs bas, et le croiser avec le plan annoncé du visiteur.
 
 ## 6. Critères et pistes, un par un
 

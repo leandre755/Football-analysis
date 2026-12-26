@@ -11,7 +11,8 @@ Le type est rangé automatiquement à partir du texte de la prédiction : à que
 
 | Note B | Prédictions | Annoncé | Réel | Fréquence habituelle |
 |---|---:|---:|---:|---:|
-| 6,0 à 6,4 | 26 | 60 % | 85 % | 56 % |
+| < 6,0 | 2 | 52 % | 100 % | n/a |
+| 6,0 à 6,4 | 24 | 61 % | 83 % | 56 % |
 | 6,5 à 6,9 | 58 | 65 % | 71 % | 57 % |
 | 7,0 à 7,4 | 103 | 71 % | 73 % | 64 % |
 | 7,5 à 7,9 | 69 | 76 % | 68 % | 67 % |

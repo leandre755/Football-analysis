@@ -58,14 +58,18 @@ def type_evenement(event: str) -> str:
                  r"seconde mi-temps|1re mt|2e mt|en premiere periode|en seconde periode)", e):
         return "Événement de mi-temps"
     if re.search(r"(moins de [234][.,]5|au plus [123] but|[123] buts? (ou moins|maximum)|ne depasse pas|"
-                 r"moins de [34] buts|ne marque pas plus d|encaisse au plus|marque au plus)", e):
+                 r"moins de [234] buts|ne marque pas plus d|ne marque pas|encaisse au plus|marque au plus)", e):
         return "Plafond de buts"
     if re.search(r"(au moins [23] buts dans le match|plus de [12][.,]5|[23] buts ou plus|^au moins [23] buts$)", e):
         return "Au moins 2 ou 3 buts"
     if re.search(r"(au moins [2-9] buts|encaisse au moins [2-9])", e):
         return "Équipe marque ou encaisse 2+"
+    if re.search(r"(ne gagne pas|ne s.impose pas|pas de victoire|sans victoire)", e):
+        return "Ne perd pas / pas mené à la pause"
     if re.search(r"(gagne|s.impose|victoire)", e):
         return "Victoire sèche"
+    if "ne marquent pas" in e:
+        return "Autre"
     if "marque" in e:
         return "Une équipe marque"
     return "Autre"
@@ -94,6 +98,8 @@ def pouvoir_de_tri(rows: list[dict], key) -> float | None:
 
 
 def palier(note: float) -> str:
+    if note < 6.0:
+        return "< 6,0"
     if note < 6.5:
         return "6,0 à 6,4"
     if note < 7.0:
@@ -114,10 +120,10 @@ def section_calibration(rows: list[dict], titre: str) -> list[str]:
     lines = [f"### {titre}", "", f"- Prédictions jugées : `{len(rows)}` · réussite `{fmt(_rate(rows))}` "
              f"pour `{fmt(10 * _mean([r['note_b'] for r in rows]))}` annoncés en moyenne", ""]
     lines += ["| Note B | Prédictions | Annoncé | Réel | Fréquence habituelle |", "|---|---:|---:|---:|---:|"]
-    for name in ("6,0 à 6,4", "6,5 à 6,9", "7,0 à 7,4", "7,5 à 7,9", "8,0 et plus"):
+    for name in ("< 6,0", "6,0 à 6,4", "6,5 à 6,9", "7,0 à 7,4", "7,5 à 7,9", "8,0 et plus"):
         group = [r for r in rows if palier(r["note_b"]) == name]
         if group:
-            freqs = [r["frequence"] for r in group if r.get("frequence")]
+            freqs = [r["frequence"] for r in group if r.get("frequence") is not None]
             lines.append(f"| {name} | {len(group)} | {fmt(10 * _mean([r['note_b'] for r in group]))} | "
                          f"{fmt(_rate(group))} | {fmt(_mean(freqs))} |")
     clim = _rate(rows) / 100
@@ -135,7 +141,7 @@ def section_calibration(rows: list[dict], titre: str) -> list[str]:
     for name in TYPES:
         group = [r for r in rows if r.get("type") == name]
         if group:
-            freqs = [r["frequence"] for r in group if r.get("frequence")]
+            freqs = [r["frequence"] for r in group if r.get("frequence") is not None]
             lines.append(f"| {name} | {len(group)} | {fmt(10 * _mean([r['note_b'] for r in group]))} | "
                          f"{fmt(_rate(group))} | {fmt(_mean(freqs))} |")
     lines.append("")

@@ -11,7 +11,7 @@
 - `1re MT / 2e MT` juste : `0/5` (0.0 %)
 - Buts annoncés au total : `9` contre `10` réels
 - Écart final d'un seul but : `3/5` matchs
-- Buts annoncés avant la pause : `2` contre `4` réels
+- Buts annoncés avant la pause : `2` contre `4` réels (sur `5` matchs avec score MT)
 
 ### Comparaison aux réflexes sans analyse (methode/05, `15/12/2026`)
 

@@ -92,7 +92,7 @@ Note 15/12 18:40 : les 21 matchs du 13/12 (chat principal, sans reverse trouvée
 |---|---|
 | `analyses/2026-12-13/reverse/` | `evaluations/reverse_analyse_dimanche_2026_12_13/` |
 | `analyses/2026-12-15/reverse/` | `evaluations/reverse_analyse_mardi_2026_12_15/` |
-| `analyses/2026-12-16/analyse_mercredi_16_12_2026.md` | `evaluations/mercredi_2026_12_16_marche/` (document mixte analyses + coupon) |
+| `analyses/2026-12-16/analyse_mercredi_16_12_2026.md` | `evaluations/mercredi_2026_12_16_prematch_v3/analyse_mercredi_16_12_2026.md` (document mixte analyses + coupon, déjà dans `main`) |
 | `analyses/2026-12-16/reverse/` | `evaluations/reverse_analyse_mercredi_2026_12_16/` |
 | `analyses/2026-12-17/` (INDEX, championnats, conference_league) | `evaluations/jeudi_2026_12_17_prematch_v3/` |
 | `analyses/2026-12-17/reverse/` | `evaluations/reverse_analyse_jeudi_2026_12_17/` |
@@ -100,5 +100,5 @@ Note 15/12 18:40 : les 21 matchs du 13/12 (chat principal, sans reverse trouvée
 | `analyses/2026-12-26/coupon/` | `evaluations/samedi_2026_12_26_marche/` |
 | `analyses/2026-12-27/` | `evaluations/dimanche_2026_12_27_prematch_v3/` |
 
-Les fiches d'avant-match des `13/12` et `15/12` ont été écrites dans le chat principal et ne sont pas dans ce dépôt ; leurs reverses le sont.
+Les fiches d'avant-match des `13/12` et `15/12` ont été écrites dans le chat principal ; elles sont arrivées dans `main` par une autre voie (`evaluations/dimanche_2026_12_13_prematch_v3/`, `evaluations/dimanche_2026_12_13_soir_prematch_v3/`, `evaluations/mardi_2026_12_15_prematch_v3/`). Leurs reverses sont dans les dossiers `reverse_analyse_*` ci-dessus.
 
