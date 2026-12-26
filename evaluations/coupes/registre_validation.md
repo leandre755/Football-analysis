@@ -1,6 +1,6 @@
 # Registre de validation des matchs à élimination directe
 
-Créé le `15/12/2026` (règles `R1`–`R6` de [`methode/03`](../../methode/03_synthese_et_rendu.md), pistes `26`, `27`, `28a`/`28b`/`28c`, `40`–`44` de [`methode/04`](../../methode/04_pistes_a_prouver.md)). Une ligne par match de coupe reversé (une ligne par paire pour un aller-retour, avec les deux fiches). Branche A pure : aucune cote.
+Créé le `15/12/2026` (règles `R1`–`R6` de [`methode/03`](../../methode/03_synthese_et_rendu.md), pistes `26`, `27`, `28a`/`28b`/`28c`, `40`–`44` de [`methode/04`](../../methode/04_pistes_a_prouver.md)). Une ligne par match de coupe reversé ; pour un aller-retour, chaque manche a sa propre ligne (format `ALLER` ou `RETOUR`) et la colonne Remarque renvoie à l'autre manche, pour que les seuils de sortie se comptent format par format (correction du `26/12/2026`). Branche A pure : aucune cote.
 
 **Formats** (pour le comptage ; l'éligibilité au coupon reste celle de [`methode/03`](../../methode/03_synthese_et_rendu.md), « Statut coupon ») : `SEC-PRO` (match sec entre clubs pros, `0`–`1` division d'écart) · `SEC-2+` (match sec avec `2` divisions d'écart ou plus) · `ALLER` · `RETOUR` · `PHASE-LIGUE` (deux dernières journées) · `PLAYOFF` (play-off de championnat).
 
@@ -18,7 +18,7 @@ Relecture du `15/12/2026` des reverses existantes, rejugées sur la `90e`. La co
 |---|---|---|---|---|---|---|---|---|
 | `02/12` | Leverkusen – RB Leipzig | DFB-Pokal | `SEC-PRO` | Les deux marquent et `3+` buts (`6,5`) | Réussi (`3 - 3`) | bien lu (prolongation puis tirs au but, annonce sur `90'`) | — | `4 - 5` après prolongation |
 | `02/12` | Kaiserslautern – Fribourg | DFB-Pokal | `SEC-PRO` | Fribourg ne perd pas, `1–4` buts (`6,5`) | Réussi (`1 - 2`) | bien lu (prolongation puis tirs au but, annonce sur `90'`) | — | |
-| `02/12` | FC København – FC Midtjylland | DBU Pokalen | `ALLER` | Moins de `2,5` buts (`6,5`) | Réussi (`0 - 2`) | aller-retour écrit | — | Retour `3 - 0` Midtjylland selon Flashscore (date à relire) |
+| `02/12` | FC København – FC Midtjylland | DBU Pokalen | `ALLER` | Moins de `2,5` buts (`6,5`) | Réussi (`0 - 2`) | aller-retour écrit | — | Manche retour (`RETOUR`) à ajouter sur sa propre ligne : `3 - 0` Midtjylland selon Flashscore (date à relire) |
 | `02/12` | Bochum – Augsbourg | DFB-Pokal | `SEC-PRO` | Les deux marquent (`6,5`) | Réussi (`1 - 2`) | bien lu (prolongation puis tirs au but, annonce sur `90'`) | — | |
 | `02/12` | Eintracht Frankfurt – Dortmund | DFB-Pokal | `SEC-PRO` | Dortmund marque en `2e` MT (`6,5`) | Réussi (`5 - 2`) | bien lu (prolongation puis tirs au but, annonce sur `90'`) | — | |
 | `02/12` | Como – Cremonese | Coppa Italia | `SEC-PRO` | Victoire Como (`6,5`) | Échoué (`0 - 2`) | bien lu (tirs au but directs) | `A` (version d'alerte de la fiche ; sortie côté Como : `Paz`, `Douvikas`, `Da Cunha`, `Perrone` et `Butez` sur le banc, `Baturina` et `Yan Couto` non documentés) | La version d'alerte est sortie, mais la prédiction n'a pas été refaite (Cause n°15 du tableau de [`methode/07`](../../methode/07_index_erreurs_predictions.md)) |

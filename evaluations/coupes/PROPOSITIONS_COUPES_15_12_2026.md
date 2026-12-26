@@ -129,7 +129,7 @@ La règle dit « hors coupon jusqu'à promotion », mais sans dire ce qui prouve
 
 11. **L'enjeu de classement des deux dernières journées.** Quatre situations très différentes :
     - (a) déjà qualifié pour le top `8` : rotation ou relâchement ;
-    - (b) à la frontière de la `8e` ou de la `24e` place : prise de risque, surtout en `2e` période si le classement en direct est défavorable ;
+    - (b) à une frontière de tranche (`8e`/`9e`, `16e`/`17e` pour la tête de série en barrage, ou `24e`/`25e` ; frontière `16e`/`17e` ajoutée le `26/12/2026`) : prise de risque, surtout en `2e` période si le classement en direct est défavorable ;
     - (c) déjà éliminé : relâchement, ou fierté à domicile ;
     - (d) un nul arrange les deux équipes : match fermé.
 
@@ -311,7 +311,7 @@ Le calcul de la note lui-même reste dans l'autre fil.
 | Tout de suite, sans analyse préalable | Les `7` coupes du mardi `15/12` (`5` Copa del Rey, `1` Coppa Italia, `1` Coupe de la Ligue anglaise) | Seulement R1 et `Piste 42` en **test à l'aveugle partiel** : écrire le règlement et la composition prévue à partir des données d'avant-match du pack, puis comparer. On ne juge pas de prédiction de score, puisqu'aucune n'a été faite avant le match. |
 | Jeudi `17/12` | Dernière journée de Ligue Conférence | `Piste 43` (enjeu de classement), R1 point 7 |
 | Janvier 2027 | Coupes nationales (Copa del Rey, Coppa Italia, FA Cup), demies aller-retour de la Coupe de la Ligue anglaise, dernières journées de Ligue des Champions et Ligue Europa | R1 à R6, `Pistes 40` à `44`, `28a/b` |
-| Février 2027 | Barrages européens en aller-retour | `28a`, `28b`, `41` sur des paires complètes |
+| Février 2027 | Barrages européens en aller-retour | `28a`, `28b`, `44` sur des paires complètes |
 
 ---
 

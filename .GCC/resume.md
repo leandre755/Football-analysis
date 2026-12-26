@@ -32,6 +32,8 @@
 1. **Target File**: `evaluations/dimanche_2026_12_27_prematch_v3/01_crystal_palace_vs_arsenal.md`
 2. **Immediate Action**: après le match, écrire `evaluations/reverse_analyse_dimanche_2026_12_27/01_reverse_crystal_palace_vs_arsenal.md`, son résumé de lot et lancer `agregat_campagne.py` ; à la prochaine campagne, remplir la section `## 6` à l'`H-1` et appliquer la règle « qui aura le ballon » (`03` §3, `Piste 38`).
 3. **Verification Command**: `python3 evaluations/outils_reverse/scripts/carnet_calibration.py`
+4. **Ensuite (priorité 2, volet coupes)** : dans `evaluations/coupes/registre_validation.md` (une ligne par match, chaque manche d'un aller-retour sur sa propre ligne), reprendre les play-offs de championnat déjà reversés (paire de Liguilla `Monterrey – Chivas` du `04/12` et `Guadalajara – Monterrey` du `07/12`, demi-finales MLS `80`–`83` du `06/12`, `Rosario Central – Boca Juniors` du `07/12`, et la manche retour `Midtjylland – Copenhague`) ; puis appliquer `R1`–`R6` et la `Piste 43` aux dernières journées de phase de ligue de Ligue des Champions et de Ligue Europa (janvier `2027`), et consigner chaque match de coupe reversé dans le registre. Vérification : `grep -n "R1" methode/03_synthese_et_rendu.md | head`.
+   *(Consignes fusionnées le `26/12/2026` : une seule liste de reprise, la reverse de Crystal Palace – Arsenal d'abord.)* [modèle non exposé — Claude Code]
 
 [modèle non exposé — Claude Code (Claude Duet)]
 
@@ -61,9 +63,7 @@
 - Seuils de sortie du hors coupon : proposés, à confirmer par le mainteneur.
 
 ### 👉 Handover Directives for the Next Agent
-1. **Target File**: `evaluations/coupes/registre_validation.md`
-2. **Immediate Action**: reprendre dans le registre les play-offs de championnat déjà reversés (la paire de Liguilla `Monterrey – Chivas` du `04/12` et `Guadalajara – Monterrey` du `07/12`, demi-finales MLS `80`–`83` du `06/12`, `Rosario Central – Boca Juniors` du `07/12`) ; puis appliquer `R1`–`R6` et la `Piste 43` à la dernière journée de Ligue Conférence (`17/12/2026`), puis consigner chaque match de coupe reversé dans le registre.
-3. **Verification Command**: `git log --oneline -3 && grep -n "R1" methode/03_synthese_et_rendu.md | head`
+- Fusionnées dans la liste de reprise principale plus haut (point `4`), le `26/12/2026`.
 
 ### Reprise de l'objectif précédent (reverse des `110` matchs)
 - Campagnes closes : voir l'historique de `main.md`. Restent possibles : purge des caches des campagnes closes au zéro défaut (sur demande du mainteneur), capitalisation des pistes dans `methode/04` (observations datées, aucune promotion sans Double Preuve).

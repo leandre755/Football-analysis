@@ -1948,3 +1948,8 @@
 ## 2026-12-26 - Fusion de main dans la branche des coupes (avant PR) [modèle non exposé — Claude Code]
 - `git merge --no-edit origin/main` : conflits dans `.GCC/branches/test.md`, `.GCC/main.md`, `.GCC/resume.md` et `methode/03_synthese_et_rendu.md` ; journaux résolus en gardant les deux côtés ; `03` résolu en gardant la version de main et en y replaçant les ajouts des coupes (en-tête `R1`, liste des pistes, paliers de la Note B).
 - Collision de numéros : main a les Pistes 37, 38 et 39 ; pistes de coupe renumérotées 40 à 44 (titres, ancres, renvois dans 03, 04, 05, 09, registre, propositions, brief, acteurs, .GCC).
+
+### 26/12/2026 — Relecture automatique de la PR n°4 (coupes)
+- 3 points justes relevés : frontière 16e/17e absente de la Piste 43 ; registre à une ligne par paire aller-retour ; deux consignes de reprise concurrentes dans resume.md.
+- Corrigés : Piste 43 cas (b) étendu aux trois frontières (8e/9e, 16e/17e, 24e/25e) ; registre et Piste 44 passés à une ligne par manche avec renvoi ; consignes fusionnées en une liste (Crystal Palace – Arsenal d'abord, coupes ensuite) ; renvoi oublié `41` → `44` dans le document de propositions.
+[modèle non exposé — Claude Code]
