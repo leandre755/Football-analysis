@@ -432,6 +432,15 @@ Ce fichier recense les facteurs causaux qui **ne sont pas encore promus dans la 
 
 ---
 
+### 37. Verrou de conversion avant « une équipe marque » et « les deux équipes marquent » (`15/12/2026`, décision du mainteneur)
+- **Constat de départ** : du `04` au `10/12/2026`, « une équipe marque » a réussi `64 %` sur `50` prédictions pour `74 %` de fréquence habituelle et `74 %` annoncés ; « les deux équipes marquent » `57 %` sur `23`, autant que sa fréquence habituelle (`56 %`). Ces prédictions étaient choisies dans des matchs où l'équipe crée, mais la première cause de leurs échecs est une équipe qui crée sans convertir : QPR (`1,74` but attendu, `3` grosses occasions manquées), West Ham (`12` tirs, `0,30` but attendu cadré), Pisa, Bodø/Glimt, Bristol City, Ipswich, Boca, Twente ([étude de calibration](../evaluations/etude_calibration_2026_12_15/ETUDE_FIABILITE_NOTES_PREDICTIONS.md)).
+- **Mécanisme terrain** : un but demande trois maillons. Il faut un finisseur sur le terrain (la conversion d'une équipe repose souvent sur `1` ou `2` joueurs), une finition qui fonctionne (une panne tir par tir dure plusieurs matchs, `Piste 21b`) et un gardien adverse qui ne sort pas tout (`Ligne 5`). La création dit seulement que l'équipe arrive devant le but ; si l'un des trois maillons manque, le volume de jeu se perd en tirs bloqués, hors cadre ou arrêtés.
+- **Règle d'essai** : avant de retenir l'un des deux événements, la fiche coche trois cases avec leur cause : (1) le porteur de la conversion est titulaire confirmé, ou la conversion est répartie sur au moins `3` buteurs différents récents ; (2) sa finition récente n'est pas en panne ; (3) le gardien adverse aligné n'est pas en net surrégime. Si une case manque, la fiche change d'événement (plafond de buts, « ne perd pas ») au lieu de garder la même prédiction avec une note plus basse. Règle de rédaction dans [`03`](03_synthese_et_rendu.md) §3.
+- **Contre-exemples à surveiller** : une équipe qui marque surtout sur coups de pied arrêtés ou penaltys (la case `1` vise alors le tireur et les cibles aériennes) ; un gardien adverse en déficit qui suffit à faire marquer une équipe en panne (`Verrou 1`, sens B) ; Rayo – Athletic (`0 - 5`, `09/12`) rappelle qu'on ne plafonne pas une équipe entière sur le déficit d'un seul finisseur quand cinq joueurs différents marquent.
+- **Preuve attendue** : sur les `30` prochaines prédictions de ces deux types, une réussite au moins égale à leur fréquence habituelle (environ `75 %` pour « une équipe marque ») ; suivi dans le [carnet de calibration](../evaluations/outils_reverse/carnet_calibration.md).
+
+---
+
 ## Pistes retirées (écartées après accord du mainteneur car inutiles ou nuisibles)
 
 *Lorsqu'une piste appliquée sur plusieurs matchs s'avère sans valeur ajoutée ou induit régulièrement l'analyse en erreur malgré nos affinages, l'agent soumet le constat au mainteneur et, après validation explicite, retire la piste des analyses actives en l'archivant ci-dessous en une ligne pour garder la mémoire de ce piège.*

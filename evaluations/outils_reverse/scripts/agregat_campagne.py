@@ -18,6 +18,9 @@ import re
 import sys
 from collections import Counter
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import carnet_calibration  # noqa: E402  (même dossier)
+
 LABEL_RE = re.compile(r"\b(V1|V2|X)\s*/\s*(V1|V2|X)\b")
 SCORE_RE = re.compile(r"(\d+)\s*-\s*(\d+)")
 
@@ -95,6 +98,8 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--reverse", required=True)
     parser.add_argument("--label", default="campagne")
+    parser.add_argument("--sans-carnet", action="store_true",
+                        help="ne pas verser les prédictions jugées dans le carnet de calibration cumulé")
     args = parser.parse_args()
     try:
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -134,6 +139,8 @@ def main() -> int:
     piste_counter: Counter = Counter()
     verdict_counter: Counter = Counter()
     rows = []
+    calib: list[dict] = []
+    reflex_mt00 = reflex_11 = reflex_home = goals_ht_pred = goals_ht_real = 0
 
     for stem in sorted(preds):
         data = results.get(stem, {})
@@ -176,6 +183,12 @@ def main() -> int:
             abs_error_fin.append(err)
             one_goal_miss += err == 1
         total_goals_real += ft[0] + ft[1]
+        reflex_mt00 += ht == (0, 0)
+        reflex_11 += ft == (1, 1)
+        reflex_home += ft[0] > ft[1]
+        goals_ht_real += ht[0] + ht[1]
+        if ps_mt:
+            goals_ht_pred += ps_mt[0] + ps_mt[1]
         verdict = res.get("event_verdict")
         note_b = pred.get("note_b") if pred.get("note_b") is not None else res.get("note_b")
         if verdict:
@@ -183,6 +196,12 @@ def main() -> int:
             if verdict in ("Réussite", "Échec", "Partiel"):
                 br = base_rate(res.get("event", ""), data.get("home", ""), data.get("away", ""))
                 by_palier.setdefault(palier(note_b), []).append((verdict == "Réussite", br))
+                if verdict in ("Réussite", "Échec") and note_b is not None:
+                    calib.append({"campagne": args.label, "match": stem, "evenement": res.get("event", ""),
+                                  "type": carnet_calibration.type_evenement(res.get("event", "")),
+                                  "note_b": float(note_b), "note_a": pred.get("note_a"), "frequence": br,
+                                  "reussite": int(verdict == "Réussite"),
+                                  "vu_dans_fiche": res.get("vu_dans_fiche")})
         for c in res.get("causes", []) or []:
             cause_counter[str(c)] += 1
         for p in res.get("pistes_trompeuses", []) or []:
@@ -206,6 +225,13 @@ def main() -> int:
         f"- `1re MT / 2e MT` juste : `{halves_ok}/{n}` ({pct(halves_ok, n)})",
         f"- Buts annoncés au total : `{total_goals_pred}` contre `{total_goals_real}` réels",
         f"- Écart final d'un seul but : `{one_goal_miss}/{n}` matchs",
+        f"- Buts annoncés avant la pause : `{goals_ht_pred}` contre `{goals_ht_real}` réels",
+        "",
+        "### Comparaison aux réflexes sans analyse (methode/05, `15/12/2026`)",
+        "",
+        f"- Score de pause exact : nous `{pct(mt_exact, n)}` · « toujours `0 - 0` » `{pct(reflex_mt00, n)}`",
+        f"- Score final exact : nous `{pct(fin_exact, n)}` · « toujours `1 - 1` » `{pct(reflex_11, n)}`",
+        f"- Issue finale : nous `{pct(fin_label_ok, n)}` · « toujours domicile » `{pct(reflex_home, n)}`",
     ]
     if abs_error_fin:
         lines.append(f"- Erreur moyenne sur le score final (somme des écarts par équipe) : `{(sum(abs_error_fin)/len(abs_error_fin)):.2f}` (somme des écarts `{sum(abs_error_fin)}` sur `{len(abs_error_fin)}` matchs)")
@@ -238,6 +264,16 @@ def main() -> int:
             fails = sum(1 for s in members if resumes[s].get("event_verdict") == "Échec")
             lines.append(f"- `Piste {piste}` : `{count}` matchs · événements `{ok}` réussites / `{fails}` échecs")
         lines.append("")
+    if calib:
+        lines += ["## Bilan de calibration de la campagne (repères fixes, methode/05 §1)", ""]
+        lines += carnet_calibration.section_calibration(calib, "Cette campagne")
+        vus = [c for c in calib if not c["reussite"] and c.get("vu_dans_fiche")]
+        if any(c.get("vu_dans_fiche") is not None for c in calib):
+            lines += [f"- Échecs dont la cause était déjà écrite dans la fiche (Cause n°21) : `{len(vus)}`", ""]
+        if not args.sans_carnet:
+            cumul = carnet_calibration.ajouter(calib)
+            lines += [f"Versé au [carnet de calibration](../../outils_reverse/carnet_calibration.md) "
+                      f"(`{len(cumul)}` prédictions au total).", ""]
     lines += ["## Tableau des matchs", "",
               "| Match | Prédiction | Verdict | MT prédit | MT réel | Fin prédite | Fin réelle | Note B |",
               "|---|---|---|---|---|---|---|---:|"]
