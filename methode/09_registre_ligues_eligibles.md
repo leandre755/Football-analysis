@@ -61,9 +61,9 @@ Toutes les compétitions ci-dessous fournissent en direct l'ensemble complet des
 | **Égypte** | `Premier League` | `D1` complète. |
 | **Afrique du Sud** | `Premier Soccer League` | `D1` complète. |
 | **Coupes UEFA** | `Ligue des Champions`, `Ligue Europa`, `Ligue Conférence` | Uniquement à partir des seuils `>= 6` matchs (`>= 3` dom./ext.) — exclure les premières journées sans historique. |
-| **Coupes Amériques & Monde** | `Copa Libertadores`, `CONCACAF Champions Cup`, `FIFA Club World Cup`, `Campeones Cup` | Sous réserve de l'historique minimal ou du protocole coupe (`Pistes 26–28`). |
+| **Coupes Amériques & Monde** | `Copa Libertadores`, `CONCACAF Champions Cup`, `FIFA Club World Cup`, `Campeones Cup` | Sous réserve de l'historique minimal ou du protocole coupe (`Pistes 26–28` et `40–44`, règles `R1`–`R6` de [`03`](03_synthese_et_rendu.md)). |
 
-### D. Coupes nationales et Supercoupes complètes (`18` — protocole expérimental `Pistes 26–28`, hors coupon)
+### D. Coupes nationales et Supercoupes complètes (`18` — protocole expérimental `Pistes 26–28` et `40–44`, hors coupon, règles `R1`–`R6` de [`03`](03_synthese_et_rendu.md))
 
 | Pays | Coupes nationales (`8/8`) | Supercoupes (`8/8`) | Remarque utile |
 |---|---|---|---|
@@ -77,6 +77,21 @@ Toutes les compétitions ci-dessous fournissent en direct l'ensemble complet des
 | **Pologne** | *(Puchar Polski exclue `2/8`)* | `Superpuchar Polski` | Supercoupe seule en `8/8`. |
 | **Brésil** | *(Copa do Brasil exclue `5/8`)* | `Supercopa do Brasil` | Supercoupe seule en `8/8`. |
 | **Argentine** | *(Copa Argentina exclue `5/8`)* | `Supercopa Argentina`, `Trofeo de Campeones` | Deux supercoupes en `8/8`. |
+
+> **Règlements des matchs à élimination (`15/12/2026`, `Règle coupe R1` de [`03`](03_synthese_et_rendu.md))** : toute fiche de coupe, de manche aller ou retour, de finale ou de play-off de championnat remplit le bloc « Règlement et besoins » à partir de la source officielle du jour. Le tableau ci-dessous est un **point de départ vérifié le `15/12/2026`**, pas une source : les règles changent d'une saison à l'autre et d'un tour à l'autre dans la même coupe.
+>
+> | Compétition | Tours en match sec | Si égalité à la `90e` | Aller-retour | Source |
+> |---|---|---|---|---|
+> | `EFL Cup` (Coupe de la Ligue anglaise) | jusqu'aux quarts | **tirs au but directs**, sans prolongation | demies (prolongation puis tirs au but au retour), sans but à l'extérieur | [Vavel](https://www.vavel.com/en/football/2026/11/29/1279864-fa-cup-and-carabao-cup-rules-no-replays-extra-time-penalties-explained.html) |
+> | `FA Cup` | tous les tours, demies à Wembley | prolongation puis tirs au but ; **plus de match à rejouer** dès le `1er` tour principal | aucun | [Vavel](https://www.vavel.com/en/football/2026/11/29/1279864-fa-cup-and-carabao-cup-rules-no-replays-extra-time-penalties-explained.html) |
+> | `Coppa Italia` | jusqu'aux quarts, le numéro de tableau le plus bas reçoit | **tirs au but directs** | demies (but à l'extérieur non précisé par la source, à vérifier), prolongation puis tirs au but au retour | [Calcio e Finanza](https://www.calcioefinanza.it/2025/12/04/ci-sono-supplementari-coppa-italia/) (règlement de la Lega Serie A valable jusqu'en `2026/27`) |
+> | `Copa del Rey` | jusqu'aux quarts, **la division inférieure reçoit** | prolongation puis tirs au but | demies | [Wikipédia 2025-26](https://en.wikipedia.org/wiki/2025%E2%80%9326_Copa_del_Rey) (format de la saison précédente, à confirmer par fiche) |
+> | `DFB-Pokal` | tous les tours ; un club de `3. Liga` ou amateur reçoit face à un pro | prolongation puis tirs au but | aucun | [Wikipédia 2026-27](https://en.wikipedia.org/wiki/2026%E2%80%9327_DFB-Pokal) (huitièmes `01–02/12/2026`, quarts `02–10/02/2027`) |
+> | `DBU Pokalen` | premiers tours | **à vérifier par fiche** | quarts joués en aller-retour en `2026-27` (fiches `C03` du `02/12` et `C02` du `03/12`) ; la page générale de Wikipédia décrit un format plus ancien | — |
+> | Coupes UEFA (élimination) | finale | — | barrages, huitièmes, quarts, demies ; **sans but à l'extérieur** ; prolongation puis tirs au but ; les `9–16` reçoivent au retour des barrages, le top `8` au retour des huitièmes | [Vavel](https://www.vavel.com/en/international-football/2026/11/19/1279797-champions-league-knockout-play-off-rules-seeding-draw-pairs-explained.html) |
+> | `Liga MX` Liguilla (play-offs) | — | quarts et demies : **le mieux classé de la saison régulière passe**, sans prolongation ; finale : prolongation puis tirs au but | quarts, demies, finale | [TUDN](https://www.tudn.com/futbol/liga-mx/cual-es-el-criterio-de-desempate-en-los-cuartos-de-final-del-apertura-2026-de-liga-mx) |
+>
+> Les play-offs de championnat (Liguilla et équivalents) passent par les mêmes règles `R1`–`R6` et les `Pistes 28a`/`28b` ; l'éligibilité reste celle du championnat. Les phases de ligue européennes (`36` équipes) se lisent avec la [`Piste 43`](04_pistes_a_prouver.md) aux deux dernières journées.
 
 ### E. Compétitions de sélections nationales complètes (`9`)
 

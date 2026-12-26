@@ -1867,3 +1867,89 @@
 - Doublons retirés : `evaluations/mercredi_2026_12_16_marche/` (main a le même document dans `mercredi_2026_12_16_prematch_v3/`) ; le registre du canal remplace l'ancienne copie `evaluations/SUIVI_DES_REVERSES.md` (toutes lignes « en attente ») ; script `verser_registre_au_carnet.py` pointé dessus.
 - Relance : `verser_registre_au_carnet.py` (280 prédictions, inchangé, idempotent) et `agregat_campagne.py --reverse evaluations/reverse_analyse_samedi_2026_12_26` (mêmes chiffres : 2/5, pauses 3/5, Cause n°21 = 2) ; seul le rendu du carnet change (palier « < 6,0 » ajouté par le script de main).
 - `ruff check --ignore E501 evaluations/outils_reverse/scripts/` : 2 avertissements dans `controle_technique.py` et `reverse_collecte.py`, fichiers non touchés par cette branche ; `py_compile` OK.
+
+- Regle appliquee : chaque tour est confie a des relecteurs NEUFS, modele different des auteurs (DeepSeek V4.1 Flash Free puis Muse Ember 1.1 Free).
+
+## 2026-12-12 - Reverse 110 matchs : phase collecte (Steps 1-2 du plan_reverse_110_matchs_2026_12) [Muse Ember 1.1 Free — OpenCode]
+- Outil généralisé `evaluations/outils_reverse/scripts/reverse_collecte.py` (manifeste, sinon recherche publique filtrée date/noms/statut terminé ; SSR publique, cache par Match ID).
+- Couverture finale : `109/110` matchs joués collectés avec score MT/fin, buts, cartons, remplacements (minutes, entrées/sorties), formations, entraîneurs, titulaires, banc, statistiques All/1re MT/2e MT, carte des tirs ; `1` match reporté sans résultat (Orlando Pirates–Stellenbosch du 08/12, statut `cancelled/postponed` vérifié sur la page du match, aucune date de report publiée au 12/12).
+- DÉFAUT détecté et FIXED (re-vérifié) : le score à la pause prenait par erreur le score final, car deux événements « Half » existent sur la page (45e puis 90e) et le second écrasait le premier — preuve : Tottenham–Fulham affichait MT `1 - 1` au lieu de `0 - 1`, tous les MT des 3 premières campagnes égalaient les scores finaux. Correction : seul l'événement Half de minute de tête <= 45 compte, avec repli par comptage des buts de 1re MT. Re-collecte complète depuis le cache, MT désormais distincts et cohérents avec les buts minute par minute (ex. Sevilla–Málaga MT `2 - 1` / fin `6 - 1`).
+- Résolutions manuelles vérifiées (date + ligue + noms) : Getafe–Inter Club d'Escaldes = `6112476`, Iberia 1999–FK Crvena Zvezda (Étoile rouge de Belgrade) = `6112550`.
+- Mercredi 09/12 : les matchs 23/24 (00:30 UTC le 10/12) ressortent à `2 - 2` et `2 - 0` avec des buts après la pause, là où l'ancien relevé regroupé du 10/12 affichait `0 - 0` sans métriques — la refonte remplace ces valeurs, à signaler dans la synthèse.
+- Audit dossiers : `110` dossiers, `0` FT/HT null hors Orlando reporté ; prédictions extraites sur `110/110` fiches (2 champs `1re/2e MT` et quelques `MT / Fin` absents du parsing : la fiche pré-match reste la source de vérité pour les auteurs de lots).
+
+
+## 2026-12-12 - Règle de note corrigée + commit/push Reverse 110 [Muse Ember 1.1 Free — OpenCode]
+- Rappel du mainteneur : quand les données changent, on ne descend pas automatiquement la note ; la prédiction change et la note mesure la facilité de réalisation et la fluidité du scénario actuel.
+- Vérification : methode/03 §2 bis.3 disait déjà « jamais de baisse de note cosmétique » et §2 bis.4 « aucun plafond ni baisse automatique », mais « La note part de zéro » et « en général une inconnue affaiblit les causes... rapproche du point de départ » restaient ambiguës. Corrigé dans methode/03 (définition Note B §2 bis.3, réécriture complète §2 bis.3, ligne 3 des 4 lignes Note B §2 bis.4) : note réévaluée à neuf sur le scénario actuel, peut monter/baisser/rester égale, jamais par le seul fait du changement ; point de départ = fréquence du nouvel événement. methode/01 et methode/02 Ligne 7 déjà alignés ; AGENTS.md inchangé. Décision consignée dans .GCC/main.md.
+- Commit `b3142b6` poussé sur origin/main : `381` fichiers, `23055` insertions. Caches SSR (`cache_ssr/`, ~111 Mo) exclus du commit et ajoutés au .gitignore (pages brutes locales, purgées campagne par campagne après zéro défaut ; JSON compacts conservés). Le rapport jeudi03_final, arrivé pendant le commit, et les corrections de synthèse postérieures partiront au prochain commit.
+
+
+## 2026-12-12 - Campagne jeudi 03/12 close (Verrou 3 final sans défaut) + purge [Muse Ember 1.1 Free — OpenCode]
+- Fiches : boucle de relecteurs neufs — tour 1 : 18 défauts, tour 2 : 11, tour 3 : 3, tour 4 : 5, tour 5 : 3, tour 6 : AUCUN DÉFAUT (.GCC/branches/verrou3_reverse110/jeudi03_tour*.md).
+- Synthèse SYNTHESE_REVERSE_ANALYSE_JEUDI_03_12.md relue avec les fiches par un relecteur neuf : relecture finale 1 = 2 bloquants (synthèse seule : majorité 4/6 mal nommée, « but de jeu ouvert » non classé au dossier), corrigés par le coordinateur ; relecture finale 2 = AUCUN DÉFAUT (jeudi03_final2.md).
+- Purge campagne close : cache_ssr du dossier reverse supprimé le 12/12 (4,13 Mo) ; côté pré-match, aucun fichier brut ne subsiste (7 fichiers .md uniquement, purge antérieure). Oracles compacts conservés (data_resultats/, dossiers/, résumé JSON).
+- Commit de clôture à suivre dans le même envoi que les modifications courantes (règle note §03, inscription discipline du chiffre AGENTS/01/03, corrections mardi08 tour3, rapports Verrou 3).
+
+
+## 2026-12-12 - Campagne lundi 07/12 close (Verrou 3 final sans défaut) + purge [Muse Ember 1.1 Free — OpenCode]
+- Fiches : boucle de relecteurs neufs jusqu'au tour 14 AUCUN DÉFAUT (.GCC/branches/verrou3_reverse110/lundi07_tour*.md) ; synthèse SYNTHESE_REVERSE_ANALYSE_LUNDI_07_12.md relue avec les fiches : finale 1 = 7 défauts (3 bloquants dans la synthèse), finale 2 = 1 non bloquant (comptage issue finale), finale 3 = 1 non bloquant (portée d'une phrase §3.1 fiche 02), finale 4 = AUCUN DÉFAUT.
+- Purge campagne close : cache_ssr du dossier reverse supprimé après le zéro défaut final ; côté pré-match, aucun fichier brut ne subsistait déjà (18 fichiers .md uniquement). Oracles compacts conservés (data_resultats/, dossiers/, résumés JSON).
+- Dossiers régénérés avec goalDescription et situations de tirs pour les campagnes non encore relues (mercredi09, jeudi10, UEL/UECL) après le tour 1 du mercredi 09/12 qui a relevé des penaltys jamais nommés faute de cette information dans les dossiers d'origine.
+
+
+## 2026-12-12 - Campagne jeudi 10/12 domestique close (Verrou 3 final sans défaut) + purge [Muse Ember 1.1 Free — OpenCode]
+- Fiches : boucle de relecteurs neufs — tour 1 : 23 défauts, tour 2 : 8, tour 3 : 4, tour 4 : 7 non bloquants, tour 5 : AUCUN DÉFAUT. Synthèse relue avec les fiches : finale 1 = 4 bloquants dans la synthèse seule, finale 2 = 4 non bloquants (synthèse), finale 3 = AUCUN DÉFAUT (rapports dans .GCC/branches/verrou3_reverse110/jeudi10_*.md).
+- Purge campagne close : cache_ssr du dossier reverse supprimé après le zéro défaut final (8,05 Mo) ; côté pré-match, aucun fichier brut ne subsistait déjà (51 fichiers .md et 1 script uniquement, fiches_pack en .md conservées). Oracles compacts conservés (data_resultats/, dossiers/, résumé JSON).
+- Dossiers régénérés avec goalDescription et situations de tirs pour les campagnes non encore relues à ce stade (mercredi09, jeudi10, UEL/UECL), après le tour 1 du mercredi 09/12 qui a relevé des penaltys jamais nommés faute de cette information dans les dossiers d'origine.
+
+
+## 2026-12-13 - Campagne mercredi 09/12 refonte close (Verrou 3 final sans défaut) [Muse Ember 1.1 Free — OpenCode]
+- Fiches (22) : boucle de relecteurs neufs — tours 1 a 11 jusqu'a AUCUN DEFAUT au tour 11. Synthese relue avec les fiches : finale 1 = 8 defauts, finale 2 = 10, finale 3 = 9, finale 4 = 3, finale 5 = 2, finale 6 = 2 (dont 1 definitivement juge inexact par recalcul coordinateur : erreur moyenne 2,09 = 46/22, le rapport comptait 48), finale 7 = 2, finale 8 = 15 (scission des volets menes des Pistes 19/36), finale 9 = AUCUN DEFAUT (rapports dans .GCC/branches/verrou3_reverse110/mercredi09_final9.md).
+- Purge campagne close : cache_ssr du dossier reverse supprime apres le zero defaut final (23,67 Mo). Oracles compacts conserves (data_resultats/, dossiers/, resumes JSON, agregat regenere).
+- Checklist anti-retours consignee pour les campagnes restantes et la capitalisation (comptabilite des pistes en section 6 dont listes 21b completes et volets menes des Pistes 19/36, origine des buts lue au brut, periodes non isolables dites telles, xG vs xGOT pour les gardiens, feuille reelle confrontee aux annonces Sûr/indisponibles, coherence fiches/JSON/synthese, conventions explicitees).
+
+
+## 2026-12-13 - Formulation corrigee : statistique repete = caracteristique sous conditions, mecanisme = conditions nommees [Muse Ember 1.1 Free — OpenCode]
+- A la demande du mainteneur (precision sur les traits d identite) : AGENTS.md §3 (puce No Figure Is Extended), methode/01 §1 bis (puce Deux familles) et methode/03 §3 (puce Les traits de style) reecrites de facon coherente. Une statistique d un match dit ce qui s est passe sous ses conditions ; une statistique repete (ex. equipe a trois cartons ou plus par match sur toute une saison) revele une caracteristique SOUS les conditions des matchs repetes ; elle devient mecanisme seulement quand ces conditions sont nommees (joueurs a l origine des fautes, tactique rude, profil d arbitre, adversaire, competition) et verifiees ce soir-la. Si une condition tombe (arbitre qui distribue tres peu, joueurs fautifs remplaces, tactique peu rude), la statistique tombe malgre la repetition. La repetition revele la caracteristique a enqueter ; le mecanisme est la caracteristique avec ses conditions ecrites et verifiees.
+- En parallele, le meme jour : regles d ecriture strictes anti-retours ajoutees en methode/03 §3 (ordre domicile-exterieur fixe avec camps nommes pour toute statistique appariee) + checklist dans CONSIGNES_VERROU3 et CONSIGNES_REVERSE_110 ; script agregat affiche desormais la somme des ecarts sous la moyenne d erreur.
+
+
+## 2026-12-13 - Plafond de boucle et changement de modele des agents [Muse Ember 1.1 Free - OpenCode]
+- Decision du mainteneur : les campagnes en boucle Verrou 3 s'arretent au plus tard apres 5 tours supplementaires a compter de cette date, meme s'il reste des defauts : etat documente et rapports conserves, jamais une cloture presentee comme zero defaut si le dernier tour en remonte encore.
+- Les sous-agents des corrections en cours (UEL tour 24, mardi 08/12 balayage, UECL tour 11) sont relances sur le modele opencode/tidepool-alpha-free, choisi par le mainteneur apres epuisement du quota du modele gratuit precedent.
+
+
+## 2026-12-13 - Decompte des tours restants (plafond 5) [SubQ Savant 1.4 Free - OpenCode]
+- mardi 08/12 : 4 tours restants (dernier tour execute : 29 en cours)
+- Ligue Europa : 4 tours restants (dernier tour execute : 25, correction en cours)
+- Ligue Conférence : 4 tours restants (dernier tour execute : 13 en cours)
+- A chaque tour : correction des defauts, puis relecture neuve ; si un tour remonte encore des defauts quand le compteur atteint 0, la campagne s'arrete sur son etat documente, sans etre presentee comme zero defaut.
+
+
+## 2026-12-13 - Campagne mardi 08/12 : plafond de 5 tours atteint [SubQ Savant 1.4 Free - OpenCode]
+- Dernier tour complet (finale 3, .GCC/branches/verrou3_reverse110/mardi08champ_final3.md) : 2 defauts non bloquants, 0 bloquant. Les 2 points ont ete corriges (reconciliation des tirs cadres fiche 06 ; affirmation Piste 13 de la synthese) mais NE SERONT PAS re-relus : plafond atteint.
+- Etat de cloture : fiches validees AUCUN DEFAUT au tour 30 ; synthese relue 3 fois, derniere relecture non vierge. La campagne n'est pas presentee comme zero defaut final.
+- Purge du cache reportee : la regle de purge exige un zero defaut final ; tant qu'il manque, les donnees brutes restent.
+
+
+## 2026-12-13 - Campagne Ligue Conference : plafond de 5 tours atteint [SubQ Savant 1.4 Free - OpenCode]
+- Dernier tour complet (uecl_tour16) : 2 defauts bloquants (scores equipe-d'abord : Gent menee 0-2 au lieu de Thun 2-0 ; Ajax mene 0-1/0-2 au lieu de 1-0/2-0), 0 non bloquant. Les deux ont ete corriges dans la fiche (plus l'occurrence voisine en Rien a juger), mais NE SERONT PAS re-relus : plafond atteint.
+- Etat de cloture : non presentee comme zero defaut final. Purge du cache reportee (regle : purge apres zero defaut final seulement).
+
+
+## 2026-12-15/16 - Intégration coupes (R1-R6, Pistes 28a-c, 37-41) : relectures Verrou 3 [modèle non exposé — Claude Code]
+- Tour 1 (relecteur neuf, diff 89b9e22..arbre) : 7 bloquants, 8 mineurs. Bloquants : registre « règlement non écrit » faux pour les 6 coupes du 02/12 ; Como présenté comme classement trompeur en Catégorie 1 alors que la fiche avait une alerte H-1 ; Crewe cité contre le mécanisme des Pistes 40/38 (Plymouth à dix dès la 90+7) ; R5 contre §2 bis et Verrou 2 ; statut coupon ambigu pour UEFA et play-offs ; liste des pistes de la structure canonique de 03 et 09 §C non mises à jour ; ligne « Habitudes en coupe » de Wilshere périmée. Tous corrigés (commit 0403f2a), mineurs aussi (Sisal remplacé par Calcio e Finanza, tags sous les notes, acteurs Cruz Azul et Cleverley, Vega/Paulinho « sur le banc au coup d'envoi », 28a classé ambigu).
+- Tour 2 (relecteur neuf, diff 89b9e22..0403f2a) : 5 bloquants, 10 mineurs. Bloquants : 03 l.148 interdisait encore le coupon à toute fiche sous Pistes 40-41 ; repères MT/Fin de Barnet non rejugés sur la 90e ; traits durables Cruz Azul démentis le 06/12 ; Wilshere « très peu de rotation » et ligne 11/11 périmée ; test.md non renseigné. Tous corrigés, mineurs aussi (formule exacte de la fiche Cruz Azul, MT/Fin de Crewe à la 90e, note de renvoi dans la synthèse du 06/12, Como annoncé contre réel, Coppa Italia « but à l'extérieur à vérifier », Barnet cité pour le défaut de finition, périmètre « deux dernières journées de phase de ligue » aligné, Crewe composition précisée, 28a annoté dans le document de propositions).
+- Tour 3 (relecteur neuf, diff 89b9e22..276df28) : 3 bloquants, 2 mineurs. Bloquants : chiffre « 2 ou 3 titulaires ménagés » tiré d'une phrase incidente de la fiche C06 (l.63) et présenté comme la prévision, remplacé par la rotation nommée (la fiche prévoyait une rotation partielle nommée et une version d'alerte, qui est sortie : composition passée à `A`) ; périmètre de l'historique du registre non dit (play-offs de championnat déjà reversés absents : Guadalajara – Monterrey, MLS 80-83, Rosario Central – Boca) — périmètre écrit et reprise mise en prochaine action ; liste des formats de sortie du hors coupon dans la Piste 26 alignée sur methode/03. Mineurs : lignes périmées de Cruz Azul et Wilshere datées ou nuancées. Tous corrigés. [modèle non exposé — Claude Code]
+- Tour 4 (relecteur neuf, diff 89b9e22..394eb35) : 1 bloquant (« Suite à donner » des Pistes 28a-c mettait hors coupon les coupes UEFA et play-offs au-dessus du seuil), 7 mineurs (Como réel nommé d'après la reverse, paire Monterrey – Chivas ajoutée à la reprise, journal du tour 3 rectifié, Barnet/Crewe et Coppa Italia alignés dans le document de propositions, resume.md et tag du brief). Tous corrigés. [modèle non exposé — Claude Code]
+- Tour 5 (relecteur neuf, diff 89b9e22..374f479, dernier tour du plafond de 5) : 1 bloquant (renvoi « Cause n°15 » sans section détaillée dans methode/07 : renvoi précisé vers le tableau de 07 où la cause n°15 existe), 7 mineurs (définition du protocole expérimental dans le palier de note de 03, document de propositions aligné sur 03 et 28a, registre « implicite » pour Salisbury et Fylde, chronologie Blackpool chez Wilshere, rotation réelle ajoutée à luton_town.md, fins de ligne CRLF de test.md rétablies). Tous corrigés ; plafond atteint, ces dernières corrections ne sont pas re-relues par un tour vierge. [modèle non exposé — Claude Code]
+
+## 2026-12-26 - Fusion de main dans la branche des coupes (avant PR) [modèle non exposé — Claude Code]
+- `git merge --no-edit origin/main` : conflits dans `.GCC/branches/test.md`, `.GCC/main.md`, `.GCC/resume.md` et `methode/03_synthese_et_rendu.md` ; journaux résolus en gardant les deux côtés ; `03` résolu en gardant la version de main et en y replaçant les ajouts des coupes (en-tête `R1`, liste des pistes, paliers de la Note B).
+- Collision de numéros : main a les Pistes 37, 38 et 39 ; pistes de coupe renumérotées 40 à 44 (titres, ancres, renvois dans 03, 04, 05, 09, registre, propositions, brief, acteurs, .GCC).
+
+### 26/12/2026 — Relecture automatique de la PR n°4 (coupes)
+- 3 points justes relevés : frontière 16e/17e absente de la Piste 43 ; registre à une ligne par paire aller-retour ; deux consignes de reprise concurrentes dans resume.md.
+- Corrigés : Piste 43 cas (b) étendu aux trois frontières (8e/9e, 16e/17e, 24e/25e) ; registre et Piste 44 passés à une ligne par manche avec renvoi ; consignes fusionnées en une liste (Crystal Palace – Arsenal d'abord, coupes ensuite) ; renvoi oublié `41` → `44` dans le document de propositions.
+[modèle non exposé — Claude Code]
